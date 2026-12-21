@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 13655939781,
+    "name": "Nickelodeon All-Star Brawl - Jenny",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-06-04T23:06:19.937Z",
+    "updatedUtc": "2023-06-04T23:06:38.613Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 101426,
+        "vertices": 227328
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 60,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Robot"
+    ]
+  },
+  "creator": {
+    "id": 1798465018,
+    "name": "A_CertifiedDingus",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

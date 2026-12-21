@@ -1,0 +1,22 @@
+{
+  "i": 32,
+  "profile": "campus",
+  "name": "Burger bite stages",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props.glb",
+  "status": "in-use",
+  "source_sha256": "476bc5d2512addbdb2a86559926eb0fb4dfd95fc4baf240a906c39d2e1d72bc9",
+  "preview_sha256": "0c93be007ed584ff575beba62ed151b0d34b46e34467accfcd109a967ec5c744",
+  "meshes": 4,
+  "triangles": 27317,
+  "materials": 5,
+  "images": [
+    "part0"
+  ],
+  "hidden": [],
+  "view": [
+    180,
+    48
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

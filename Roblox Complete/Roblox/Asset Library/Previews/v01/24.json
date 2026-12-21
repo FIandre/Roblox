@@ -1,0 +1,20 @@
+{
+  "i": 24,
+  "profile": "campus",
+  "name": "Narrator result bag",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/result_bag_narrator.glb",
+  "status": "in-use",
+  "source_sha256": "c987392556f7c448e5c7bcf8f412ee6bd852767a58889e3e4dc98d0a8082f745",
+  "preview_sha256": "5ed4663bf56079c3d72d84b285c13ade59752bfcdb74d5837a14ac8053cdc811",
+  "meshes": 47,
+  "triangles": 8828,
+  "materials": 6,
+  "images": [],
+  "hidden": [],
+  "view": [
+    22,
+    27
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

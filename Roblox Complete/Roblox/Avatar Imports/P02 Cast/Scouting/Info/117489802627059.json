@@ -1,0 +1,69 @@
+{
+  "asset": {
+    "id": 117489802627059,
+    "name": "geto lil fish",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "geto lil fish",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-05-27T00:24:56.392Z",
+    "updatedUtc": "2026-05-27T00:24:56.464Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 324,
+        "vertices": 648
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 1,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 707608166,
+    "name": "ultimatevibecheck09",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

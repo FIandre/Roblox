@@ -1,0 +1,69 @@
+{
+  "asset": {
+    "id": 14875888522,
+    "name": "Model",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "5 brothers",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-09-24T21:14:13.477Z",
+    "updatedUtc": "2023-09-24T21:14:13.48Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 54672,
+        "vertices": 69362
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 71,
+        "animation": 1,
+        "decal": 5,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 4499917768,
+    "name": "zazhem3mn",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

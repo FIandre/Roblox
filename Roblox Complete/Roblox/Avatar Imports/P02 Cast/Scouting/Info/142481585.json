@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 142481585,
+    "name": "John Egbert better",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "adgasdgg",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 10,
+    "createdUtc": "2014-01-18T00:17:22.747Z",
+    "updatedUtc": "2014-01-18T00:17:23.107Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 96,
+        "vertices": 114
+      },
+      "instanceCounts": {
+        "script": 10,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 2,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 5198040,
+    "name": "Zeskverta",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

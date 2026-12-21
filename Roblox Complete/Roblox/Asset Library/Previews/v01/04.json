@@ -1,0 +1,25 @@
+{
+  "i": 4,
+  "profile": "campus",
+  "name": "Girl",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/girl.glb",
+  "status": "approved",
+  "source_sha256": "582fc7cfde00207db0c993d11d1c983e7ca5cdf9ae301bfd7e831a5fd31ef36a",
+  "preview_sha256": "544062e150723ecc7d6ffbba1ccf61899d24f937a7e99cd98e4df6adf0087683",
+  "meshes": 8,
+  "triangles": 2174,
+  "materials": 5,
+  "images": [
+    "girl_pants",
+    "girl_shirt",
+    "part0",
+    "rbx_good_intentioned"
+  ],
+  "hidden": [],
+  "view": [
+    18,
+    10
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

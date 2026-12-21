@@ -1,0 +1,52 @@
+{
+  "frames": {
+    "0679.jpg": {
+      "mean_abs_error_against_test": 0.002235403806584362,
+      "max_error_against_test": 3,
+      "pixels_over_28_vs_09": 34635
+    },
+    "0685.jpg": {
+      "mean_abs_error_against_test": 0.0022522826646090535,
+      "max_error_against_test": 4,
+      "pixels_over_28_vs_09": 38599
+    },
+    "1402.jpg": {
+      "mean_abs_error_against_test": 0.0021304333847736627,
+      "max_error_against_test": 5,
+      "pixels_over_28_vs_09": 6489
+    },
+    "1440.jpg": {
+      "mean_abs_error_against_test": 0.00221997170781893,
+      "max_error_against_test": 3,
+      "pixels_over_28_vs_09": 69
+    },
+    "2037.jpg": {
+      "mean_abs_error_against_test": 0.0022921489197530866,
+      "max_error_against_test": 4,
+      "pixels_over_28_vs_09": 324
+    },
+    "2038.jpg": {
+      "mean_abs_error_against_test": 0.0022804140946502058,
+      "max_error_against_test": 3,
+      "pixels_over_28_vs_09": 812
+    },
+    "2071.jpg": {
+      "mean_abs_error_against_test": 0.00223267103909465,
+      "max_error_against_test": 4,
+      "pixels_over_28_vs_09": 17447
+    },
+    "2091.jpg": {
+      "mean_abs_error_against_test": 0.002410943930041152,
+      "max_error_against_test": 4,
+      "pixels_over_28_vs_09": 16071
+    }
+  },
+  "Gojo vs Sukuna - Flashpoint 10.mp4": {
+    "identical_aac_to_09": true,
+    "audio_sha256": "07e758c39814fab4a03c5a0dc2d7e73f13cf337e8d8a5acd05f1e15ddf666112"
+  },
+  "Flashpoint 10 - Phone.mp4": {
+    "identical_aac_to_09": true,
+    "audio_sha256": "a8fa3323b112ef40cf4601064a1283592c9e79deac96f03f81153492093bf3c2"
+  }
+}

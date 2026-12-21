@@ -1,0 +1,60 @@
+{
+  "asset": {
+    "id": 15351009443,
+    "name": "90hats",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "90hats pal",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-11-13T23:08:14.433Z",
+    "updatedUtc": "2023-11-13T23:08:14.437Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {},
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 1331278961,
+    "name": "90hats",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

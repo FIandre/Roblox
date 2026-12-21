@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 17666101141,
+    "name": "Sukuna Face",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "This face is perfectly alligned to the JJK Character Sukuna.\nIts perfectly identical to actualy series and made for people just to enjoy it only for 10 robux! There are some people selling faces like this for more so you should get this one. :D",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2024-05-30T09:00:12.823Z",
+    "updatedUtc": "2024-05-30T09:00:12.827Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 17666101121,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 4310794926,
+    "name": "Official_Krazyxduck",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

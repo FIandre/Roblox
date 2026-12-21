@@ -1,0 +1,69 @@
+{
+  "asset": {
+    "id": 128763770105019,
+    "name": "SKY KOTA",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "SKY KOTA",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-10-28T10:55:01.599Z",
+    "updatedUtc": "2026-10-28T10:55:01.771Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 10687769332,
+    "name": "sochayee",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 8,
+    "downVotes": 2,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 86
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

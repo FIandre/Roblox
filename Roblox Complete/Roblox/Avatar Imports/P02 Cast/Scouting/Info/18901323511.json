@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 18901323511,
+    "name": "koth_bigcity",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "my map",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 44,
+    "createdUtc": "2024-08-11T07:23:27.453Z",
+    "updatedUtc": "2024-08-11T07:23:27.457Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 247076,
+        "vertices": 426846
+      },
+      "instanceCounts": {
+        "script": 44,
+        "meshPart": 486,
+        "animation": 0,
+        "decal": 285,
+        "audio": 2,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__maps",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "City",
+      "Environment"
+    ]
+  },
+  "creator": {
+    "id": 1474614122,
+    "name": "L3me36",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

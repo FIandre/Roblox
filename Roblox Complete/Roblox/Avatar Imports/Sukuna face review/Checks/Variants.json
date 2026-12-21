@@ -1,0 +1,42 @@
+{
+  "Original HD": {
+    "image": "15543957823.png",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "sha256": "f8de4bfd7341e6c3426e222e548a3c955f3e2f8d638c86d8d437af9cf786770d",
+    "blend": "Meguna - Original HD.blend",
+    "original_uv_fit_error_pixels": 0.0005326958159912465
+  },
+  "Blue smirk": {
+    "image": "18629735636.png",
+    "dimensions": [
+      416,
+      416
+    ],
+    "sha256": "c7710848d29e79b2b7a25e85e779da569ca1625021fc6cf705520d3255a25eab",
+    "blend": "Meguna - Blue smirk.blend",
+    "original_uv_fit_error_pixels": 0.0005326958159912465
+  },
+  "Red smirk": {
+    "image": "118145260045296.png",
+    "dimensions": [
+      416,
+      416
+    ],
+    "sha256": "08bbd2bf8d61807352b701dff31c3a43e1709fc65710134ff78c3f45c8aee7f3",
+    "blend": "Meguna - Red smirk.blend",
+    "original_uv_fit_error_pixels": 0.0005326958159912465
+  },
+  "Red glare": {
+    "image": "89095470452180.png",
+    "dimensions": [
+      416,
+      416
+    ],
+    "sha256": "7da6ea27949ca88cce059e1d69eebc8296ab4c385b8fbf1e2451a76ab88f219c",
+    "blend": "Meguna - Red glare.blend",
+    "original_uv_fit_error_pixels": 0.0005326958159912465
+  }
+}

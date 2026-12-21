@@ -1,0 +1,4181 @@
+{
+  "map": "Jinzhou",
+  "items": [
+    {
+      "item": "J01",
+      "candidate": "Perimeter Wall: Scenic Archway",
+      "queries": [
+        "Circular garden gate",
+        "moon gate",
+        "circular arch",
+        "scenic archway"
+      ]
+    },
+    {
+      "item": "J02",
+      "candidate": "Pavilion: Stargazer's Shelter",
+      "queries": [
+        "Open rooftop pavilion",
+        "pavilion",
+        "gazebo",
+        "rooftop shelter"
+      ]
+    },
+    {
+      "item": "J03",
+      "candidate": "Wing House: Dawn & Dusk",
+      "queries": [
+        "Long waterside hall",
+        "hall",
+        "wing house",
+        "Liyue house"
+      ]
+    },
+    {
+      "item": "J03",
+      "candidate": "Liyue House: Solitary Retreat",
+      "queries": [
+        "Long waterside hall",
+        "hall",
+        "wing house",
+        "Liyue house"
+      ]
+    },
+    {
+      "item": "J04",
+      "candidate": "Liyue House: Time Waits for No One",
+      "queries": [
+        "Screened tower house",
+        "tower",
+        "screened house",
+        "two storey house"
+      ]
+    },
+    {
+      "item": "J17",
+      "candidate": "Liyue Shop: Citywide Favorite",
+      "queries": [
+        "Street gable",
+        "gable roof",
+        "shop",
+        "Liyue shop"
+      ]
+    },
+    {
+      "item": "J05",
+      "candidate": "Shopfront Shutter Bay",
+      "queries": [
+        "Shuttered shop bay",
+        "shopfront",
+        "roller shutter",
+        "storefront"
+      ]
+    },
+    {
+      "item": "I02",
+      "candidate": "Arched timber footbridge",
+      "queries": [
+        "Arched pond footbridge",
+        "footbridge",
+        "Japanese Bridge",
+        "garden bridge",
+        "arched bridge"
+      ]
+    },
+    {
+      "item": "I02",
+      "candidate": "Japanese Town · Japanese Bridge",
+      "queries": [
+        "Arched pond footbridge",
+        "footbridge",
+        "Japanese Bridge",
+        "garden bridge",
+        "arched bridge"
+      ]
+    },
+    {
+      "item": "J06",
+      "candidate": "Small Road Bridge",
+      "queries": [
+        "Curved road bridge",
+        "road bridge",
+        "concrete bridge",
+        "guardrail"
+      ]
+    },
+    {
+      "item": "J07",
+      "candidate": "Adeptus Gate",
+      "queries": [
+        "Roofed gateway",
+        "ceremonial gate",
+        "Adeptus Gate",
+        "paifang"
+      ]
+    },
+    {
+      "item": "I03",
+      "candidate": "Qingce Heronleaf Bamboo",
+      "queries": [
+        "Pond-bank bamboo",
+        "bamboo",
+        "Qingce Heronleaf Bamboo",
+        "bamboo stalk"
+      ]
+    },
+    {
+      "item": "I03",
+      "candidate": "Qingce Skysail Bamboo",
+      "queries": [
+        "Pond-bank bamboo",
+        "bamboo",
+        "Qingce Heronleaf Bamboo",
+        "bamboo stalk"
+      ]
+    },
+    {
+      "item": "J08",
+      "candidate": "Japanese Black Pine Tree",
+      "queries": [
+        "Spreading garden tree",
+        "pruned pine",
+        "garden tree",
+        "knotwood"
+      ]
+    },
+    {
+      "item": "J08",
+      "candidate": "Green Knotwood Tree",
+      "queries": [
+        "Spreading garden tree",
+        "pruned pine",
+        "garden tree",
+        "knotwood"
+      ]
+    },
+    {
+      "item": "J09",
+      "candidate": "The Precious Pink of Spring",
+      "queries": [
+        "Blue flowering tree",
+        "blue blossom",
+        "flowering tree",
+        "purple tree"
+      ]
+    },
+    {
+      "item": "J10",
+      "candidate": "Ordinary Garden Hedge",
+      "queries": [
+        "Clipped pond hedge",
+        "garden hedge",
+        "box hedge",
+        "shrub border"
+      ]
+    },
+    {
+      "item": "J11",
+      "candidate": "Four Corners Lantern: Amity From Afar",
+      "queries": [
+        "Low square lantern",
+        "stone lantern",
+        "ground lantern",
+        "Four Corners Lantern"
+      ]
+    },
+    {
+      "item": "J12",
+      "candidate": "Smooth Wooden Bench",
+      "queries": [
+        "Wall-side benches",
+        "wooden bench",
+        "park seat",
+        "Smooth Wooden Bench"
+      ]
+    },
+    {
+      "item": "J13",
+      "candidate": "Courtyard Wall: Spring and Autumn Splendor",
+      "queries": [
+        "Roundel garden wall",
+        "perimeter wall",
+        "courtyard wall",
+        "garden wall"
+      ]
+    },
+    {
+      "item": "J14",
+      "candidate": "Carved Courtyard Fence",
+      "queries": [
+        "Upper walkway railing",
+        "carved fence",
+        "balustrade",
+        "railing"
+      ]
+    },
+    {
+      "item": "J15",
+      "candidate": "Rockery Outcrop",
+      "queries": [
+        "Pierced garden rocks",
+        "rockery",
+        "scholar stone",
+        "limestone"
+      ]
+    },
+    {
+      "item": "J16",
+      "candidate": "Lotus Cluster",
+      "queries": [
+        "Lotus pads and flowers",
+        "lotus",
+        "water lily",
+        "lily pads"
+      ]
+    }
+  ],
+  "results": {
+    "Circular garden gate": {
+      "asset": "Circular garden gate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Main Gate",
+          "aliases": [
+            "main_gate",
+            "campus entrance",
+            "university gate"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Main Gate.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/main_gate/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.meta.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/main_gate_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "moon gate": {
+      "asset": "moon gate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Full moon",
+          "aliases": [
+            "moon",
+            "moon texture",
+            "night sky moon"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/vorath/moon.jpg",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/Film notes.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/vorath/moon.jpg",
+          "note": "Sky texture from the harbour film. Keep the full moon visible in the battle."
+        },
+        {
+          "profile": "campus",
+          "name": "Main Gate",
+          "aliases": [
+            "main_gate",
+            "campus entrance",
+            "university gate"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Main Gate.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/main_gate/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.meta.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/main_gate_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Moon",
+          "aliases": [
+            "full moon"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/models/moon.jpg",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Existing moon texture in the active source folder.",
+          "preview": "Butterfly - Red Tide/source/models/moon.jpg"
+        },
+        {
+          "profile": "harbour",
+          "name": "Vorath · M6 Full Moon",
+          "aliases": [
+            "M6",
+            "Sea Dweller",
+            "Leviathan",
+            "three headed serpent",
+            "3 headed monster",
+            "sea monster",
+            "harbour monster",
+            "sea dragon",
+            "388890327",
+            "Vorath",
+            "Original Vorath",
+            "M6 Vorath",
+            "Vorath M6",
+            "three headed Vorath",
+            "Full Moon Vorath"
+          ],
+          "kind": "rig",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/M6 motion/three_heads/Vorath - Full Moon.blend",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/vorath/Transfer.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/vorath/pose.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.json",
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.bin",
+            "Campus Animation/Roblox Asset Review/Film/vorath.js",
+            "Campus Animation/Roblox Asset Review/Film/vorath/export_rig.py",
+            "Campus Animation/Roblox Asset Review/Film/M6 full moon check.jpg"
+          ],
+          "note": "Sea Dweller by @kaizerguy, three heads and 27 controls. Use the Full Moon rig for the harbour cut and preserve the spacing between heads."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "circular arch": {
+      "asset": "circular arch",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "scenic archway": {
+      "asset": "scenic archway",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Open rooftop pavilion": {
+      "asset": "Open rooftop pavilion",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Pagoda",
+          "aliases": [
+            "lakeside pagoda",
+            "hexagonal pavilion",
+            "lakeside pavilion",
+            "F04"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/pagoda/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda.meta.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda/pagoda_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/preview.jpg"
+          ],
+          "note": "Original open lakeside pavilion. For the After 1 AM series hall use pagoda_hall."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "pavilion": {
+      "asset": "pavilion",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Pagoda",
+          "aliases": [
+            "lakeside pagoda",
+            "hexagonal pavilion",
+            "lakeside pavilion",
+            "F04"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/pagoda/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda.meta.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda/pagoda_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/preview.jpg"
+          ],
+          "note": "Original open lakeside pavilion. For the After 1 AM series hall use pagoda_hall."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "gazebo": {
+      "asset": "gazebo",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "rooftop shelter": {
+      "asset": "rooftop shelter",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Long waterside hall": {
+      "asset": "Long waterside hall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "ZIBS Classroom",
+          "aliases": [
+            "zibs_classroom",
+            "classroom",
+            "lecture room",
+            "lecture hall"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_classroom.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG ZIBS Classroom.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/zibs_classroom/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_classroom.meta.json",
+            "Campus Animation/_Work/texture_bg/out/zibs_classroom/zibs_classroom_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/zibs_classroom/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/preview.jpg",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_LECTURE/final_series_master/contact_sheet.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured. PGS_LECTURE shows the tiered desks, tall windows and ceiling lights."
+        },
+        {
+          "profile": "campus",
+          "name": "Exam Hall A",
+          "aliases": [
+            "exam_hall",
+            "exam room",
+            "examination hall",
+            "exam desks"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/exam_hall.glb",
+          "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+          "companions": [
+            "Campus Animation/_Work/nixon_finals/blender/Exam Hall A.blend"
+          ],
+          "note": "Finals Week project asset. Check the shot revision before placement."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda Hall Night",
+          "aliases": [
+            "pagoda_hall_night",
+            "night hall exterior",
+            "night pagoda facade"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall_night.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+          "preview": "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/preview.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall_night.meta.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda_hall_night/pagoda_hall_night_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/spec.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda_hall_night/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/preview.jpg"
+          ],
+          "note": "Photo-based exterior only. Use pagoda_hall for the series with an interior."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda Hall",
+          "aliases": [
+            "Pagoda",
+            "series pagoda",
+            "after 1 AM pagoda",
+            "pagoda interior",
+            "pagoda entrance",
+            "pagoda doors",
+            "pagoda altar",
+            "vase pedestal",
+            "pagoda court",
+            "pagoda_hall"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ABANDONED_HALL/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.meta.json",
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_hall.blend",
+            "Campus Animation/_Work/pagoda_after_1am/build_pagoda_hall.py",
+            "Campus Animation/Asset Index.md",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ESCAPE_GOOD/final_series_master/contact_sheet.jpg"
+          ],
+          "note": "Chosen five-bay series hall with an invented interior. Keep DoorHinge_L/R, the red runner, nine lanterns and vase pedestal. PGS_REAL_CONTACT shows the lattice windows. The exterior-only pagoda_hall_night and old pavilion are different sets."
+        },
+        {
+          "profile": "campus",
+          "name": "Old Pagoda Interior",
+          "aliases": [
+            "octagonal hall",
+            "pagoda_interior",
+            "invented octagonal interior"
+          ],
+          "kind": "set",
+          "status": "superseded",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Interior.md",
+          "companions": [
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_interior.blend",
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.meta.json"
+          ],
+          "note": "The series switched to pagoda_hall on 2 December 2026."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "hall": {
+      "asset": "hall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "ZIBS Classroom",
+          "aliases": [
+            "zibs_classroom",
+            "classroom",
+            "lecture room",
+            "lecture hall"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_classroom.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG ZIBS Classroom.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/zibs_classroom/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_classroom.meta.json",
+            "Campus Animation/_Work/texture_bg/out/zibs_classroom/zibs_classroom_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/zibs_classroom/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/preview.jpg",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_LECTURE/final_series_master/contact_sheet.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured. PGS_LECTURE shows the tiered desks, tall windows and ceiling lights."
+        },
+        {
+          "profile": "campus",
+          "name": "Exam Hall A",
+          "aliases": [
+            "exam_hall",
+            "exam room",
+            "examination hall",
+            "exam desks"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/exam_hall.glb",
+          "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+          "companions": [
+            "Campus Animation/_Work/nixon_finals/blender/Exam Hall A.blend"
+          ],
+          "note": "Finals Week project asset. Check the shot revision before placement."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda Hall",
+          "aliases": [
+            "Pagoda",
+            "series pagoda",
+            "after 1 AM pagoda",
+            "pagoda interior",
+            "pagoda entrance",
+            "pagoda doors",
+            "pagoda altar",
+            "vase pedestal",
+            "pagoda court",
+            "pagoda_hall"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ABANDONED_HALL/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.meta.json",
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_hall.blend",
+            "Campus Animation/_Work/pagoda_after_1am/build_pagoda_hall.py",
+            "Campus Animation/Asset Index.md",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ESCAPE_GOOD/final_series_master/contact_sheet.jpg"
+          ],
+          "note": "Chosen five-bay series hall with an invented interior. Keep DoorHinge_L/R, the red runner, nine lanterns and vase pedestal. PGS_REAL_CONTACT shows the lattice windows. The exterior-only pagoda_hall_night and old pavilion are different sets."
+        },
+        {
+          "profile": "campus",
+          "name": "Old Pagoda Interior",
+          "aliases": [
+            "octagonal hall",
+            "pagoda_interior",
+            "invented octagonal interior"
+          ],
+          "kind": "set",
+          "status": "superseded",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Interior.md",
+          "companions": [
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_interior.blend",
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.meta.json"
+          ],
+          "note": "The series switched to pagoda_hall on 2 December 2026."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda Hall Night",
+          "aliases": [
+            "pagoda_hall_night",
+            "night hall exterior",
+            "night pagoda facade"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall_night.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+          "preview": "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/preview.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall_night.meta.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda_hall_night/pagoda_hall_night_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/spec.json",
+            "Campus Animation/_Work/texture_bg/out/pagoda_hall_night/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/preview.jpg"
+          ],
+          "note": "Photo-based exterior only. Use pagoda_hall for the series with an interior."
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "Campus Animation/_Work/nixon_finals/props/exam_hall.glb",
+        "Campus Animation/_Work/nixon_finals/blender/Exam Hall A.blend",
+        "Campus Animation/_Work/pagoda_after_1am/out/pagoda_hall.blend",
+        "Campus Animation/_Work/edmund/blender/Across the Hall v1.blend",
+        "Campus Animation/_Work/edmund/blender/Across the Hall v2.blend",
+        "Campus Animation/_Work/edmund/blender/Across the Hall v3.blend"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "wing house": {
+      "asset": "wing house",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Liyue house": {
+      "asset": "Liyue house",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Screened tower house": {
+      "asset": "Screened tower house",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Lakeside Lawn",
+          "aliases": [
+            "lakeside_lawn",
+            "clock tower",
+            "lawn",
+            "lakeside path"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/lakeside_lawn.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Lakeside Lawn.md",
+          "preview": "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/preview.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/lakeside_lawn.meta.json",
+            "Campus Animation/_Work/texture_bg/out/lakeside_lawn/lakeside_lawn_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/spec.json",
+            "Campus Animation/_Work/texture_bg/out/lakeside_lawn/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "tower": {
+      "asset": "tower",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Lakeside Lawn",
+          "aliases": [
+            "lakeside_lawn",
+            "clock tower",
+            "lawn",
+            "lakeside path"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/lakeside_lawn.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Lakeside Lawn.md",
+          "preview": "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/preview.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/lakeside_lawn.meta.json",
+            "Campus Animation/_Work/texture_bg/out/lakeside_lawn/lakeside_lawn_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/spec.json",
+            "Campus Animation/_Work/texture_bg/out/lakeside_lawn/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "Campus Animation/_Work/campus_map/bell_tower_daylight.blend",
+        "Campus Animation/_Work/campus_map/bell_tower_17_existing_model.blend"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "screened house": {
+      "asset": "screened house",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "two storey house": {
+      "asset": "two storey house",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Street gable": {
+      "asset": "Street gable",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+          ],
+          "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+        },
+        {
+          "profile": "campus",
+          "name": "Maple Street",
+          "aliases": [
+            "demo town",
+            "Maple Street town"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/town.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "note": "Demo town only. Never substitute for a campus or harbour location."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/1650955591.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @0xsie · 1000 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "gable roof": {
+      "asset": "gable roof",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "chaoshi roof",
+          "aliases": [
+            "roof tile",
+            "chaoshi/roof"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/height.png",
+            "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "shop": {
+      "asset": "shop",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Chaoshi Exterior",
+          "aliases": [
+            "chaoshi_exterior",
+            "shop exterior",
+            "supermarket exterior"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Exterior.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_exterior/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.meta.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "campus",
+          "name": "Chaoshi Interior",
+          "aliases": [
+            "chaoshi_interior",
+            "cafeteria",
+            "shop interior",
+            "supermarket interior"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Interior.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_interior/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.meta.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_interior/chaoshi_interior_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_interior/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "FINIS SlipFin Pro/Shop Now 3D.blend",
+        "Promo Editing - Complete Handoff.zip!/Promo Editing/FINIS SlipFin Pro/Shop Now 3D.blend"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Liyue shop": {
+      "asset": "Liyue shop",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Chaoshi Exterior",
+          "aliases": [
+            "chaoshi_exterior",
+            "shop exterior",
+            "supermarket exterior"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Exterior.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_exterior/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.meta.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "campus",
+          "name": "Chaoshi Interior",
+          "aliases": [
+            "chaoshi_interior",
+            "cafeteria",
+            "shop interior",
+            "supermarket interior"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Interior.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_interior/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.meta.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_interior/chaoshi_interior_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_interior/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Shuttered shop bay": {
+      "asset": "Shuttered shop bay",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Chaoshi Exterior",
+          "aliases": [
+            "chaoshi_exterior",
+            "shop exterior",
+            "supermarket exterior"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Exterior.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_exterior/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.meta.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "campus",
+          "name": "Chaoshi Interior",
+          "aliases": [
+            "chaoshi_interior",
+            "cafeteria",
+            "shop interior",
+            "supermarket interior"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Interior.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_interior/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.meta.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_interior/chaoshi_interior_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/chaoshi_interior/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "shopfront": {
+      "asset": "shopfront",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "roller shutter": {
+      "asset": "roller shutter",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "storefront": {
+      "asset": "storefront",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Arched pond footbridge": {
+      "asset": "Arched pond footbridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "footbridge": {
+      "asset": "footbridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Japanese Bridge": {
+      "asset": "Japanese Bridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+          ],
+          "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/9082007180.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @lynitaaaaaaaaa100 · 596 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        },
+        {
+          "profile": "harbour",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+          ],
+          "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/1650955591.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @0xsie · 1000 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "garden bridge": {
+      "asset": "garden bridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "arched bridge": {
+      "asset": "arched bridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Curved road bridge": {
+      "asset": "Curved road bridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+          ],
+          "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/1650955591.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @0xsie · 1000 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "road bridge": {
+      "asset": "road bridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+          ],
+          "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/1650955591.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @0xsie · 1000 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "concrete bridge": {
+      "asset": "concrete bridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "guardrail": {
+      "asset": "guardrail",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Roofed gateway": {
+      "asset": "Roofed gateway",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "ceremonial gate": {
+      "asset": "ceremonial gate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Main Gate",
+          "aliases": [
+            "main_gate",
+            "campus entrance",
+            "university gate"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Main Gate.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/main_gate/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.meta.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/main_gate_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Adeptus Gate": {
+      "asset": "Adeptus Gate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Main Gate",
+          "aliases": [
+            "main_gate",
+            "campus entrance",
+            "university gate"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Main Gate.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/main_gate/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.meta.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/main_gate_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/main_gate/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "paifang": {
+      "asset": "paifang",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Pond-bank bamboo": {
+      "asset": "Pond-bank bamboo",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "bamboo": {
+      "asset": "bamboo",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [],
+      "library": [
+        {
+          "id": "612947",
+          "name": "Bamboo Outdoor Tea Table",
+          "section": "Furniture",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/612947/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx",
+            "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx",
+            "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.dae",
+            "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.dae",
+            "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Furniture/612947",
+          "intake": "Asset Library/Genshin Impact/Intake/612947.json",
+          "report": "Asset Library/Genshin Impact/Reports/612947.json",
+          "preview": "Asset Library/Genshin Impact/Previews/612947.png",
+          "matched_collection": null,
+          "blend": "Asset Library/Genshin Impact/Blender/Furniture/612947 Bamboo Outdoor Tea Table.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Bamboo Outdoor Tea Table",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/612947.png"
+            },
+            {
+              "collection": "Bamboo Outdoor Tea Table - Stool",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/612947-BambooOutdoorTeaTable2.png"
+            },
+            {
+              "collection": "Bamboo Outdoor Tea Table - Teapot and cups",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/612947-BambooOutdoorTeaTable3.png"
+            }
+          ],
+          "collections": [
+            "Bamboo Outdoor Tea Table",
+            "Bamboo Outdoor Tea Table - Stool",
+            "Bamboo Outdoor Tea Table - Teapot and cups"
+          ],
+          "warnings": []
+        },
+        {
+          "id": "614345",
+          "name": "Qingce Heronleaf Bamboo",
+          "section": "Furniture",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Furniture/614345",
+          "intake": "Asset Library/Genshin Impact/Intake/614345.json",
+          "report": "Asset Library/Genshin Impact/Reports/614345.json",
+          "preview": "Asset Library/Genshin Impact/Previews/614345.png",
+          "matched_collection": "Qingce Heronleaf Bamboo",
+          "blend": "Asset Library/Genshin Impact/Blender/Furniture/614345 Qingce Heronleaf Bamboo.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Qingce Heronleaf Bamboo",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/614345.png"
+            }
+          ],
+          "collections": [
+            "Qingce Heronleaf Bamboo"
+          ],
+          "warnings": []
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Bamboo Outdoor Tea Table",
+            "parts": [
+              "Stool",
+              "Teapot and cups",
+              "Tea service"
+            ],
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/612947/",
+            "section": "Furniture",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 19,
+            "aliases": [
+              "tea table"
+            ]
+          },
+          {
+            "name": "Qingce Heronleaf Bamboo",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+            "section": "Furniture",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 11,
+            "aliases": [
+              "bamboo plant"
+            ]
+          }
+        ]
+      }
+    },
+    "Qingce Heronleaf Bamboo": {
+      "asset": "Qingce Heronleaf Bamboo",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [],
+      "library": [
+        {
+          "id": "614345",
+          "name": "Qingce Heronleaf Bamboo",
+          "section": "Furniture",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Furniture/614345",
+          "intake": "Asset Library/Genshin Impact/Intake/614345.json",
+          "report": "Asset Library/Genshin Impact/Reports/614345.json",
+          "preview": "Asset Library/Genshin Impact/Previews/614345.png",
+          "matched_collection": "Qingce Heronleaf Bamboo",
+          "blend": "Asset Library/Genshin Impact/Blender/Furniture/614345 Qingce Heronleaf Bamboo.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Qingce Heronleaf Bamboo",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/614345.png"
+            }
+          ],
+          "collections": [
+            "Qingce Heronleaf Bamboo"
+          ],
+          "warnings": []
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Qingce Heronleaf Bamboo",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+            "section": "Furniture",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 11,
+            "aliases": [
+              "bamboo plant"
+            ]
+          }
+        ]
+      }
+    },
+    "bamboo stalk": {
+      "asset": "bamboo stalk",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Spreading garden tree": {
+      "asset": "Spreading garden tree",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        },
+        {
+          "profile": "campus",
+          "name": "trees bark",
+          "aliases": [
+            "bark tile",
+            "tree trunk",
+            "trees/bark"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees leaf",
+          "aliases": [
+            "leaf tile",
+            "broadleaf tree foliage",
+            "trees/leaf"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees pine",
+          "aliases": [
+            "pine tile",
+            "pine tree needles",
+            "trees/pine"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "pruned pine": {
+      "asset": "pruned pine",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "trees pine",
+          "aliases": [
+            "pine tile",
+            "pine tree needles",
+            "trees/pine"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "garden tree": {
+      "asset": "garden tree",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        },
+        {
+          "profile": "campus",
+          "name": "trees bark",
+          "aliases": [
+            "bark tile",
+            "tree trunk",
+            "trees/bark"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees leaf",
+          "aliases": [
+            "leaf tile",
+            "broadleaf tree foliage",
+            "trees/leaf"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees pine",
+          "aliases": [
+            "pine tile",
+            "pine tree needles",
+            "trees/pine"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "knotwood": {
+      "asset": "knotwood",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Blue flowering tree": {
+      "asset": "Blue flowering tree",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        },
+        {
+          "profile": "campus",
+          "name": "trees bark",
+          "aliases": [
+            "bark tile",
+            "tree trunk",
+            "trees/bark"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees leaf",
+          "aliases": [
+            "leaf tile",
+            "broadleaf tree foliage",
+            "trees/leaf"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees pine",
+          "aliases": [
+            "pine tile",
+            "pine tree needles",
+            "trees/pine"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "red-tide",
+          "kind": "creature",
+          "name": "Studio Blue Butterfly",
+          "aliases": [
+            "blue butterfly",
+            "butterfly",
+            "Butterfly__0",
+            "126365103493284"
+          ],
+          "status": "review",
+          "path": "Butterfly - Red Tide/source/butterfly/Studio source.json",
+          "preview": "Butterfly - Red Tide/source/butterfly/Blue_Butterfly.jpg",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store 126365103493284 by Starlightlambda64. Source record and Studio reference only. Keep separate from the five-part Morpho GLB. Verify which rendering is wanted before substituting."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "blue blossom": {
+      "asset": "blue blossom",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "red-tide",
+          "kind": "creature",
+          "name": "Studio Blue Butterfly",
+          "aliases": [
+            "blue butterfly",
+            "butterfly",
+            "Butterfly__0",
+            "126365103493284"
+          ],
+          "status": "review",
+          "path": "Butterfly - Red Tide/source/butterfly/Studio source.json",
+          "preview": "Butterfly - Red Tide/source/butterfly/Blue_Butterfly.jpg",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store 126365103493284 by Starlightlambda64. Source record and Studio reference only. Keep separate from the five-part Morpho GLB. Verify which rendering is wanted before substituting."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda vase",
+          "aliases": [
+            "vase",
+            "pagoda_vase",
+            "blue and white vase",
+            "vase shards",
+            "shattered vase",
+            "breakable vase",
+            "antique vase"
+          ],
+          "kind": "prop",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/pagoda_vase.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_vase.blend",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_fx.js",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_series.js"
+          ],
+          "note": "PGS_REAL_CONTACT uses pagoda_series.js and pagoda_fx.js. Preserve the blue bands, Vase and Shards/Shard_00 through Shard_21."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "flowering tree": {
+      "asset": "flowering tree",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        },
+        {
+          "profile": "campus",
+          "name": "trees bark",
+          "aliases": [
+            "bark tile",
+            "tree trunk",
+            "trees/bark"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees leaf",
+          "aliases": [
+            "leaf tile",
+            "broadleaf tree foliage",
+            "trees/leaf"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees pine",
+          "aliases": [
+            "pine tile",
+            "pine tree needles",
+            "trees/pine"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "purple tree": {
+      "asset": "purple tree",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        },
+        {
+          "profile": "campus",
+          "name": "trees bark",
+          "aliases": [
+            "bark tile",
+            "tree trunk",
+            "trees/bark"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/bark/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees leaf",
+          "aliases": [
+            "leaf tile",
+            "broadleaf tree foliage",
+            "trees/leaf"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/leaf/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "trees pine",
+          "aliases": [
+            "pine tile",
+            "pine tree needles",
+            "trees/pine"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Clipped pond hedge": {
+      "asset": "Clipped pond hedge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "garden hedge": {
+      "asset": "garden hedge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "box hedge": {
+      "asset": "box hedge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "shrub border": {
+      "asset": "shrub border",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Low square lantern": {
+      "asset": "Low square lantern",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/pier.js",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64"
+          ],
+          "note": "Classic Lantern by @iamcoolboyviking. makePier in pier.js loads the Dock and places six lanterns with amber glass on its posts."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/14569360395.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @iamcoolboyviking · 8 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "stone lantern": {
+      "asset": "stone lantern",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+          ],
+          "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+        },
+        {
+          "profile": "harbour",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/pier.js",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64"
+          ],
+          "note": "Classic Lantern by @iamcoolboyviking. makePier in pier.js loads the Dock and places six lanterns with amber glass on its posts."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/9082007180.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @lynitaaaaaaaaa100 · 596 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        },
+        {
+          "profile": "red-tide",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/14569360395.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @iamcoolboyviking · 8 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [
+        {
+          "id": "615915",
+          "name": "Stone Lantern: Fudoumyou's Light",
+          "section": "Furniture",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615915/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Furniture/615915",
+          "intake": "Asset Library/Genshin Impact/Intake/615915.json",
+          "report": "Asset Library/Genshin Impact/Reports/615915.json",
+          "preview": "Asset Library/Genshin Impact/Previews/615915.png",
+          "matched_collection": "Stone Lantern: Fudoumyou's Light",
+          "blend": "Asset Library/Genshin Impact/Blender/Furniture/615915 Stone Lantern- Fudoumyou's Light.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Stone Lantern: Fudoumyou's Light",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/615915.png"
+            }
+          ],
+          "collections": [
+            "Stone Lantern: Fudoumyou's Light"
+          ],
+          "warnings": []
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Stone Lantern: Fudoumyou's Light",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615915/",
+            "section": "Furniture",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 8,
+            "aliases": [
+              "stone lamp"
+            ]
+          }
+        ]
+      }
+    },
+    "ground lantern": {
+      "asset": "ground lantern",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/pier.js",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64"
+          ],
+          "note": "Classic Lantern by @iamcoolboyviking. makePier in pier.js loads the Dock and places six lanterns with amber glass on its posts."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/14569360395.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @iamcoolboyviking · 8 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Four Corners Lantern": {
+      "asset": "Four Corners Lantern",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/pier.js",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64"
+          ],
+          "note": "Classic Lantern by @iamcoolboyviking. makePier in pier.js loads the Dock and places six lanterns with amber glass on its posts."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Classic Lantern",
+          "aliases": [
+            "lantern",
+            "lamp",
+            "pier light",
+            "amber lamp",
+            "14569360395"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/14569360395.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @iamcoolboyviking · 8 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [
+        {
+          "id": "615914",
+          "name": "Four Corners Lantern: Amity From Afar",
+          "section": "Furniture",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615914/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Furniture/615914",
+          "intake": "Asset Library/Genshin Impact/Intake/615914.json",
+          "report": "Asset Library/Genshin Impact/Reports/615914.json",
+          "preview": "Asset Library/Genshin Impact/Previews/615914.png",
+          "matched_collection": "Four Corners Lantern: Amity From Afar",
+          "blend": "Asset Library/Genshin Impact/Blender/Furniture/615914 Four Corners Lantern- Amity From Afar.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Four Corners Lantern: Amity From Afar",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/615914.png"
+            }
+          ],
+          "collections": [
+            "Four Corners Lantern: Amity From Afar"
+          ],
+          "warnings": []
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Four Corners Lantern: Amity From Afar",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615914/",
+            "section": "Furniture",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 9,
+            "aliases": [
+              "lantern"
+            ]
+          }
+        ]
+      }
+    },
+    "Wall-side benches": {
+      "asset": "Wall-side benches",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "wooden bench": {
+      "asset": "wooden bench",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Dock",
+          "aliases": [
+            "pier",
+            "jetty",
+            "wooden planks",
+            "harbour dock",
+            "posts",
+            "3023220773"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/pier.js",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64"
+          ],
+          "note": "Dock by @Sxphies. makePier in pier.js loads both transfers and places six Classic Lanterns on the wooden posts."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Dock",
+          "aliases": [
+            "pier",
+            "jetty",
+            "wooden planks",
+            "harbour dock",
+            "posts",
+            "3023220773"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/3023220773.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @Sxphies · 62 source part records. Available in source. Current stage uses the town for the timber and rubble.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "park seat": {
+      "asset": "park seat",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Smooth Wooden Bench": {
+      "asset": "Smooth Wooden Bench",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Dock",
+          "aliases": [
+            "pier",
+            "jetty",
+            "wooden planks",
+            "harbour dock",
+            "posts",
+            "3023220773"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/pier.js",
+            "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+            "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64"
+          ],
+          "note": "Dock by @Sxphies. makePier in pier.js loads both transfers and places six Classic Lanterns on the wooden posts."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Dock",
+          "aliases": [
+            "pier",
+            "jetty",
+            "wooden planks",
+            "harbour dock",
+            "posts",
+            "3023220773"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/3023220773.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @Sxphies · 62 source part records. Available in source. Current stage uses the town for the timber and rubble.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Roundel garden wall": {
+      "asset": "Roundel garden wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "perimeter wall": {
+      "asset": "perimeter wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "courtyard wall": {
+      "asset": "courtyard wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "garden wall": {
+      "asset": "garden wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Upper walkway railing": {
+      "asset": "Upper walkway railing",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+          ],
+          "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/9082007180.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @lynitaaaaaaaaa100 · 596 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "carved fence": {
+      "asset": "carved fence",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "balustrade": {
+      "asset": "balustrade",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "railing": {
+      "asset": "railing",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Pierced garden rocks": {
+      "asset": "Pierced garden rocks",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "rockery": {
+      "asset": "rockery",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "scholar stone": {
+      "asset": "scholar stone",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Historian",
+          "aliases": [
+            "history scholar"
+          ],
+          "kind": "character",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+          "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+          "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+            "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+            "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+            "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+            "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+            "Campus Animation/Roblox Asset Review/Film/cast/Handle29_diff.png",
+            "Campus Animation/Roblox Asset Review/Film/rig.js"
+          ],
+          "note": "Select Historian in cast/studio.json, roster 9. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+        },
+        {
+          "profile": "harbour",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+          ],
+          "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/9082007180.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @lynitaaaaaaaaa100 · 596 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "limestone": {
+      "asset": "limestone",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Lotus pads and flowers": {
+      "asset": "Lotus pads and flowers",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Table Chair Atrium",
+          "aliases": [
+            "table_chair_atrium",
+            "atrium",
+            "table and chair"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Table Chair Atrium.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/table_chair_atrium/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.meta.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/table_chair_atrium_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda vase",
+          "aliases": [
+            "vase",
+            "pagoda_vase",
+            "blue and white vase",
+            "vase shards",
+            "shattered vase",
+            "breakable vase",
+            "antique vase"
+          ],
+          "kind": "prop",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/pagoda_vase.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_vase.blend",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_fx.js",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_series.js"
+          ],
+          "note": "PGS_REAL_CONTACT uses pagoda_series.js and pagoda_fx.js. Preserve the blue bands, Vase and Shards/Shard_00 through Shard_21."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "lotus": {
+      "asset": "lotus",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "water lily": {
+      "asset": "water lily",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "lily pads": {
+      "asset": "lily pads",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    }
+  }
+}

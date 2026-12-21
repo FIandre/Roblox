@@ -1,0 +1,106 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-15 01:37:33)
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\7600721691\Avatar.blend"
+Fra:1 Mem:25.55M (Peak 25.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | Head
+Fra:1 Mem:25.55M (Peak 25.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | LeftHand
+Fra:1 Mem:26.56M (Peak 26.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | LeftFoot
+Fra:1 Mem:27.56M (Peak 27.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | Gojo Haori
+Fra:1 Mem:30.25M (Peak 30.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Initializing
+Fra:1 Mem:30.18M (Peak 30.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Updating Images | Loading Handle2_nmap.png
+Fra:1 Mem:30.18M (Peak 30.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:30.18M (Peak 30.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Updating Images | Loading Handle2_diff.png
+Fra:1 Mem:40.44M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Waiting for render to start
+Fra:1 Mem:40.45M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:40.45M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Scene
+Fra:1 Mem:40.45M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Shaders
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Procedurals
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Background
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Camera
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Objects
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Particle Systems
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:40.53M (Peak 52.29M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Meshes
+Fra:1 Mem:40.72M (Peak 52.29M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:41.59M (Peak 52.29M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:41.58M (Peak 52.29M) | Time:00:00.02 | Mem:11.92M, Peak:11.92M | GOJO | R15, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:41.58M (Peak 52.29M) | Time:00:00.02 | Mem:11.92M, Peak:11.92M | GOJO | R15, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:41.58M (Peak 52.29M) | Time:00:00.02 | Mem:12.29M, Peak:12.29M | GOJO | R15, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:41.58M (Peak 52.29M) | Time:00:00.03 | Mem:12.69M, Peak:13.06M | GOJO | R15, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:41.58M (Peak 52.29M) | Time:00:00.03 | Mem:12.69M, Peak:13.06M | GOJO | R15, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:12.69M, Peak:13.06M | GOJO | R15, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Objects Flags
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Images
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Camera Volume
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Lights
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Integrator
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Film
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.02M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Baking
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:42.91M (Peak 52.29M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Sample 0/10
+Fra:1 Mem:123.69M (Peak 123.69M) | Time:00:00.34 | Remaining:00:02.84 | Mem:94.83M, Peak:94.83M | GOJO | R15, ViewLayer | Sample 1/10
+Fra:1 Mem:157.68M (Peak 208.66M) | Time:00:07.80 | Mem:94.83M, Peak:94.83M | GOJO | R15, ViewLayer | Sample 10/10
+Fra:1 Mem:157.68M (Peak 208.66M) | Time:00:07.80 | Mem:94.83M, Peak:94.83M | GOJO | R15, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\7600721691\Preview.png'
+Time: 00:07.95 (Saving: 00:00.13)
+
+Fra:1 Mem:27.91M (Peak 27.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | Head
+Fra:1 Mem:27.91M (Peak 27.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | RightUpperLeg
+Fra:1 Mem:27.92M (Peak 27.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | Gojo | hair and face
+Fra:1 Mem:27.97M (Peak 27.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Synchronizing object | Gojo Haori
+Fra:1 Mem:30.25M (Peak 30.78M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Initializing
+Fra:1 Mem:30.18M (Peak 30.78M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Updating Images | Loading Handle2_nmap.png
+Fra:1 Mem:30.18M (Peak 30.78M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:30.19M (Peak 30.78M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | GOJO | R15, ViewLayer | Updating Images | Loading Handle2_diff.png
+Fra:1 Mem:40.44M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Waiting for render to start
+Fra:1 Mem:40.45M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:40.45M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Scene
+Fra:1 Mem:40.45M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Shaders
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Procedurals
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Background
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Camera
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Objects
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.05M, Peak:11.05M | GOJO | R15, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Particle Systems
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:40.53M (Peak 52.28M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Meshes
+Fra:1 Mem:40.72M (Peak 52.28M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:41.59M (Peak 52.28M) | Time:00:00.02 | Mem:11.06M, Peak:11.06M | GOJO | R15, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:41.58M (Peak 52.28M) | Time:00:00.02 | Mem:11.92M, Peak:11.92M | GOJO | R15, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:41.58M (Peak 52.28M) | Time:00:00.02 | Mem:11.92M, Peak:11.92M | GOJO | R15, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:41.58M (Peak 52.28M) | Time:00:00.02 | Mem:12.29M, Peak:12.29M | GOJO | R15, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:41.58M (Peak 52.28M) | Time:00:00.03 | Mem:12.69M, Peak:13.06M | GOJO | R15, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:41.58M (Peak 52.28M) | Time:00:00.03 | Mem:12.69M, Peak:13.06M | GOJO | R15, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:12.69M, Peak:13.06M | GOJO | R15, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Objects Flags
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Images
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Camera Volume
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.01M, Peak:14.01M | GOJO | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Lights
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Integrator
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Film
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.02M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Baking
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:42.91M (Peak 52.28M) | Time:00:00.03 | Mem:14.10M, Peak:14.10M | GOJO | R15, ViewLayer | Sample 0/10
+Fra:1 Mem:123.69M (Peak 123.69M) | Time:00:00.35 | Remaining:00:02.90 | Mem:94.83M, Peak:94.83M | GOJO | R15, ViewLayer | Sample 1/10
+Fra:1 Mem:157.68M (Peak 208.66M) | Time:00:08.24 | Mem:94.83M, Peak:94.83M | GOJO | R15, ViewLayer | Sample 10/10
+Fra:1 Mem:157.68M (Peak 208.66M) | Time:00:08.24 | Mem:94.83M, Peak:94.83M | GOJO | R15, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\7600721691\Back.png'
+Time: 00:08.42 (Saving: 00:00.16)
+
+Verification 15 groups; 6 matching texture hashes. Max position difference 4.805480091749757e-07
+
+Blender quit

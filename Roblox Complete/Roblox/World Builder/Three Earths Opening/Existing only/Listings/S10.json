@@ -1,0 +1,201 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 62,
+  "createdAt": "2016-03-29T13:18:03.206218",
+  "embedUrl": "https://sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/embed",
+  "faceCount": 80000,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 1582,
+  "name": "ocean wave",
+  "publishedAt": "2016-03-29T14:12:29.236229",
+  "soundCount": 0,
+  "staffpickedAt": "2016-04-07T05:20:05.724022",
+  "tags": [
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "splash",
+      "slug": "splash",
+      "uri": "https://api.sketchfab.com/v3/tags/splash"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "noise",
+      "slug": "noise",
+      "uri": "https://api.sketchfab.com/v3/tags/noise"
+    },
+    {
+      "name": "Wave",
+      "slug": "wave",
+      "uri": "https://api.sketchfab.com/v3/tags/wave"
+    },
+    {
+      "name": "relaxing",
+      "slug": "relaxing",
+      "uri": "https://api.sketchfab.com/v3/tags/relaxing"
+    },
+    {
+      "name": "flows",
+      "slug": "flows",
+      "uri": "https://api.sketchfab.com/v3/tags/flows"
+    },
+    {
+      "name": "sea",
+      "slug": "sea",
+      "uri": "https://api.sketchfab.com/v3/tags/sea"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "c8a4a87be9d844a18bbabc02bf4b9b7a",
+        "width": 1920,
+        "height": 1080,
+        "size": 171218,
+        "url": "https://media.sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/thumbnails/9a258227530e4983b03539d01beb15a3/2b3a62e7244f42b1b466afe06365b4dc.jpeg"
+      },
+      {
+        "uid": "f8cdbd35ad6a479bbe8beb652e0b6bd8",
+        "width": 1024,
+        "height": 576,
+        "size": 58900,
+        "url": "https://media.sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/thumbnails/9a258227530e4983b03539d01beb15a3/dd5d0706c1b745fb8a84092aad18d88f.jpeg"
+      },
+      {
+        "uid": "b5cc982ee3a24b91a2542573b3687fae",
+        "width": 720,
+        "height": 405,
+        "size": 34430,
+        "url": "https://media.sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/thumbnails/9a258227530e4983b03539d01beb15a3/15a60dde3aab4d2c99e3801e3b5343e4.jpeg"
+      },
+      {
+        "uid": "b3beead6526244f08727ea361224ca04",
+        "width": 256,
+        "height": 144,
+        "size": 6703,
+        "url": "https://media.sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/thumbnails/9a258227530e4983b03539d01beb15a3/d2bf829a3d5f4550855b5cf464a4dbb8.jpeg"
+      },
+      {
+        "uid": "9d85910534ba46a4b982552465c7e301",
+        "width": 64,
+        "height": 36,
+        "size": 958,
+        "url": "https://media.sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/thumbnails/9a258227530e4983b03539d01beb15a3/b1e7782b613e4900ae80fea0e9a232b9.jpeg"
+      }
+    ]
+  },
+  "uid": "f86f444dc7cc4458a0140f05a03c5896",
+  "uri": "https://api.sketchfab.com/v3/models/f86f444dc7cc4458a0140f05a03c5896",
+  "user": {
+    "uid": "6394098149c44d1abd080f689e9094b0",
+    "username": "3dartel",
+    "displayName": "Andrea Marziano",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/3dartel",
+    "avatar": {
+      "uid": "97a1e4b9dc144d5c9536f5f1fe37c563",
+      "uri": "https://api.sketchfab.com/v3/avatars/97a1e4b9dc144d5c9536f5f1fe37c563",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4430,
+          "url": "https://media.sketchfab.com/avatars/97a1e4b9dc144d5c9536f5f1fe37c563/a5f71e759f8d4dc2a25fa6827b174ce3.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3635,
+          "url": "https://media.sketchfab.com/avatars/97a1e4b9dc144d5c9536f5f1fe37c563/e6961dc217964fed8fa5a855c7304ae8.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1151,
+          "url": "https://media.sketchfab.com/avatars/97a1e4b9dc144d5c9536f5f1fe37c563/c33a8a7dc3dc4953b9af0880752b4894.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 686,
+          "url": "https://media.sketchfab.com/avatars/97a1e4b9dc144d5c9536f5f1fe37c563/c2f547f7301d4dac81279f5b0850b739.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/6394098149c44d1abd080f689e9094b0"
+  },
+  "vertexCount": 40401,
+  "viewCount": 155304,
+  "viewerUrl": "https://sketchfab.com/3d-models/ocean-wave-f86f444dc7cc4458a0140f05a03c5896",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "The ocean wave model was made in 3ds max as a morph animation test. Not tested in other software.\nAfter several thousand free downloads, a small price was assigned to the model.",
+  "price": null,
+  "downloadCount": 4787,
+  "editorUrl": "https://sketchfab.com/models/f86f444dc7cc4458a0140f05a03c5896/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-11-12T06:20:17.791261",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

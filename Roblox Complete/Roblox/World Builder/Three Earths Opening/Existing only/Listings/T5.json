@@ -1,0 +1,191 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2021-11-20T16:26:57.820624",
+  "embedUrl": "https://sketchfab.com/models/26be9287b12d4234af009e4162135897/embed",
+  "faceCount": 19016,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 78,
+  "name": "Chrysler Building",
+  "publishedAt": "2021-11-20T16:37:33.619580",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "manhattan",
+      "slug": "manhattan",
+      "uri": "https://api.sketchfab.com/v3/tags/manhattan"
+    },
+    {
+      "name": "skyscraper",
+      "slug": "skyscraper",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscraper"
+    },
+    {
+      "name": "nyc",
+      "slug": "nyc",
+      "uri": "https://api.sketchfab.com/v3/tags/nyc"
+    },
+    {
+      "name": "1930's",
+      "slug": "1930s",
+      "uri": "https://api.sketchfab.com/v3/tags/1930s"
+    },
+    {
+      "name": "midtown",
+      "slug": "midtown",
+      "uri": "https://api.sketchfab.com/v3/tags/midtown"
+    },
+    {
+      "name": "art_deco",
+      "slug": "art_deco",
+      "uri": "https://api.sketchfab.com/v3/tags/art_deco"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "145f0bc3338a4e61bf07b6e0cc59d47b",
+        "width": 64,
+        "height": 36,
+        "size": 898,
+        "url": "https://media.sketchfab.com/models/26be9287b12d4234af009e4162135897/thumbnails/165d930469b54921ab3d9ca662eff3f6/2036b467298c42e98e847779f9cc3e41.jpeg"
+      },
+      {
+        "uid": "b02e047512dd4696b54c7ba10e599b4f",
+        "width": 256,
+        "height": 144,
+        "size": 3301,
+        "url": "https://media.sketchfab.com/models/26be9287b12d4234af009e4162135897/thumbnails/165d930469b54921ab3d9ca662eff3f6/f39f6aab0b32446eb4bfd1e154db8013.jpeg"
+      },
+      {
+        "uid": "91699b671c8741a48141ae13c3e5c915",
+        "width": 720,
+        "height": 405,
+        "size": 15350,
+        "url": "https://media.sketchfab.com/models/26be9287b12d4234af009e4162135897/thumbnails/165d930469b54921ab3d9ca662eff3f6/6fb7d8dfb7a74b2dbec52e733b2e75f0.jpeg"
+      },
+      {
+        "uid": "9e9a9ae8d2e544f1b21c7350b9954022",
+        "width": 1024,
+        "height": 576,
+        "size": 26947,
+        "url": "https://media.sketchfab.com/models/26be9287b12d4234af009e4162135897/thumbnails/165d930469b54921ab3d9ca662eff3f6/df033903339c45ec891cc84c9f53da77.jpeg"
+      },
+      {
+        "uid": "61bb614401d746be8cd2d7ba16fc812d",
+        "width": 1920,
+        "height": 1080,
+        "size": 73383,
+        "url": "https://media.sketchfab.com/models/26be9287b12d4234af009e4162135897/thumbnails/165d930469b54921ab3d9ca662eff3f6/f490534ee74543aa9954358efc0a77a9.jpeg"
+      }
+    ]
+  },
+  "uid": "26be9287b12d4234af009e4162135897",
+  "uri": "https://api.sketchfab.com/v3/models/26be9287b12d4234af009e4162135897",
+  "user": {
+    "uid": "0f3aa0a442b346289aceca7e90e684b8",
+    "username": "NanoRay",
+    "displayName": "NanoRay",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/NanoRay",
+    "avatar": {
+      "uid": "752e64d43f4c433d86cc788bc947e0f2",
+      "uri": "https://api.sketchfab.com/v3/avatars/752e64d43f4c433d86cc788bc947e0f2",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 21541,
+          "url": "https://media.sketchfab.com/avatars/752e64d43f4c433d86cc788bc947e0f2/a9ca067803d946afa785d1759246eef4.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 17622,
+          "url": "https://media.sketchfab.com/avatars/752e64d43f4c433d86cc788bc947e0f2/cb291c1fefc54775bb33ae0157c2d1d5.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 5488,
+          "url": "https://media.sketchfab.com/avatars/752e64d43f4c433d86cc788bc947e0f2/000412cb63184a969bda9127dbda6c3f.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2551,
+          "url": "https://media.sketchfab.com/avatars/752e64d43f4c433d86cc788bc947e0f2/4ce15079518e4ef19eadb25fbe64eed7.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/0f3aa0a442b346289aceca7e90e684b8"
+  },
+  "vertexCount": 14293,
+  "viewCount": 7201,
+  "viewerUrl": "https://sketchfab.com/3d-models/chrysler-building-26be9287b12d4234af009e4162135897",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Chrysler Building is a 1,046-foot tall Art-Deco skyscraper located in Midtown Manhattan. It was built in 1930 and was the world's tallest building from its completion until the Empire State Building surpassed it in spring 1931. The Chrysler Building itself was built to beat 40 Wall Street (aka. the Trump Building) by 119 feet with its spire in a top-secret way.",
+  "price": null,
+  "downloadCount": 1692,
+  "editorUrl": "https://sketchfab.com/models/26be9287b12d4234af009e4162135897/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-21T12:30:46.008882",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 5
+}

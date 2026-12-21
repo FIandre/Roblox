@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 16361793632,
+    "name": "StarterCharacter",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 3,
+    "createdUtc": "2024-02-14T04:50:24.233Z",
+    "updatedUtc": "2024-02-27T13:19:48.073Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 29726,
+        "vertices": 29217
+      },
+      "instanceCounts": {
+        "script": 3,
+        "meshPart": 5,
+        "animation": 0,
+        "decal": 1,
+        "audio": 9,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 1801887503,
+    "name": "Requipted",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

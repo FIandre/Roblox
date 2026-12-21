@@ -1,0 +1,206 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "606f202e5a3c4e62bf9aab1cd9f63e1b",
+      "name": "Furniture & Home",
+      "slug": "furniture-home",
+      "uri": "https://api.sketchfab.com/v3/categories/606f202e5a3c4e62bf9aab1cd9f63e1b",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/c999ae9e0525ccfb8fd8953190d5307d-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/606f202e5a3c4e62bf9aab1cd9f63e1b/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/606f202e5a3c4e62bf9aab1cd9f63e1b/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 27,
+  "createdAt": "2024-10-24T04:46:00.420209",
+  "embedUrl": "https://sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/embed",
+  "faceCount": 243872,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/72eb2b1960364637901eacce19283624",
+    "label": "Free Standard",
+    "fullName": "Free Standard",
+    "requirements": "Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works",
+    "url": "https://sketchfab.com/licenses",
+    "slug": "free-st"
+  },
+  "likeCount": 1194,
+  "name": "Abandoned Mansion",
+  "publishedAt": "2024-10-24T05:12:48.049220",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "abandoned",
+      "slug": "abandoned",
+      "uri": "https://api.sketchfab.com/v3/tags/abandoned"
+    },
+    {
+      "name": "broken",
+      "slug": "broken",
+      "uri": "https://api.sketchfab.com/v3/tags/broken"
+    },
+    {
+      "name": "scary",
+      "slug": "scary",
+      "uri": "https://api.sketchfab.com/v3/tags/scary"
+    },
+    {
+      "name": "old",
+      "slug": "old",
+      "uri": "https://api.sketchfab.com/v3/tags/old"
+    },
+    {
+      "name": "mansion",
+      "slug": "mansion",
+      "uri": "https://api.sketchfab.com/v3/tags/mansion"
+    },
+    {
+      "name": "abandoned-building",
+      "slug": "abandoned-building",
+      "uri": "https://api.sketchfab.com/v3/tags/abandoned-building"
+    },
+    {
+      "name": "abandoned-house",
+      "slug": "abandoned-house",
+      "uri": "https://api.sketchfab.com/v3/tags/abandoned-house"
+    },
+    {
+      "name": "noai",
+      "slug": "noai",
+      "uri": "https://api.sketchfab.com/v3/tags/noai"
+    },
+    {
+      "name": "abandoned-mansion",
+      "slug": "abandoned-mansion",
+      "uri": "https://api.sketchfab.com/v3/tags/abandoned-mansion"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "773ed783cc6147798da8027eca53567b",
+        "width": 64,
+        "height": 36,
+        "size": 1035,
+        "url": "https://media.sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/thumbnails/f00dfd74c1274a8db79e6c2784a8ab3b/9e4b0b3e8d68408c88f81ec3b2fc7a19.jpeg"
+      },
+      {
+        "uid": "e39a3f0c7ca7433790fd18c7b9a07fe4",
+        "width": 256,
+        "height": 144,
+        "size": 5394,
+        "url": "https://media.sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/thumbnails/f00dfd74c1274a8db79e6c2784a8ab3b/c60eb88b6e424a9198fd294b0efa156b.jpeg"
+      },
+      {
+        "uid": "ef18999d1c304df79bfd8df42596ae34",
+        "width": 720,
+        "height": 405,
+        "size": 35909,
+        "url": "https://media.sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/thumbnails/f00dfd74c1274a8db79e6c2784a8ab3b/a304c647e41a4046bd42701e6297dd47.jpeg"
+      },
+      {
+        "uid": "19d3684bdacc467a8335c43a6747ab69",
+        "width": 1024,
+        "height": 576,
+        "size": 72311,
+        "url": "https://media.sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/thumbnails/f00dfd74c1274a8db79e6c2784a8ab3b/9832cdb1cbb34823986da51fa8342aa1.jpeg"
+      },
+      {
+        "uid": "05acd2ea4ba44c84bd75c54a340a55e7",
+        "width": 1920,
+        "height": 1080,
+        "size": 280019,
+        "url": "https://media.sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/thumbnails/f00dfd74c1274a8db79e6c2784a8ab3b/614af33fc3514984a836d541d7b5ff85.jpeg"
+      }
+    ]
+  },
+  "uid": "7fa8fd7a219f4fbcaa6532c3b9364739",
+  "uri": "https://api.sketchfab.com/v3/models/7fa8fd7a219f4fbcaa6532c3b9364739",
+  "user": {
+    "uid": "ebff5ce4766d45698805ce65133aeaa2",
+    "username": "udayjeet",
+    "displayName": "uday",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/udayjeet",
+    "avatar": {
+      "uid": "79c4bc368585473283e02db60398d7c5",
+      "uri": "https://api.sketchfab.com/v3/avatars/79c4bc368585473283e02db60398d7c5",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 1633,
+          "url": "https://media.sketchfab.com/avatars/79c4bc368585473283e02db60398d7c5/1324b136382146db86ef527baae31e5d.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 1497,
+          "url": "https://media.sketchfab.com/avatars/79c4bc368585473283e02db60398d7c5/0939daa64a0f4b059bf3685569943eb3.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 834,
+          "url": "https://media.sketchfab.com/avatars/79c4bc368585473283e02db60398d7c5/1b97281927b5498992980151d41dd932.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 575,
+          "url": "https://media.sketchfab.com/avatars/79c4bc368585473283e02db60398d7c5/11ce046724374d24bee831a23a8a28b3.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/ebff5ce4766d45698805ce65133aeaa2"
+  },
+  "vertexCount": 140302,
+  "viewCount": 50700,
+  "viewerUrl": "https://sketchfab.com/3d-models/abandoned-mansion-7fa8fd7a219f4fbcaa6532c3b9364739",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "This abandoned mansion was inspired by the Albert mansion and it was originally made for blender community challenge in discord.\nthis model was created in blender and texture in substance.\n\n![](https://cdnb.artstation.com/p/assets/images/images/081/248/785/large/udayjeet-singh-render.jpg?1729752200)\n\nps- the interior did not have any material assign so sketchfab applied the tile texture on it just so u guys know :)",
+  "price": null,
+  "downloadCount": 11623,
+  "editorUrl": "https://sketchfab.com/models/7fa8fd7a219f4fbcaa6532c3b9364739/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-10-25T05:03:36.607297",
+  "pbrType": "metalness",
+  "textureCount": 12,
+  "materialCount": 3
+}

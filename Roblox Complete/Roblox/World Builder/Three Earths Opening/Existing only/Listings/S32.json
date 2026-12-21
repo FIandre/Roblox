@@ -1,0 +1,216 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "c51b29706d4e4e93a82e5eea7cbe6f91",
+      "name": "Places & Travel",
+      "slug": "places-travel",
+      "uri": "https://api.sketchfab.com/v3/categories/c51b29706d4e4e93a82e5eea7cbe6f91",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/49547fe422db0fdef3c06c199f367b2a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 52,
+  "createdAt": "2017-04-22T20:01:00.139787",
+  "embedUrl": "https://sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/embed",
+  "faceCount": 25600,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 1819,
+  "name": "water waves",
+  "publishedAt": "2017-04-23T08:19:00.351919",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "vfx",
+      "slug": "vfx",
+      "uri": "https://api.sketchfab.com/v3/tags/vfx"
+    },
+    {
+      "name": "forest",
+      "slug": "forest",
+      "uri": "https://api.sketchfab.com/v3/tags/forest"
+    },
+    {
+      "name": "surface",
+      "slug": "surface",
+      "uri": "https://api.sketchfab.com/v3/tags/surface"
+    },
+    {
+      "name": "effect",
+      "slug": "effect",
+      "uri": "https://api.sketchfab.com/v3/tags/effect"
+    },
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "reflection",
+      "slug": "reflection",
+      "uri": "https://api.sketchfab.com/v3/tags/reflection"
+    },
+    {
+      "name": "realistic",
+      "slug": "realistic",
+      "uri": "https://api.sketchfab.com/v3/tags/realistic"
+    },
+    {
+      "name": "cinema-4d",
+      "slug": "cinema-4d",
+      "uri": "https://api.sketchfab.com/v3/tags/cinema-4d"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    },
+    {
+      "name": "sea",
+      "slug": "sea",
+      "uri": "https://api.sketchfab.com/v3/tags/sea"
+    },
+    {
+      "name": "noai",
+      "slug": "noai",
+      "uri": "https://api.sketchfab.com/v3/tags/noai"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "4eeb945f612e4f70bdc810c26131e0eb",
+        "width": 64,
+        "height": 36,
+        "size": 1186,
+        "url": "https://media.sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/thumbnails/b43f1ebc254c4e6baae6934806a88389/28d9919738f94223bbb73996225ec88f.jpeg"
+      },
+      {
+        "uid": "7753dfa8f3154ca89e015523cde8f07d",
+        "width": 256,
+        "height": 144,
+        "size": 5719,
+        "url": "https://media.sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/thumbnails/b43f1ebc254c4e6baae6934806a88389/1e52569a173e4c74b9fc17b7df6abd2a.jpeg"
+      },
+      {
+        "uid": "a926909062214d92a91061b9f7af91b6",
+        "width": 720,
+        "height": 405,
+        "size": 26348,
+        "url": "https://media.sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/thumbnails/b43f1ebc254c4e6baae6934806a88389/bd3991e98c1e4bfcb976fa4aadf58bc5.jpeg"
+      },
+      {
+        "uid": "289d1de2fdac44a884328e713ef59da8",
+        "width": 1024,
+        "height": 576,
+        "size": 45331,
+        "url": "https://media.sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/thumbnails/b43f1ebc254c4e6baae6934806a88389/1880561eb59d493080b4b53bd6881c21.jpeg"
+      },
+      {
+        "uid": "02a6a62161484aaca4a1f22517f4acd3",
+        "width": 1920,
+        "height": 1080,
+        "size": 211199,
+        "url": "https://media.sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/thumbnails/b43f1ebc254c4e6baae6934806a88389/dc07632a242e48569e1ae9f5845058e2.jpeg"
+      }
+    ]
+  },
+  "uid": "142c2596d1944cd0bf4fc1f490c4c248",
+  "uri": "https://api.sketchfab.com/v3/models/142c2596d1944cd0bf4fc1f490c4c248",
+  "user": {
+    "uid": "5af39ac37d664158ad2c7ad20824fc27",
+    "username": "Ujjwal-Chauhan",
+    "displayName": "UJJWAL CHAUHAN",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/Ujjwal-Chauhan",
+    "avatar": {
+      "uid": "5360b81eb4094070b2d0792c10db6b7b",
+      "uri": "https://api.sketchfab.com/v3/avatars/5360b81eb4094070b2d0792c10db6b7b",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 15759,
+          "url": "https://media.sketchfab.com/avatars/5360b81eb4094070b2d0792c10db6b7b/f780b3415851426e8aaac6f6d7430c11.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 13190,
+          "url": "https://media.sketchfab.com/avatars/5360b81eb4094070b2d0792c10db6b7b/a0c6dd28470141c6be06e66dd614d305.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 4949,
+          "url": "https://media.sketchfab.com/avatars/5360b81eb4094070b2d0792c10db6b7b/614e622de4974f5eaad18bd2263bf1a4.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2636,
+          "url": "https://media.sketchfab.com/avatars/5360b81eb4094070b2d0792c10db6b7b/d99b30c275df4cd78aca38542e772752.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/5af39ac37d664158ad2c7ad20824fc27"
+  },
+  "vertexCount": 6561,
+  "viewCount": 121284,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-waves-142c2596d1944cd0bf4fc1f490c4c248",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "**fbx formet with pla cache \nYou can download it from there**\n\nhttps://drive.google.com/file/d/1dGqO2cH_9gjCuR4gcip_7LnA2qMU7REj/view?usp=sharing\n\n**SEAMLESS OR LOOP ANIMATEED VERSION**\nhttps://skfb.ly/6X9GK\n\nanother wave test ....\nhttps://skfb.ly/6VHVy",
+  "price": null,
+  "downloadCount": 48514,
+  "editorUrl": "https://sketchfab.com/models/142c2596d1944cd0bf4fc1f490c4c248/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-03-09T09:24:54.624488",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

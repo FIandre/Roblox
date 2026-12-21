@@ -1,0 +1,1063 @@
+{
+  "map": "Huanglong Terrain",
+  "items": [
+    {
+      "item": "T01",
+      "candidate": "Red Eclipse / Void Rift · local style reference",
+      "queries": [
+        "Layered mountain horizon",
+        "horizon",
+        "sky",
+        "mountains",
+        "ridge",
+        "open world"
+      ]
+    },
+    {
+      "item": "T02",
+      "candidate": "Mountain Valley And Lake Landscape",
+      "queries": [
+        "Mountain lake basin",
+        "terrain",
+        "landscape",
+        "mountain valley",
+        "lake",
+        "Jinzhou",
+        "Liyue"
+      ]
+    },
+    {
+      "item": "T03",
+      "candidate": "Mountain Lake",
+      "queries": [
+        "Coastal mountain backdrop",
+        "coast",
+        "sea",
+        "island",
+        "mountain lake",
+        "backdrop"
+      ]
+    },
+    {
+      "item": "T04",
+      "candidate": "Mountains Range Valley – Lake Beach Landscape",
+      "queries": [
+        "Angular lakeshore range",
+        "beach",
+        "cliff",
+        "mountain range",
+        "heightmap",
+        "shoreline"
+      ]
+    },
+    {
+      "item": "T02",
+      "candidate": "Bipro Fx · native terrain for T01 colour pass",
+      "queries": [
+        "Mountain lake basin",
+        "Mountain Valley Terrain",
+        "Bipro Fx",
+        "mountain lake",
+        "terrain",
+        "landscape"
+      ]
+    },
+    {
+      "item": "T05",
+      "candidate": "3DHaupt · Mountain Landscape with Water",
+      "queries": [
+        "Mountain island chains",
+        "island chain",
+        "archipelago",
+        "mountain landscape with water",
+        "water reflection",
+        "3DHaupt"
+      ]
+    },
+    {
+      "item": "T02",
+      "candidate": "Violet Lake · T01 colour study",
+      "queries": [
+        "Mountain lake basin",
+        "Mountain Valley Terrain",
+        "Bipro Fx",
+        "Violet Lake",
+        "mountain lake",
+        "terrain"
+      ]
+    }
+  ],
+  "results": {
+    "Layered mountain horizon": {
+      "asset": "Layered mountain horizon",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "horizon": {
+      "asset": "horizon",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "sky": {
+      "asset": "sky",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Roblox default sky",
+          "aliases": [
+            "skybox",
+            "classic sky",
+            "default sky"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/sky/ft.png",
+          "evidence": "Campus Animation/Systems/Canon - Look Rules.md",
+          "preview": "Campus Animation/_Packages/jr_studio/engine/assets/sky/ft.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/sky/lf.png",
+            "Campus Animation/_Packages/jr_studio/engine/assets/sky/rt.png",
+            "Campus Animation/_Packages/jr_studio/engine/assets/sky/bk.png",
+            "Campus Animation/_Packages/jr_studio/engine/assets/sky/dn.png",
+            "Campus Animation/_Packages/jr_studio/engine/assets/sky/up.png"
+          ],
+          "note": "Six-face sky set. Preserve the orientation of the companion images."
+        },
+        {
+          "profile": "harbour",
+          "name": "Full moon",
+          "aliases": [
+            "moon",
+            "moon texture",
+            "night sky moon"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/vorath/moon.jpg",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/Film notes.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/vorath/moon.jpg",
+          "note": "Sky texture from the harbour film. Keep the full moon visible in the battle."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mountains": {
+      "asset": "mountains",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "ridge": {
+      "asset": "ridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "open world": {
+      "asset": "open world",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Mountain lake basin": {
+      "asset": "Mountain lake basin",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Campus Lake View",
+          "aliases": [
+            "campus_lake_view",
+            "lake",
+            "lake view",
+            "campus lake"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Campus Lake View.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/campus_lake_view/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.meta.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/campus_lake_view_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "terrain": {
+      "asset": "terrain",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "landscape": {
+      "asset": "landscape",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [
+        "Campus Animation/_Work/nixon_finals/props/rc4_landscape_v4.glb"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mountain valley": {
+      "asset": "mountain valley",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "lake": {
+      "asset": "lake",
+      "decision": "HOLD",
+      "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Campus Lake View",
+          "aliases": [
+            "campus_lake_view",
+            "lake",
+            "lake view",
+            "campus lake"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Campus Lake View.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/campus_lake_view/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.meta.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/campus_lake_view_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "Campus Animation/_Work/nixon_lantern/Nixon - Lantern Lake.blend",
+        "Campus Animation/_Work/nixon_lantern_v2/Nixon - Lantern Lake v2.blend",
+        "Campus Animation/_Work/nixon_lantern_v3/Nixon - Lantern Lake v3.blend",
+        "Campus Animation/Exports/Nixon - Lantern Lake/Nixon - Lantern Lake.blend",
+        "Pagoda-New-Recreation/work/engine2/assets/backgrounds/campus_lake_view.glb",
+        "Campus Animation/_Work/texture_bg/out/campus_lake_view/campus_lake_view.glb"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Jinzhou": {
+      "asset": "Jinzhou",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Liyue": {
+      "asset": "Liyue",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Coastal mountain backdrop": {
+      "asset": "Coastal mountain backdrop",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "coast": {
+      "asset": "coast",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "sea": {
+      "asset": "sea",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Vorath · M6 Full Moon",
+          "aliases": [
+            "M6",
+            "Sea Dweller",
+            "Leviathan",
+            "three headed serpent",
+            "3 headed monster",
+            "sea monster",
+            "harbour monster",
+            "sea dragon",
+            "388890327",
+            "Vorath",
+            "Original Vorath",
+            "M6 Vorath",
+            "Vorath M6",
+            "three headed Vorath",
+            "Full Moon Vorath"
+          ],
+          "kind": "rig",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/M6 motion/three_heads/Vorath - Full Moon.blend",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/vorath/Transfer.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/vorath/pose.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.json",
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.bin",
+            "Campus Animation/Roblox Asset Review/Film/vorath.js",
+            "Campus Animation/Roblox Asset Review/Film/vorath/export_rig.py",
+            "Campus Animation/Roblox Asset Review/Film/M6 full moon check.jpg"
+          ],
+          "note": "Sea Dweller by @kaizerguy, three heads and 27 controls. Use the Full Moon rig for the harbour cut and preserve the spacing between heads."
+        }
+      ],
+      "library": [
+        {
+          "id": "588322",
+          "name": "All-Devouring Narwhal",
+          "section": "Bosses",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/588322/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.fbx",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.fbx",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.fbx",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.fbx",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.fbx",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.dae",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.dae",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.dae",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.dae",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.dae",
+            "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Bosses/588322",
+          "intake": "Asset Library/Genshin Impact/Intake/588322.json",
+          "report": "Asset Library/Genshin Impact/Reports/588322.json",
+          "preview": "Asset Library/Genshin Impact/Previews/588322.png",
+          "matched_collection": null,
+          "blend": "Asset Library/Genshin Impact/Blender/Bosses/588322 All-Devouring Narwhal.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "All-Devouring Narwhal",
+              "fbx": "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/588322.png"
+            },
+            {
+              "collection": "All-Devouring Narwhal - Consecrated Fanged Beast",
+              "fbx": "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/588322-ConsecratedFangedBeast.png"
+            },
+            {
+              "collection": "All-Devouring Narwhal - Dark Shadow",
+              "fbx": "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/588322-DarkShadow.png"
+            },
+            {
+              "collection": "All-Devouring Narwhal - Devourer",
+              "fbx": "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/588322-Devourer.png"
+            },
+            {
+              "collection": "All-Devouring Narwhal - Geovishap",
+              "fbx": "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/588322-Geovishap.png"
+            },
+            {
+              "collection": "All-Devouring Narwhal - Hat Jellyfish",
+              "fbx": "Asset Library/Genshin Impact/Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/Variants/588322-HatJellyfish.png"
+            }
+          ],
+          "collections": [
+            "All-Devouring Narwhal",
+            "All-Devouring Narwhal - Consecrated Fanged Beast",
+            "All-Devouring Narwhal - Dark Shadow",
+            "All-Devouring Narwhal - Devourer",
+            "All-Devouring Narwhal - Geovishap",
+            "All-Devouring Narwhal - Hat Jellyfish"
+          ],
+          "warnings": [
+            "Coincident alternate UV meshes retained with viewport and render visibility off. See hidden_uv_copies."
+          ]
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "All-Devouring Narwhal",
+            "parts": [
+              "Consecrated Fanged Beast",
+              "Dark Shadow",
+              "Devourer",
+              "Geovishap",
+              "Hat Jellyfish"
+            ],
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/588322/",
+            "section": "Bosses",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 100,
+            "aliases": [
+              "whale",
+              "sea monster"
+            ]
+          }
+        ]
+      }
+    },
+    "island": {
+      "asset": "island",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mountain lake": {
+      "asset": "mountain lake",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Campus Lake View",
+          "aliases": [
+            "campus_lake_view",
+            "lake",
+            "lake view",
+            "campus lake"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Campus Lake View.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/campus_lake_view/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.meta.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/campus_lake_view_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "backdrop": {
+      "asset": "backdrop",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Angular lakeshore range": {
+      "asset": "Angular lakeshore range",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "beach": {
+      "asset": "beach",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "cliff": {
+      "asset": "cliff",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mountain range": {
+      "asset": "mountain range",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "heightmap": {
+      "asset": "heightmap",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "shoreline": {
+      "asset": "shoreline",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Pagoda shore",
+          "aliases": [
+            "drone_pagoda_shore",
+            "drone shoreline"
+          ],
+          "kind": "prop",
+          "status": "in-use",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_pagoda_shore.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "note": "Existing engine prop. Check that the scene uses this variant."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Mountain Valley Terrain": {
+      "asset": "Mountain Valley Terrain",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Bipro Fx": {
+      "asset": "Bipro Fx",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Mountain island chains": {
+      "asset": "Mountain island chains",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "island chain": {
+      "asset": "island chain",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "archipelago": {
+      "asset": "archipelago",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mountain landscape with water": {
+      "asset": "mountain landscape with water",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "water reflection": {
+      "asset": "water reflection",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "3DHaupt": {
+      "asset": "3DHaupt",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Violet Lake": {
+      "asset": "Violet Lake",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Campus Lake View",
+          "aliases": [
+            "campus_lake_view",
+            "lake",
+            "lake view",
+            "campus lake"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Campus Lake View.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/campus_lake_view/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.meta.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/campus_lake_view_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/campus_lake_view/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    }
+  }
+}

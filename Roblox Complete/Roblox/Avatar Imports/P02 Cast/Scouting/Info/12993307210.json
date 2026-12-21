@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 12993307210,
+    "name": "METTATON NEO",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "neo undertlae",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-04-03T22:45:57.64Z",
+    "updatedUtc": "2023-04-03T22:45:57.643Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 42894,
+        "vertices": 35463
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 23,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 1897914507,
+    "name": "RenX360",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

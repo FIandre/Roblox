@@ -1,0 +1,236 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "d7cebaeca8604ebab1480e413404b679",
+      "name": "Electronics & Gadgets",
+      "slug": "electronics-gadgets",
+      "uri": "https://api.sketchfab.com/v3/categories/d7cebaeca8604ebab1480e413404b679",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/336c224334b7e53e277d236a8355e90a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/d7cebaeca8604ebab1480e413404b679/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/d7cebaeca8604ebab1480e413404b679/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2024-05-21T09:49:48.059918",
+  "embedUrl": "https://sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/embed",
+  "faceCount": 15622,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 2,
+  "name": "Low poly Fighter Jets",
+  "publishedAt": "2024-05-21T09:55:04.072206",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "airplane",
+      "slug": "airplane",
+      "uri": "https://api.sketchfab.com/v3/tags/airplane"
+    },
+    {
+      "name": "aircraft",
+      "slug": "aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/aircraft"
+    },
+    {
+      "name": "fighter-jet",
+      "slug": "fighter-jet",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-jet"
+    },
+    {
+      "name": "fighter-aircraft",
+      "slug": "fighter-aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-aircraft"
+    },
+    {
+      "name": "worldwar2",
+      "slug": "worldwar2",
+      "uri": "https://api.sketchfab.com/v3/tags/worldwar2"
+    },
+    {
+      "name": "mobilegames",
+      "slug": "mobilegames",
+      "uri": "https://api.sketchfab.com/v3/tags/mobilegames"
+    },
+    {
+      "name": "weapon",
+      "slug": "weapon",
+      "uri": "https://api.sketchfab.com/v3/tags/weapon"
+    },
+    {
+      "name": "unity",
+      "slug": "unity",
+      "uri": "https://api.sketchfab.com/v3/tags/unity"
+    },
+    {
+      "name": "asset",
+      "slug": "asset",
+      "uri": "https://api.sketchfab.com/v3/tags/asset"
+    },
+    {
+      "name": "game",
+      "slug": "game",
+      "uri": "https://api.sketchfab.com/v3/tags/game"
+    },
+    {
+      "name": "lowpoly",
+      "slug": "lowpoly",
+      "uri": "https://api.sketchfab.com/v3/tags/lowpoly"
+    },
+    {
+      "name": "gameasset",
+      "slug": "gameasset",
+      "uri": "https://api.sketchfab.com/v3/tags/gameasset"
+    },
+    {
+      "name": "gun",
+      "slug": "gun",
+      "uri": "https://api.sketchfab.com/v3/tags/gun"
+    },
+    {
+      "name": "war",
+      "slug": "war",
+      "uri": "https://api.sketchfab.com/v3/tags/war"
+    },
+    {
+      "name": "gameready",
+      "slug": "gameready",
+      "uri": "https://api.sketchfab.com/v3/tags/gameready"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "8fc707af457f4ddea5693c78edc1f4d0",
+        "width": 64,
+        "height": 36,
+        "size": 761,
+        "url": "https://media.sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/thumbnails/7af4623b54ae4cd59ca61f603389415a/515369aaa2ac4772a7d47d1c6db62359.jpeg"
+      },
+      {
+        "uid": "82791de420a749a28ad88979d3de38b8",
+        "width": 256,
+        "height": 144,
+        "size": 1960,
+        "url": "https://media.sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/thumbnails/7af4623b54ae4cd59ca61f603389415a/b6dad8fa289f4d71a83d62bda460967f.jpeg"
+      },
+      {
+        "uid": "13b5b099b40b4bb38761fd4bdd2591bc",
+        "width": 720,
+        "height": 405,
+        "size": 8671,
+        "url": "https://media.sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/thumbnails/7af4623b54ae4cd59ca61f603389415a/df2af3e6ccb04471a861a31834dd5510.jpeg"
+      },
+      {
+        "uid": "9116250ad2434f74b6b509d1012620a8",
+        "width": 1024,
+        "height": 576,
+        "size": 15191,
+        "url": "https://media.sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/thumbnails/7af4623b54ae4cd59ca61f603389415a/74c8ed4ffb8a43d594d3be0a25cce6f6.jpeg"
+      },
+      {
+        "uid": "be3a8f593c664817967635292772646e",
+        "width": 1920,
+        "height": 1080,
+        "size": 46890,
+        "url": "https://media.sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/thumbnails/7af4623b54ae4cd59ca61f603389415a/4b1c1063e9a3476a9882bcb63f1b6d97.jpeg"
+      }
+    ]
+  },
+  "uid": "71505a45880c40eebe964c6e3c4bdc11",
+  "uri": "https://api.sketchfab.com/v3/models/71505a45880c40eebe964c6e3c4bdc11",
+  "user": {
+    "uid": "8059f4afc79b43d58498fb2de8f462be",
+    "username": "IkramBandagi",
+    "displayName": "Ikram",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/IkramBandagi",
+    "avatar": {
+      "uid": "9e5b233dabaf43e5965c90db533c6d6a",
+      "uri": "https://api.sketchfab.com/v3/avatars/9e5b233dabaf43e5965c90db533c6d6a",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3097,
+          "url": "https://media.sketchfab.com/avatars/9e5b233dabaf43e5965c90db533c6d6a/58366eaef62a49bfbb6d7ddd7d9f288e.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2725,
+          "url": "https://media.sketchfab.com/avatars/9e5b233dabaf43e5965c90db533c6d6a/783211c43d634d8888e5ed23f5aa3af1.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1460,
+          "url": "https://media.sketchfab.com/avatars/9e5b233dabaf43e5965c90db533c6d6a/929d076d6d5744e195aa175ae83b9aa7.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1045,
+          "url": "https://media.sketchfab.com/avatars/9e5b233dabaf43e5965c90db533c6d6a/6b82b27334de46159493f30b9c5a458d.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/8059f4afc79b43d58498fb2de8f462be"
+  },
+  "vertexCount": 7979,
+  "viewCount": 746,
+  "viewerUrl": "https://sketchfab.com/3d-models/low-poly-fighter-jets-71505a45880c40eebe964c6e3c4bdc11",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Elevate your gaming and animation projects with our meticulously crafted Low Poly Aircraft Pack. Featuring three versatile planes and two sleek fighter jets, optimized with an atlas texture and a low poly count of 8,384, these models are perfect for seamless integration into various platforms. Such as mobile platforms, AR and VR. Ideal for creating immersive experiences and dynamic visuals.\n\n**Poly details:\n\nPlane1: 990 polys\nPlane2: 1692 polys\nPlane3: 1806 polys\nFighterJet1: 1846 polys\nFighterJet2: 2050 polys**\n\nAll the models are uv mapped and share the same atlas texture. Models runs smoothly in Mobile games, AR and VR projects.",
+  "price": null,
+  "downloadCount": 105,
+  "editorUrl": "https://sketchfab.com/models/71505a45880c40eebe964c6e3c4bdc11/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-05-21T10:34:11.895633",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

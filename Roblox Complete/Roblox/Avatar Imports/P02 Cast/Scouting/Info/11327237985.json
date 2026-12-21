@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 11327237985,
+    "name": "The maze",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "What is this place..?",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2022-10-20T15:57:22.65Z",
+    "updatedUtc": "2022-10-20T16:38:58.757Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 2292,
+        "vertices": 4584
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__maps",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Maze",
+      "Structure"
+    ]
+  },
+  "creator": {
+    "id": 145886057,
+    "name": "pluke2008",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 7,
+    "downVotes": 3,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 76
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

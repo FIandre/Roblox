@@ -1,0 +1,54 @@
+{
+  "asset": {
+    "id": 126224664274764,
+    "name": "IMG_7172",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Decal",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2024-09-10T01:16:01.06Z",
+    "updatedUtc": "2024-09-10T01:16:01.063Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 94684474684367,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 34666719,
+    "name": "DBRP:OOZARU",
+    "type": 2,
+    "isVerifiedCreator": true,
+    "latestGroupUpdaterUserId": 3262757424,
+    "latestGroupUpdaterUserName": "mallettsimone"
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

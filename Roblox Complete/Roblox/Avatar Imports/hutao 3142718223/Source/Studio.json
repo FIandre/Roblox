@@ -1,0 +1,636 @@
+{
+  "profile": "https://www.roblox.com/users/3142718223/profile",
+  "studioMethod": "Players:CreateHumanoidModelFromUserIdAsync(3142718223)",
+  "appearance": {
+    "size": "4.521363735198975, 7.06217098236084, 3.4935624599456787",
+    "scales": [
+      1.0499999523162842,
+      0.8399999737739563,
+      0.9200000166893005,
+      0.949999988079071,
+      0.75,
+      0.6899999976158142
+    ],
+    "accessories": [
+      "Plum Blossom Eyes",
+      "Funeral Director Coat Tail",
+      "Accessory (Red Ghost)",
+      "Accessory (Anime Girl Hat)",
+      "Walnut Hair"
+    ],
+    "ids": [
+      {
+        "Rotation": null,
+        "AssetId": 14624765427,
+        "Position": null,
+        "Scale": null,
+        "IsLayered": false,
+        "AccessoryType": null
+      },
+      {
+        "Rotation": null,
+        "AssetId": 14659882943,
+        "Position": null,
+        "Scale": null,
+        "IsLayered": false,
+        "AccessoryType": null
+      },
+      {
+        "Rotation": null,
+        "AssetId": 14722368837,
+        "Position": null,
+        "Scale": null,
+        "IsLayered": false,
+        "AccessoryType": null
+      },
+      {
+        "Rotation": null,
+        "AssetId": 15222447515,
+        "Position": null,
+        "Scale": null,
+        "IsLayered": false,
+        "AccessoryType": null
+      },
+      {
+        "Rotation": null,
+        "AssetId": 15667103032,
+        "Position": null,
+        "Scale": null,
+        "IsLayered": false,
+        "AccessoryType": null
+      }
+    ],
+    "box": "0.7977983951568604, 2.8601582050323486, -14.076476097106934",
+    "clothes": [
+      8242153821,
+      8242163975
+    ],
+    "body": [
+      86499666,
+      86499716,
+      86499698,
+      14488197116
+    ],
+    "rig": "R15"
+  },
+  "beforePlacement": {
+    "joints": [
+      {
+        "name": "LeftAnkle",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "LeftKnee",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "LeftHip",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "RightAnkle",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "RightKnee",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "RightHip",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "Waist",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "Root",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "RightShoulder",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "RightElbow",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "RightWrist",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "Neck",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "LeftShoulder",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "LeftElbow",
+        "kind": "AnimationConstraint"
+      },
+      {
+        "name": "LeftWrist",
+        "kind": "AnimationConstraint"
+      }
+    ],
+    "parts": [
+      {
+        "transparency": 1,
+        "name": "HumanoidRootPart",
+        "position": [
+          0,
+          3,
+          -15
+        ],
+        "color": "a3a2a5",
+        "material": "Plastic",
+        "size": [
+          1.6799999475479126,
+          2.0999999046325684,
+          0.9200000166893005
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LeftFoot",
+        "position": [
+          -0.29289406538009644,
+          -0.4953111410140991,
+          -15
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071039",
+        "size": [
+          0.8643055558204651,
+          0.35123246908187866,
+          0.9421650767326355
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LeftLowerLeg",
+        "position": [
+          -0.29289403557777405,
+          0.338046669960022,
+          -15
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071049",
+        "size": [
+          0.8329629302024841,
+          1.5569278001785278,
+          0.8804836869239807
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LeftUpperLeg",
+        "position": [
+          -0.2928939759731293,
+          1.377944827079773,
+          -15
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071065",
+        "size": [
+          0.8329629302024841,
+          1.6539740562438965,
+          0.880394697189331
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "RightFoot",
+        "position": [
+          0.2928934693336487,
+          -0.49530279636383057,
+          -15.000006675720215
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071082",
+        "size": [
+          0.8643055558204651,
+          0.35123246908187866,
+          0.9421650767326355
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "RightLowerLeg",
+        "position": [
+          0.29289355874061584,
+          0.338054895401001,
+          -15.000001907348633
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071105",
+        "size": [
+          0.8329629302024841,
+          1.5569278001785278,
+          0.8804836869239807
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "RightUpperLeg",
+        "position": [
+          0.2928936779499054,
+          1.3779444694519043,
+          -14.999959945678711
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071119",
+        "size": [
+          0.8329629302024841,
+          1.6539740562438965,
+          0.880394697189331
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "UpperTorso",
+        "position": [
+          -2.6104117978320573e-7,
+          3.136286973953247,
+          -15.071438789367676
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997174058",
+        "size": [
+          1.0474773645401,
+          2.067244291305542,
+          0.7987381219863892
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LowerTorso",
+        "position": [
+          6.63002310830052e-7,
+          2.1806015968322754,
+          -15.022966384887695
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997174057",
+        "size": [
+          1.1120376586914062,
+          0.4517149329185486,
+          0.6815646886825562
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "RightUpperArm",
+        "position": [
+          0.6984281539916992,
+          3.1409285068511963,
+          -15.001174926757812
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997173999",
+        "size": [
+          0.6442601084709167,
+          1.0881060361862183,
+          0.5516392588615417
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "RightLowerArm",
+        "position": [
+          0.9974004626274109,
+          2.4250359535217285,
+          -15.005813598632812
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997173930",
+        "size": [
+          0.569756805896759,
+          1.1054660081863403,
+          0.5559312701225281
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "RightHand",
+        "position": [
+          1.2377967834472656,
+          1.7378854751586914,
+          -15.293985366821289
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997173932",
+        "size": [
+          0.45140358805656433,
+          0.6939715147018433,
+          0.5348548889160156
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "Head",
+        "position": [
+          1.7877701452562178e-7,
+          4.499686241149902,
+          -15
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=14478743918",
+        "size": [
+          1.065497636795044,
+          1.0943775177001953,
+          1.065497636795044
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LeftUpperArm",
+        "position": [
+          -0.6984286308288574,
+          3.1409287452697754,
+          -15.001174926757812
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997174089",
+        "size": [
+          0.6442593932151794,
+          1.0881060361862183,
+          0.5516373515129089
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LeftLowerArm",
+        "position": [
+          -0.9973999261856079,
+          2.4250364303588867,
+          -15.005814552307129
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997174056",
+        "size": [
+          0.5697564482688904,
+          1.1054660081863403,
+          0.5559333562850952
+        ]
+      },
+      {
+        "texture": "",
+        "transparency": 0,
+        "name": "LeftHand",
+        "position": [
+          -1.2371807098388672,
+          1.7378859519958496,
+          -15.293987274169922
+        ],
+        "color": "eab892",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=8997173998",
+        "size": [
+          0.45140478014945984,
+          0.6939715147018433,
+          0.5348556041717529
+        ]
+      },
+      {
+        "texture": "rbxassetid://14624758787",
+        "transparency": 0,
+        "name": "Plum Blossom Eyes",
+        "position": [
+          4.173825516318175e-7,
+          4.499802112579346,
+          -15.000016212463379
+        ],
+        "color": "a3a2a5",
+        "material": "Plastic",
+        "mesh": "rbxassetid://14528439130",
+        "size": [
+          1.0670958757400513,
+          1.0982290506362915,
+          1.0670950412750244
+        ]
+      },
+      {
+        "texture": "rbxassetid://14722351610",
+        "transparency": 0,
+        "name": "Funeral Director Coat Tail",
+        "position": [
+          -0.000011673282642732374,
+          1.130771517753601,
+          -14.514171600341797
+        ],
+        "color": "a3a2a5",
+        "material": "Plastic",
+        "mesh": "rbxassetid://14722351422",
+        "size": [
+          1.6571524143218994,
+          1.8375600576400757,
+          0.39225107431411743
+        ]
+      },
+      {
+        "texture": "rbxassetid://15222432145",
+        "transparency": 0,
+        "name": "Accessory (Red Ghost)",
+        "position": [
+          1.4497642517089844,
+          3.9761242866516113,
+          -13.37096881866455
+        ],
+        "color": "a3a2a5",
+        "material": "Plastic",
+        "mesh": "rbxassetid://15222432084",
+        "size": [
+          3.2174313068389893,
+          4.830238342285156,
+          2.0825467109680176
+        ]
+      },
+      {
+        "texture": "rbxassetid://15666953544",
+        "transparency": 0,
+        "name": "Accessory (Anime Girl Hat)",
+        "position": [
+          -0.0004342439060565084,
+          4.683271884918213,
+          -14.754352569580078
+        ],
+        "color": "a3a2a5",
+        "material": "Plastic",
+        "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=15666953388",
+        "size": [
+          2.5196168422698975,
+          2.444326400756836,
+          2.137812614440918
+        ]
+      },
+      {
+        "texture": "rbxassetid://14655668337",
+        "transparency": 0,
+        "name": "Walnut Hair",
+        "position": [
+          1.6099885158382676e-7,
+          4.336592197418213,
+          -14.991765022277832
+        ],
+        "color": "a3a2a5",
+        "material": "Plastic",
+        "mesh": "rbxassetid://14659876730",
+        "size": [
+          2.064465284347534,
+          1.7376457452774048,
+          1.325323224067688
+        ]
+      }
+    ],
+    "colors": {
+      "RightArm": 125,
+      "Head": 125,
+      "RightLeg": 125,
+      "Torso": 125,
+      "LeftArm": 125,
+      "LeftLeg": 125
+    }
+  },
+  "finalPlacement": {
+    "pivot": "0, 3.67092752, -15, 1, 2.38418778e-07, -9.53670508e-07, -2.38418551e-07, 1, 2.38417641e-07, 9.53670565e-07, -2.38417414e-07, 1",
+    "joints": {
+      "Waist": [
+        "UpperTorso",
+        "LowerTorso",
+        -9.74479945625717e-8,
+        2.965468645095825,
+        -15.074182510375977
+      ],
+      "RightKnee": [
+        "RightLowerLeg",
+        "RightUpperLeg",
+        0.29289335012435913,
+        1.5037833452224731,
+        -14.999979019165039
+      ],
+      "RightAnkle": [
+        "RightFoot",
+        "RightLowerLeg",
+        0.29289305210113525,
+        0.29497331380844116,
+        -14.999934196472168
+      ],
+      "Root": [
+        "LowerTorso",
+        "HumanoidRootPart",
+        -3.168956368426734e-7,
+        2.3417720794677734,
+        -15
+      ],
+      "LeftElbow": [
+        "LeftLowerArm",
+        "LeftUpperArm",
+        -0.8361769318580627,
+        3.5353806018829346,
+        -14.937331199645996
+      ],
+      "RightElbow": [
+        "RightLowerArm",
+        "RightUpperArm",
+        0.8361767530441284,
+        3.5352470874786377,
+        -14.937329292297363
+      ],
+      "LeftShoulder": [
+        "LeftUpperArm",
+        "UpperTorso",
+        -0.49282538890838623,
+        4.214871406555176,
+        -15.000000953674316
+      ],
+      "Neck": [
+        "Head",
+        "UpperTorso",
+        2.4883726723601285e-7,
+        4.71462345123291,
+        -15
+      ],
+      "LeftKnee": [
+        "LeftLowerLeg",
+        "LeftUpperLeg",
+        -0.29289424419403076,
+        1.50357186794281,
+        -15
+      ],
+      "RightHip": [
+        "RightUpperLeg",
+        "LowerTorso",
+        0.2928936183452606,
+        2.620927333831787,
+        -15.000018119812012
+      ],
+      "RightShoulder": [
+        "RightUpperArm",
+        "UpperTorso",
+        0.49282562732696533,
+        4.214871406555176,
+        -15
+      ],
+      "LeftWrist": [
+        "LeftHand",
+        "LeftLowerArm",
+        -1.147462248802185,
+        2.6049084663391113,
+        -15.192672729492188
+      ],
+      "RightWrist": [
+        "RightHand",
+        "RightLowerArm",
+        1.1633059978485107,
+        2.604907989501953,
+        -15.192669868469238
+      ],
+      "LeftHip": [
+        "LeftUpperLeg",
+        "LowerTorso",
+        -0.29289400577545166,
+        2.6209278106689453,
+        -15
+      ],
+      "LeftAnkle": [
+        "LeftFoot",
+        "LeftLowerLeg",
+        -0.2928946614265442,
+        0.2949652075767517,
+        -15.000001907348633
+      ]
+    }
+  }
+}

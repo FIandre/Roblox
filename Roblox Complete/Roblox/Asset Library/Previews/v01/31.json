@@ -1,0 +1,38 @@
+{
+  "i": 31,
+  "profile": "campus",
+  "name": "Maple Street",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/town.glb",
+  "status": "in-use",
+  "source_sha256": "02413f81f248a9ec9ea59a374d5dc91a00bbe29c731475dabe8559e7f4635b4b",
+  "preview_sha256": "fc8afb488870c2bd7aeaf37e667c36a2556e131499cc8aa7c43a1a67a8815dba",
+  "meshes": 56,
+  "triangles": 175808,
+  "materials": 57,
+  "images": [
+    "retro_brick",
+    "retro_brick_nor",
+    "retro_grass",
+    "retro_road",
+    "retro_roof_dark_stone_grey",
+    "retro_roof_dusty_rose",
+    "retro_roof_reddish_brown",
+    "retro_sidewalk",
+    "retro_siding_brick_yellow",
+    "retro_siding_mint",
+    "retro_siding_nor",
+    "retro_siding_nougat",
+    "retro_siding_pastel_blue",
+    "retro_siding_sand_blue",
+    "retro_siding_white",
+    "retro_siding_yellow",
+    "retro_studs_nor"
+  ],
+  "hidden": [],
+  "view": [
+    26,
+    32
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 15303601944,
+    "name": "bruh",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Decal",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-11-09T01:44:45.07Z",
+    "updatedUtc": "2023-11-09T01:45:39.81Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 15303601933,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 4572873173,
+    "name": "kunrsdyir",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

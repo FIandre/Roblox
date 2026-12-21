@@ -1,0 +1,231 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 11,
+  "createdAt": "2018-08-14T18:20:57.667891",
+  "embedUrl": "https://sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/embed",
+  "faceCount": 316962,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 480,
+  "name": "Metropolis — Cityscape",
+  "publishedAt": "2018-08-19T20:37:23.112433",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "film",
+      "slug": "film",
+      "uri": "https://api.sketchfab.com/v3/tags/film"
+    },
+    {
+      "name": "skyline",
+      "slug": "skyline",
+      "uri": "https://api.sketchfab.com/v3/tags/skyline"
+    },
+    {
+      "name": "fiction",
+      "slug": "fiction",
+      "uri": "https://api.sketchfab.com/v3/tags/fiction"
+    },
+    {
+      "name": "urban",
+      "slug": "urban",
+      "uri": "https://api.sketchfab.com/v3/tags/urban"
+    },
+    {
+      "name": "deco",
+      "slug": "deco",
+      "uri": "https://api.sketchfab.com/v3/tags/deco"
+    },
+    {
+      "name": "fritz",
+      "slug": "fritz",
+      "uri": "https://api.sketchfab.com/v3/tags/fritz"
+    },
+    {
+      "name": "skyscraper",
+      "slug": "skyscraper",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscraper"
+    },
+    {
+      "name": "lang",
+      "slug": "lang",
+      "uri": "https://api.sketchfab.com/v3/tags/lang"
+    },
+    {
+      "name": "science",
+      "slug": "science",
+      "uri": "https://api.sketchfab.com/v3/tags/science"
+    },
+    {
+      "name": "urbanism",
+      "slug": "urbanism",
+      "uri": "https://api.sketchfab.com/v3/tags/urbanism"
+    },
+    {
+      "name": "expressionism",
+      "slug": "expressionism",
+      "uri": "https://api.sketchfab.com/v3/tags/expressionism"
+    },
+    {
+      "name": "metropolis",
+      "slug": "metropolis",
+      "uri": "https://api.sketchfab.com/v3/tags/metropolis"
+    },
+    {
+      "name": "babel",
+      "slug": "babel",
+      "uri": "https://api.sketchfab.com/v3/tags/babel"
+    },
+    {
+      "name": "art",
+      "slug": "art",
+      "uri": "https://api.sketchfab.com/v3/tags/art"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "e77a0c154a5b4581b8d0eac4b1a51737",
+        "width": 64,
+        "height": 36,
+        "size": 1046,
+        "url": "https://media.sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/thumbnails/99314778b87447eaacca9812b9e47712/c0aee9eacd724545ab8ed8b57bd965a8.jpeg"
+      },
+      {
+        "uid": "390166586a0e400bab402c4c234e9832",
+        "width": 256,
+        "height": 144,
+        "size": 9760,
+        "url": "https://media.sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/thumbnails/99314778b87447eaacca9812b9e47712/5736193122a3442fbed1f620c6ba4342.jpeg"
+      },
+      {
+        "uid": "c22e8bcb5e9d4ccba4022c29358c82ec",
+        "width": 720,
+        "height": 405,
+        "size": 70175,
+        "url": "https://media.sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/thumbnails/99314778b87447eaacca9812b9e47712/75def0ab9f294eb6a939e2a710967978.jpeg"
+      },
+      {
+        "uid": "7826a2c1e724417989e8c881452a37ce",
+        "width": 1024,
+        "height": 576,
+        "size": 133153,
+        "url": "https://media.sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/thumbnails/99314778b87447eaacca9812b9e47712/446eaed009184ceeaf9cb25820a6b414.jpeg"
+      },
+      {
+        "uid": "137726273928427ca873241c736d6fc8",
+        "width": 1920,
+        "height": 1080,
+        "size": 616648,
+        "url": "https://media.sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/thumbnails/99314778b87447eaacca9812b9e47712/69973ab65e054810b1ee8f62ac7a7167.jpeg"
+      }
+    ]
+  },
+  "uid": "d1d969f4c07c436bb541ba77bc3ff6fa",
+  "uri": "https://api.sketchfab.com/v3/models/d1d969f4c07c436bb541ba77bc3ff6fa",
+  "user": {
+    "uid": "fac8b4a1be9544e8b97aa66191d50241",
+    "username": "janitor",
+    "displayName": "janitor",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/janitor",
+    "avatar": {
+      "uid": "b6ebbef5f53a40029268fadd94733471",
+      "uri": "https://api.sketchfab.com/v3/avatars/b6ebbef5f53a40029268fadd94733471",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 1583,
+          "url": "https://media.sketchfab.com/avatars/b6ebbef5f53a40029268fadd94733471/583545b18bc843c7b86dfce3c6bf4c5c.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 1470,
+          "url": "https://media.sketchfab.com/avatars/b6ebbef5f53a40029268fadd94733471/fab989dfbf2b4b9488e5229ec3c7e54e.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 785,
+          "url": "https://media.sketchfab.com/avatars/b6ebbef5f53a40029268fadd94733471/31100c9ec6a245db89bfac1026ac8c3e.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 615,
+          "url": "https://media.sketchfab.com/avatars/b6ebbef5f53a40029268fadd94733471/e4b527c3078b49c48aeda425bb7f9a5a.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/fac8b4a1be9544e8b97aa66191d50241"
+  },
+  "vertexCount": 194760,
+  "viewCount": 16905,
+  "viewerUrl": "https://sketchfab.com/3d-models/metropolis-cityscape-d1d969f4c07c436bb541ba77bc3ff6fa",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Model of the fictional city of Metropolis, based on an early science fiction movie by Fritz Lang ([\"Metropolis\"](https://en.wikipedia.org/wiki/Metropolis_(1927_film)), 1927).\n\nThe central part of the film set was the \"New Tower of Babel\", which is surrounded by street canyons with highrise buildings as far as the eye can see. Retrospectively, the film is regarded as one of the great achivements of the silent movie era, influencing many later science fiction films and related artwork.",
+  "price": null,
+  "downloadCount": 3295,
+  "editorUrl": "https://sketchfab.com/models/d1d969f4c07c436bb541ba77bc3ff6fa/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-19T17:03:20.107798",
+  "pbrType": null,
+  "textureCount": 18,
+  "materialCount": 19
+}

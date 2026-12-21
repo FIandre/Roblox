@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 8242636348,
+    "name": "Cranemidlordfoe's Bloxikin",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "I Love This Bloxikin",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 2,
+    "createdUtc": "2021-12-13T05:25:08.187Z",
+    "updatedUtc": "2021-12-13T05:25:08.233Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 4949,
+        "vertices": 7392
+      },
+      "instanceCounts": {
+        "script": 2,
+        "meshPart": 0,
+        "animation": 9,
+        "decal": 2,
+        "audio": 9,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 956624441,
+    "name": "Cranemidlordfoe",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

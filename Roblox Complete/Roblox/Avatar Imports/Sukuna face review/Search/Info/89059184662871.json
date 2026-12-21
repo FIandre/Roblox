@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 89059184662871,
+    "name": "Jujutsu Kaisen Sukuna Face Marking HD PNG",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "89059184662871",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-01-23T01:44:53.09Z",
+    "updatedUtc": "2025-02-01T01:20:39.31Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 127747529929971,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 3163914719,
+    "name": "bebelbruto",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

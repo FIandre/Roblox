@@ -1,0 +1,275 @@
+{
+  "id": "615256",
+  "name": "Favonius Cathedral (Exterior)",
+  "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615256/",
+  "section": "Points of Interest",
+  "submitter": "Adverse56",
+  "formats": "dae, fbx, png",
+  "file_count": 50,
+  "aliases": [
+    "church",
+    "cathedral"
+  ],
+  "archive": "PC _ Computer - Genshin Impact - Points of Interest - Favonius Cathedral (Exterior).zip",
+  "archive_sha256": "f3981414a14f1b5dd34ed5399919d5aa0078e8767ba3d0aa038d2fc6f734af21",
+  "source_dir": "Sources/Points of Interest/615256",
+  "provider": "The Models Resource",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "counts": {
+    "png": 48,
+    "dae": 1,
+    "fbx": 1
+  },
+  "files": [
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Diffuse.png",
+      "bytes": 428491,
+      "sha256": "e645d88c9df7165c5efe0a50f9e50708fbe625d40ae115b4605a268cfaed85bb"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Normal.png",
+      "bytes": 410200,
+      "sha256": "2e1feb8037230d6175ae458cd255bdb0480b79b034455604d1b69ff26425eff9"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Normal_B.png",
+      "bytes": 161942,
+      "sha256": "0dfd9af1db9ad71ff2c7023a503b38976b0818ffa92c8bb559bff275daec12b6"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_A.png",
+      "bytes": 344806,
+      "sha256": "45d4ae7bb435cda0826895854e72540211ae621cfe6bfc1525bdda8ba6e9f8c5"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_G.png",
+      "bytes": 186754,
+      "sha256": "d8ddf6923066d4f8d72a71b75a046e0a2597061124764e4a57133ff860e18255"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_R.png",
+      "bytes": 539358,
+      "sha256": "df3c4dc3abfbddd557d6cada87903adf76c3ae68cf1f0b5365bca82d10f6710c"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Diffuse.png",
+      "bytes": 495715,
+      "sha256": "80c3b0324ef3e9098c343fdb1826ab2b98c64470c51149f830fea2dd3065b538"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Normal.png",
+      "bytes": 637835,
+      "sha256": "f7c00e25751074fba2a40531da08a2b26190eefe824f8ac5ee105535109bb0bd"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Normal_B.png",
+      "bytes": 388465,
+      "sha256": "6bd5e35fb25311341833a7a25acd9d7e26965e809b8104429d33ec21dbe2926b"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church02_SMBE_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church02_SMBE_G.png",
+      "bytes": 309304,
+      "sha256": "d2d1b3552e66efd8ea53dbb4937809ea6a679002f732d421ecb5ba06db59839e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church02_SMBE_R.png",
+      "bytes": 764327,
+      "sha256": "3aff9f50794821b532122772b2e0522a775282153638734df8b7edbc309f4e4d"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Diffuse.png",
+      "bytes": 421129,
+      "sha256": "712bb48948ed90e7d8d4e8064294e6adc42d5702600f0d2165a0acf0b8ddf3d7"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Normal.png",
+      "bytes": 807347,
+      "sha256": "713cc7f5eea2c7ba01e8afa71eb60b1674ff80d2ba2bb63a599bbb07ff9f8489"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Normal_B.png",
+      "bytes": 149071,
+      "sha256": "b3ff7640cc1e8bb0f1e48e99e6f90a2af8abe788a82c4cb9c461119356b60878"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church03_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church03_SMBE_R.png",
+      "bytes": 797529,
+      "sha256": "fbcbb1777abe07641377acd9a5cd4afc59e3823683ef505ed94f9846aac6303a"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Diffuse.png",
+      "bytes": 505510,
+      "sha256": "32a236ea784ad9b0e92691231101a84b53895cdee188f34d2b742aba25226928"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Normal.png",
+      "bytes": 755208,
+      "sha256": "f9c1ef5f2549ed397e522e7c81dc69e351837a81ecb3bd366d89327648990927"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Normal_B.png",
+      "bytes": 202573,
+      "sha256": "6bc6116dfe29ef9dc01c8f9421d56a136bf72fa9005f99a25c6a938d2ccc9b50"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church04_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church04_SMBE_R.png",
+      "bytes": 733423,
+      "sha256": "14b97bde666d5bb522f0398f71992915b463e54610b85108ceb9083d8c7e675d"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Diffuse.png",
+      "bytes": 398333,
+      "sha256": "47272897b6fb75779e95b98064c2b68a1cbc335278c0d2b619ed4845c902b596"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Height_G_B.png",
+      "bytes": 875,
+      "sha256": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Height_R.png",
+      "bytes": 36110,
+      "sha256": "361f57ecaf97c19721886b80ee70121172a696a6be49dcac778f401656ae6569"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Normal.png",
+      "bytes": 360408,
+      "sha256": "74d2fb58da9804f573fca15ba22cfa01f12798060da8a865e7c019dc94860bb7"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Normal_B.png",
+      "bytes": 90201,
+      "sha256": "a82bce77ed92bb3678312525af01814d2ad6d0930376d313d2e9eb033890491f"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church05_SMBE_R.png",
+      "bytes": 792997,
+      "sha256": "aea82959d90cf8c75bca5fea778f11d38da33e68d9ce31cc75ff22d743a4e687"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Diffuse.png",
+      "bytes": 166459,
+      "sha256": "ae923dfce39509b14fb94c8a0e8a622b3af4e587cbc7c4e483a8409a97f053e2"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Normal.png",
+      "bytes": 166477,
+      "sha256": "62d112d88b0d7c6763e7a31f51266fe1033e13d84355ed4e7ace59c939d43780"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Normal_B.png",
+      "bytes": 46562,
+      "sha256": "a0df92f8356e48be2a9934b0ca584b07b8ad469f745307a44b712e0339aa66c9"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church06_SMBE_B.png",
+      "bytes": 2219,
+      "sha256": "b237a196b0a9925230ba2c3e36670fa79c562c8ff053a06ce6e57ddaf3638dba"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church06_SMBE_G.png",
+      "bytes": 68695,
+      "sha256": "00adf7b409f0f7c01a40ed02e26613854cc909a396565a41dd989421ee0ef1fd"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_Church06_SMBE_R.png",
+      "bytes": 180095,
+      "sha256": "24c0dd44c01b9593ed7d8bf09b11e643e7113bb6d042431a74bc070c52461574"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Height_G_B.png",
+      "bytes": 875,
+      "sha256": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Height_R.png",
+      "bytes": 52121,
+      "sha256": "fd2ccb5f0ec301934a87bc7506bbe0954b90e2153d2432f04ec8ca9a318c57c0"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Normal.png",
+      "bytes": 485321,
+      "sha256": "b07ac5b72d0881c4b36502cb9d47136bec1d7aeeef6af19d8fcfd8eb74f1a416"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Normal_B.png",
+      "bytes": 457503,
+      "sha256": "7c88d3c7da290feb24d24c2860739a5644481fc878945b2025bc34e50d2d03da"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_SMBE_R.png",
+      "bytes": 729565,
+      "sha256": "0355c59ac88aada085574f12ae607699faced840666026a18354fb0f3f233c59"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof05_Diffuse.png",
+      "bytes": 459523,
+      "sha256": "76822a85ab4161865d152ff6b2e20d07ae6bb9acae3f6e4fbbef7a80e62263ad"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Diffuse.png",
+      "bytes": 434953,
+      "sha256": "7336a670f18083b6d89aa01fd1891afe7042913ba9fb8add4c1636b8acdb09da"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Normal.png",
+      "bytes": 247679,
+      "sha256": "24a96509e91557718463166dd1fd3e788c70e74f41e69a864a433d793c232bb0"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Normal_B.png",
+      "bytes": 230138,
+      "sha256": "e157e00686fe7207ddcbd3c64c1c975be89053cd7596b655b9079ea20fa9a4fc"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_SMBE_R.png",
+      "bytes": 791125,
+      "sha256": "316e377cb741c0a83d8df31d5d284fe8e42763dc26d7b58b2ba327b9cbd9f96a"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/FavoniusCathedralExterior.dae",
+      "bytes": 17400277,
+      "sha256": "026307d7a27a4316fac101492f9ec42e5450c466cc08ea21544b095a63976eae"
+    },
+    {
+      "path": "Favonius Cathedral (Exterior)/FavoniusCathedralExterior.fbx",
+      "bytes": 4493020,
+      "sha256": "59f1e468382670192664a98e5a08b0c38e64b5a47ab24dfacbfc44b0345dcfe2"
+    }
+  ]
+}

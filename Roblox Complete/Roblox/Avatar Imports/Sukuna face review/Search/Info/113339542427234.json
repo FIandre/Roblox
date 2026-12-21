@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 113339542427234,
+    "name": "Sukuna but local\n",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Decal",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2024-12-30T16:10:20.85Z",
+    "updatedUtc": "2024-12-30T16:10:20.853Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 138271569372365,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 5085905357,
+    "name": "ANSHNICE8",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

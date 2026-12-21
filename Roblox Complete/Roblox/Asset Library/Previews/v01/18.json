@@ -1,0 +1,22 @@
+{
+  "i": 18,
+  "profile": "campus",
+  "name": "Scientific calculator",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/calculator.glb",
+  "status": "in-use",
+  "source_sha256": "22602bb341992bcdf3407802040a469490ba5889a50def5d3cf46841005e40a4",
+  "preview_sha256": "fb8777ce9fbe80d4e46f2571f5a9531fe25c7d81d8fe157c38868cffd36c3d1d",
+  "meshes": 45,
+  "triangles": 17648,
+  "materials": 8,
+  "images": [],
+  "hidden": [
+    "Cube"
+  ],
+  "view": [
+    0,
+    73
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

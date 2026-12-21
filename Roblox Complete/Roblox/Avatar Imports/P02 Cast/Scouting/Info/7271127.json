@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 7271127,
+    "name": "The First EVER Ms. Pac-Man Maze! IN ROBLOX!",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "I made it for free but please do not copy it!\r\n\r\nNote: This model can't be found in Free Models. I built it by myself with a decal to help me! :D",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 4,
+    "createdUtc": "2009-01-21T17:35:07.133Z",
+    "updatedUtc": "2009-01-23T00:36:49.447Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 3468,
+        "vertices": 6936
+      },
+      "instanceCounts": {
+        "script": 4,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__maps",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Maze",
+      "Structure"
+    ]
+  },
+  "creator": {
+    "id": 1331993,
+    "name": "ptown2",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

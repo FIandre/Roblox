@@ -1,0 +1,20 @@
+{
+  "i": 16,
+  "profile": "campus",
+  "name": "Flashlight",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st02_flashlight.glb",
+  "status": "in-use",
+  "source_sha256": "8128c73e91ede20d8666c7609c69ccc100d38fe22ed014fee14ac483b4bd77a4",
+  "preview_sha256": "6863fcd85bbd9f22c6292386fd97581f8ef6951b251a2e9e95ff8ca78f449d7c",
+  "meshes": 1,
+  "triangles": 794,
+  "materials": 8,
+  "images": [],
+  "hidden": [],
+  "view": [
+    37,
+    23
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

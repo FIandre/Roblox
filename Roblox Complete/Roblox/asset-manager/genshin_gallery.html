@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genshin Impact · 3D asset library</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f4ec;--ink:#172c3b;--teal:#126b69;--muted:#4b626a;--rule:#bfc8c2;--gold:#af8243}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif}
+header,main,footer{width:min(94%,1500px);margin:auto}
+header{padding:32px 0 22px;display:flex;align-items:end;flex-wrap:wrap;gap:12px;justify-content:space-between;border-bottom:1px solid var(--rule);position:relative}
+header:after{content:"";height:3px;width:108px;background:var(--gold);position:absolute;bottom:-2px}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(42px,4.5vw,65px)/1.12 Georgia,serif;letter-spacing:-.036em}
+h1{margin-top:7px}
+h2{font-size:32px}
+h3{font-size:19px;line-height:1.24;letter-spacing:-.024em;font-weight:600}
+.over,.label{font-weight:650;letter-spacing:.095em;text-transform:uppercase;color:var(--teal);font-size:12px}
+.over{display:flex;align-items:center;gap:10px}
+.over svg{color:var(--gold)}
+nav,.actions,.links,.tabs,.tools,.meta,footer{display:flex;align-items:center;flex-wrap:wrap;gap:16px}
+nav{padding-bottom:4px;gap:20px}
+a{color:var(--teal);font-weight:600;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px}
+a:hover{text-decoration-color:currentColor}
+button,select,input,textarea{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button{background:none;padding:0;border:none}
+button:hover{color:var(--teal)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.tools,.meta,footer{justify-content:space-between}
+.tools{margin-top:22px}
+.tabs{gap:4px}
+.tabs button{font-weight:600;padding:8px 13px;border-radius:5px;white-space:nowrap}
+.tabs button[aria-pressed=true],.copy:hover,.primary{color:white;background:var(--teal)}
+.tabs small{font-size:.82em;margin-left:7px;opacity:.85;font-variant-numeric:tabular-nums}
+.search{display:flex;gap:8px;flex:1;justify-content:flex-end;min-width:min(100%,335px)}
+input,select{border:1px solid var(--rule);background:#fffdf7;border-radius:5px;padding:9px 11px;min-width:0}
+input{width:100%;max-width:315px}
+.meta{color:var(--muted);font-size:14px;margin:15px 0 18px;gap:6px}
+#count{font-variant-numeric:tabular-nums}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,288px),1fr));gap:32px 20px;padding-bottom:42px}
+article{display:flex;flex-direction:column;min-width:0}
+.art{width:100%;aspect-ratio:1.4;position:relative;display:grid;place-items:center;border-radius:6px;overflow:hidden;background:linear-gradient(157deg,#e7eff0,#bdcdcf)}
+.light{background:linear-gradient(157deg,#9db9c0,#708999)}
+.art img{position:absolute;object-fit:contain;width:100%;height:100%}
+.expand,.close{width:32px;height:32px;color:var(--ink);background:#fffdf7de;position:absolute;right:10px;top:10px;display:grid;place-items:center;border-radius:50%}
+.art:hover .expand,.close:hover{background:var(--ink);color:white}
+.label{display:flex;align-items:center;justify-content:space-between;margin:13px 0 4px;gap:4px}
+.label code{font:14px Consolas,monospace;color:var(--muted);letter-spacing:.02em}
+.detail,.stats,footer{color:var(--muted);font-size:14px}
+.detail{margin:3px 0 0}
+.stats{padding:9px 0 12px;margin-top:auto;font-variant-numeric:tabular-nums}
+.actions{border-top:1px solid var(--rule);padding-top:11px;gap:13px;font-size:14px}
+.copy,.primary{border:1px solid var(--teal);padding:6px 10px;border-radius:4px;font-weight:600;font-size:14px}
+.copy{margin-left:auto;color:var(--teal)}
+.primary:hover{color:white;background:var(--ink)}
+footer{border-top:1px solid var(--rule);padding:20px 0 32px}
+#empty{grid-column:1/-1;text-align:center;padding:56px 12px}
+#empty p{margin:10px 0 20px}
+dialog{border:none;padding:0;max-width:min(95vw,1000px);width:100%;background:var(--paper);border-radius:10px;color:inherit}
+dialog::backdrop{background:#132634bc}
+.focus{display:grid;grid-template-columns:1.06fr 1fr;align-items:stretch}
+.focus .art{border-radius:0;aspect-ratio:auto;min-height:465px}
+.panel{padding:40px 32px 28px;align-self:center;min-width:0}
+.panel .label{margin-bottom:11px}
+.panel .detail{margin:10px 0}
+.panel p{font-size:14px;color:var(--muted)}
+.panel .links{margin:18px 0;gap:7px 16px;font-size:14px}
+.panel textarea{width:100%;border:1px solid var(--rule);border-radius:4px;padding:10px;background:#fffdf7;font:13px/1.5 Consolas,monospace;resize:vertical;margin:16px 0 8px}
+.panel .copy{margin-left:0}
+.close{font-size:22px}
+@media(max-width:790px){header{padding-top:20px}nav{gap:14px;font-size:14px}.tabs{gap:2px}.tabs button{font-size:14px;padding:7px 8px}.tools{gap:12px}.search{flex-basis:100%}input{max-width:none}.focus{grid-template-columns:1fr}.focus .art{min-height:0;height:35vh}.panel{padding:10px 22px 24px}header,main,footer{width:91%}}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="over"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0l3.1 8.9L24 12l-8.9 3.1L12 24l-3.1-8.9L0 12l8.9-3.1z"/><path fill="#f7f4ec" d="M12 7l2.5 5-2.5 5-2.5-5z"/></svg>3D asset library &nbsp;/&nbsp; PC edition</div>
+    <h1>Genshin Impact</h1>
+  </div>
+  <nav aria-label="Library files"><a href="README.md">Library guide</a><a href="Previews/Index.jpg">Contact sheet</a><a href="manifest.json">Manifest</a></nav>
+</header>
+<main>
+  <div class="tools">
+    <div id="tabs" class="tabs" role="group" aria-label="Category"></div>
+    <div class="search"><input id="query" type="search" aria-label="Search collections" placeholder="Search names, aliases or IDs"><select id="bones" aria-label="Skeleton filter"><option value="all">Any rig</option><option value="yes">With bones</option><option value="no">No bones</option></select></div>
+  </div>
+  <div class="meta"><span id="count" aria-live="polite"></span><span>Select a preview for details &nbsp;·&nbsp; <a href="https://models.spriters-resource.com/page/tou/">Noncommercial use only</a></span></div>
+  <div id="grid"></div>
+  <noscript>Enable JavaScript to browse the offline index or open the <a href="Previews/Index.jpg">contact sheet</a>.</noscript>
+</main>
+<footer><span>Source models submitted by Adverse56 on <a href="https://models.spriters-resource.com/pc_computer/genshinimpact/">The Models Resource</a>.</span><span>Neutral lighting &nbsp;·&nbsp; Original FBX geometry &nbsp;·&nbsp; Review before production</span></footer>
+<dialog id="viewer" aria-labelledby="selected"></dialog>
+<script id="data" type="application/json"><!--ENTRIES--></script>
+<script>
+'use strict';
+const all=JSON.parse(document.querySelector('#data').textContent);
+const get=id=>document.getElementById(id);
+const grid=get('grid'), viewer=get('viewer'), query=get('query'), rig=get('bones');
+const el=(tag,cls='',text='')=>{const e=document.createElement(tag);e.className=cls;e.textContent=text;return e};
+const link=(text,path)=>{const a=el('a','',text);a.href=path;return a};
+const button=(cls,text,action)=>{const b=el('button',cls,text);b.type='button';b.onclick=action;return b};
+const title=x=>x.collection.startsWith(x.name+' - ')?x.collection.slice(x.name.length+3):x.collection;
+const path=x=>'Asset Library/Genshin Impact/'+decodeURI(x.blend);
+const handoff=x=>['Blender file  '+path(x),'Collection  '+x.collection,'Preview  Asset Library/Genshin Impact/'+x.preview,'FBX  Asset Library/Genshin Impact/'+x.fbx,'Source  '+x.url+' (uploaded by Adverse56)','Review for style before use. Noncommercial only.'].join('\n');
+const normalize=t=>String(t).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const index=all.map(x=>normalize([x.name,x.collection,x.id,x.section,x.fbx,...(x.aliases||[])].join(' ')));
+let category='All';
+function categoryLabel(x){
+  const label=el('div','label',x.section);
+  label.append(el('code','',String(x.id)));
+  return label;
+}
+function stats(x){
+  return el('div','stats',Number(x.triangles).toLocaleString('en-US')+' triangles  ·  '+(x.bones?x.bones+' bones':'No bones'));
+}
+function artwork(x,large=false){
+  const art=large?el('div','art'):button('art','',()=>openModel(x));
+  if(['606769','588322'].includes(String(x.id)))art.classList.add('light');
+  const img=el('img');img.src=x.preview;img.alt=x.collection;art.append(img);
+  if(!large){
+    art.setAttribute('aria-label','Inspect '+x.collection);
+    const icon=el('span','expand','↗');icon.setAttribute('aria-hidden','true');art.append(icon);
+  }
+  return art;
+}
+function copyButton(x){
+  const b=button('copy','Copy handoff',async()=>{
+    try{
+      await navigator.clipboard.writeText(handoff(x));
+      b.textContent='Copied';
+      setTimeout(()=>b.textContent='Copy handoff',1800);
+    }catch{
+      if(!viewer.open)openModel(x);
+      const area=viewer.querySelector('textarea');area.focus();area.select();
+      const prompt=viewer.querySelector('.hint');
+      prompt.textContent='The handoff is selected. Press Ctrl+C to copy.';
+    }
+  });
+  b.title='Copy the workspace path, exact collection and source';
+  return b;
+}
+function formats(x){
+  return [link('Blend',x.blend),link('FBX',x.fbx),link('DAE',x.dae)];
+}
+function card(x){
+  const row=el('article');
+  row.append(artwork(x),categoryLabel(x),el('h3','',title(x)));
+  if(x.collection!==x.name)row.append(el('p','detail',x.name));
+  const actions=el('div','actions');
+  actions.append(...formats(x),copyButton(x));
+  row.append(stats(x),actions);
+  return row;
+}
+function openModel(x){
+  const content=el('div','focus'),panel=el('div','panel'),name=el('h2','',title(x));
+  name.id='selected';
+  panel.append(categoryLabel(x),name);
+  if(x.name!==x.collection)panel.append(el('p','detail',x.name));
+  panel.append(stats(x));
+  const links=el('div','links');
+  links.append(...formats(x),link('Source folder',x.source_dir.replace(/\/?$/,'/')),link('Preview',x.preview),link('Checks',x.report),link('Listing',x.url));
+  const area=el('textarea');area.rows=6;area.readOnly=true;area.value=handoff(x);area.setAttribute('aria-label','Agent handoff');
+  const close=button('close','×',()=>viewer.close());close.setAttribute('aria-label','Close preview');
+  panel.append(links,el('p','hint','Use the exact collection when appending from the Blender file.'),area,copyButton(x));
+  content.append(artwork(x,true),panel);
+  viewer.replaceChildren(content,close);viewer.showModal();close.focus({preventScroll:true});
+}
+function refresh(){
+  const words=normalize(query.value).split(' ');
+  const rows=all.filter((x,i)=>(category==='All'||category===x.section)&&
+    (rig.value==='all'||(rig.value==='yes')===(Number(x.bones)>0))&&words.every(w=>index[i].includes(w)));
+  const sets=new Set(rows.map(x=>x.id)).size;
+  get('count').textContent=rows.length+' of '+all.length+' collections  ·  '+sets+(sets===1?' source set':' source sets');
+  for(const tab of get('tabs').children)tab.setAttribute('aria-pressed',String(tab.dataset.section===category));
+  grid.replaceChildren(...rows.map(card));
+  if(!rows.length){
+    const msg=el('div');msg.id='empty';
+    msg.append(el('h3','','No matching collections'),el('p','','Try a shorter name or another category.'),button('primary','Clear filters',()=>{query.value='';rig.value='all';category='All';refresh();query.focus()}));
+    grid.append(msg);
+  }
+}
+for(const section of ['All',...new Set(all.map(x=>x.section))]){
+  const tab=button('',section,()=>{category=section;refresh()});tab.dataset.section=section;
+  tab.append(el('small','',String(section==='All'?all.length:all.filter(x=>x.section===section).length)));get('tabs').append(tab);
+}
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
+query.oninput=refresh;rig.onchange=refresh;refresh();
+</script>
+</body>
+</html>

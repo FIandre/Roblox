@@ -1,0 +1,861 @@
+{
+  "thread": "01a273bd-5ccc-7910-b18f-5aaab911d2b9",
+  "sources": [
+    {
+      "source": "../../../Roblox-2026-12-14-03-14-In-this-town,-everyone-gets-the-power-of-their-f (1).mp3",
+      "bytes": 462330,
+      "sha256": "00556de197e7fc9a511268b342295a0731bbb9576b064cc979dcbf64c52e7199",
+      "take": "03-14",
+      "slot": 1
+    },
+    {
+      "source": "../../../Roblox-2026-12-14-03-15-Well…-I-chose-a-butterfly.-Yeah,-I-know.-Pretty.mp3",
+      "bytes": 470690,
+      "sha256": "31c2a0d4f631cfbedd0ff1772a75305572e4644546daef4946c081c40bd11b84",
+      "take": "03-15",
+      "slot": 2
+    },
+    {
+      "source": "../../../Roblox-2026-12-14-03-22-Together,-they-unleashed-everything-they-had.-Bu.mp3",
+      "bytes": 435163,
+      "sha256": "f719f358e85c5cb7de3f58207aff1bc2a7e558e5fc3684cfb9ffe871a6a51bd7",
+      "take": "03-22",
+      "slot": 3
+    },
+    {
+      "source": "../../../Roblox-2026-12-14-03-23-And-somehow,-we-were-both-alive.-That's-when-I-n.mp3",
+      "bytes": 425968,
+      "sha256": "5be6aebb5b3ae51033c545f8bf2b220b66677a5bf9220207365f5e445c1c5d92",
+      "take": "03-23",
+      "slot": 4
+    },
+    {
+      "source": "../../../Roblox-2026-12-14-03-24-Every-movement.-Every-possibility.-Every-consequ.mp3",
+      "bytes": 484064,
+      "sha256": "34ac1e13e36c6c0fa0e5a796bfa816380bb2918bd76f86de3c6ef9400e502245",
+      "take": "03-24",
+      "slot": 5
+    },
+    {
+      "source": "../../../Roblox-2026-12-14-03-25-After-I-defeated-Vorath,-things-around-town-chan.mp3",
+      "bytes": 354915,
+      "sha256": "44c852b82871baaa3b28b3b4c8f2485fd64084c005075bb3082d61069f054391",
+      "take": "03-25",
+      "slot": 6
+    },
+    {
+      "source": "../../../PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip",
+      "bytes": 23579177,
+      "sha256": "52fbca385db22e8dbf6be186590e331f806f8ee14bf0e1ff22a5d89b85d09854",
+      "fbx": "models/azhdaha/Azhdaha.fbx",
+      "entry": "azhdaha",
+      "files": 32
+    },
+    {
+      "source": "../../../PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip",
+      "bytes": 1259131,
+      "sha256": "3a1a08e3ee2245a63aabd0dcb57902cc53f5240effd5f49c79a5ccc76957e219",
+      "fbx": "models/jade/PrimordialJadeWingedSpear.fbx",
+      "entry": "jade",
+      "files": 14
+    },
+    {
+      "source": "../../../PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip",
+      "bytes": 1110407,
+      "sha256": "8bbdac7d44da7e7f6a35399651edd647bae81303f79dd5383577af2c6104e475",
+      "fbx": "models/homa/StaffOfHoma.fbx",
+      "entry": "homa",
+      "files": 14
+    }
+  ],
+  "cast": [
+    {
+      "name": "Nixon",
+      "selector": "Workspace.Butterfly_Cast_Review.Nixon",
+      "index": 0,
+      "scale": 1,
+      "textures": [
+        "Handle20_diff.png"
+      ],
+      "status": "approved"
+    },
+    {
+      "name": "James",
+      "selector": "Workspace.Butterfly_Cast_Review.James",
+      "index": 1,
+      "scale": 1.1299999952316284,
+      "textures": [
+        "Handle26_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Reinhart",
+      "selector": "Workspace.Butterfly_Cast_Review.Reinhart",
+      "index": 2,
+      "scale": 0.9800000190734863,
+      "textures": [
+        "Handle30_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Eagle student",
+      "selector": "Workspace.Butterfly_Cast_Review.Eagle student",
+      "index": 3,
+      "scale": 0.949999988079071,
+      "textures": [
+        "Handle27_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Girl",
+      "selector": "Workspace.Butterfly_Cast_Review.Girl",
+      "index": 4,
+      "scale": 0.6000000238418579,
+      "textures": [
+        "Handle25_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Mother",
+      "selector": "Workspace.Butterfly_Cast_Review.Mother",
+      "index": 5,
+      "scale": 0.9900000095367432,
+      "textures": [
+        "Handle23_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Young Nixon",
+      "selector": "Workspace.Butterfly_Cast_Review.Young Nixon",
+      "index": 6,
+      "scale": 0.6899999976158142,
+      "textures": [
+        "Handle19_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Hooded hero",
+      "selector": "Workspace.Butterfly_Cast_Review.Hooded hero",
+      "index": 7,
+      "scale": 1.0700000524520874,
+      "textures": [
+        "Handle35_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Historian",
+      "selector": "Workspace.Butterfly_Cast_Review.Historian",
+      "index": 8,
+      "scale": 0.9599999785423279,
+      "textures": [
+        "Handle29_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Instructor",
+      "selector": "Workspace.Butterfly_Cast_Review.Instructor",
+      "index": 9,
+      "scale": 1.0499999523162842,
+      "textures": [
+        "Handle37_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Driver",
+      "selector": "Workspace.Butterfly_Cast_Review.Driver",
+      "index": 10,
+      "scale": 1.0199999809265137,
+      "textures": [
+        "Handle36_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Vendor",
+      "selector": "Workspace.Butterfly_Cast_Review.Vendor",
+      "index": 11,
+      "scale": 0.949999988079071,
+      "textures": [
+        "Handle34_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Harbor worker",
+      "selector": "Workspace.Butterfly_Cast_Review.Harbor worker",
+      "index": 12,
+      "scale": 1.0299999713897705,
+      "textures": [
+        "Handle32_diff.png"
+      ],
+      "status": "in-use"
+    },
+    {
+      "name": "Child",
+      "selector": "Workspace.Butterfly_Cast_Review.Child",
+      "index": 13,
+      "scale": 0.6499999761581421,
+      "textures": [
+        "Handle31_diff.png"
+      ],
+      "status": "in-use"
+    }
+  ],
+  "world": [
+    {
+      "name": "Small Japanese town",
+      "creator": "0xsie",
+      "path": "world/town/1650955591.json",
+      "parts": 1000,
+      "listing": "https://create.roblox.com/store/asset/1650955591"
+    },
+    {
+      "name": "Japanese Town paving",
+      "creator": "lynitaaaaaaaaa100",
+      "path": "world/town/9082007180.json",
+      "parts": 596,
+      "listing": "https://create.roblox.com/store/asset/9082007180"
+    },
+    {
+      "name": "Town map",
+      "creator": "Bruno_B44",
+      "path": "world/town/11435084405.json",
+      "parts": 3072,
+      "listing": "https://create.roblox.com/store/asset/11435084405"
+    },
+    {
+      "name": "Delivery truck",
+      "creator": "urtotallyright",
+      "path": "world/town/173004177.json",
+      "parts": 24,
+      "listing": "https://create.roblox.com/store/asset/173004177"
+    },
+    {
+      "name": "Eagles Castle",
+      "creator": "cgi_man",
+      "path": "world/fort/8071270382.json",
+      "parts": 7817,
+      "listing": "https://create.roblox.com/store/asset/8071270382"
+    },
+    {
+      "name": "Dock",
+      "creator": "Sxphies",
+      "path": "world/pier/3023220773.json",
+      "parts": 62,
+      "listing": "https://create.roblox.com/store/asset/3023220773"
+    },
+    {
+      "name": "Classic Lantern",
+      "creator": "iamcoolboyviking",
+      "path": "world/pier/14569360395.json",
+      "parts": 8,
+      "listing": "https://create.roblox.com/store/asset/14569360395"
+    },
+    {
+      "name": "Catamaran",
+      "creator": "JelloMello_YTT",
+      "path": "world/pier/13796916301.json",
+      "parts": 10,
+      "listing": "https://create.roblox.com/store/asset/13796916301"
+    }
+  ],
+  "files": [
+    {
+      "path": "models/azhdaha/Azhdaha.dae",
+      "bytes": 35819615,
+      "sha256": "382437f2c979e49cf3bd2af37baa07ee41fa699335a90102527ce8e23b184769",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Azhdaha.dae"
+    },
+    {
+      "path": "models/azhdaha/Azhdaha.fbx",
+      "bytes": 6262668,
+      "sha256": "b85dde7d0fbe5fedd938d6c814758511421eac7689ee0346835e5acead3de61c",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Azhdaha.fbx"
+    },
+    {
+      "path": "models/azhdaha/Eff_Noise_08_A.png",
+      "bytes": 482301,
+      "sha256": "10abefbecaebcca6e8a2d12041271e926bd7c5e8786298b864c85526b17a8be6",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Eff_Noise_08_A.png"
+    },
+    {
+      "path": "models/azhdaha/Eff_Noise_08_B.png",
+      "bytes": 354909,
+      "sha256": "ed0cf57530d8e3665567eccf3c875b986acef6b74cbb066d0d455dc64acff3ae",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Eff_Noise_08_B.png"
+    },
+    {
+      "path": "models/azhdaha/Eff_Noise_08_G.png",
+      "bytes": 475783,
+      "sha256": "65d7c13872745fe615e2e02513143cb19813dfba0296451f967fa33ed4aad164",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Eff_Noise_08_G.png"
+    },
+    {
+      "path": "models/azhdaha/Eff_Noise_08_R.png",
+      "bytes": 469273,
+      "sha256": "061c77a3e210b02535712f35424edfa1ad47d6950666a1fe29f544c749afebab",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Eff_Noise_08_R.png"
+    },
+    {
+      "path": "models/azhdaha/Eff_Normal_Fluid_01_Normal.png",
+      "bytes": 217023,
+      "sha256": "8a3f78d822ef01313b7dd366fdf4f6e5eaa4d6d3c828e8f6cd627232875aeca9",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Eff_Normal_Fluid_01_Normal.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png",
+      "bytes": 712307,
+      "sha256": "1c7c45deeb224792355b6d1080abcd3047e325459dc79bdb0e2b026b142c4c81",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Back_Tex_Diffuse_A.png",
+      "bytes": 100271,
+      "sha256": "d54d132a9283b8354cf7fa4eb430a3886cf5ff0986126c4dd31cfa36bfc0a1d3",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Back_Tex_Lightmap_A.png",
+      "bytes": 209652,
+      "sha256": "5b7c7ec16d10f6bda1b114ff3981556db376afed1020008fe6618e1b4e8aa88f",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Back_Tex_Lightmap_B.png",
+      "bytes": 659608,
+      "sha256": "1f35e3faab5c1a6699d223a6714220246955e9a216481b60c5994a919e533e37",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_B.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Back_Tex_Lightmap_G.png",
+      "bytes": 582153,
+      "sha256": "734b5c4610bdacf8b322fa54726f68c3211efaafff9ecf86d014310e6c0df593",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_G.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Back_Tex_Lightmap_R.png",
+      "bytes": 436169,
+      "sha256": "d4c1fb8f9e619feaeaefa9c9ed86bed8dd8b304ac6ecacd70c8d66d9d3f642fc",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_R.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png",
+      "bytes": 917799,
+      "sha256": "6ae0d25f330fcfe54d85c2c90ffb0ce7e200a3eb9f6d08e70b7aea0e737ca3c2",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Belly_Tex_Diffuse_A.png",
+      "bytes": 120736,
+      "sha256": "2b9cb48edc3c0a5597b3aad22d705543086517e6e00159d24806c1917e6bab11",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_A.png",
+      "bytes": 289595,
+      "sha256": "892b5f6b8e5820b9a1e437a6596ef722f2ed6a8b012119bf83acb6eb95dca3bc",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_B.png",
+      "bytes": 300705,
+      "sha256": "1ba063692bc1b70b3834e03827b799e1ce7b2a4d57230b5fdac3c94888e6216f",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_B.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_G.png",
+      "bytes": 513907,
+      "sha256": "e5018ce855577ebb38c2a243156604278e1622e52880f0c591b39b34b1447c73",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_G.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_R.png",
+      "bytes": 211792,
+      "sha256": "cc305072c485b3478d2713e85d5b7f3d2b2964bb26a091b336f7f8b23f422e00",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_R.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png",
+      "bytes": 907131,
+      "sha256": "88fad843807d6fdbbdda2752cd12cbd8cb4238ce535b53e94502a0d0307322e7",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Body_Tex_Diffuse_A.png",
+      "bytes": 159445,
+      "sha256": "e81b46bee11ff8194857aca43e94e261bc85248ac0da1b969f864ed7269e4a6d",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Body_Tex_Lightmap_A.png",
+      "bytes": 359713,
+      "sha256": "8e774fbdbd5d7f9e5241471b3e6034c381a292adeffb37e0811c4be08a777398",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Body_Tex_Lightmap_B.png",
+      "bytes": 245039,
+      "sha256": "0c6cd63c3bb392d5d54f82b3bc2e9b8b78d21a6ca0c67e2fe075cdaba9857be3",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_B.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Body_Tex_Lightmap_G.png",
+      "bytes": 568694,
+      "sha256": "869b0651e9495d394d06824a2daa4c9803987fbb090634fe6bfa2c170e8853ca",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_G.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Body_Tex_Lightmap_R.png",
+      "bytes": 170605,
+      "sha256": "a5919f797eadb1afbc91c045c89c5bb0c825cc16a57476efea7f104ffbc90cb5",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_R.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png",
+      "bytes": 970195,
+      "sha256": "3bf557d6da87d11308c5b114fc4359e04904fdc383982a37df7d1a1cf2593288",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Head_Tex_Diffuse_A.png",
+      "bytes": 103363,
+      "sha256": "17e42854db1836a92c338137a429987fe8a9f19f8e4599baf71edb8fda66ec07",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Head_Tex_Lightmap_A.png",
+      "bytes": 184044,
+      "sha256": "6d90a3977b22c01f088eb5dea265f9111792c027e2179745ddb8cd7d866aa589",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_A.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Head_Tex_Lightmap_B.png",
+      "bytes": 359139,
+      "sha256": "9d444bbdba25ac30d2122c39304b4e17151b82660feafbe4a85d38a227b7a5fd",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_B.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Head_Tex_Lightmap_G.png",
+      "bytes": 547318,
+      "sha256": "3c52d8d57feeee3c7db309a17bf97473a31316d0cf035d8b7a1e968326a88a80",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_G.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Head_Tex_Lightmap_R.png",
+      "bytes": 276258,
+      "sha256": "0c1d3cc2f158c567ebdd104049ac4f9e9d5e9719145a2f8b62f18e7980b633bd",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_R.png"
+    },
+    {
+      "path": "models/azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png",
+      "bytes": 121120,
+      "sha256": "78abd4b2951b4c8757796f1ffbcf62ea5712980220deb441b6ac31cb924f0c20",
+      "source": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip!/Azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/jade/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Avatar_Tex_MetalMap.png"
+    },
+    {
+      "path": "models/jade/Eff_Gradient_Repeat_01.png",
+      "bytes": 1419,
+      "sha256": "95e288351cb65b10ef76c944ebe20781b4eb6066f6d1ed636eac518d053f3c2f",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Eff_Gradient_Repeat_01.png"
+    },
+    {
+      "path": "models/jade/Eff_WeaponsTotem_Dissolve_00_B.png",
+      "bytes": 823,
+      "sha256": "9b94626c417408bfdbd853b976be934670e2f2e3c3688921e4dc5c839fc8013c",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Eff_WeaponsTotem_Dissolve_00_B.png"
+    },
+    {
+      "path": "models/jade/Eff_WeaponsTotem_Dissolve_00_G.png",
+      "bytes": 964,
+      "sha256": "ca9312ccadcd6d6920f31e2723b60172f2f70959f5c67a02971ec1fd1466d04e",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Eff_WeaponsTotem_Dissolve_00_G.png"
+    },
+    {
+      "path": "models/jade/Eff_WeaponsTotem_Dissolve_00_R.png",
+      "bytes": 171,
+      "sha256": "cb24e1b59a940414ec707a87fb3da1942707cfd7c496122b2329210591887b22",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Eff_WeaponsTotem_Dissolve_00_R.png"
+    },
+    {
+      "path": "models/jade/Eff_WeaponsTotem_Grain_00.png",
+      "bytes": 79637,
+      "sha256": "e39af28de2b4cf9cac986d54af158ef693ccb2222caac93b7144ad603270f480",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Eff_WeaponsTotem_Grain_00.png"
+    },
+    {
+      "path": "models/jade/Equip_Pole_Morax_01_Tex_Diffuse.png",
+      "bytes": 215966,
+      "sha256": "0b377a63a7f0c668a6cde74ae7fb73da828208a334ddee30c3773ffaca2d1bcc",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Equip_Pole_Morax_01_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/jade/Equip_Pole_Morax_01_Tex_Diffuse_A.png",
+      "bytes": 34665,
+      "sha256": "2d84b17c119c8e0ad91ad58600c7a28b75a0d6989407f9eb704bda0e646bc33b",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Equip_Pole_Morax_01_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/jade/Equip_Pole_Morax_01_Tex_Lightmap_B.png",
+      "bytes": 132730,
+      "sha256": "56bbd5bd1b6b653275611d806043790b5353ace5bc2ec9f1d43f8d307208d009",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Equip_Pole_Morax_01_Tex_Lightmap_B.png"
+    },
+    {
+      "path": "models/jade/Equip_Pole_Morax_01_Tex_Lightmap_R.png",
+      "bytes": 94302,
+      "sha256": "e83d6a8496af82776cd84a38945f525d82e792fad95c7e03d79ea8677772927b",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Equip_Pole_Morax_01_Tex_Lightmap_R.png"
+    },
+    {
+      "path": "models/jade/Equip_Pole_Morax_02_Tex_Diffuse.png",
+      "bytes": 239041,
+      "sha256": "f23ee1bbe2201bc7d59d040954c1a3a3fa31b0f6a01803871ff83134cd903711",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Equip_Pole_Morax_02_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/jade/Equip_Pole_Morax_02_Tex_Diffuse_A.png",
+      "bytes": 57706,
+      "sha256": "f42bdbd7fc3b34099323a54aabfd3b32442ba429fc525d440584118d0d9213f6",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/Equip_Pole_Morax_02_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/jade/PrimordialJadeWingedSpear.dae",
+      "bytes": 895216,
+      "sha256": "17463abda9ba002ab965b55307232284d4c6301da7c23afa60edec570bb8830f",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/PrimordialJadeWingedSpear.dae"
+    },
+    {
+      "path": "models/jade/PrimordialJadeWingedSpear.fbx",
+      "bytes": 216332,
+      "sha256": "128bcecfd03285909701cb2a3bad065127cf55d4111183b81aeb223e9104318c",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip!/Primordial Jade Winged-Spear (Morax)/PrimordialJadeWingedSpear.fbx"
+    },
+    {
+      "path": "models/homa/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Avatar_Tex_MetalMap.png"
+    },
+    {
+      "path": "models/homa/Eff_Gradient_Repeat_01.png",
+      "bytes": 1419,
+      "sha256": "95e288351cb65b10ef76c944ebe20781b4eb6066f6d1ed636eac518d053f3c2f",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Eff_Gradient_Repeat_01.png"
+    },
+    {
+      "path": "models/homa/Eff_WeaponsTotem_Dissolve_00_B.png",
+      "bytes": 823,
+      "sha256": "9b94626c417408bfdbd853b976be934670e2f2e3c3688921e4dc5c839fc8013c",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Eff_WeaponsTotem_Dissolve_00_B.png"
+    },
+    {
+      "path": "models/homa/Eff_WeaponsTotem_Dissolve_00_G.png",
+      "bytes": 964,
+      "sha256": "ca9312ccadcd6d6920f31e2723b60172f2f70959f5c67a02971ec1fd1466d04e",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Eff_WeaponsTotem_Dissolve_00_G.png"
+    },
+    {
+      "path": "models/homa/Eff_WeaponsTotem_Dissolve_00_R.png",
+      "bytes": 171,
+      "sha256": "cb24e1b59a940414ec707a87fb3da1942707cfd7c496122b2329210591887b22",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Eff_WeaponsTotem_Dissolve_00_R.png"
+    },
+    {
+      "path": "models/homa/Eff_WeaponsTotem_Grain_00.png",
+      "bytes": 79637,
+      "sha256": "e39af28de2b4cf9cac986d54af158ef693ccb2222caac93b7144ad603270f480",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Eff_WeaponsTotem_Grain_00.png"
+    },
+    {
+      "path": "models/homa/Equip_Pole_Homa_01_Tex_Diffuse.png",
+      "bytes": 153274,
+      "sha256": "61ee6572edb26f5832525fed20b41ffb711af139109f00f75214d5b3d59ee23f",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Equip_Pole_Homa_01_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/homa/Equip_Pole_Homa_01_Tex_Diffuse_A.png",
+      "bytes": 46387,
+      "sha256": "3ab1bbc685107c70b5593b5f0c0ef192bac50be2488c263a5a8a9e320d673796",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Equip_Pole_Homa_01_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/homa/Equip_Pole_Homa_01_Tex_Lightmap_B.png",
+      "bytes": 122096,
+      "sha256": "90428d2e1718412771bb4c6341001b181342bed3b8deb63c0f6e482784710628",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Equip_Pole_Homa_01_Tex_Lightmap_B.png"
+    },
+    {
+      "path": "models/homa/Equip_Pole_Homa_01_Tex_Lightmap_R.png",
+      "bytes": 53289,
+      "sha256": "e9f442413b3e3b4cd73b820284b1198c04ece26e9653969e70dde502cdf5fa60",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Equip_Pole_Homa_01_Tex_Lightmap_R.png"
+    },
+    {
+      "path": "models/homa/Equip_Pole_Homa_02_Tex_Diffuse.png",
+      "bytes": 155045,
+      "sha256": "833c7c868fb8a49467b26472bee8ccfaca65289e0105d17bb67e16a6cc514011",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Equip_Pole_Homa_02_Tex_Diffuse.png"
+    },
+    {
+      "path": "models/homa/Equip_Pole_Homa_02_Tex_Diffuse_A.png",
+      "bytes": 83556,
+      "sha256": "6351c0ebd2afbf7f6b8eac259c2c06504421acb7013943d34cc3f4641b3d0068",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/Equip_Pole_Homa_02_Tex_Diffuse_A.png"
+    },
+    {
+      "path": "models/homa/StaffOfHoma.dae",
+      "bytes": 904858,
+      "sha256": "51ee2c8a1cf29732ac45dcff990aa105c833e0759384fffb4b5bafe0ea8f5418",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/StaffOfHoma.dae"
+    },
+    {
+      "path": "models/homa/StaffOfHoma.fbx",
+      "bytes": 221404,
+      "sha256": "86c468729a18c3d66176f81bed12d0f4ea60a74993584f3228154f5a4f187f25",
+      "source": "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip!/Staff of Homa (Homa)/StaffOfHoma.fbx"
+    },
+    {
+      "path": "studio/Nixon - UGC R6.rbxm",
+      "bytes": 18271,
+      "sha256": "fa29e89ce229ae8c413794daf54965eab5a3d2f437bb677bb3a195f1e852d891",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/Nixon - UGC R6.rbxm"
+    },
+    {
+      "path": "studio/Young Nixon - UGC R6.rbxm",
+      "bytes": 16717,
+      "sha256": "233f64b3f330544884796ed34bf84088c35376f1fa3cd6944495f7d425d1c21e",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/Young Nixon - UGC R6.rbxm"
+    },
+    {
+      "path": "studio/R6 verification.json",
+      "bytes": 15941,
+      "sha256": "20c6c6734d895f0de1fde31c6f4625233b644a7e4fa75e37e26f1bee184fe8d5",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json"
+    },
+    {
+      "path": "reference/Nixon.png",
+      "bytes": 526939,
+      "sha256": "564ac60b614a57abb013e0ade92fc3a88b133d9b95b18ad6b7f6809998b470ef",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/Nixon.png"
+    },
+    {
+      "path": "reference/leads.png",
+      "bytes": 516800,
+      "sha256": "77702cbd23376279d57adccb2ff2a3894bb739d3aa7a86b7bfbebbf11d5c620d",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/leads.png"
+    },
+    {
+      "path": "reference/town.png",
+      "bytes": 362091,
+      "sha256": "46cde76fa6457db4de5ceaf7c31c61b2ee0ab95b7f448e86f2db3054c9398c81",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/town.png"
+    },
+    {
+      "path": "reference/faces.png",
+      "bytes": 368953,
+      "sha256": "e10baed7f42d1b50dbaf1b89b239674f73775c91c8c55429bc3d623d6e124d0c",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/faces.png"
+    },
+    {
+      "path": "reference/proofGrid.png",
+      "bytes": 366222,
+      "sha256": "23fbf2acbd137f2a05027c3a299cccb640f29d82df0d926be45c83d350ab9117",
+      "source": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png"
+    },
+    {
+      "path": "cast/studio.json",
+      "bytes": 33320,
+      "sha256": "a26da4dcf716c382f2dd95faccc62b8d01f36ef0995b5bda0869dd9d0788bbc5",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/studio.json"
+    },
+    {
+      "path": "cast/studio.bin",
+      "bytes": 9711072,
+      "sha256": "bf9f8703b7ab35053ee000631890a57b1d7dad4edc4af9dbba7d8ab61b949a14",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/studio.bin"
+    },
+    {
+      "path": "cast/Handle10_diff.png",
+      "bytes": 352905,
+      "sha256": "cdd9cd23663ed764bdfcda2b04b078b5eb1faacfe07191b0cc3dc1c1a68429a0",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle10_diff.png"
+    },
+    {
+      "path": "cast/Handle13_diff.png",
+      "bytes": 353595,
+      "sha256": "570afe063550488e15b679113cdecbcfbe97a9a18cd3c2143680a0c604d3ecc4",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle13_diff.png"
+    },
+    {
+      "path": "cast/Handle16_diff.png",
+      "bytes": 353234,
+      "sha256": "80378f3a3d9cb864182826107e9aac5d90d24c947229d1e4219f8af02ea36be4",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle16_diff.png"
+    },
+    {
+      "path": "cast/Handle19_diff.png",
+      "bytes": 194197,
+      "sha256": "44e8982c3260202f17e71cd55d02a62385ae503a0d03397d00c06d685abfb24c",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle19_diff.png"
+    },
+    {
+      "path": "cast/Handle1_diff.png",
+      "bytes": 353560,
+      "sha256": "c627ce6ed50e73276c8e7be3a15b61c82d996d304d1f52d9b6230aac3599a371",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle1_diff.png"
+    },
+    {
+      "path": "cast/Handle20_diff.png",
+      "bytes": 353234,
+      "sha256": "80378f3a3d9cb864182826107e9aac5d90d24c947229d1e4219f8af02ea36be4",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle20_diff.png"
+    },
+    {
+      "path": "cast/Handle23_diff.png",
+      "bytes": 444611,
+      "sha256": "478e128e93b7b58887b55ae3b09fcae85446b228655107a51c6aac40ae7580a3",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle23_diff.png"
+    },
+    {
+      "path": "cast/Handle25_diff.png",
+      "bytes": 195621,
+      "sha256": "1817bbe0ec49f7e2f5ea4fb5b7e3befa49615fda183c6eb12a1594ab41ef952d",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle25_diff.png"
+    },
+    {
+      "path": "cast/Handle26_diff.png",
+      "bytes": 319773,
+      "sha256": "543ada894e34a08ef351dc81d0d8f7aacea285b20cb725f63eaa95efacdf743d",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle26_diff.png"
+    },
+    {
+      "path": "cast/Handle27_diff.png",
+      "bytes": 379914,
+      "sha256": "5f1cb7fe8c9cce255fa3cb59d87883f7414b618a5b81fd80bb6e82a726654ceb",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle27_diff.png"
+    },
+    {
+      "path": "cast/Handle29_diff.png",
+      "bytes": 527531,
+      "sha256": "d6a141a7fccf760533b0f5edb63f1c2059affd7c909a5e1ed8a37c69915ac2c9",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle29_diff.png"
+    },
+    {
+      "path": "cast/Handle30_diff.png",
+      "bytes": 81691,
+      "sha256": "7cefca56d84270aa9bb327d61fe862ab54bbd6d170ab646d856ed331cabc98ea",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle30_diff.png"
+    },
+    {
+      "path": "cast/Handle31_diff.png",
+      "bytes": 240057,
+      "sha256": "e8030354d5ebda62edf34c8161f48c673eb67862f3f00cf312b6384ada92b8cd",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle31_diff.png"
+    },
+    {
+      "path": "cast/Handle32_diff.png",
+      "bytes": 404361,
+      "sha256": "2093cf0502ea80300a39af0956673e1f4b229294ef6f6d08cf65bfc033519bce",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle32_diff.png"
+    },
+    {
+      "path": "cast/Handle34_diff.png",
+      "bytes": 298517,
+      "sha256": "b6aedb08075d07ab149407b44598871eee027504fd43baa6260391f9214aa6d1",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle34_diff.png"
+    },
+    {
+      "path": "cast/Handle35_diff.png",
+      "bytes": 469788,
+      "sha256": "fe9c0bb7f4db61d6ab87d619af25f073bf451c339f573a5f90339214e519887c",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle35_diff.png"
+    },
+    {
+      "path": "cast/Handle36_diff.png",
+      "bytes": 449681,
+      "sha256": "b9bc0d3954c09832cc8a5e40399d3a8d18d8834dcdac43e6ce2732416dfcbdd3",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle36_diff.png"
+    },
+    {
+      "path": "cast/Handle37_diff.png",
+      "bytes": 314363,
+      "sha256": "ae02bcf12e219235f2f0d72b94222dcdf5d760aa3d42440f09587d769e324000",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle37_diff.png"
+    },
+    {
+      "path": "cast/Handle4_diff.png",
+      "bytes": 353534,
+      "sha256": "22a9ed81fc9f62c39104c409516115725a5cd7c1a927665459c332688fe8fdef",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle4_diff.png"
+    },
+    {
+      "path": "cast/Handle7_diff.png",
+      "bytes": 352890,
+      "sha256": "57b3387fac76a80d82993ecf8c5f4dc4a85c52e528caeca003a5b8bf89be939e",
+      "source": "Campus Animation/Roblox Asset Review/Film/cast/Handle7_diff.png"
+    },
+    {
+      "path": "world/town/1650955591.json",
+      "bytes": 107863,
+      "sha256": "5e10e370d1522358811610f5f7e24f82d92f812933c09ded8f8ec40171e48ed5",
+      "source": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json"
+    },
+    {
+      "path": "world/town/9082007180.json",
+      "bytes": 91835,
+      "sha256": "a51ec9a8b9f6e3e8420fb62a00a6a02f3bfea1937d72f99d3da357552b6aa171",
+      "source": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json"
+    },
+    {
+      "path": "world/town/11435084405.json",
+      "bytes": 421652,
+      "sha256": "e4e09ca92306927bc03abad73b3add493eadbf0831fafc96de3561435745065a",
+      "source": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json"
+    },
+    {
+      "path": "world/town/173004177.json",
+      "bytes": 2513,
+      "sha256": "bfaf3fe27e25ecd2bb815a1e58d0e990c389e0011b43d626ddd0274f3202aa74",
+      "source": "Campus Animation/Roblox Asset Review/Film/town/173004177.json"
+    },
+    {
+      "path": "world/fort/8071270382.json",
+      "bytes": 938272,
+      "sha256": "c5011c6ca0b8c14d6059176d2f96a236390d6feff905aa860dd666b5e0e814a6",
+      "source": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.json"
+    },
+    {
+      "path": "world/pier/3023220773.json",
+      "bytes": 7315,
+      "sha256": "c7882cf2b55e97b5dc55c8ac5871597fabcb69ff8142836c6d181147c19cdf94",
+      "source": "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json"
+    },
+    {
+      "path": "world/pier/14569360395.json",
+      "bytes": 1110,
+      "sha256": "79ed88fbed008ba4b7a612d053c15d0c19b158069b8315bc2f3bc65bb14e39b3",
+      "source": "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json"
+    },
+    {
+      "path": "world/pier/13796916301.json",
+      "bytes": 1072,
+      "sha256": "c3d35355709b3b13b7212f4922abc137aba23e3173fccfbaf109a67d51521738",
+      "source": "Campus Animation/Roblox Asset Review/Film/pier/13796916301.json"
+    }
+  ]
+}

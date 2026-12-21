@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 98979275032934,
+    "name": "Ryomen Sukuna Model [R15]",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Ryomen Sukuna JJK Jujutsu Kaisen model rig : )",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-02-11T19:17:47.677Z",
+    "updatedUtc": "2025-02-11T19:19:23.527Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 11472,
+        "vertices": 21331
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 17,
+        "animation": 0,
+        "decal": 1,
+        "audio": 9,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 5128193735,
+    "name": "guythatdoesentexists",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

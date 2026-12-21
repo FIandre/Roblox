@@ -1,0 +1,71 @@
+{
+  "asset": {
+    "id": 77321491325882,
+    "name": "Ryu Ishigori And Sukuna/Meguna",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Ryu Ishigori And Sukuna/Meguna",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-10-29T14:04:44.274Z",
+    "updatedUtc": "2026-10-29T14:04:44.332Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 4690,
+        "vertices": 11308
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 1,
+        "animation": 0,
+        "decal": 4,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [
+        77621291634770
+      ],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 895873670,
+    "name": "Aldikosya",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

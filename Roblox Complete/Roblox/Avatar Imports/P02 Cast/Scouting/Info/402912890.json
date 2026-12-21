@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 402912890,
+    "name": "Arms Dealer w/ Cash Leaderboard",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Just to let you know, the Model contains a valuable Cash Leaderboard.\r\nFeel free to take this model when ever you want it.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 3,
+    "createdUtc": "2016-04-23T02:31:19.907Z",
+    "updatedUtc": "2016-08-06T12:54:08.88Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 2146,
+        "vertices": 1716
+      },
+      "instanceCounts": {
+        "script": 3,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 38,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Crate",
+      "Barrel"
+    ]
+  },
+  "creator": {
+    "id": 50254345,
+    "name": "Carolus_Orlandus",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

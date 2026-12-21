@@ -1,0 +1,68 @@
+{
+  "asset": {
+    "id": 123012793570630,
+    "name": "Ai-jo",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Ai-jo",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-12-15T00:59:21.66Z",
+    "updatedUtc": "2026-12-15T00:59:21.704Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 25081,
+        "vertices": 18247
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 12,
+        "animation": 0,
+        "decal": 2,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 316300600,
+    "name": "RYAN_Flake",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

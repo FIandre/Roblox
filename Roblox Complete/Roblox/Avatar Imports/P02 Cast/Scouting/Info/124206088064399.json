@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 124206088064399,
+    "name": "Lockers - FNaF Security Breach",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Credit to Scott Cawthon & Steel Wool Studios.\nAssets from: FNaF SB / Security Breach / RUIN.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-07-14T10:25:07.237Z",
+    "updatedUtc": "2026-08-27T09:34:11.488Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 1452,
+        "vertices": 2369
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 8,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__props-and-decor",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Lockers",
+      "Furniture"
+    ]
+  },
+  "creator": {
+    "id": 275061959,
+    "name": "MarvinC03TLK",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

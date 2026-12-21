@@ -1,0 +1,66 @@
+{
+  "map": "Huanglong",
+  "reviewer": "asset-manager",
+  "items": [
+    {
+      "review_key": "39d9519a20c487ba8d33",
+      "decision": "HOLD",
+      "reason": "No verified local rack holds four horizontal cylinders in the visible two-by-two arrangement. The inspected cask lacks the braced frame."
+    },
+    {
+      "review_key": "317d0fce35471bff2c56",
+      "decision": "HOLD",
+      "reason": "The Mint preview shares the shallow arch but adds tall red double rails. Footage shows a low dark patterned edge. The model and dependencies remain unverified."
+    },
+    {
+      "review_key": "874e3a46ce85fbebdaf1",
+      "decision": "HOLD",
+      "reason": "The Qingce collection, bark and leaf meshes and companions are verified. Its single dense crown only partly matches the pond-side group of slender stems. Full height and species remain unclear."
+    },
+    {
+      "review_key": "bb58f3322bdd09c585c1",
+      "decision": "HOLD",
+      "reason": "No verified local cube matches the three-by-three front grid. The relationship to the separate red-lit base remains unclear."
+    },
+    {
+      "review_key": "599e1107aaa2ccd2e683",
+      "decision": "HOLD",
+      "reason": "Exclude the verified Birch gate. Its separate pillars and hinged leaves conflict with the flat-topped opening in a continuous panel wall."
+    },
+    {
+      "review_key": "f4a63db3de0bc0f5c10c",
+      "decision": "HOLD",
+      "reason": "No verified local canopy combines the projecting panels, slender posts and open bay visible beside the tall upright."
+    },
+    {
+      "review_key": "17e1ed4eff3c4970df43",
+      "decision": "HOLD",
+      "reason": "No verified local platform matches the circular inset, low polygonal rim and short perimeter posts beneath the chest."
+    },
+    {
+      "review_key": "360939789feda991e44a",
+      "decision": "HOLD",
+      "reason": "The inspected local poster is taped paper. It lacks the rigid frame, bright bottom edge and angled support visible beside the wall."
+    },
+    {
+      "review_key": "b119384c392ef12eeabc",
+      "decision": "HOLD",
+      "reason": "The local floor texture has plain squares. No verified panel matches the linked four-point light pattern."
+    },
+    {
+      "review_key": "c0e71c123364639266e5",
+      "decision": "HOLD",
+      "reason": "The inspected vase stand lacks the rounded body, broad pale rim and angled prongs. The hovering symbol remains separate for review."
+    },
+    {
+      "review_key": "f8dfd6fd7c606f9949fb",
+      "decision": "HOLD",
+      "reason": "The local barrel preview shows a faceted brown cask. The two upright drums have pale straight sides, dark caps and base rings."
+    },
+    {
+      "review_key": "5d0aa4b8b180083626fe",
+      "decision": "HOLD",
+      "reason": "No verified local model matches the rounded cube edges, translucent appearance and irregular white veins visible around the chest."
+    }
+  ]
+}

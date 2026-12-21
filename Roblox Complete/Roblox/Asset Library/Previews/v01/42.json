@@ -1,0 +1,22 @@
+{
+  "i": 42,
+  "profile": "campus",
+  "name": "Straight Blonde Hair",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_blonde/part0.obj",
+  "status": "approved",
+  "source_sha256": "47c73f9bb3359e55c5f34455184f3c4d9695ca9795bf57d90043e8fd9b2274bf",
+  "preview_sha256": "5a36dae83b5a65cef555e18042b82cc9df00306ce7f699b24f38059c2c6077f0",
+  "meshes": 1,
+  "triangles": 1048,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "614341",
+  "name": "Birch Main Courtyard Gate",
+  "blend": "Blender/Furniture/614341 Birch Main Courtyard Gate.blend",
+  "collections": [
+    "Birch Main Courtyard Gate"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Furniture",
+  "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614341/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Furniture",
+    "614341",
+    "The Models Resource",
+    "wooden gate"
+  ],
+  "inputs": {
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.dae": "793e80819aff4957c5967d61bc43841b84cb52c8a40cab307a8da75ac2bea1ce",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.fbx": "437f67018109a20e1ec35d5d93b06d3b049cfbffb92f907cba17d625ed4270e5",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_Diffuse.png": "8f61124067d33cadd4bb4a7b98548204da9b802eb803dec1c748f29ae0bb44b6",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_Normal.png": "01bd82d151b42d36eabeef8aa49b4a456cea28476cd6a9ef488a3eb218acc4cb",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_Normal_B.png": "ad2b4a83611735c172b70f0219dc375823f38fad56dd5fad0d74102886b7f7bd",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_SMBE_G.png": "e26374e23fffa785e4a84894fea5d4b775eb993e556ccbcd5fd08cc9f843149f",
+    "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_SMBE_R.png": "c9222693d1700b45161f0cd4ec63ddfe70b60ff458e94dc4509643eb56685919",
+    "Previews/614341.png": "0dd9f99733b9d8924076f546742a8ccfc0c9178084f0d420c3da15646ed08ea7"
+  },
+  "models": {
+    "Birch Main Courtyard Gate": "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.fbx"
+  },
+  "previews": {
+    "Birch Main Courtyard Gate": "Previews/614341.png"
+  },
+  "image_sources": {
+    "Homeworld_Exterior_Md_Build_MainDoor_01_Diffuse.png": "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_Diffuse.png",
+    "Homeworld_Exterior_Md_Build_MainDoor_01_Diffuse.png.002": "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_Diffuse.png",
+    "Homeworld_Exterior_Md_Build_MainDoor_01_Normal.png": "Sources/Furniture/614341/Birch Main Courtyard Gate/Homeworld_Exterior_Md_Build_MainDoor_01_Normal.png"
+  },
+  "stats": {
+    "Birch Main Courtyard Gate": {
+      "objects": 1,
+      "meshes": 1,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Homeworld_Exterior_Md_Build_MainDoor_01_Lod0": {
+          "geometry": "9131fc865f8eb46b31cecda012986b10312d85f13e464107dd958e002a783de4",
+          "vertices": 2720,
+          "triangles": 1760,
+          "uv": {
+            "UV0": "1ed2b7ecd54748755121c2e769cdf8c5abc6861a0de8fb2fbe924e422c2b8973"
+          },
+          "materials": [
+            "Homeworld_Exterior_Md_Build_MainDoor_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 1760,
+      "visible_triangles": 1760
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 2,
+  "bounds": {
+    "min": [
+      -4.690351963043213,
+      -0.8215563893318176,
+      -0.20013664662837982
+    ],
+    "max": [
+      4.690351963043213,
+      3.334303617477417,
+      4.993399620056152
+    ]
+  },
+  "packed_images": 3,
+  "blend_sha256": "6ef227ed795607d33282dd363a49d4c03e81566cb51aa2e1e0953c275da60009"
+}

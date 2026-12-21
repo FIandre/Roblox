@@ -1,0 +1,69 @@
+{
+  "asset": {
+    "id": 75142893057415,
+    "name": "\u26e9\ufe0f Sky Box: Kpop Demon Hunters",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "\ud83d\ude80 High-quality Roblox model ready to use in your builds! Perfect for games, roleplay, or hangouts. Don\u2019t forget to favorite \u2b50 and follow for more! Trending Tags - [IGNORE] Couch Sofa Table Lounge Vibe, Chill Seating Furniture, Cozy Living Room Set, Comfortable Sectional, Recliner, Ottoman, Coffee Table, End Table, Relaxation, Leisure, Calm, Serene, Home Decor, Living Space, Lounge Chair, Sofa Bed, Sleeper, Conversation, Hangout Spot, Cyber Sushi, Digital Food, Restaurant, Japanese Cuisine, Tech Dining Experience, Futuristic Eats, Tasty Bites, Innovative, Delicious, Classic, Roblox Tower, Legendary, Iconic, Skyscraper, Building, Epic Obby, Adventure, Fun Play, Game Updated, Grow A Garden, Troll, Slap, Pinning, Chaps, Button, Brainrot, Steal A Brainrot, Survive 99 Nights In The Forest, Brookhaven, Rivals, Arsenal, Tycoon, Roleplay, RP, Military, Base, Bunker, Zombie Survival, Gun Fight, Racing, Parkour, City Life, Camping, Escape, Horror",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 3,
+    "createdUtc": "2026-04-02T16:56:53.851Z",
+    "updatedUtc": "2026-04-02T16:56:54.176Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 3,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 10405270162,
+    "name": "Warpzaor68",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

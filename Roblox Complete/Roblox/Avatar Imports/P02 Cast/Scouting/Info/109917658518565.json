@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 109917658518565,
+    "name": "Suguru Geto (+Extra Outfits)",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "\"Listen Satoru, jujutsu exists to protect non-jujutsu sorcerers.\"",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-04-08T02:16:38.303Z",
+    "updatedUtc": "2025-04-08T02:16:38.31Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 18920,
+        "vertices": 17140
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 15,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 357022887,
+    "name": "John_Doe1x2x3x4x5x6x",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

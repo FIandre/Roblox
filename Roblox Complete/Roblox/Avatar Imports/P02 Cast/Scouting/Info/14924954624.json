@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 14924954624,
+    "name": "PottedPlant_RubberPlant",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-09-30T12:44:52.89Z",
+    "updatedUtc": "2023-09-30T12:44:52.893Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 5354,
+        "vertices": 4162
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 3,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__nature",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Plant",
+      "Decorative Item"
+    ]
+  },
+  "creator": {
+    "id": 1172732703,
+    "name": "Milliankah",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

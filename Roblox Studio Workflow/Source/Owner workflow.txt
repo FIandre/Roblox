@@ -1,0 +1,61 @@
+Roblox Animation Workflow;
+
+1.Ensure connectivity of the software; Blender with MCP, Roblox studio with MCP, Three.js, Node.js (Pytorch). 
+	Bottleneck; When i asked for connectivity before, the only check for status, not the applicability of it, while i already mentioned it in the prompt.
+	Solution; There are guard-rails on how to use these software, and my strictest one is to ALWAYS import assets from Roblox Studio via Roblox UGC therefore we’re using REAL ROBLOX assets instead of hallucinating. Too many times the AI didn’t search hard enough, instead they prefer to generate their own assets, which not only waste a token but this creates a SLOP problem. If the item is not in Roblox UGC, please still FIND items from public sources. If they want to generate an item, it should have a reference that RESEMBLES real sources. Otherwise the generation is blocked, and I'll loop back for them to FIND it again. This ensures the AI actually being persistent to find, if they cannot find then they’re forced to tell me, after that i have control on decision.
+	
+2.Ensure hand-off is able to be extracted; including skills, tools and memory
+	Bottleneck; Currently I'm configuring this hand-off. Our main problem is that while we’re able to export our skills and tools, the next AI agent is able to capture it and create a python file to mimic it, it’s not an apple to apple creation. So our next solution was to tie python file creation with previous agentic knowledge including videos and images. This created a bottleneck of which when we’re trying to transmit it to the next Agent, its context gets easily overturned since they need to understand the new files again. Unfortunately, I'm unable to continue with existing agents, since their context gets more and more compact. So forth my current approach has been to give detailed baby sitting instructions which i’d re-explain their role. My next solution was to install “https://github.com/mattpocock/skills/tree/main”, which ask for my preference on how the hand-off should work, i do as accordingly, but once i open a new agent, instead of a smooth workflow, the skill acts too much as guardrail, and enabled too many loops where the AI rethought and thought about elements that i would’ve personally supervised before, as in turn it hallucinates a lot, instead of entrusting a part to me or believe in it selfs more, it just “acts” that it had followed the skill, and loop again until the product is approximate in that context, this is a very big overfitting issue, and created hallucinations, which not only waste tokens, but also forced me to either manually baby sit the Agent again, or just redo on a new Agent, since usually by the end, the memory is already too much. In a recent project of “Dr. Doom”, i tried this program running, it wasted 60% of WHOLE week of token usage in ChatGPT pro, with so many loops and hallucinations all being reprocessed within different Agents.
+	Target; I need a light hand-off system that is accurate and provides the exact performance as before. This is incredibly hard on my part, since it's either I have a light json instruction skill, or a very heavy lengthened ZIP file. I give you no restrictions on how you can solve this.
+	My current intuitive solution; is to remove all videos and images, instead it focuses on the chat logs i’ve asked to that Agent, and marked as that action till to the final project in different degrees of success. Weight that option, and configure what my preferences are for future projects. 
+		Bottleneck;  the AI hallucinated even more, when in the previous chat i asked “For very fast lighting movement for scene A”, it can picture very fast lighting movement, but isn’t able to capture and reference Scene A, instead it puts that very movement into seemingly un-needed future scenes. 
+		My next intuitive solution; Is for the AI to analyze the script that is playing, i’ve divided it into two section, narration focus and fight scene focus, there should be a divider, when i wanted it to be narration focus it focuses more on continuous and smooth camera movement, but when i changed to fight scene it focuses more on lighting fast, impact frames and multiple cuts.
+			Bottleneck; The AI may treat this as another safe-guard, where it instant overthinks and hallucinate by putting different scene an exact marking of “Fight scene” and “Naration”, instead it shouldn’t be putting that label automatically in the first attempt,
+My next intuitive solution; it should try first.. specialize in the narration camera type, then once it implement that through out the whole video, my curation on certain actions, may resemble a “fight scene” then the AI can do a weight analysis and determined how much of the “fight scene” hand-off from before i’d actually asked for.
+
+[I’ll add notes for future improvements]
+
+3. Agent role; previously i’ve divided tasks between different Agents with each specialization, at first it worked incredibly, since i can divide memory and curation without disturbing or overfitting another agent’s workflow. But then, I started expanding more agents to the following; 
+Director
+Animator
+Lighting
+World building
+Asset manager
+Audio
+	Bottleneck; When multiple chats are opened with different specialization, when i asked them to work in parallel, instead of increasing efficiency, each individual agents kept re-reading other agent’s work, while this may seem fine, a lot of the re-reading is done again and again, with 6 agent to the power of 6, therefore each agents are reading of each one another, While this is fine that they have access to the output of other agents, instead the reading aspect count as an action that other agents read, and it loops across different agents. Creating a workflow that is not only confusing, but wasted a lot of tokens, it acts as like a similar bottleneck, when i asked the AI to work to their job description, they acted upon it as a guardrail that is limiting them, for example if an AI is about to finish their task, instead of finishing it, every instance is looped through other agents. This acts resembles a similar approach with corporate bureaucracy, it creates a congested and slower output.
+
+Target; Next for future projects, I'd like to just keep everything with one agent, and the specialization is done within Sub-agents of that role.
+
+Bottleneck; When keeping it all in the same agent, not only it is prone to taking up too much memory context, but a simple prompt i focus on one aspect may affect other “sub-agents”, which is very-much expected
+	
+	My intuitive solution; Is to recreate a whole new workflow, which i’ll write in the next session
+
+4. Sub-agent Studio workflow; a detailed prompt and workflow between sub-agents that i hope can automate the process
+
+	Bottleneck; When I asked the AI to finish an animation with a detailed prompt, it really likes to take short cuts, and primarily focus on the target just to FINISH the animation, therefore compromising a lot on quality. 
+		My intuitive solution; I added guardrail, that should consider a lot of quality aspects, but instead of delivering it well, in accordance to my previous animation video.
+Bottle Neck;  It loops back too much and even hallucinates more, it’ll just add TOO many effects and TOO many cuts, basically an overfitting, since i add a new guardrail, instead of treating it as a quality control, the Agent thought of it as to ADD more, and MORE until it fits the fence. This is not only hallucinating but a waste token.
+		
+Solution; treat every action as a studio plan, from pre-production to production till post-production. The Agent tried to have a finished product that calibrated every studio element at ONCE.
+
+What should be done is the following workflow
+1.Pre-production; 
+Focus on searching for  Assets, especially with characters and buildings (relate to my restriction to only use Roblox Assets or otherwise search publicly, never generate your own)
+[Confirm back to me, with picture of assets and buildings]
+Worldbuilding; selectively choose which Assets is going to be used for
+[Confirm to me the character avatar chosen]
+Create the world background, this focuses on either making background out of the assets that were searched from previous action or using already installed assets that I have (but currently my asset storage are too few, so mostly we’ll stick to searching for assets).
+Analyze the script that I've given and vividly imagine a background that’s going to be used that is suitable with the script (I GIVE FULL CREATIVE FREEDOM), since the background i’ve asked from GPT astra 6.3 has been well (Except for Dr Doom); provide me the following; e.g. [This is background 1 for this part of the script and This is background 2 for this part of the script] This is an unrendered version of the background (and remember that i’ll call this handle in the future]
+	[Confirm to me background has been chosen]
+Lighting; Once a background is chosen, please put all the characters in each background. Then do the lighting for that Image. I just want to make sure the lighting is fitting by returning the rendered image of the background, character and lighting.
+	[Confirm to me if the lighting, background, character with the render sample is good]
+Animating; Animating the character for EACH scene (that means animation is only done in respective scene regardless of the TIME, if the animation uses the same model and background in the frame that is counted as ONE scene). This is to reduce overfitting, if the Agent is forced to continue animation with different scenes, prone to hallucinate. When animating, the animation will be occupied with the (UNRENDERED) background. So everything is unrendered, it’s just a character that is moving and also the background. This is a technique called layering, so I'm drafting the first version first. Since most of the work are not that hard, this animation will require heavy on the Cinematography of the Camera (Please refer to skills and tools, and previous mention of camera movement, as the default act of the camera) Otherwise, there’ll be a lot of instance of which i’ll ask for the Camera to be change in; angle, transition, zoom, cut, etc. The current problem is that this has been something very hard to automate but following are preferences;
+1. Narration base; smooths, constantly moving and shifting with okay movement, continuous tries to connect different scenes together (almost never use cuts).
+2. Fighting scene; fast & rapid, usually incorporates 0.5x zoom, when a character skill is charging it pan in a bit slower, once it releases a bit of 0.8x zoom then in pans out. The default usage that I want for the fighting scene, is the camera should imagine the MC as the character in a game of Genshin Impact or Wuthering Waves, a third person view usually from behind them, but a bit from the top
+[Confirm with me by giving the video of animation divided by each scene]
+- Lighting; then incorporate all the lighting, usually the video is max 3 minutes long, however what’s needed is a rendered with lighting image for every 20 seconds of the video. 
+[Confirm with me on lighting]
+[Confirm to me if i had sent a soundtrack background, or any request for their effects]
+- Lighting and Audio; if it's done, incorporate everything from lighting, audio and effects, and finally render it till finish.
+
+[Future suggestions, i’ll add]

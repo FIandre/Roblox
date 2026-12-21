@@ -1,0 +1,23 @@
+{
+  "name": "Uraume",
+  "asset": "5684481828",
+  "url": "https://www.roblox.com/users/5684481828/profile",
+  "rig": "R6",
+  "shirt": 14957539963,
+  "pants": 14957623158,
+  "face": 0,
+  "accessories": [
+    {
+      "id": 14977141174,
+      "type": "Face",
+      "layered": false
+    },
+    {
+      "id": 15891061126,
+      "type": "Hair",
+      "layered": false
+    }
+  ],
+  "account": "UraumeSukunaLeftHand",
+  "record": "Studio HumanoidDescription retrieved using the public profile ID"
+}

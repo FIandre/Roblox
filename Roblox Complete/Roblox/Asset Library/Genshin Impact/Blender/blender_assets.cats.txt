@@ -1,0 +1,5 @@
+VERSION 1
+802bee6f-c367-4407-9bee-296b3f326b30:Genshin Impact/Animals:Genshin Impact-Animals
+10ac6e59-e042-43ee-86a2-314688998bec:Genshin Impact/Bosses:Genshin Impact-Bosses
+d1156152-b5eb-42c3-b86e-3f5645962db0:Genshin Impact/Furniture:Genshin Impact-Furniture
+1a364486-71d6-4efc-b7da-00ab18536ecd:Genshin Impact/Points of Interest:Genshin Impact-Points of Interest

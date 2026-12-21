@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 14872505931,
+    "name": "Avatar one",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 1,
+    "createdUtc": "2023-09-24T15:44:59.267Z",
+    "updatedUtc": "2023-09-24T15:44:59.27Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 18369,
+        "vertices": 26972
+      },
+      "instanceCounts": {
+        "script": 1,
+        "meshPart": 21,
+        "animation": 27,
+        "decal": 1,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 1047336102,
+    "name": "usernameiseasy",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

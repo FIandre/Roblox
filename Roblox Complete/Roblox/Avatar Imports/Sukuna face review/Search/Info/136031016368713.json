@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 136031016368713,
+    "name": "HEIAN SUKUNA",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "KING OF CURSES",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 3,
+    "createdUtc": "2026-01-10T08:21:24.407Z",
+    "updatedUtc": "2026-01-10T08:21:24.457Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 16652,
+        "vertices": 26673
+      },
+      "instanceCounts": {
+        "script": 3,
+        "meshPart": 0,
+        "animation": 36,
+        "decal": 2,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 755451094,
+    "name": "Danielqewertyuiop",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

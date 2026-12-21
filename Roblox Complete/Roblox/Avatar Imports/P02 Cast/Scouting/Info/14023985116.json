@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 14023985116,
+    "name": "The # #######",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "The # ####### huddled together for a picture!",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 4,
+    "createdUtc": "2023-07-10T23:39:28.657Z",
+    "updatedUtc": "2023-07-10T23:39:28.66Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 133357,
+        "vertices": 215386
+      },
+      "instanceCounts": {
+        "script": 4,
+        "meshPart": 202,
+        "animation": 0,
+        "decal": 8,
+        "audio": 9,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Characters",
+      "Figures"
+    ]
+  },
+  "creator": {
+    "id": 323188699,
+    "name": "vikingfish8",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

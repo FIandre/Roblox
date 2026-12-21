@@ -1,0 +1,211 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "c51b29706d4e4e93a82e5eea7cbe6f91",
+      "name": "Places & Travel",
+      "slug": "places-travel",
+      "uri": "https://api.sketchfab.com/v3/categories/c51b29706d4e4e93a82e5eea7cbe6f91",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/49547fe422db0fdef3c06c199f367b2a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 1,
+  "createdAt": "2018-08-15T02:36:58.252456",
+  "embedUrl": "https://sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/embed",
+  "faceCount": 730,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/2628dbe5140a4e9592126c8df566c0b7",
+    "label": "CC Attribution-NonCommercial-ShareAlike",
+    "fullName": "CC Attribution-NonCommercial-ShareAlike",
+    "requirements": "Author must be credited. No commercial use. Modified versions must have the same license.",
+    "url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "slug": "by-nc-sa"
+  },
+  "likeCount": 122,
+  "name": "Ocean",
+  "publishedAt": "2018-08-15T03:20:22.957033",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "fish",
+      "slug": "fish",
+      "uri": "https://api.sketchfab.com/v3/tags/fish"
+    },
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "stylised",
+      "slug": "stylised",
+      "uri": "https://api.sketchfab.com/v3/tags/stylised"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "downloadable",
+      "slug": "downloadable",
+      "uri": "https://api.sketchfab.com/v3/tags/downloadable"
+    },
+    {
+      "name": "handpainted",
+      "slug": "handpainted",
+      "uri": "https://api.sketchfab.com/v3/tags/handpainted"
+    },
+    {
+      "name": "low-poly",
+      "slug": "low-poly",
+      "uri": "https://api.sketchfab.com/v3/tags/low-poly"
+    },
+    {
+      "name": "lowpoly",
+      "slug": "lowpoly",
+      "uri": "https://api.sketchfab.com/v3/tags/lowpoly"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    },
+    {
+      "name": "stylized",
+      "slug": "stylized",
+      "uri": "https://api.sketchfab.com/v3/tags/stylized"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "c3ea8e8855724646b68889e3af1d629e",
+        "width": 64,
+        "height": 36,
+        "size": 924,
+        "url": "https://media.sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/thumbnails/bbc5e6a634114dd88ee2a970317a47d3/ac874801c242434592c60272b1789b7f.jpeg"
+      },
+      {
+        "uid": "98089a9fa6d840f196982a3f1e6132dc",
+        "width": 256,
+        "height": 144,
+        "size": 4981,
+        "url": "https://media.sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/thumbnails/bbc5e6a634114dd88ee2a970317a47d3/7c90102ee93b4b4da817666b1dcf5ef8.jpeg"
+      },
+      {
+        "uid": "8685f208491445c198347ca02d96dfef",
+        "width": 720,
+        "height": 405,
+        "size": 25055,
+        "url": "https://media.sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/thumbnails/bbc5e6a634114dd88ee2a970317a47d3/f52e0dcae4434887997354790c359220.jpeg"
+      },
+      {
+        "uid": "cf8a874d0c2f48e3b52a82df3cfcb29b",
+        "width": 1024,
+        "height": 576,
+        "size": 49681,
+        "url": "https://media.sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/thumbnails/bbc5e6a634114dd88ee2a970317a47d3/ee6f8c926c8947aba5ec3c09883670f3.jpeg"
+      },
+      {
+        "uid": "d8832aed4f4541e7ba8521fc7f2b7644",
+        "width": 1920,
+        "height": 1080,
+        "size": 410132,
+        "url": "https://media.sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/thumbnails/bbc5e6a634114dd88ee2a970317a47d3/e1fda745e2094c6eafe594b32001fb1f.jpeg"
+      }
+    ]
+  },
+  "uid": "15608fc5b9284ce9a991c71a28da58fe",
+  "uri": "https://api.sketchfab.com/v3/models/15608fc5b9284ce9a991c71a28da58fe",
+  "user": {
+    "uid": "24c4eefba58a410baacff123d898b0d3",
+    "username": "makcutka250",
+    "displayName": "makcutka250",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/makcutka250",
+    "avatar": {
+      "uid": "c7bf3e8094dc4a7482d793f8ab17f790",
+      "uri": "https://api.sketchfab.com/v3/avatars/c7bf3e8094dc4a7482d793f8ab17f790",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2459,
+          "url": "https://media.sketchfab.com/avatars/c7bf3e8094dc4a7482d793f8ab17f790/4ef1fa3603834084a4193d5f4216cc2d.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2174,
+          "url": "https://media.sketchfab.com/avatars/c7bf3e8094dc4a7482d793f8ab17f790/60cdc5825e2a4ca981c86b059909ce23.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 993,
+          "url": "https://media.sketchfab.com/avatars/c7bf3e8094dc4a7482d793f8ab17f790/83b0d314a72c4b69beb553ef46e1e742.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 699,
+          "url": "https://media.sketchfab.com/avatars/c7bf3e8094dc4a7482d793f8ab17f790/87b289b28dbe416895be9ab13cefe322.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/24c4eefba58a410baacff123d898b0d3"
+  },
+  "vertexCount": 471,
+  "viewCount": 2018,
+  "viewerUrl": "https://sketchfab.com/3d-models/ocean-15608fc5b9284ce9a991c71a28da58fe",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Made in blender. https://www.artstation.com/artwork/GxKbz                  / Concept by Catherine Unger: https://www.instagram.com/catherineungerart/",
+  "price": null,
+  "downloadCount": 314,
+  "editorUrl": "https://sketchfab.com/models/15608fc5b9284ce9a991c71a28da58fe/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-16T11:18:28.504979",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

@@ -1,0 +1,246 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "b3631aefd82b4eeba37aa5fc0b73b05a",
+      "name": "Food & Drink",
+      "slug": "food-drink",
+      "uri": "https://api.sketchfab.com/v3/categories/b3631aefd82b4eeba37aa5fc0b73b05a",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/dac08ea5b8779b2cef7a4c81327df721-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2023-11-22T08:12:50.345001",
+  "embedUrl": "https://sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/embed",
+  "faceCount": 2638054,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 39,
+  "name": "Water Splash Animation - D.",
+  "publishedAt": "2023-11-22T08:34:09.927648",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "spring",
+      "slug": "spring",
+      "uri": "https://api.sketchfab.com/v3/tags/spring"
+    },
+    {
+      "name": "fluid",
+      "slug": "fluid",
+      "uri": "https://api.sketchfab.com/v3/tags/fluid"
+    },
+    {
+      "name": "splash",
+      "slug": "splash",
+      "uri": "https://api.sketchfab.com/v3/tags/splash"
+    },
+    {
+      "name": "chocolate",
+      "slug": "chocolate",
+      "uri": "https://api.sketchfab.com/v3/tags/chocolate"
+    },
+    {
+      "name": "milk",
+      "slug": "milk",
+      "uri": "https://api.sketchfab.com/v3/tags/milk"
+    },
+    {
+      "name": "simulation",
+      "slug": "simulation",
+      "uri": "https://api.sketchfab.com/v3/tags/simulation"
+    },
+    {
+      "name": "soda",
+      "slug": "soda",
+      "uri": "https://api.sketchfab.com/v3/tags/soda"
+    },
+    {
+      "name": "realistic",
+      "slug": "realistic",
+      "uri": "https://api.sketchfab.com/v3/tags/realistic"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "juice",
+      "slug": "juice",
+      "uri": "https://api.sketchfab.com/v3/tags/juice"
+    },
+    {
+      "name": "spiral",
+      "slug": "spiral",
+      "uri": "https://api.sketchfab.com/v3/tags/spiral"
+    },
+    {
+      "name": "realflow",
+      "slug": "realflow",
+      "uri": "https://api.sketchfab.com/v3/tags/realflow"
+    },
+    {
+      "name": "liquid",
+      "slug": "liquid",
+      "uri": "https://api.sketchfab.com/v3/tags/liquid"
+    },
+    {
+      "name": "honey",
+      "slug": "honey",
+      "uri": "https://api.sketchfab.com/v3/tags/honey"
+    },
+    {
+      "name": "spoil",
+      "slug": "spoil",
+      "uri": "https://api.sketchfab.com/v3/tags/spoil"
+    },
+    {
+      "name": "splashes",
+      "slug": "splashes",
+      "uri": "https://api.sketchfab.com/v3/tags/splashes"
+    },
+    {
+      "name": "animation",
+      "slug": "animation",
+      "uri": "https://api.sketchfab.com/v3/tags/animation"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "763c80e9a8ff4d6daafca931798adc16",
+        "width": 64,
+        "height": 36,
+        "size": 928,
+        "url": "https://media.sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/thumbnails/c399b603cdb2447d9ed6e29cb9998b41/623e5e5bbf3b4ead98636fdb24d56cca.jpeg"
+      },
+      {
+        "uid": "8523a2e559ff4ee8a8b2e388333fd8ed",
+        "width": 256,
+        "height": 144,
+        "size": 3171,
+        "url": "https://media.sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/thumbnails/c399b603cdb2447d9ed6e29cb9998b41/86a25fd40c0744288134509ee50d33fa.jpeg"
+      },
+      {
+        "uid": "83466c6b6bca4f1e937592007b97b317",
+        "width": 720,
+        "height": 405,
+        "size": 14313,
+        "url": "https://media.sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/thumbnails/c399b603cdb2447d9ed6e29cb9998b41/26ebdee8ae0c4b09b2139e69f26cb881.jpeg"
+      },
+      {
+        "uid": "f6286752edba4abcbf7d33f6c8c624cd",
+        "width": 1024,
+        "height": 576,
+        "size": 24268,
+        "url": "https://media.sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/thumbnails/c399b603cdb2447d9ed6e29cb9998b41/c0e688cace914b2b8184516af03035d1.jpeg"
+      },
+      {
+        "uid": "c3b8fe4771694772a6b8b2fb03673c2e",
+        "width": 1920,
+        "height": 1080,
+        "size": 70135,
+        "url": "https://media.sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/thumbnails/c399b603cdb2447d9ed6e29cb9998b41/90bb61c3c7af48afb57edc31d139404a.jpeg"
+      }
+    ]
+  },
+  "uid": "7457779adadb4a16958d82b42dc1226c",
+  "uri": "https://api.sketchfab.com/v3/models/7457779adadb4a16958d82b42dc1226c",
+  "user": {
+    "uid": "8d9e5a3f5cbe447a8ae03369cab22c88",
+    "username": "CristianRomero",
+    "displayName": "Cristian Romero",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/CristianRomero",
+    "avatar": {
+      "uid": "6d7fa6a3862e42578635f46400c80e71",
+      "uri": "https://api.sketchfab.com/v3/avatars/6d7fa6a3862e42578635f46400c80e71",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5991,
+          "url": "https://media.sketchfab.com/avatars/6d7fa6a3862e42578635f46400c80e71/b653efdf61fd4bbf8620583f633aa016.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 5018,
+          "url": "https://media.sketchfab.com/avatars/6d7fa6a3862e42578635f46400c80e71/3f9f9ce0bdb444f9b878d68ec48d4d19.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2142,
+          "url": "https://media.sketchfab.com/avatars/6d7fa6a3862e42578635f46400c80e71/17a7600517074be8a78e03049266fcf8.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1161,
+          "url": "https://media.sketchfab.com/avatars/6d7fa6a3862e42578635f46400c80e71/fd5e35c7f3a6404a9fd7646a0dec4a61.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/8d9e5a3f5cbe447a8ae03369cab22c88"
+  },
+  "vertexCount": 1323700,
+  "viewCount": 4857,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-splash-animation-d-7457779adadb4a16958d82b42dc1226c",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "**Water Splash particle simulation mesh**. Fluid animation. **READY FOR 3D RENDERING**\n\nNeed an aditional custom shape? Just let me know to add it.\n\nRealflow. ABC format (Alembic format is the most common in fluid simulations, you could use it as a FBX animation in the most common 3D softwares.) \n\nCompatible to be used in:\n* Maya\n* 3ds Max\n* Cinema 4D\n* Blender\n* Houdini\n* NUKE\n* V-Ray\n* Keyshot Pro\n* And more...\n\n\nHow to use it.\n* import your .abc file to your 3d software. This is a short preview animation. The full lenght animation is in the .zip folder.\n* Add and apply a material. Use a subsurface scattering material effect (SSS) and and HDR enviroment sky for more realistic results.\n\n**Rate my asset :D it help me a lot. thanks!**",
+  "price": null,
+  "downloadCount": 599,
+  "editorUrl": "https://sketchfab.com/models/7457779adadb4a16958d82b42dc1226c/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-06-27T16:49:02.449300",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

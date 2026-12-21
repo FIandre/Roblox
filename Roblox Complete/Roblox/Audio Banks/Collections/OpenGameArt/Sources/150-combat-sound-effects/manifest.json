@@ -1,0 +1,18 @@
+{
+  "bank": "150 Combat Sound Effects",
+  "creator": "untamedpixels",
+  "source": "https://opengameart.org/content/150-combat-sound-effects",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "This is a curated compilation of sounds by multiple creators, released under CC0. Credit/attribution is not required. See LICENSES.txt for details.",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/150gameeffectsounds.zip",
+      "name": "150gameeffectsounds.zip",
+      "file": "01.zip",
+      "bytes": 38273150,
+      "sha256": "11891df177ed5f74bcf6798e149733258e5550dc1a4951af323bbf66be30cd47"
+    }
+  ],
+  "page_sha256": "2583fa1f3f79c4447fcc46df9a32283bf7fbfefe919d7d3394b5c4f81ab32a8c"
+}

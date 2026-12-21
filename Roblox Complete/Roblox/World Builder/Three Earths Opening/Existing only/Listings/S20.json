@@ -1,0 +1,222 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-04-12T18:06:42.209601",
+  "embedUrl": "https://sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/embed",
+  "faceCount": 880,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 0,
+  "name": "Water Whirlpool - Voxel 32x32 (Animated)",
+  "publishedAt": "2026-04-12T18:06:55.598618",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "river",
+      "slug": "river",
+      "uri": "https://api.sketchfab.com/v3/tags/river"
+    },
+    {
+      "name": "lake",
+      "slug": "lake",
+      "uri": "https://api.sketchfab.com/v3/tags/lake"
+    },
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "aquatic",
+      "slug": "aquatic",
+      "uri": "https://api.sketchfab.com/v3/tags/aquatic"
+    },
+    {
+      "name": "name",
+      "slug": "name",
+      "uri": "https://api.sketchfab.com/v3/tags/name"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "Game-ready",
+      "slug": "game-ready",
+      "uri": "https://api.sketchfab.com/v3/tags/game-ready"
+    },
+    {
+      "name": "Wave",
+      "slug": "wave",
+      "uri": "https://api.sketchfab.com/v3/tags/wave"
+    },
+    {
+      "name": "3D Model,",
+      "slug": "3d-model",
+      "uri": "https://api.sketchfab.com/v3/tags/3d-model"
+    },
+    {
+      "name": "whirlpool",
+      "slug": "whirlpool",
+      "uri": "https://api.sketchfab.com/v3/tags/whirlpool"
+    },
+    {
+      "name": "pixel-art",
+      "slug": "pixel-art",
+      "uri": "https://api.sketchfab.com/v3/tags/pixel-art"
+    },
+    {
+      "name": "lowpoly",
+      "slug": "lowpoly",
+      "uri": "https://api.sketchfab.com/v3/tags/lowpoly"
+    },
+    {
+      "name": "voxel",
+      "slug": "voxel",
+      "uri": "https://api.sketchfab.com/v3/tags/voxel"
+    },
+    {
+      "name": "stylized",
+      "slug": "stylized",
+      "uri": "https://api.sketchfab.com/v3/tags/stylized"
+    },
+    {
+      "name": "animated",
+      "slug": "animated",
+      "uri": "https://api.sketchfab.com/v3/tags/animated"
+    },
+    {
+      "name": "32x32",
+      "slug": "32x32",
+      "uri": "https://api.sketchfab.com/v3/tags/32x32"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "dc6181c1d87a4f9fab2ca2dc513b027e",
+        "width": 64,
+        "height": 36,
+        "size": 1055,
+        "url": "https://media.sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/thumbnails/c1563e8689e44769ba2a0f8d21af3e6f/90d8f5986548422d8a9568523369d055.jpeg"
+      },
+      {
+        "uid": "bb9868aea57b4d05816d5687af59000c",
+        "width": 256,
+        "height": 144,
+        "size": 3233,
+        "url": "https://media.sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/thumbnails/c1563e8689e44769ba2a0f8d21af3e6f/12dee719460c45e3ab6e2e4ba7b88271.jpeg"
+      },
+      {
+        "uid": "c647d19106fb400bbcccd981b82ffcb9",
+        "width": 720,
+        "height": 405,
+        "size": 11918,
+        "url": "https://media.sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/thumbnails/c1563e8689e44769ba2a0f8d21af3e6f/91337571e2744d18ac5ff5636c8b4197.jpeg"
+      },
+      {
+        "uid": "809e0f7f660341dba159da94771965dd",
+        "width": 1024,
+        "height": 576,
+        "size": 19334,
+        "url": "https://media.sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/thumbnails/c1563e8689e44769ba2a0f8d21af3e6f/3288bb7e07f042feaf2bc030c0313294.jpeg"
+      },
+      {
+        "uid": "8f764afc99724cf79d248cb6c057a06e",
+        "width": 1920,
+        "height": 1080,
+        "size": 52430,
+        "url": "https://media.sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/thumbnails/c1563e8689e44769ba2a0f8d21af3e6f/94fdca9cfcf14e0680a000a53f84346e.jpeg"
+      }
+    ]
+  },
+  "uid": "3ca23160f85b4123873440a92e8295e7",
+  "uri": "https://api.sketchfab.com/v3/models/3ca23160f85b4123873440a92e8295e7",
+  "user": {
+    "uid": "e6b6e25308fc46eeaadf56b25e39ca9d",
+    "username": "max3nce_3D",
+    "displayName": "Max3nce_3D",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/max3nce_3D",
+    "avatar": {
+      "uid": "8e482f18a55c404e90799d35679225dd",
+      "uri": "https://api.sketchfab.com/v3/avatars/8e482f18a55c404e90799d35679225dd",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5923,
+          "url": "https://media.sketchfab.com/avatars/8e482f18a55c404e90799d35679225dd/c6b9e43974ba4aa28a40ba2623356959.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 5073,
+          "url": "https://media.sketchfab.com/avatars/8e482f18a55c404e90799d35679225dd/d19c715b91e4404881613b7754793d12.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1989,
+          "url": "https://media.sketchfab.com/avatars/8e482f18a55c404e90799d35679225dd/a26129876fe7460bb0fd6043c2a48071.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1250,
+          "url": "https://media.sketchfab.com/avatars/8e482f18a55c404e90799d35679225dd/28b76612cda247c19491e386c6200e77.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/e6b6e25308fc46eeaadf56b25e39ca9d"
+  },
+  "vertexCount": 438,
+  "viewCount": 44,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-whirlpool-voxel-32x32-animated-3ca23160f85b4123873440a92e8295e7",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Water Whirlpool - Voxel 32x32 3D model.\nAnimated voxel asset with 8 frames (idle). Frame-by-frame stop-motion style animation.\n\nPart of the Voxel Water & Aquatic Pack (FREE).\nGet the full pack with FBX + OBJ + GLB formats on FAB.\n\nFeatures:\n- Voxel art style (32x32)\n- Clean topology, optimized for games\n- Palette texture included\n- Game-ready, low-poly\n- 8 animation frames included\n\nANIMATION NOTE:\nThe Sketchfab 3D preview plays the animation via the FBX format.\nIn the download, animation is stored frame-by-frame (frame_001, frame_002, ...) in GLB/FBX/OBJ.\nTo animate in your engine: sequence the frames at the frameDuration specified in metadata.json.\n\nCompatible with Unity, Unreal Engine, Godot, Blender.",
+  "price": null,
+  "downloadCount": 15,
+  "editorUrl": "https://sketchfab.com/models/3ca23160f85b4123873440a92e8295e7/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "unknown",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-04-12T18:06:55.557098",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

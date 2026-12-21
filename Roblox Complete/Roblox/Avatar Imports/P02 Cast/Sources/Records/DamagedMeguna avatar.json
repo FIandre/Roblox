@@ -1,0 +1,23 @@
+{
+  "name": "DamagedMeguna",
+  "asset": "10612633756",
+  "url": "https://www.roblox.com/users/10612633756/profile",
+  "rig": "R15",
+  "shirt": 18722392191,
+  "pants": 74492840341800,
+  "face": 0,
+  "accessories": [
+    {
+      "id": 18418282666,
+      "type": "Face",
+      "layered": false
+    },
+    {
+      "id": 83244802352128,
+      "type": "Hair",
+      "layered": false
+    }
+  ],
+  "account": "meguna_89",
+  "record": "Studio HumanoidDescription retrieved using the public profile ID"
+}

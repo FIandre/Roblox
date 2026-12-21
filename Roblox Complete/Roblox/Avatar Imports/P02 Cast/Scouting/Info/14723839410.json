@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 14723839410,
+    "name": "TC2 messaround",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 44,
+    "createdUtc": "2023-09-09T05:04:52.293Z",
+    "updatedUtc": "2023-09-09T05:33:17.32Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 247076,
+        "vertices": 426846
+      },
+      "instanceCounts": {
+        "script": 44,
+        "meshPart": 486,
+        "animation": 0,
+        "decal": 285,
+        "audio": 2,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__structures",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Cityscape",
+      "Building"
+    ]
+  },
+  "creator": {
+    "id": 387397404,
+    "name": "HecticDen",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 67
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

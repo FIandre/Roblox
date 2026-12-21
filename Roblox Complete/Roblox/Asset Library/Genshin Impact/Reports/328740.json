@@ -1,0 +1,357 @@
+{
+  "id": "328740",
+  "name": "Stormterror Dvalin",
+  "blend": "Blender/Bosses/328740 Stormterror Dvalin.blend",
+  "collections": [
+    "Stormterror Dvalin",
+    "Stormterror Dvalin - Abyssal Stormterror",
+    "Stormterror Dvalin - Dvalin"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Bosses",
+  "catalog_id": "10ac6e59-e042-43ee-86a2-314688998bec",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/328740/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Bosses",
+    "328740",
+    "The Models Resource",
+    "wind dragon",
+    "dragon"
+  ],
+  "inputs": {
+    "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.dae": "cc72daa021bc1fdae96d60df2167076af73ef57f56c7a0d43c10f3bc3d3b4d7e",
+    "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.fbx": "e79bdb77cd32569e94bcb4281b4bcec6bc65c41c3a4cb88fd2a9c9af1f4662ba",
+    "Sources/Bosses/328740/Abyssal Stormterror/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_A.png": "0bd97c1d40ec7bc16184721d450acd8d0e8c8501839f3763ed89da9ac47c9317",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_B.png": "1f534f490d2d5227a151351a88a96ba529691afbd364a6022e75001dc9a7d41f",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_G.png": "d2935778cb941967263ba18d467de28e623ed846a314089067d7d37ff2860393",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_R.png": "23db0312d0741c0a3bc942b81b035d37b116065a50b2f5b16642bcff537688d3",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Tex_Eff_R.png": "3435c567d6b40ba2e56898225292098779c3cfe5875476867897f27eabdde91c",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_A.png": "3a9e078f027f37b4d3a041eb3c46dd930495005f850d9423321b2aeacf06939f",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_B.png": "d50ce6e65a8cebf17c8939d26b6b5efeec3771ddc4f5a8758d8e42285e99f9d9",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_G.png": "cee8e6151c12f7ce287b3e254c8e3a8d5a64c07381bff19fa444752f4b8d27e8",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_R.png": "2ddff6994a2ab51e9f6b0257c2081cddb20972c53e6b61c8ffb0e577dedb5090",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Tex_Shadow_Ramp.png": "b205f55141bc65d81ab8250709e98b1a2a585b330c902440aaecf2f2d46a5781",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Diffuse.png": "1f3ecbc314a9aca54dc1f6ff8c8e33478f3f72efb20201087ac09bececd18158",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Diffuse_A.png": "6eaf1620251798dbb82eee0c070efa73f0efc15472bd078865ab781d79cab796",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Lightmap_A.png": "100fd94ad3e2f3c8f1a96fde5df96d4ff71e1182a43e3b06196ec6fce78147fa",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Lightmap_B.png": "142fb618af12b1975184386cad7d96557b4fbfc84f802028a807adb2d5b4af66",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Lightmap_G.png": "6b39e8a37294efeb9155d7d3468bddb515f98a097b3ea9774a67590e929bfd43",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Lightmap_R.png": "c28d7868f7f61eb06f4feb45ae3a494963df58f8989b8e848d1df86b45750141",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body02_Tex_Diffuse.png": "8a38c756764c03d1bf6dff80d8aca0552b48b2d82a001f2587c1d8869826eb10",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Wing_Tex_Diffuse.png": "18be40506f0543047a4d2104c05d767b271fa46e377feaf8a960c09418a29346",
+    "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Wing_Tex_Diffuse_A.png": "6ccc332b710d2cb9358443bc24c19fa4060146d050033b622de7ccda6e349bed",
+    "Sources/Bosses/328740/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/328740/Dvalin/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/328740/Dvalin/Dvalin.dae": "d5633a442651a38fc9c7a22d52b3d115bcb514b229e5903e48be11b6214249a7",
+    "Sources/Bosses/328740/Dvalin/Dvalin.fbx": "23c8615ad54ab6d851fa3cedba10cdc1b3ea98d002d1040c6152cd949ec70c82",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_A.png": "10b4687b5aed6d25de7de2db528b53584c96b7b0d88d181eec0ddf740b43c093",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_B.png": "5d2ce78ba039c064b21817de4325391224c7057ffdd03f4601eb06a42b8d2d7e",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_G.png": "67c225a1a579402eea886dcf54a51f1a3e1f0457217814be6a9a2a1b51902d15",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_R.png": "0866ecaec74ed2c683932a415d1a30842c5240b6291218e88de6dddfc75dbe95",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_A.png": "3a9e078f027f37b4d3a041eb3c46dd930495005f850d9423321b2aeacf06939f",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_B.png": "d50ce6e65a8cebf17c8939d26b6b5efeec3771ddc4f5a8758d8e42285e99f9d9",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_G.png": "cee8e6151c12f7ce287b3e254c8e3a8d5a64c07381bff19fa444752f4b8d27e8",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_R.png": "2ddff6994a2ab51e9f6b0257c2081cddb20972c53e6b61c8ffb0e577dedb5090",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body01_Tex_Diffuse.png": "f64dbd7bff328071349c6915e388cf8157446e03c29db5e445500d54954cd9cf",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body01_Tex_Diffuse_A.png": "a7c0595c048495607d55d3dee208148f937e1283b121f0c244bcd18a72816158",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body02_Tex_Diffuse.png": "9a3ea48ede4bb2f62a8b4d480d3bd3fdb0df9863d35a2cdec675a3551933d495",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Tex_Eff.png": "424586130bff60ed6840d59df3ff369f6895dcec9624a6a19d4c70786ad71102",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Tex_Shadow_Ramp.png": "d5c6748fcdcf8cae7e1b4cc6c37024162a661412ce3ba2f3c32e9010a42f94ef",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Wing_Tex_Diffuse.png": "82f2a2848bca463c6694d579647146cdd2894fe61a80693cbe38a9129e97e6e7",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Wing_Tex_Diffuse_A.png": "cc34e4e564ce37faf81694bbc926ec26eb9c1e15036b81d66d88d796bd040408",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_02_Purified_Tex_Shadow_Ramp.png": "d5c6748fcdcf8cae7e1b4cc6c37024162a661412ce3ba2f3c32e9010a42f94ef",
+    "Sources/Bosses/328740/Dvalin/Monster_Dvalin_03_Purified_Tex_Shadow_Ramp.png": "d5c6748fcdcf8cae7e1b4cc6c37024162a661412ce3ba2f3c32e9010a42f94ef",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Diffuse.png": "e80133c57b699cd4aca078d4ecb4c56c6f9a69edf307ffbe8e3ccc728d3eb86f",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Diffuse_A.png": "a68ddbb0209a4c81d8a170a88fd0d3aa1769c3fbe62d794b7f98a8cd67c25a4e",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_A.png": "10b4687b5aed6d25de7de2db528b53584c96b7b0d88d181eec0ddf740b43c093",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_B.png": "5d2ce78ba039c064b21817de4325391224c7057ffdd03f4601eb06a42b8d2d7e",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_G.png": "67c225a1a579402eea886dcf54a51f1a3e1f0457217814be6a9a2a1b51902d15",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Lightmap_R.png": "0866ecaec74ed2c683932a415d1a30842c5240b6291218e88de6dddfc75dbe95",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Diffuse.png": "15053a5b708ae1e14d9c7a0e8411a75b3c36c669362234a86d084ab8f5fc6505",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_A.png": "0bd97c1d40ec7bc16184721d450acd8d0e8c8501839f3763ed89da9ac47c9317",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_B.png": "1f534f490d2d5227a151351a88a96ba529691afbd364a6022e75001dc9a7d41f",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_G.png": "d2935778cb941967263ba18d467de28e623ed846a314089067d7d37ff2860393",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Lightmap_R.png": "23db0312d0741c0a3bc942b81b035d37b116065a50b2f5b16642bcff537688d3",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Tex_Eff_R.png": "3435c567d6b40ba2e56898225292098779c3cfe5875476867897f27eabdde91c",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Diffuse.png": "948b628aefb393145f0d60fd6cf809ec3d76291b1d54f8cbb2650955d61ddc0f",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Diffuse_A.png": "fbe34fa7f3701dcf3032af1457e18ed81b7cc3a905b99fe575f7cab08e591138",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_A.png": "3a9e078f027f37b4d3a041eb3c46dd930495005f850d9423321b2aeacf06939f",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_B.png": "d50ce6e65a8cebf17c8939d26b6b5efeec3771ddc4f5a8758d8e42285e99f9d9",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_G.png": "cee8e6151c12f7ce287b3e254c8e3a8d5a64c07381bff19fa444752f4b8d27e8",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Lightmap_R.png": "2ddff6994a2ab51e9f6b0257c2081cddb20972c53e6b61c8ffb0e577dedb5090",
+    "Sources/Bosses/328740/Monster_Dvalin_01_Tex_Shadow_Ramp.png": "b205f55141bc65d81ab8250709e98b1a2a585b330c902440aaecf2f2d46a5781",
+    "Sources/Bosses/328740/Monster_Dvalin_02_Tex_Shadow_Ramp.png": "322b8916676e54b0c756e814ca532ab49e43bce6f60e1fec087c9c71de9dd895",
+    "Sources/Bosses/328740/Stormterror.dae": "ba928fd0093a8600c3d76100b1796e0a7b2321d09dbb96e0a3576040dc952339",
+    "Sources/Bosses/328740/Stormterror.fbx": "09aea6acca8c2f112bdff3838839360954a97c62387915b67bba68e9366e0256",
+    "Previews/328740.png": "524e4cbe746f0dd8f8e4aab18c058fbd282a742f5e03b539eb6890b2a2d40c2f",
+    "Previews/Variants/328740-AbyssalStormterror.png": "8010266c2031ae2e54d03b1590f12625a9679d5ec392249c26a974f370c6c682",
+    "Previews/Variants/328740-Dvalin.png": "2c3bb268e3ceac2ccad24dd89a03e7c4cbdfa0ac09f3fe7c1e71fa3e3ca75a23"
+  },
+  "models": {
+    "Stormterror Dvalin": "Sources/Bosses/328740/Stormterror.fbx",
+    "Stormterror Dvalin - Abyssal Stormterror": "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.fbx",
+    "Stormterror Dvalin - Dvalin": "Sources/Bosses/328740/Dvalin/Dvalin.fbx"
+  },
+  "previews": {
+    "Stormterror Dvalin": "Previews/328740.png",
+    "Stormterror Dvalin - Abyssal Stormterror": "Previews/Variants/328740-AbyssalStormterror.png",
+    "Stormterror Dvalin - Dvalin": "Previews/Variants/328740-Dvalin.png"
+  },
+  "image_sources": {
+    "Monster_Dvalin_01_Evil_Body01_Tex_Diffuse.png": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Evil_Body01_Tex_Diffuse.png.001": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body01_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Evil_Body02_Tex_Diffuse.png": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Evil_Body02_Tex_Diffuse.png.001": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Body02_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Evil_Tex_Eff_R.png": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Tex_Eff_R.png",
+    "Monster_Dvalin_01_Evil_Tex_Eff_R.png.001": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Tex_Eff_R.png",
+    "Monster_Dvalin_01_Evil_Tex_Eff_R.png.002": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Tex_Eff_R.png",
+    "Monster_Dvalin_01_Evil_Tex_Eff_R.png.003": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_01_Evil_Tex_Eff_R.png",
+    "Monster_Dvalin_01_Evil_Wing_Tex_Diffuse.png": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Evil_Wing_Tex_Diffuse.png.001": "Sources/Bosses/328740/Monster_Dvalin_01_Evil_Wing_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Purified_Body01_Tex_Diffuse.png": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body01_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Purified_Body01_Tex_Diffuse.png.002": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body01_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Purified_Body02_Tex_Diffuse.png": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body02_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Purified_Body02_Tex_Diffuse.png.002": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Body02_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Purified_Tex_Eff.png": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Tex_Eff.png",
+    "Monster_Dvalin_01_Purified_Tex_Eff.png.002": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Tex_Eff.png",
+    "Monster_Dvalin_01_Purified_Wing_Tex_Diffuse.png": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Wing_Tex_Diffuse.png",
+    "Monster_Dvalin_01_Purified_Wing_Tex_Diffuse.png.002": "Sources/Bosses/328740/Dvalin/Monster_Dvalin_01_Purified_Wing_Tex_Diffuse.png",
+    "Monster_Dvalin_03_Body01_Tex_Diffuse.png": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Diffuse.png",
+    "Monster_Dvalin_03_Body01_Tex_Diffuse.png.002": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body01_Tex_Diffuse.png",
+    "Monster_Dvalin_03_Body02_Tex_Diffuse.png": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body02_Tex_Diffuse.png",
+    "Monster_Dvalin_03_Body02_Tex_Diffuse.png.002": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Body02_Tex_Diffuse.png",
+    "Monster_Dvalin_03_Wing_Tex_Diffuse.png": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Wing_Tex_Diffuse.png",
+    "Monster_Dvalin_03_Wing_Tex_Diffuse.png.002": "Sources/Bosses/328740/Abyssal Stormterror/Monster_Dvalin_03_Wing_Tex_Diffuse.png"
+  },
+  "stats": {
+    "Stormterror Dvalin": {
+      "objects": 5,
+      "meshes": 4,
+      "bones": 195,
+      "skinned": 4,
+      "parent_links": 4,
+      "geometry": {
+        "Monster_Dvalin_Body": {
+          "geometry": "a4e778f4f33c462e714e81e7701d11863847ea1eb3755753b7a0e9f109f125f8",
+          "vertices": 35314,
+          "triangles": 42225,
+          "uv": {
+            "UV0": "c4e14e6117223ef772244fa78060d39e6aca720165012ec99bd0660d4676b8fa"
+          },
+          "materials": [
+            "Monster_Dvalin_01_Evil_Body01_Mat",
+            "Monster_Dvalin_01_Evil_Body02_Mat",
+            "Monster_Dvalin_01_Evil_Eff_Mat"
+          ],
+          "vertex_groups": 126,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Monster_Dvalin_Seal_01": {
+          "geometry": "f65dd5f652335015b5e2000816f34f23f50c38a7c4c581632401c86c333a9338",
+          "vertices": 2542,
+          "triangles": 2076,
+          "uv": {
+            "UV0": "48a4ca14c9191097e40552543575100125226dfa055ab01ac9d72eb0e86842ef"
+          },
+          "materials": [
+            "Monster_Dvalin_01_Evil_Body01_Mat"
+          ],
+          "vertex_groups": 1,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Monster_Dvalin_Seal_02": {
+          "geometry": "f4af9f772eb8ca90a381028de44971fbb03304e5d809891c58d0b0ea79c0adcd",
+          "vertices": 2541,
+          "triangles": 2076,
+          "uv": {
+            "UV0": "71e6479829d824e22d74a36075a191c7c8adccf2de4f671594ed60ef4891b3a9"
+          },
+          "materials": [
+            "Monster_Dvalin_01_Evil_Body01_Mat"
+          ],
+          "vertex_groups": 1,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Monster_Dvalin_Wing": {
+          "geometry": "79ff42f2ad54f7469b52ec816e23730f99801e00932fe124a20c3ccbb68d9fc2",
+          "vertices": 29488,
+          "triangles": 35262,
+          "uv": {
+            "UV0": "1ab8d3feaaac7b66d2fb3c0983c7d0d7f32b502c1a48cdbc68b690c6453c7f93"
+          },
+          "materials": [
+            "Monster_Dvalin_01_Evil_Wing_Mat"
+          ],
+          "vertex_groups": 88,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 81639,
+      "visible_triangles": 81639
+    },
+    "Stormterror Dvalin - Abyssal Stormterror": {
+      "objects": 5,
+      "meshes": 4,
+      "bones": 195,
+      "skinned": 4,
+      "parent_links": 4,
+      "geometry": {
+        "Body": {
+          "geometry": "1fccc846d8f79e09c3a40d0b1a014e8f101d7a1dc666f5fb8818e76fd8cc9479",
+          "vertices": 32266,
+          "triangles": 42225,
+          "uv": {
+            "UV0": "2c740ceca16e7c2deebf6f79dd3da44c4364a2484cb516d6451f31c8f4b9a814"
+          },
+          "materials": [
+            "Monster_Dvalin_03_Body01_Mat",
+            "Monster_Dvalin_03_Body02_Mat",
+            "Monster_Dvalin_03_Eff_Mat"
+          ],
+          "vertex_groups": 129,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Crystal01": {
+          "geometry": "5a894840fc6c0d92e0ec7d36638b75b62d1b8b1dce4a501fa4924e7ee61c5b14",
+          "vertices": 428,
+          "triangles": 318,
+          "uv": {
+            "UV0": "d595faa7a3b2302ca6f1025022a196863f29299f2622f9c0e04d6ee9ec16c1b0"
+          },
+          "materials": [
+            "Monster_Dvalin_03_Body01_Mat"
+          ],
+          "vertex_groups": 1,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Crystal02": {
+          "geometry": "f92add686f2b9e0df7f184bb78c901015d68b1aac9b64ccdb187c065ca755232",
+          "vertices": 239,
+          "triangles": 130,
+          "uv": {
+            "UV0": "417c30f3dc827dfe00175fd9732affa401500ec21f8120d2d5f51043dd97037d"
+          },
+          "materials": [
+            "Monster_Dvalin_03_Body01_Mat"
+          ],
+          "vertex_groups": 1,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Wing": {
+          "geometry": "69f46941af24e4f159ee8f5c33d1671623f7509ecf9535fe6318f198bb27963b",
+          "vertices": 28666,
+          "triangles": 35262,
+          "uv": {
+            "UV0": "e4f36530663f1b01f1d671b6f498b0b84a4793f22df3d5aa3372a567f787a70a"
+          },
+          "materials": [
+            "Monster_Dvalin_03_Wing_Mat"
+          ],
+          "vertex_groups": 88,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 77935,
+      "visible_triangles": 77935
+    },
+    "Stormterror Dvalin - Dvalin": {
+      "objects": 3,
+      "meshes": 2,
+      "bones": 195,
+      "skinned": 2,
+      "parent_links": 2,
+      "geometry": {
+        "Monster_Dvalin_Body.001": {
+          "geometry": "a4e778f4f33c462e714e81e7701d11863847ea1eb3755753b7a0e9f109f125f8",
+          "vertices": 35314,
+          "triangles": 42225,
+          "uv": {
+            "UV0": "c4e14e6117223ef772244fa78060d39e6aca720165012ec99bd0660d4676b8fa"
+          },
+          "materials": [
+            "Monster_Dvalin_01_Purified_Body01_Mat",
+            "Monster_Dvalin_01_Purified_Body02_Mat",
+            "Monster_Dvalin_01_Purified_Eff_Mat"
+          ],
+          "vertex_groups": 126,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Monster_Dvalin_Wing.001": {
+          "geometry": "79ff42f2ad54f7469b52ec816e23730f99801e00932fe124a20c3ccbb68d9fc2",
+          "vertices": 29488,
+          "triangles": 35262,
+          "uv": {
+            "UV0": "1ab8d3feaaac7b66d2fb3c0983c7d0d7f32b502c1a48cdbc68b690c6453c7f93"
+          },
+          "materials": [
+            "Monster_Dvalin_01_Purified_Wing_Mat"
+          ],
+          "vertex_groups": 88,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 77487,
+      "visible_triangles": 77487
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [
+    {
+      "armature": "NPC_Monster_Dvalin_Purified_01",
+      "moved": true,
+      "bone": "Bip001 L Finger31",
+      "mesh": "Monster_Dvalin_Body.001",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "Monster_Dvalin_03",
+      "moved": true,
+      "bone": "Bip001 L Finger31",
+      "mesh": "Body",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "NPC_Monster_Dvalin_Evil_01",
+      "moved": true,
+      "bone": "Bip001 L Finger31",
+      "mesh": "Monster_Dvalin_Body",
+      "vertex": 0,
+      "restored": true
+    }
+  ],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 12,
+  "bounds": {
+    "min": [
+      -15.308111190795898,
+      -13.169228553771973,
+      -0.5260455012321472
+    ],
+    "max": [
+      15.308114051818848,
+      25.809823989868164,
+      10.903818130493164
+    ]
+  },
+  "packed_images": 24,
+  "blend_sha256": "7affbdbf66e18169192c493b6ff47dcb1ca033004043df10485ad24c734d8133"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "615914",
+  "name": "Four Corners Lantern: Amity From Afar",
+  "blend": "Blender/Furniture/615914 Four Corners Lantern- Amity From Afar.blend",
+  "collections": [
+    "Four Corners Lantern: Amity From Afar"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Furniture",
+  "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615914/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Furniture",
+    "615914",
+    "The Models Resource",
+    "lantern"
+  ],
+  "inputs": {
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_Diffuse.png": "2d4d527ac53541db0e66c42bce58c28cf10c79dcf2ccd9ff69dd177aa5f439a1",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_Normal.png": "8b74119e14486e19aed2487d208aef8374bea73dc6b531d191ef68abe14b11bf",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_Normal_B.png": "9edf9f47f78891992cac2138a277cbe7c1da865f2c165df9b3fd4e8193c78e83",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_SMBE_A.png": "7b9d6731242139dd34b2009fea83ad175d443deeee11d082b108fa94fe1743d6",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_SMBE_G.png": "c5436db9191f55dde26971eb7f0bdc0f2a70e09490a85872107a636c98e1f894",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_SMBE_R.png": "7accf4c9523346e8c78921c9e8ca43578fede549498cf1252ae24f7a50e6bc47",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.dae": "2013ef118d797efa49a268117e3d2952a1a2c7664aa925e5fd9ae437ce08fb4e",
+    "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.fbx": "fca8cab20a16d87210e686cc59d7c31542cadd57f494193bf407a2ab3a7b4f36",
+    "Previews/615914.png": "74cd11bc0b57ad7fbc101b408b08adc9206daec79f2dee81475a5325162363b2"
+  },
+  "models": {
+    "Four Corners Lantern: Amity From Afar": "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.fbx"
+  },
+  "previews": {
+    "Four Corners Lantern: Amity From Afar": "Previews/615914.png"
+  },
+  "image_sources": {
+    "Area_Ly_Light_LYG_Common_Lantern_01_Diffuse.png": "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_Diffuse.png",
+    "Area_Ly_Light_LYG_Common_Lantern_01_Diffuse.png.002": "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_Diffuse.png",
+    "Area_Ly_Light_LYG_Common_Lantern_01_Normal.png": "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/Area_Ly_Light_LYG_Common_Lantern_01_Normal.png"
+  },
+  "stats": {
+    "Four Corners Lantern: Amity From Afar": {
+      "objects": 1,
+      "meshes": 1,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Ly_Light_LYG_Common_Lamp_03_Vo": {
+          "geometry": "abae8e630e0bd075dadbde06b14193a7aafb6fa0f62995f22ce50e03d53f8aaa",
+          "vertices": 512,
+          "triangles": 302,
+          "uv": {
+            "UV0": "0fc19513e61f81240a8de9715af3730041a950665e0d041c46ee867ff3605149"
+          },
+          "materials": [
+            "Area_Ly_Light_LYG_Common_Lantern_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 302,
+      "visible_triangles": 302
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 2,
+  "bounds": {
+    "min": [
+      -0.3624667525291443,
+      -0.36246660351753235,
+      0.11114984005689621
+    ],
+    "max": [
+      0.362466961145401,
+      0.3624670207500458,
+      1.3171087503433228
+    ]
+  },
+  "packed_images": 3,
+  "blend_sha256": "d737b78d30fc8538250b373369bdf1e1d259694b8b8d463ba71ee7f71232c9c0"
+}

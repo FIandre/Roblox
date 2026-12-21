@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 646302605,
+    "name": "Animated Snoop Dog",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "IT MOVE HE MOVES",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 1,
+    "createdUtc": "2017-02-08T17:25:16.01Z",
+    "updatedUtc": "2017-02-08T17:25:16.01Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 1,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 1,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 48810936,
+    "name": "AndoryuAkuma",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 86
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

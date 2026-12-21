@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 15029256,
+    "name": "Model 19: Level 1 for Wrath's Obby.",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "This is for the sake of crashes.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 16,
+    "createdUtc": "2009-08-25T13:14:07.393Z",
+    "updatedUtc": "2009-08-25T13:14:07.407Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 230,
+        "vertices": 460
+      },
+      "instanceCounts": {
+        "script": 16,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 1,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 537122,
+    "name": "wrathII",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

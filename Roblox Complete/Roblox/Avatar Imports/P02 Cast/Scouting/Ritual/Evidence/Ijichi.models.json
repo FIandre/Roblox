@@ -1,0 +1,2284 @@
+{
+  "url": "https://apis.roblox.com/toolbox-service/v1/marketplace/10?keyword=Ijichi",
+  "totalResults": 240,
+  "filteredKeyword": "Ijichi",
+  "spellCheckerResult": {
+    "correctionState": 0
+  },
+  "queryFacets": {
+    "appliedFacets": [],
+    "availableFacets": []
+  },
+  "nextPageCursor": "MV8xXzFfMzA=_7f62048f4d90749ca6e6b17a2d21e2ed",
+  "data": [
+    {
+      "id": 128072143057111,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 81916131802189,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 122793858901662,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 73220082025335,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 130567393252408,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13467576755,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 320304077,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 96477981387470,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 4914260392,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 115393704246432,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 92130023129235,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 2109994534,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 484434791,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 98237317934012,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 120228540261229,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10606404051,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 22864100,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 15014067069,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 81722226548467,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14870664849,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9207748576,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9207748580,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 86156247166579,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 16244260825,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11872710132,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17138943188,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13021744347,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11953306877,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 16756113391,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10391717052,
+      "searchResultSource": "LexicalWithSort"
+    }
+  ],
+  "details": {
+    "url": "https://apis.roblox.com/toolbox-service/v1/items/details?assetIds=128072143057111,81916131802189,122793858901662,73220082025335,130567393252408,13467576755,320304077,96477981387470,4914260392,115393704246432,92130023129235,2109994534,484434791,98237317934012,120228540261229,10606404051,22864100,15014067069,81722226548467,14870664849,9207748576,9207748580,86156247166579,16244260825,11872710132,17138943188,13021744347,11953306877,16756113391,10391717052",
+    "data": [
+      {
+        "asset": {
+          "id": 128072143057111,
+          "name": "[JJS] - Ijichi Glasses",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "For an Ijichi JJS Moveset I'm working on right now",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-10-23T18:11:12.598Z",
+          "updatedUtc": "2026-10-23T18:11:12.658Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 108,
+              "vertices": 217
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4123755532,
+          "name": "Sandora_245",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 81916131802189,
+          "name": "[JJS] Ijichi Tie",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Ijichi Tie Accesory for a JJS Moveset",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-10-23T16:40:05.707Z",
+          "updatedUtc": "2026-10-23T16:40:05.766Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 80,
+              "vertices": 151
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4123755532,
+          "name": "Sandora_245",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 122793858901662,
+          "name": "Aokiji",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "This is a Rig model not an NPC, my bad. ",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2025-06-20T21:20:25.437Z",
+          "updatedUtc": "2025-06-20T21:24:11.313Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 12457,
+              "vertices": 19954
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 18,
+              "animation": 27,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3180188840,
+          "name": "ShadowRed3856",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 73220082025335,
+          "name": "Mask Of Lishjo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "bruh",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-01-25T18:23:55.003Z",
+          "updatedUtc": "2025-01-25T18:23:55.01Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 892,
+              "vertices": 566
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Mask",
+            "Headgear"
+          ]
+        },
+        "creator": {
+          "id": 4466157641,
+          "name": "lishjo_gamer",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 130567393252408,
+          "name": "Shiloh (Impostor)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Shiloh (Impostor)",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 4,
+          "createdUtc": "2025-05-18T22:19:29.517Z",
+          "updatedUtc": "2025-05-18T22:19:29.523Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 17861,
+              "vertices": 23412
+            },
+            "instanceCounts": {
+              "script": 4,
+              "meshPart": 21,
+              "animation": 27,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 8163092030,
+          "name": "TheXboxfan996",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13467576755,
+          "name": "Hello Sign",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-05-17T11:33:52.46Z",
+          "updatedUtc": "2023-05-17T11:33:52.463Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 532,
+              "vertices": 652
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 6,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Sign",
+            "Text"
+          ]
+        },
+        "creator": {
+          "id": 2258168152,
+          "name": "Ultimate_Icey",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 320304077,
+          "name": "For David",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "made by ieuphoria",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2015-11-15T15:29:53.773Z",
+          "updatedUtc": "2015-11-15T15:53:14.657Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 17100,
+              "vertices": 34200
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 56114235,
+          "name": "Madyze",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 96477981387470,
+          "name": "Michiru",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Michiru",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-04-15T20:30:40.371Z",
+          "updatedUtc": "2026-04-15T20:31:03.795Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7638,
+              "vertices": 12604
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 316300600,
+          "name": "RYAN_Flake",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 4914260392,
+          "name": "moon",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2020-04-18T14:41:36.907Z",
+          "updatedUtc": "2021-03-02T17:57:14.637Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2512,
+              "vertices": 2776
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 421248334,
+          "name": "aphils",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 115393704246432,
+          "name": "piggy thing for a piggy game",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "useeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2026-04-09T04:07:20.035Z",
+          "updatedUtc": "2026-04-09T04:07:20.096Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 24930,
+              "vertices": 14754
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 8,
+              "animation": 9,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 17026267,
+          "name": "cbas group",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 1607415896,
+          "latestGroupUpdaterUserName": "therealCbas123"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 92130023129235,
+          "name": "Monochromatic Anomalies",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "why did i even make these",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 38,
+          "createdUtc": "2025-02-27T19:17:46.61Z",
+          "updatedUtc": "2025-02-27T19:17:46.62Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5958,
+              "vertices": 4415
+            },
+            "instanceCounts": {
+              "script": 38,
+              "meshPart": 0,
+              "animation": 13,
+              "decal": 21,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1100693428,
+          "name": "EpicBoy_7412",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 2109994534,
+          "name": "xephr",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Jae talks to it",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2018-07-21T13:39:30.853Z",
+          "updatedUtc": "2018-07-21T13:39:30.87Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14,
+              "vertices": 28
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 374729360,
+          "name": "AwfullOffa",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 484434791,
+          "name": "iiJayRyanXIX Model ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Don't know if this would work in a tron but worth a try.",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2016-08-20T14:17:09.33Z",
+          "updatedUtc": "2016-08-20T14:17:09.347Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2467,
+              "vertices": 1849
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 43619038,
+          "name": "Jatav1o",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 98237317934012,
+          "name": "Rig",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Rig",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2026-01-16T03:03:54.849Z",
+          "updatedUtc": "2026-01-16T03:03:54.936Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1754,
+              "vertices": 1158
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 9,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 4698124609,
+          "name": "batwikdj",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 120228540261229,
+          "name": "Mask Of Lishjo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "This is a mask of lishjo. thre is a name on it that says lishjo on the mouth and 2 round eyes.",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-02-05T16:12:33.407Z",
+          "updatedUtc": "2025-02-05T16:12:33.413Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 892,
+              "vertices": 566
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Mask",
+            "Headgear"
+          ]
+        },
+        "creator": {
+          "id": 4466157641,
+          "name": "lishjo_gamer",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10606404051,
+          "name": "Lylace Fumo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-08-15T19:38:07.517Z",
+          "updatedUtc": "2022-08-15T19:38:07.553Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 11848,
+              "vertices": 9817
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 7,
+              "animation": 0,
+              "decal": 4,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 1836500624,
+          "name": "NeonSansrblox",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 22864100,
+          "name": "Take it. For Free",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Somthing",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2010-02-24T22:43:44.463Z",
+          "updatedUtc": "2010-02-24T22:44:19.457Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1078,
+              "vertices": 751
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 144,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 2047160,
+          "name": "Chaeyoungu",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 15014067069,
+          "name": "Evil Drowsy Face",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-10-09T04:41:09.59Z",
+          "updatedUtc": "2023-10-10T01:38:36.22Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 846,
+              "vertices": 557
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Face",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 92868875,
+          "name": "Bigislandd",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 81722226548467,
+          "name": "Toji_Maki",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "For ABA",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2026-04-05T06:39:19.861Z",
+          "updatedUtc": "2026-04-05T06:39:19.921Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 11070,
+              "vertices": 17552
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 5,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 76946835,
+          "name": "SpringIsEpic",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14870664849,
+          "name": "test 1",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-09-24T12:59:53.113Z",
+          "updatedUtc": "2023-09-24T12:59:53.117Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 120,
+              "vertices": 240
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Robot",
+            "Figure"
+          ]
+        },
+        "creator": {
+          "id": 2673649787,
+          "name": "chocolate_drink67",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9207748576,
+          "name": "######## Starter character",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-03-27T03:30:43.413Z",
+          "updatedUtc": "2022-03-27T03:30:43.43Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 640,
+              "vertices": 1050
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2013351764,
+          "name": "leongweixiang34",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9207748580,
+          "name": "######## Starter character",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-03-27T03:30:43.487Z",
+          "updatedUtc": "2022-03-27T03:30:43.503Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 640,
+              "vertices": 1050
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2013351764,
+          "name": "leongweixiang34",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 86156247166579,
+          "name": "Ishtar Onesie Skin",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "cooamber",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-04-02T03:40:49.637Z",
+          "updatedUtc": "2026-04-02T03:40:49.695Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10197,
+              "vertices": 21628
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 425286671,
+          "name": "AxstroAstronomy",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 16244260825,
+          "name": "Meme Sky",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "b",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-02-04T17:32:57.66Z",
+          "updatedUtc": "2024-02-04T17:32:57.667Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 3333847789,
+          "name": "Bobododl",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 9,
+          "downVotes": 1,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 10,
+          "upVotePercent": 90
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11872710132,
+          "name": "Masca",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-12-20T17:52:14.077Z",
+          "updatedUtc": "2022-12-20T17:52:14.08Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14,
+              "vertices": 28
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Mask",
+            "Face"
+          ]
+        },
+        "creator": {
+          "id": 2634798561,
+          "name": "EmpereurVex",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17138943188,
+          "name": "SHOCKED GUY SKY MEME",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Just for meme, its meme guy.. roblox, please dont judge me",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-04-14T03:15:31.673Z",
+          "updatedUtc": "2024-04-14T03:18:15.873Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1575889863,
+          "name": "DraxzyKing",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 32,
+          "downVotes": 18,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 50,
+          "upVotePercent": 65
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13021744347,
+          "name": "shocking guy sky",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-04-06T19:16:12.547Z",
+          "updatedUtc": "2023-04-06T19:16:12.55Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 3000986478,
+          "name": "xdddddddaaakand",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 13,
+          "downVotes": 7,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 20,
+          "upVotePercent": 65
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11953306877,
+          "name": "Sugi Langos",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "My sister cool clothes    <3",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-12-28T17:11:14.547Z",
+          "updatedUtc": "2022-12-28T17:11:14.55Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 6746,
+              "vertices": 5565
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 443410429,
+          "name": "TumblrDavid123",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 16756113391,
+          "name": "Strongest Cat",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "thanks engal",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-03-15T23:14:21.1Z",
+          "updatedUtc": "2024-03-15T23:20:28.893Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 846,
+              "vertices": 755
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2713686031,
+          "name": "Glitchy_Qtie",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10391717052,
+          "name": "Star Image",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "no",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-07-28T16:50:36.147Z",
+          "updatedUtc": "2022-07-28T16:50:36.16Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1824281360,
+          "name": "Hola_cookieUwU",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      }
+    ]
+  }
+}

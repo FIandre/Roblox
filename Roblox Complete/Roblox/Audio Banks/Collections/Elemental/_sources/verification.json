@@ -1,0 +1,4582 @@
+{
+  "files": [
+    {
+      "path": "80 CC0 RPG SFX/blade_01.ogg",
+      "sha256": "caf7a7cb9b25cda4bd487c1d12d18b74a34bb18c816fd67277cf3c8d7ef32a3a",
+      "frames": 13964,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.290917,
+      "bytes": 15142
+    },
+    {
+      "path": "80 CC0 RPG SFX/blade_02.ogg",
+      "sha256": "c770afec8f62f14d3d082d5437c5cec28e2751d393df645ddd938eabc2588abd",
+      "frames": 15043,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.313396,
+      "bytes": 17776
+    },
+    {
+      "path": "80 CC0 RPG SFX/blade_03.ogg",
+      "sha256": "2cd9e6926f4602a4350e703eeae4df520053e290f358ab692632d651ad368a7c",
+      "frames": 19002,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.395875,
+      "bytes": 15184
+    },
+    {
+      "path": "80 CC0 RPG SFX/book_01.ogg",
+      "sha256": "39b2d652dc8de9d4100ae8a1d23364077fff39bf1c90009b0c0d72af8c47d0d4",
+      "frames": 34693,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.722771,
+      "bytes": 34237
+    },
+    {
+      "path": "80 CC0 RPG SFX/book_02.ogg",
+      "sha256": "a3f87cfd37a452231a05ceebf746ae2459849c2e20f7b244e4a9b7dbc1d9e76b",
+      "frames": 42475,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.884896,
+      "bytes": 36858
+    },
+    {
+      "path": "80 CC0 RPG SFX/book_03.ogg",
+      "sha256": "f72e4af8172ae98eaa350892072120e79eb87f91448b99aeaaf1febe070fbb2e",
+      "frames": 58335,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.215313,
+      "bytes": 60390
+    },
+    {
+      "path": "80 CC0 RPG SFX/book_04.ogg",
+      "sha256": "0696632485ed31406f22e97dd38e7f46826739c0ad792878969a44a6e38a260f",
+      "frames": 55281,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.151687,
+      "bytes": 44092
+    },
+    {
+      "path": "80 CC0 RPG SFX/chain_01.ogg",
+      "sha256": "d376caf0f61384b1d2e0b447f64f06be56d0ee0622ba70dd01cfdd78b3a10687",
+      "frames": 24304,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.506333,
+      "bytes": 23007
+    },
+    {
+      "path": "80 CC0 RPG SFX/chain_02.ogg",
+      "sha256": "dd3b753e54fd4e6ed94c36231d1950fafd681ff4a93462cfa3980099a6454ecb",
+      "frames": 23626,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.492208,
+      "bytes": 18783
+    },
+    {
+      "path": "80 CC0 RPG SFX/chain_03.ogg",
+      "sha256": "ae2247dc68aa85bca15d87355353b5858441644b6a65172e9659f4d0819b42d6",
+      "frames": 44494,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.926958,
+      "bytes": 36494
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_die_01.ogg",
+      "sha256": "b34a816a401c5d80c77a61dabbedef7d1918a01320bbb67286c70f22db4acd43",
+      "frames": 50872,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.059833,
+      "bytes": 15883
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_hurt_01.ogg",
+      "sha256": "9948f9ce067e1aae7bd780e974d51ceae03f2611a52afffb0e092ba47e9dc8e1",
+      "frames": 29821,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.621271,
+      "bytes": 17185
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_hurt_02.ogg",
+      "sha256": "a4ea983e62ace874754c51d78239bd8b6532227119bd511c38fa827b2ccbca70",
+      "frames": 32528,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.677667,
+      "bytes": 20959
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_01.ogg",
+      "sha256": "62cbd7cc9b898932d15d05d62dc262dafb3381123ec778c4cf0e65f6ea341088",
+      "frames": 12257,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.255354,
+      "bytes": 16406
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_02.ogg",
+      "sha256": "cbaafa1a24ac04f803b3cdabcd13e6e1b1e64f36e53cc200da426cef7d33a20b",
+      "frames": 9079,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.189146,
+      "bytes": 7729
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_03.ogg",
+      "sha256": "f12261611d2a93ecb38555a3a1297ef2d0db2e669c9bce1f451d53c1e7c31b35",
+      "frames": 30566,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.636792,
+      "bytes": 29846
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_04.ogg",
+      "sha256": "43108cdb25a82a156b2b3be9da8bb2688536d78b70d8e01fbcf9a3ec7e29d5f8",
+      "frames": 26373,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.549438,
+      "bytes": 24456
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_05.ogg",
+      "sha256": "09cdd7df30a0f3918cb8a3ce86b999d260c7f289c2049122b550cab65bf9fa9c",
+      "frames": 28826,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.600542,
+      "bytes": 15804
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_06.ogg",
+      "sha256": "a304bbc2628cb2cfed87be7666c758f9c47746a72d45fe1a75de9c748b790614",
+      "frames": 20054,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.417792,
+      "bytes": 23008
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_07.ogg",
+      "sha256": "2b3ba62c004befe88418ef3286bceea9c6a59257fa6b75e7a010c2d4717141d6",
+      "frames": 16760,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.349167,
+      "bytes": 15789
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_misc_08.ogg",
+      "sha256": "86dfb9bb5bf12a1af301ad6ad76ef35e29401240a7f93e37ccfd811770438c4c",
+      "frames": 22116,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.46075,
+      "bytes": 16889
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_monster_01.ogg",
+      "sha256": "28d047e95058cecc3513eb831d14072318526fcb9207d8a50aad0f666e17893a",
+      "frames": 12388,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.258083,
+      "bytes": 12446
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_monster_02.ogg",
+      "sha256": "2892a32ddfc8d0fc3896f6487adf5a2eb6f3f5766fa02151bddd55e18f218f2f",
+      "frames": 11340,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.23625,
+      "bytes": 16920
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_monster_03.ogg",
+      "sha256": "b13abf8c710750bb3699ae61b450fc7c12e92cb9c180581b0f1a681f7f692c8b",
+      "frames": 47552,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.990667,
+      "bytes": 21818
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_monster_04.ogg",
+      "sha256": "b78ef6dd16f74c7627c4d58c73ad60465b7729bff2cca6bbe3aa84db24bed448",
+      "frames": 34590,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.720625,
+      "bytes": 19153
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_roar_01.ogg",
+      "sha256": "ca1b9198490f29037e6e6487dd6db6165ca8b2583a445c0edd6b9f474d2d1f5f",
+      "frames": 30711,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.639813,
+      "bytes": 15061
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_roar_02.ogg",
+      "sha256": "4da0cf77a3506e1b573ec40e3688dc66400d1734853510db357fb3f843cde242",
+      "frames": 50050,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.042708,
+      "bytes": 22480
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_roar_03.ogg",
+      "sha256": "3571f6372012fdebb2a38ef89e18a6137b3f17d519f1259aafeb166dbdd94195",
+      "frames": 55816,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.162833,
+      "bytes": 23375
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_slime_01.ogg",
+      "sha256": "746d6ef073abfadd43fe184c50c6a2528350d4f566f2c0f54cd51ff0eb665118",
+      "frames": 32276,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.672417,
+      "bytes": 35353
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_slime_02.ogg",
+      "sha256": "8c26b66076752b712dad7be704a3e4e11d3a49847fbd804ba7f858024ff33c8d",
+      "frames": 35578,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.741208,
+      "bytes": 35232
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_slime_03.ogg",
+      "sha256": "0edd014144dbce5ff0386647c25e0c206ae3b382a16683240ab188bd926da8eb",
+      "frames": 23119,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.481646,
+      "bytes": 27560
+    },
+    {
+      "path": "80 CC0 RPG SFX/creature_slime_04.ogg",
+      "sha256": "720c15c73a7fae29a02a9cd3cb5b9940ae8213e4b50f8deb0c531796289290d9",
+      "frames": 29990,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.624792,
+      "bytes": 35702
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_coins_01.ogg",
+      "sha256": "4e701b281a4f88768beccbe87af4574d13ac5a4bc5cab6c522f0e79823d6e428",
+      "frames": 19504,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.406333,
+      "bytes": 18985
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_coins_02.ogg",
+      "sha256": "c1124868c928ef06e9b95fd9bd314eb3aa9a2869cbfde7f5aadcc341fe3edca0",
+      "frames": 29567,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.615979,
+      "bytes": 31942
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_coins_03.ogg",
+      "sha256": "cd89cae2221ab5e911f93c208e8b905290f695eea3b1830bc9012cc46f6c047b",
+      "frames": 23154,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.482375,
+      "bytes": 24878
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_coins_04.ogg",
+      "sha256": "122b633be3e61f35363b28e7ca5f11257d9d7f2759547ba1441cf541a3e5792b",
+      "frames": 77268,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.60975,
+      "bytes": 70846
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_gem_01.ogg",
+      "sha256": "8a5d2964febb0c69cc4df2ee5257d173f2cae6960d9534df0001dbf356f27028",
+      "frames": 11849,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.246854,
+      "bytes": 14690
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_gem_02.ogg",
+      "sha256": "a5f4b0b3ae0e272765619289ef6709513e0dfa0785d7559e8a223176a8bcf181",
+      "frames": 9580,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.199583,
+      "bytes": 9058
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_gem_03.ogg",
+      "sha256": "7b29674b7c8fb0069814623d86fa56a3f370eedcde73d5ce1ecc7339be3a3cba",
+      "frames": 13822,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.287958,
+      "bytes": 11885
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_gem_04.ogg",
+      "sha256": "e12eb95d0458675c2692831454ed09c7a680de966e7c705ce67a7e12560aa73a",
+      "frames": 28425,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.592187,
+      "bytes": 28423
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_misc_01.ogg",
+      "sha256": "b1a884ddff3c77f1bb365c466fe6bff1507be82a910e10e56b6166dff0804387",
+      "frames": 19570,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.407708,
+      "bytes": 22242
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_misc_02.ogg",
+      "sha256": "d6061d8cb295d2d01d9519c09f96e3e31898f2f919a9ab564c30694dfc10a98e",
+      "frames": 21017,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.437854,
+      "bytes": 22460
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_misc_03.ogg",
+      "sha256": "6240b0727c7815dd4b039b4f5adf288e3cd76a7532eda38ef976f17d3bdec6e0",
+      "frames": 16387,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.341396,
+      "bytes": 19638
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_misc_04.ogg",
+      "sha256": "560304098c339cc948845dcbff5db58abd4391316f1d697a79aad0f4e35c349c",
+      "frames": 18382,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.382958,
+      "bytes": 13457
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_misc_05.ogg",
+      "sha256": "8cfab891c2867fa2177d18350107068a962b92045af72043e9bc0ea167b9c0db",
+      "frames": 18863,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.392979,
+      "bytes": 15531
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_misc_06.ogg",
+      "sha256": "ff7ae8c4934e1b2d6f323b99dc9a5bc1f684b9ec050dc659a126676cb16c8140",
+      "frames": 34351,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.715646,
+      "bytes": 29391
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_stone_01.ogg",
+      "sha256": "ca630a5d7420d031588b4f5f4e60273d5e6e30b71c6e5a34ec733fb10089b829",
+      "frames": 35264,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.734667,
+      "bytes": 34170
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_stone_02.ogg",
+      "sha256": "bc9d36c83f44415b16411878f460a5005bea1ede42259daeb179f59d82a754b5",
+      "frames": 14309,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.298104,
+      "bytes": 15303
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_stone_03.ogg",
+      "sha256": "91bc96742252fedcfed2b664f03336c33f6ffbc2039ba6fcaada32b9bb758da6",
+      "frames": 18871,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.393146,
+      "bytes": 24923
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_stone_04.ogg",
+      "sha256": "bfd2516d62b68f9c0fa02ad2924065b4d7dadbb2fba04e229da774df75ea45b6",
+      "frames": 14308,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.298083,
+      "bytes": 17029
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_wood_01.ogg",
+      "sha256": "86c961b9d266911d76e307486bee3c3a7734a200e2e59db10c59e5fc80181e45",
+      "frames": 26025,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.542188,
+      "bytes": 22789
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_wood_02.ogg",
+      "sha256": "2de39fd5be0ab8a6089bad92847fa725b3afa2195a5f6220c9b4c5424777cefd",
+      "frames": 12646,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.263458,
+      "bytes": 13988
+    },
+    {
+      "path": "80 CC0 RPG SFX/item_wood_03.ogg",
+      "sha256": "a1f62c20ac2c294309966037fe66fbd5cddbee5df7ae6d6c29e4b2607a0db1e4",
+      "frames": 15639,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.325813,
+      "bytes": 18291
+    },
+    {
+      "path": "80 CC0 RPG SFX/lock_01.ogg",
+      "sha256": "e828ad2a936e34a0212f3309c5ac706c0ded412b9b383a87f10bcfa1d1445271",
+      "frames": 19733,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.411104,
+      "bytes": 17452
+    },
+    {
+      "path": "80 CC0 RPG SFX/lock_02.ogg",
+      "sha256": "e183464a4e28c1764c70e980465faaf6ea8c33c8ea4a2b636a3ae2c58e8740f5",
+      "frames": 19069,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.397271,
+      "bytes": 15553
+    },
+    {
+      "path": "80 CC0 RPG SFX/lock_03.ogg",
+      "sha256": "5fdb74f95dc42dfd06eb89c548c2ab6a3c008a3c9ce3badcdb0e51409e0a4f44",
+      "frames": 16331,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.340229,
+      "bytes": 18168
+    },
+    {
+      "path": "80 CC0 RPG SFX/metal_01.ogg",
+      "sha256": "433d7adf123f9de425047f6dec3f7b4da510c0fd0208d4893a22be8bd22d9e34",
+      "frames": 27641,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.575854,
+      "bytes": 25403
+    },
+    {
+      "path": "80 CC0 RPG SFX/metal_02.ogg",
+      "sha256": "30fcaab83dc3fff5335b78f87f9df305f6f8bd7316e2b46e2a4eaed85ee21768",
+      "frames": 27087,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.564312,
+      "bytes": 26586
+    },
+    {
+      "path": "80 CC0 RPG SFX/metal_03.ogg",
+      "sha256": "e780e2c2125161ed84fad0501af74bccc19ee9075dc9fac1d7d6f292ab3e81e2",
+      "frames": 20451,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.426063,
+      "bytes": 18753
+    },
+    {
+      "path": "80 CC0 RPG SFX/misc_01.ogg",
+      "sha256": "f42a9e60a9c92772906d535bea4077e6a816f88c134952f99a55061e05d59b8e",
+      "frames": 16407,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.341813,
+      "bytes": 12521
+    },
+    {
+      "path": "80 CC0 RPG SFX/misc_02.ogg",
+      "sha256": "5a17c4f8d8511fef5345ce5879b76795897c0f15a5b1898b62d719c488d1b546",
+      "frames": 26081,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.543354,
+      "bytes": 19851
+    },
+    {
+      "path": "80 CC0 RPG SFX/misc_03.ogg",
+      "sha256": "162d7838b1b268a2db410b2282c01bde8bc22a51b29df2d7168adc5e1bfa3bbd",
+      "frames": 11389,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.237271,
+      "bytes": 12875
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_01.ogg",
+      "sha256": "09821a53c418c5eeeac4fa25bada9d245e822fed302eeeae9ae4151522a45ae5",
+      "frames": 30383,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.632979,
+      "bytes": 29121
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_02.ogg",
+      "sha256": "bf9c48b76921e56aa266172d969a2c08215d6ce0ffae7c3584f23fa05d3f8bd4",
+      "frames": 26225,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.546354,
+      "bytes": 25118
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_01.ogg",
+      "sha256": "02fa3a2c6e79e868e546802f45127c5cdda69aba6d5a24ac997ea66f81a816cb",
+      "frames": 50745,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.057187,
+      "bytes": 39482
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_02.ogg",
+      "sha256": "bf1eef4993f0adb4bd3a1c1ec91f8f6e4ddeb32d922671a14561846d5b7cab98",
+      "frames": 51463,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.072146,
+      "bytes": 33115
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_03.ogg",
+      "sha256": "2e4edee4ff8d7898198f1ab5213e086965e14a665cb947d53759505e28ddd3e4",
+      "frames": 92485,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.926771,
+      "bytes": 71801
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_04.ogg",
+      "sha256": "64d653cd0cc6eb71bb45a1dfbba29eaa769ed5b663cce275082d6971e4f2ca8e",
+      "frames": 76554,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.594875,
+      "bytes": 59036
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_05.ogg",
+      "sha256": "18025b21a4ecb3b41acc0dccb0697a8930262109ea198ff8c5ef0853d3ed1cfa",
+      "frames": 59751,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.244813,
+      "bytes": 54658
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_06.ogg",
+      "sha256": "66fa753e8033d08f3837d6ef1706b0450297db68c0d4b21782a03fd9ae960d63",
+      "frames": 48225,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.004687,
+      "bytes": 53074
+    },
+    {
+      "path": "80 CC0 RPG SFX/spell_fire_07.ogg",
+      "sha256": "bb13cef9c0b0b4ec7f9335c356b14814c88418abd85dd3747cb62469e9ada93f",
+      "frames": 31264,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.651333,
+      "bytes": 24862
+    },
+    {
+      "path": "80 CC0 RPG SFX/stones_01.ogg",
+      "sha256": "d11ce95031c2c36ae2a00979620fa95a7a3f5c6d6f2ac86962ed292aa556be8d",
+      "frames": 32680,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.680833,
+      "bytes": 27110
+    },
+    {
+      "path": "80 CC0 RPG SFX/stones_02.ogg",
+      "sha256": "57dc6b85ee986e68ddc4b7fb2b41cc1c885151677d32439fdb299492a3103a65",
+      "frames": 37313,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.777354,
+      "bytes": 35982
+    },
+    {
+      "path": "80 CC0 RPG SFX/stones_03.ogg",
+      "sha256": "b86d143d7ef4974c2b97fda9e5d1861482646eec754e15935eeb3680ea0d71da",
+      "frames": 57577,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 1.199521,
+      "bytes": 41046
+    },
+    {
+      "path": "80 CC0 RPG SFX/stones_04.ogg",
+      "sha256": "66f1cef820f66d86414d481b37a48a7b7ea11f4a5d7358372ebcfb506af0e652",
+      "frames": 18403,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.383396,
+      "bytes": 20176
+    },
+    {
+      "path": "80 CC0 RPG SFX/wood_01.ogg",
+      "sha256": "55d4527a1f7d8e158eff0921f7a533340ab6be69a7b9b52fdac7a19b9d8e1cb2",
+      "frames": 11487,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.239313,
+      "bytes": 13512
+    },
+    {
+      "path": "80 CC0 RPG SFX/wood_02.ogg",
+      "sha256": "e64b95a1ec7675f28f8837ee4e4e81aa8e5b28e272159a0b3ed124fed037fc4f",
+      "frames": 9036,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.18825,
+      "bytes": 10311
+    },
+    {
+      "path": "80 CC0 RPG SFX/wood_03.ogg",
+      "sha256": "64bc25ac915ded78136ef36f71867b08ac462b9178f7db9b461dafaea0a27fdd",
+      "frames": 14307,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.298063,
+      "bytes": 14089
+    },
+    {
+      "path": "80 CC0 RPG SFX/wood_04.ogg",
+      "sha256": "bd5dc8469c4f1cb3abff35e2e01b541d4c97d58033f67dfe1c8e3b62ad5350ba",
+      "frames": 31144,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.648833,
+      "bytes": 20667
+    },
+    {
+      "path": "80 CC0 RPG SFX/wood_05.ogg",
+      "sha256": "767fbe18abd5c37ced7d9fa86b36862f9680abb79bb0acda448f70850675e7bf",
+      "frames": 18613,
+      "rate": 48000,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 0.387771,
+      "bytes": 14208
+    },
+    {
+      "path": "Fantasy Magic Spell/fantasy_magic_button_1.mp3",
+      "sha256": "b4e5b5c23e111929baccdaaf466fd09a5a26eb197a6b0cc6ca001b07c789a9c0",
+      "frames": 186624,
+      "rate": 44100,
+      "channels": 2,
+      "format": "MP3",
+      "seconds": 4.257007,
+      "bytes": 170425
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/apple-cut-01.wav",
+      "sha256": "ffe06f3cf2f4404b0ba0ef615607291a3e641bfe1a4f8322217a81873d4da154",
+      "frames": 25188,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.571156,
+      "bytes": 100928
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/apple-cut-02.wav",
+      "sha256": "dce2720987420a130fb25e071d0c53f8b2f4c3f457f2da05665698896da35b6c",
+      "frames": 26432,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.599365,
+      "bytes": 105904
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/apple-cut-03.wav",
+      "sha256": "b581e97211d76d1ab612fdfd25b97b98c9ad9359a97d319a1f7db0365d98e884",
+      "frames": 21999,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.498844,
+      "bytes": 88172
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/arrow-feathers-01.wav",
+      "sha256": "15493cd9a472a426602ab46fa27b5f012aa0b678dbf07fae0c1f68967ce96f5c",
+      "frames": 23638,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.536009,
+      "bytes": 94728
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/arrow-grab-from-quiver-01.wav",
+      "sha256": "1364a2223fa59834325f56c25eb5ad3a96cec19a3b2f8d97f0449d3fc25ad5cc",
+      "frames": 27512,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.623855,
+      "bytes": 110224
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/arrow-grab-from-quiver-02.wav",
+      "sha256": "bc5ad937c67f5e2968d462025c52c204e6168ede2e1b056bd27ea95730b481b9",
+      "frames": 54273,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.23068,
+      "bytes": 217268
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/arrow-return-to-quiver-01.wav",
+      "sha256": "ca56b43da2cb8eb967a101932d35b8645a252c417e2ff21654ba6bcbaf7afe98",
+      "frames": 32012,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.725896,
+      "bytes": 128224
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/arrow-return-to-quiver-02.wav",
+      "sha256": "dc2aa140593af3a74099633e3646e4433bf292313674b4b66bb26ea778f1ac60",
+      "frames": 23011,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.521791,
+      "bytes": 92220
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/book-page-01.wav",
+      "sha256": "d279158a5da1689941add3d5e148d827c38eb6b12f22834f499f72ddc47f0b44",
+      "frames": 66081,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.498435,
+      "bytes": 264500
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/book-page-02.wav",
+      "sha256": "b14e15141984eb84bcbe8841139d3f1d4715eac4e64cf52091acffd8fe440331",
+      "frames": 32310,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.732653,
+      "bytes": 129416
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/boots-leather-jump-01.wav",
+      "sha256": "9b8b6e3ac1f0263df49c60c1e571974b421bfe12c576f26328397ee644bb3ac4",
+      "frames": 21867,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.49585,
+      "bytes": 87644
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/boots-leather-step-01.wav",
+      "sha256": "5b0de415a95f7ad5ef4541d8142415587b2898c43ac26a45862cf14756894a06",
+      "frames": 29895,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.677891,
+      "bytes": 119756
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-clay-uncork-01.wav",
+      "sha256": "97ee737089a5dc3e918b98ca3a0c1b8f43e83f71cb8911530cf378dca7efda2d",
+      "frames": 16117,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.365465,
+      "bytes": 64644
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-glass-cork-01.wav",
+      "sha256": "def1357208b9283a570af8130de7a73f522ce12f6ff869d6f3bbc1411420fac9",
+      "frames": 21571,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.489138,
+      "bytes": 86460
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-glass-cork-twist-01.wav",
+      "sha256": "9c1fcef23ad844f0066801fb53527d0358800b3f0d16f1e7f86fa1dfc8997102",
+      "frames": 27536,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.624399,
+      "bytes": 110320
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-glass-uncork-01.wav",
+      "sha256": "af8a6f3fde9764856cbd1dde6749912876764e2c2cb34a5b72f97ee6c476f3b4",
+      "frames": 21113,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.478753,
+      "bytes": 84628
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-pills-shake-01.wav",
+      "sha256": "b80072d57bd55a302ed801083aab5cf1c11c20acf0f67739aa4711cac051d620",
+      "frames": 12315,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.279252,
+      "bytes": 49436
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-pills-shake-02.wav",
+      "sha256": "bb3f015d7d941780631a2a77d96f16b469b087e88ea8c3ae011298e9b8c45c99",
+      "frames": 11825,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.268141,
+      "bytes": 47476
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-plastic-lid-screw-01.wav",
+      "sha256": "979d39421c9aa33396e3342e59f62e1014b46c8c223cdfcffbf9fcca347a6fd3",
+      "frames": 51114,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.159048,
+      "bytes": 204632
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/bottle-plastic-lid-unscrew-01.wav",
+      "sha256": "6147270674f9fe3597daa6cefeb4136c06df79a29317bfe857fa63894eb08083",
+      "frames": 55421,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.256712,
+      "bytes": 221860
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/chimes-wood-rattle.wav",
+      "sha256": "4b62c715ef1767b6d180d81f9a65738f9777bb7f0f13a24eb31533954a9a3171",
+      "frames": 4210688,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 95.480454,
+      "bytes": 16842970
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/cloth-pouch-shake-01.wav",
+      "sha256": "96e0cb2529817e56bb4c967fa0bdd42192e71fca76164c706263d5a0e7c302b6",
+      "frames": 21141,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.479388,
+      "bytes": 84740
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/cloth-pouch-shake-02.wav",
+      "sha256": "1441af6eb1907eb85788bbab993524dda0070144a91c74ad9221d6c056476f92",
+      "frames": 19972,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.45288,
+      "bytes": 80064
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/coin-spin-fall-01.wav",
+      "sha256": "c22f51e651107b62b203ed093d709a914a22715e81a0189b102e747a2f4a0722",
+      "frames": 63279,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.434898,
+      "bytes": 253292
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/coinflip-01.wav",
+      "sha256": "60c652aca20c60e4fa6efe086f061bc52ddc66d7728dd23d9b625b7e6485a96c",
+      "frames": 15533,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.352222,
+      "bytes": 62308
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/coins-shake-01.wav",
+      "sha256": "11c1eb2f1052e83e50d7cd73454104cd684041a4c78f2500001b3bb75b46c290",
+      "frames": 52403,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.188277,
+      "bytes": 209788
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/compressed-air-spray-01.wav",
+      "sha256": "24439d722c11958197d39a351d6e26ba34c10df438f91e9c811e1e58b15f1135",
+      "frames": 25480,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.577778,
+      "bytes": 102096
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/compressed-air-spray-02.wav",
+      "sha256": "d5264863576370a549a5b2f321838f9f53680055d7ef9917b4acfde6bf1d7b9b",
+      "frames": 88180,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.999546,
+      "bytes": 352896
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/cover-paper-tear-01.wav",
+      "sha256": "2df88e5c0c0fce2b4ca056cbd80ddd0d8725355a3092b45205b63ecb060a02a8",
+      "frames": 55663,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.2622,
+      "bytes": 222828
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/cover-paper-tear-02.wav",
+      "sha256": "c53235914ff3cf0bf0afe244f2dc5aaf752eac1bd49ff51db0ae076b00351081",
+      "frames": 61160,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.386848,
+      "bytes": 244816
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/drawer-close-01.wav",
+      "sha256": "c929e52f2f77be075cb2a691f72988832906a820d2c1e8a9edfe5aae27051a4d",
+      "frames": 31730,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.719501,
+      "bytes": 127096
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/drawer-open-01.wav",
+      "sha256": "ad0e4a6a5da53a3642b0a1d3819b0e057a2e80e66780b91ebe2ff888d3d8225f",
+      "frames": 70920,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.608163,
+      "bytes": 283856
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/floor-creak-01.wav",
+      "sha256": "565bd04de41d915c2ff7eb875f2a0b965e1b3688607215f7820ca9ca80a14b41",
+      "frames": 28576,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.647982,
+      "bytes": 114480
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/handcuffs-metal-lock-01.wav",
+      "sha256": "5f2b35490e8e5976cd460f496fc6784f8ab7446706172c19ab7e18c7ef8b68cd",
+      "frames": 26488,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.600635,
+      "bytes": 106128
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/handcuffs-metal-lock-02.wav",
+      "sha256": "42ebc1c0759cf75f006c2b55f061b91c57d81f02d3f93d62411972cb5584b44e",
+      "frames": 35027,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.794263,
+      "bytes": 140284
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/handcuffs-metal-open-01.wav",
+      "sha256": "02285c82c5c7d4649bf09de739163ea671c626dbdcb665ee9797f3b33893be12",
+      "frames": 41602,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.943356,
+      "bytes": 166584
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/handsaw-knife-scrape-01.wav",
+      "sha256": "8d8ad4556773328be1411a3e3c3b6916b6610f2ca5f49eafd77028a21f410a6e",
+      "frames": 33943,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.769683,
+      "bytes": 135948
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/handsaw-knife-scrape-02.wav",
+      "sha256": "934bdd13292e664ef6fc174711a9ff19db2391d84c906256236fefb4d7e7c320",
+      "frames": 21411,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.48551,
+      "bytes": 85820
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/handsaw-sawing-wood-01.wav",
+      "sha256": "240ef0f9e186379cd8ad07e8299026d585bd6e90ec0ed7d145169bbb00436728",
+      "frames": 284197,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 6.444376,
+      "bytes": 1136964
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/keyhole-lockbox-insert-01.wav",
+      "sha256": "64e8e246cf97792714e71832610964f2542b70aa8ce98f4d1103c38f01a02502",
+      "frames": 38537,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.873855,
+      "bytes": 154324
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/keyhole-lockbox-remove-01.wav",
+      "sha256": "cf7feb0e78fd0f74205f0785d158e6ac7b374cb3c000767ae3c001363de35f9b",
+      "frames": 33572,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.76127,
+      "bytes": 134464
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/keyhole-lockbox-turn-01.wav",
+      "sha256": "8a534c1cecba50a61ad031bb4fd2a2d085adb547b4652b960ec4e4fccc9bfb69",
+      "frames": 40716,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.923265,
+      "bytes": 163040
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/knife-sheathe-01.wav",
+      "sha256": "860b98f0f974bfddb2cbee9ab9f2676770c3a747d7c17398bd5b5c679822b428",
+      "frames": 27346,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.620091,
+      "bytes": 109560
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/knife-unsheathe-02.wav",
+      "sha256": "9cb559bcd1a1c0093a716b443f085cbd090d0c4c889afdca430e05a3e5d373a3",
+      "frames": 21041,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.47712,
+      "bytes": 84340
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/lighter-light-01.wav",
+      "sha256": "bbfae558335d51dd3ed31eb7e0ffe5582e7c12a7ad78e989839482a1a4bcd819",
+      "frames": 14331,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.324966,
+      "bytes": 57500
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/match-light-01.wav",
+      "sha256": "328c652eec7f5cbe6d63a3bc29d973e7391dca9d10da323a0cc37b994c02c536",
+      "frames": 33466,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.758866,
+      "bytes": 134040
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-fork-scrape-01.wav",
+      "sha256": "a2efe30d47aaf3f72083e07156f8da064318f32dbce84a325072b3e913e41a45",
+      "frames": 62124,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.408707,
+      "bytes": 248672
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-fork-scrape-02.wav",
+      "sha256": "4d5533f8edb613e637358606993fe4bd6c959298f0edc3308f17368537d7b9eb",
+      "frames": 38750,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.878685,
+      "bytes": 155176
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-hammer-hit-01.wav",
+      "sha256": "5e3f5d77f72d5d700f8dd09e70f217de852f793e64056c7770618f59bf494d88",
+      "frames": 89729,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 2.034671,
+      "bytes": 359092
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-hammer-hit-02.wav",
+      "sha256": "867f94bfb19e7fb43ccc4a06147d1c259d9f36129afa3ff441cfcffe13a786de",
+      "frames": 70622,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.601406,
+      "bytes": 282664
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-knife-scrape-01.wav",
+      "sha256": "80a8a2647f9ac8dfa5709b75563cda48a8c815725094de6107201d65815c9e7a",
+      "frames": 100686,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 2.283129,
+      "bytes": 402920
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-knife-scrape-02.wav",
+      "sha256": "8ecde2b02dd24529b706fb03d5dfeb46352ecc239a5f56d534118f9a87faaa33",
+      "frames": 111186,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 2.521224,
+      "bytes": 444920
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/metal-knife-scrape-03.wav",
+      "sha256": "382883e307140a7fe3a8460a11132ec6ce9c38c40938ee580cda8c2ecb0d4151",
+      "frames": 52937,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.200385,
+      "bytes": 211924
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/mud-steps-01.wav",
+      "sha256": "4893ff410db9277e430fb9c59ca95d893b2f0b99f53dc2b9915d107ff15e887e",
+      "frames": 186757,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 4.234853,
+      "bytes": 747204
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/mud-steps-02.wav",
+      "sha256": "a29ed34af317d1a02469730b82cd7a5d3de0bf444e48b9eedf0994cfa42ce4e3",
+      "frames": 106284,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 2.410068,
+      "bytes": 425312
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/mud-steps-03.wav",
+      "sha256": "28cc4a87724af470004fab1387177d6b7b9e71e4d38c3b99fec3101a2053d393",
+      "frames": 57543,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.30483,
+      "bytes": 230348
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/mud-steps-04.wav",
+      "sha256": "40abdbe1ac170bbe429decd656cab7939939a87a3102672db2f67a2a5a10b839",
+      "frames": 60448,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.370703,
+      "bytes": 241968
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/mud-steps-05.wav",
+      "sha256": "1963e834ad12d97aca880412f3a2c51e5bd2fc0cf6c1ef86c2c3b87b8178be58",
+      "frames": 52112,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.181678,
+      "bytes": 208624
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/paralyzer-discharge-01.wav",
+      "sha256": "8eaee5635e55ba4fe344f776e1b1830aa17501510ab9eb55a9fb1ba0dc82f827",
+      "frames": 40563,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.919796,
+      "bytes": 162428
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/paralyzer-discharge-02.wav",
+      "sha256": "37928eeef6c7711bfefaeaf21e8b9a7650bbabba2607c18cc5737cc9aa28eadc",
+      "frames": 59067,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.339388,
+      "bytes": 472766
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/plastic-bag-drop-01.wav",
+      "sha256": "65c1353ba9d673d8af0ef6e65298ae764d76b7cdbf1376470b29260657860566",
+      "frames": 22125,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.501701,
+      "bytes": 88676
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/plastic-bag-drop-02.wav",
+      "sha256": "accfa3d663a99c0e3ab9d3d0b391eadf630252df3180167c70095bafd2790124",
+      "frames": 24385,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.552948,
+      "bytes": 97716
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/plastic-bag-pickup-01.wav",
+      "sha256": "c51ead1513ac5564dc2af5836bfb380d1b1e6b153eda442d0f82aab8f0c17ec8",
+      "frames": 30508,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.691791,
+      "bytes": 122208
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/plastic-bag-pickup-02.wav",
+      "sha256": "3d9ca392e88218870570fa6b860c675ffcfb223854b8326cb460ac3865f8cc3e",
+      "frames": 32338,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.733288,
+      "bytes": 129528
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/quiver-leather-squeeze-01.wav",
+      "sha256": "e6c1f778db402d02aa20cbbb904fe4f7192fddda91d89ff70d818444a91bdc58",
+      "frames": 20052,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.454694,
+      "bytes": 80384
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/quiver-leather-squeeze-02.wav",
+      "sha256": "f33ecdc45a63fff9ae019319674a737d1bd40b2247ee73b384704d3acc451446",
+      "frames": 60230,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.36576,
+      "bytes": 241096
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/scissors-close-01.wav",
+      "sha256": "9b40bb3cb4e5ebc0acf74e3cee3d8bb88f501aa4c65646c469711be35c030e96",
+      "frames": 7947,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.180204,
+      "bytes": 31964
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/seax-sheathe-01.wav",
+      "sha256": "a17c51bfdbf248eddd7472fe320ecb9f6136ad5a1eadc49cfab916332827cab4",
+      "frames": 18186,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.412381,
+      "bytes": 72920
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/seax-sheathe-02.wav",
+      "sha256": "9bda95237c53557200548c977b2927fcb8aa17cfad51388be58d9795703af4d7",
+      "frames": 43844,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.994195,
+      "bytes": 175552
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/seax-unsheathe-01.wav",
+      "sha256": "d03e39f47367530c6cb251f8be3b7a21f15c1fc68cb204c5077456e3b45309d4",
+      "frames": 21995,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.498753,
+      "bytes": 88156
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/seax-unsheathe-02.wav",
+      "sha256": "c9a69a0631f7c094a4c9a0c388979858a3f5642564062783770b15b8fc28f570",
+      "frames": 22538,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.511066,
+      "bytes": 90328
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/sheath-squeeze-01.wav",
+      "sha256": "f8736ab0f790f7e23014b32cfec3993244425b0af8937495baffb9f40514de85",
+      "frames": 38540,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.873923,
+      "bytes": 154336
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/soil-steps-01.wav",
+      "sha256": "f776fc8c849646faa6b1058652326845d6a69393bc8447354f80b201c4c7e4ce",
+      "frames": 55457,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.257528,
+      "bytes": 222004
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/sword-clash-01.wav",
+      "sha256": "58072bf9c80d84a37c4cfaeb694659dad3b5c4ecd24e2f7fc1e7c2fcdc7fc325",
+      "frames": 58877,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.335079,
+      "bytes": 235684
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/sword-clash-02.wav",
+      "sha256": "6c8d3a0ca3daa0d8544848f847d879e17f60b49ab360507d7466f4fc42fbd0d5",
+      "frames": 57022,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.293016,
+      "bytes": 228264
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/sword-clash-03.wav",
+      "sha256": "2fb00a674fc987ef8aeca008c6b3987e0df9b0c11a81fc892ade97c59534b188",
+      "frames": 35189,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.797937,
+      "bytes": 140932
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/sword-clash-04.wav",
+      "sha256": "500ecab696085197f238d527b07ef7a9583a99d9ea28364f0a60942b5a40b059",
+      "frames": 58425,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.32483,
+      "bytes": 233876
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/sword-clash-05.wav",
+      "sha256": "3eb34d29cbc2f16d9a385ebebe36eb33fde2ffcab5c8fcf72429434b35df97e9",
+      "frames": 33641,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.762834,
+      "bytes": 134740
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/tin-whistle-whoosh-01.wav",
+      "sha256": "8ac3354d54c8f3bfce39810a9ef821490eabba77d4fe10da504b2e0a61ab569d",
+      "frames": 21135,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.479252,
+      "bytes": 84716
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/tin-whistle-whoosh-02.wav",
+      "sha256": "6ecd0cfa25f5598f5137260a0abcec7c9140ef31e4c12d2f3c7808b1e5538b16",
+      "frames": 21782,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.493923,
+      "bytes": 87304
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/tube-plastic-whoosh-01.wav",
+      "sha256": "6bf539745db12b4b546bb8bb1ab2f75ccf403db80c07fc8f473fa288d0d428b9",
+      "frames": 14848,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.336689,
+      "bytes": 59568
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/tube-plastic-whoosh-02.wav",
+      "sha256": "2ba001b889f1465d949b5531e7c9f61425a0f81d2a40febe3bdb4e449e99c190",
+      "frames": 17675,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.400794,
+      "bytes": 70876
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/vial-glass-close-01.wav",
+      "sha256": "e333a5ea7506025adb604eeb80cf6adb366f6b187cf193481a9af38c7e240a6a",
+      "frames": 21944,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.497596,
+      "bytes": 87952
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/vial-glass-open-01.wav",
+      "sha256": "d5b8c9d6967a2a731058bfc4c01a3e9c8ca549ce40bc02a3c3d88c55bbf6cb8d",
+      "frames": 15514,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.351791,
+      "bytes": 62232
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/vial-glass-uncork-01.wav",
+      "sha256": "ed873427b5b41827e904f7bdc75bd41147d9466d1c46a641b1bbaec1ebd644f4",
+      "frames": 22082,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.500726,
+      "bytes": 88504
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/water-drop-01.wav",
+      "sha256": "999b0667e48503ff8e5e6effbcacc49f1fc88e64f05c96b37f66ae166b2c7238",
+      "frames": 15272,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.346304,
+      "bytes": 61264
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/water-drop-02.wav",
+      "sha256": "6dfd259c7375e7df9756f019b05182af72fff418295dd65c3a35223e8e20093e",
+      "frames": 17550,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.397959,
+      "bytes": 70376
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/water-drop-03.wav",
+      "sha256": "e66ce053a9c8b3a64d26f733310d3c4a62d582124af1c63f9af310bd847dd87b",
+      "frames": 26151,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.592993,
+      "bytes": 104780
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/water-pour-01.wav",
+      "sha256": "c2c1ad4d138873a803feade2d5e080ae169ba24edc2d9c388cdfc002f766d9f6",
+      "frames": 71010,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 1.610204,
+      "bytes": 284216
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/water-vial-fill-01.wav",
+      "sha256": "6f1b325dcb28e726296185fcd3462b08ed77373559e4f6afd61ac0529e67d6d3",
+      "frames": 101047,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 2.291315,
+      "bytes": 404364
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/wood-bowl-spoon-01.wav",
+      "sha256": "0f81202c6959e852abb3ff49b1b1e067e6a5e4f5235ca4d939a461f4864d3404",
+      "frames": 35284,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.800091,
+      "bytes": 282460
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/wood-bowl-spoon-02.wav",
+      "sha256": "fb2799e315118e1e9cab88a7396350fd472bbbf28bb2461c5b9332ec73da38f0",
+      "frames": 26347,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.597438,
+      "bytes": 105564
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/wood-bowl-spoon-03.wav",
+      "sha256": "db4bff6480fd6fe00fe1526a876300f4798a0087847d675b87ba11d6d1e0dc32",
+      "frames": 30762,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.697551,
+      "bytes": 123224
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/wood-bowl-spoon-04.wav",
+      "sha256": "a6e953f2a456c9ff54b15503d2cdaaeac677b931aa39ad144baaadfe47c4f2f0",
+      "frames": 26068,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.591111,
+      "bytes": 104448
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/wood-twigs-break-01.wav",
+      "sha256": "383c87c96cf30a207a9922f16768b1bd5138d7fd66bb7f4c2ff4e15e058b1803",
+      "frames": 17575,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.398526,
+      "bytes": 70476
+    },
+    {
+      "path": "Tinysized SFX/sfx-cc0/wood-twigs-break-02.wav",
+      "sha256": "444587434b25e876f34a585154f5bc339f120aee5edcc9c6605aca415995b354",
+      "frames": 33632,
+      "rate": 44100,
+      "channels": 2,
+      "format": "WAV",
+      "seconds": 0.76263,
+      "bytes": 134704
+    },
+    {
+      "path": "Some Sounds 2/000.wav",
+      "sha256": "2f9d51195e2e51f7dbc68ec468c35591f8c4507acd42405ebd927bb9384f7e96",
+      "frames": 44144,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.000998,
+      "bytes": 89024
+    },
+    {
+      "path": "Some Sounds 2/001.wav",
+      "sha256": "e52ddfa6acd2c63c6606eb14f40d2618652d1a408aea43127c7e85951f35804a",
+      "frames": 32266,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.731655,
+      "bytes": 65268
+    },
+    {
+      "path": "Some Sounds 2/002.wav",
+      "sha256": "977a7487b44cdf088b90ff61f477d0cbe852e42b50af9864b347ab598ad93bfc",
+      "frames": 20749,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.470499,
+      "bytes": 42234
+    },
+    {
+      "path": "Some Sounds 2/003.wav",
+      "sha256": "857c292d5299f5737aa798bd2d7ab861b11580ff051945efa5e4cb9b995360dd",
+      "frames": 6396,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.145034,
+      "bytes": 13528
+    },
+    {
+      "path": "Some Sounds 2/004.wav",
+      "sha256": "3886e53ebf50f020c94e08780594ff598c97394638b7d1148577f5ebba2d2f68",
+      "frames": 10825,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.245465,
+      "bytes": 22386
+    },
+    {
+      "path": "Some Sounds 2/005.wav",
+      "sha256": "79848b7eaa7ebd42067130d270fd06f7a11a664248876b85fb7ad769318ad1f6",
+      "frames": 5985,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.135714,
+      "bytes": 12706
+    },
+    {
+      "path": "Some Sounds 2/006.wav",
+      "sha256": "0913ed83392d55d1df1783508f1c9bebed9f7f44ffff37f33c8ffcc195ad5118",
+      "frames": 11251,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.255125,
+      "bytes": 23238
+    },
+    {
+      "path": "Some Sounds 2/007.wav",
+      "sha256": "8960ed788bbc47044c26ad06542f6ef8f7ad02f47dd6cb252e6e28d83dbbd318",
+      "frames": 8275,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.187642,
+      "bytes": 17286
+    },
+    {
+      "path": "Some Sounds 2/008.wav",
+      "sha256": "2bb089c8795ad17842661920d16a33f697e26ec903df1ff3063413ecc848b966",
+      "frames": 6566,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.148889,
+      "bytes": 13868
+    },
+    {
+      "path": "Some Sounds 2/009.wav",
+      "sha256": "ee8986fbf4b41b7ddf22bbf9c0f391ea373a90fff9e373c8ed76a646deb01c1d",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/010.wav",
+      "sha256": "a0373211698f5e9e2eb8cb83580576dce3b76d8d3fbcb7c4eb1caf8331608c16",
+      "frames": 41250,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.935374,
+      "bytes": 83236
+    },
+    {
+      "path": "Some Sounds 2/011.wav",
+      "sha256": "7aecb3e54f3c28a1caeb71332a2a40e6bb41dff63a4aa6824e6972528acd8824",
+      "frames": 6083,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.137937,
+      "bytes": 12902
+    },
+    {
+      "path": "Some Sounds 2/012.wav",
+      "sha256": "0ecad27798906cd6c71f34b5ec4f9639adbf7ba6b75e0f96085944b0a3fb89ee",
+      "frames": 6928,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.157098,
+      "bytes": 14592
+    },
+    {
+      "path": "Some Sounds 2/013.wav",
+      "sha256": "3943b23827231cadd1f49c4d647a0c3317bec837b223bcf30f11ea5b3f95be0a",
+      "frames": 8323,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.18873,
+      "bytes": 17382
+    },
+    {
+      "path": "Some Sounds 2/014.wav",
+      "sha256": "4070cf0aff0ae6e9d9b90c2412ddfa5201ed1f37350a2b26931b4e4abc7cb269",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/015.wav",
+      "sha256": "6eb2a0d98571db51aebe3502289c6f0fb805fcbec90ad84b5020b162feaba4df",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/016.wav",
+      "sha256": "2fd14b076a2634765c5940c00e594df21f40da9253e772ce47495f5fde6f764f",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/017.wav",
+      "sha256": "0ca4b688919308f012bc4b3526a0e7ec31317ba5fd7bd81c08f5b012db058df5",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/018.wav",
+      "sha256": "6c74d51babff150f9729470ece56e3733b918b99c1a21e0fd25aeef32f39b153",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/019.wav",
+      "sha256": "504768636cf448ad73c2eb289acceabba22f1310ca796dd334a3c130037b2cda",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/020.wav",
+      "sha256": "49a65b67919fff439baf30fd71444416ac3f6e39906e9db1c9efd603f0fd38fa",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/021.wav",
+      "sha256": "cd9f6168f7b9169cd7e8b0b4783054790d32aaeaa223ec2d73d4d2235e58e238",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/022.wav",
+      "sha256": "dd33c1860d362b801ecacf9ed089480cc374a7bec54d82db1604dad5cc5c744a",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/023.wav",
+      "sha256": "d6fd2daf28107c9c6ff83e49db57d3e88dbc944d013a5b4a30b2748b0de83fa3",
+      "frames": 27607,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.626009,
+      "bytes": 55950
+    },
+    {
+      "path": "Some Sounds 2/024.wav",
+      "sha256": "ee8a2245fb74690648cd5590389c12b558793b2f499b7ef1800f0db344b73a4a",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/025.wav",
+      "sha256": "af1fd6f15ef5a97f80b6e07fa4741a9cbb4639301c20160708b44a79599d54c3",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/026.wav",
+      "sha256": "519db2e1c2701307a98fc6dbf9a120820f5569b1ccb52cb6673494c0de8d3fc0",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/027.wav",
+      "sha256": "df363968bc1c597d160033014335e7bd027927c15e0dcbefb528902ee1d4d5a0",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/028.wav",
+      "sha256": "4ea7d35a77e9f3d6926347d3155c791e68f5428e596900d6c60a109cbd8ec251",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/029.wav",
+      "sha256": "296e60b1422e1c7c48034e5478a3fa4e1a78ecf5da29eb3c9a73a0e1acc242ec",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/030.wav",
+      "sha256": "5985e612cd1a9a70707d5c3ab1960c1a9faf3359de47088bc110e2e060e78c87",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/031.wav",
+      "sha256": "9dbcfefcb75eb66d46e4a2cdc54b6a900603075a23505ce2cf44ddbe587fabce",
+      "frames": 27607,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.626009,
+      "bytes": 55950
+    },
+    {
+      "path": "Some Sounds 2/032.wav",
+      "sha256": "6e09a62c05ed71b125a2ed37773a73da7ed7d2ddcbd596da2da62af460d62cad",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/033.wav",
+      "sha256": "a12ceef5b90a9b3fef4cafaacc8cffb8c136573c437d428305cfa2d496e62e43",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/034.wav",
+      "sha256": "858e41847f33acabcb7845a65aa3d4f30bae4048ff97463a0a3d0842d5d4e4a3",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/035.wav",
+      "sha256": "7f1aab82481b109ac4e53d9c9129d72f128cdfde44c4b2ebc012ff52dd2c9f4b",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/036.wav",
+      "sha256": "8a08136cf94295762232b22c53afb5aa53166ea594dbdabda044069211b3142c",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/037.wav",
+      "sha256": "c5822bd6743de6e54dd91a15c4305168bb1347e8ed27577065be45d037cacdef",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/038.wav",
+      "sha256": "be0a9500c48ac012df93b7fd22004dc80f4f8e0b1aed6b505867753a1bafedb2",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/039.wav",
+      "sha256": "19cb6a37229c3d1a2f6187da97c3d5e9aed8ddd15b8052268e17bfb7dfa80126",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/040.wav",
+      "sha256": "ffdd883199d01a4febdeb52249a5f939eb2325c40fd474adffe84e970bc25ca5",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/041.wav",
+      "sha256": "88e7a6237004e8e71f7c6cf783f232dc89a5229620fa588f859f022f97bb60fc",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/042.wav",
+      "sha256": "50df1885b3c73ad22c1e56eb4d80a3722bb4c739d95865842d8b4df4807dfe36",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/043.wav",
+      "sha256": "da933ec3dbd489466be572739f82bf6cf1066a12d08b75d486c5adeb1656f5a8",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/044.wav",
+      "sha256": "73eb099c058ef8e528ae0b2b09ad2cc4f859e636868fa1a676d9688aaa3d4d5c",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/045.wav",
+      "sha256": "765a847a365b886d2071815afe011f1bb8f48b78e2d5a73cbf533e2dcb935a46",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/046.wav",
+      "sha256": "3fea970f29215f5b10c1c709cbe69bdf9dd3971fd10e70d6f2329afad06eaa8e",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/047.wav",
+      "sha256": "41f36b5932aa0504395159938c6970a04f4eba502bfd4cb6328955363c35ff08",
+      "frames": 11069,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.250998,
+      "bytes": 22874
+    },
+    {
+      "path": "Some Sounds 2/048.wav",
+      "sha256": "529ca077535440284a3d9956fc6f807648b0242bd9dfb39485038455c0f6f805",
+      "frames": 27607,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.626009,
+      "bytes": 55950
+    },
+    {
+      "path": "Some Sounds 2/049.wav",
+      "sha256": "942ccdda17bf0da78641b575bdd263ae3f4a9cc8af5c561bc938986db413f92e",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/050.wav",
+      "sha256": "ebaef6051d80f8c763100f491777863821856e00f9710b8809d5a34457495c7a",
+      "frames": 66194,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.500998,
+      "bytes": 133124
+    },
+    {
+      "path": "Some Sounds 2/051.wav",
+      "sha256": "1e0c3cc16e4916d60ad4d33cea2e3a5de63da1c47b20eb901b6dc3dbd5820921",
+      "frames": 27607,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.626009,
+      "bytes": 55950
+    },
+    {
+      "path": "Some Sounds 2/052.wav",
+      "sha256": "dee5b9a126e184ac61c9dbd35624e469eb2189a5da1e1d3215507609cf57ca9d",
+      "frames": 38530,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.873696,
+      "bytes": 77796
+    },
+    {
+      "path": "Some Sounds 2/053.wav",
+      "sha256": "cf195575553183e2da6ca6b14a99ab83f12b2c3f3a8576d018bae1fb7ed9f157",
+      "frames": 45642,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.034966,
+      "bytes": 92020
+    },
+    {
+      "path": "Some Sounds 2/054.wav",
+      "sha256": "186c88dd6949b1121aea3ff6189ede0510175718018abddd16b9e078f708d890",
+      "frames": 22731,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.515442,
+      "bytes": 46198
+    },
+    {
+      "path": "Some Sounds 2/055.wav",
+      "sha256": "52863ec6c187db39a35ecd3ccc06d8368f0bd31cf36fa9f6c6e08eaf36451f2f",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/056.wav",
+      "sha256": "2334fc41a09513b877fb768dfefb5e8b8dd7d4147ae32db3b99e7915c3547493",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/057.wav",
+      "sha256": "0b44db009f65f9b3b897cd4acd09685d12347d6c5d4691e52957a864ba364b6b",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/058.wav",
+      "sha256": "0f831e11c251a24158faa8c625c5291a302a871cbf7d79124db5e096baf91d49",
+      "frames": 5557,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.126009,
+      "bytes": 11850
+    },
+    {
+      "path": "Some Sounds 2/059.wav",
+      "sha256": "c76be45a025fd38ff88ce01275545c01d66899ad4b28039c848ccf2b6d444384",
+      "frames": 5557,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.126009,
+      "bytes": 11850
+    },
+    {
+      "path": "Some Sounds 2/060.wav",
+      "sha256": "0573122733979e246ce0e491a296037ca40fae4a2847b9e17c6fe237f1821a7d",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/061.wav",
+      "sha256": "1709973687d6d2d95ff5c258d76b50ceac344a4ffaea7c59518c0e5f301dc125",
+      "frames": 31295,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.709637,
+      "bytes": 63326
+    },
+    {
+      "path": "Some Sounds 2/062.wav",
+      "sha256": "f81e75bd95ca816e8da21353d3b9cc9c5445e8c733210459e5a639ae2b7ad911",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/063.wav",
+      "sha256": "03f78a0a1bd5c7039dc22be59b87772327bcb3f5e115fd73b4197c1eeba077ea",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/064.wav",
+      "sha256": "9d20b7325badff21d59929663be49da01f2092054f1d5bdbc6f5701d6f96c064",
+      "frames": 9113,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.206644,
+      "bytes": 18962
+    },
+    {
+      "path": "Some Sounds 2/065.wav",
+      "sha256": "61e56154c52e036996990d8d58f03b103eb78fa56b72547e0a5dd5de571bb04e",
+      "frames": 55169,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.250998,
+      "bytes": 111074
+    },
+    {
+      "path": "Some Sounds 2/066.wav",
+      "sha256": "84cf499eda11d6abde2b1321388d8b49a69992469ed140750341808865211060",
+      "frames": 44144,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.000998,
+      "bytes": 89024
+    },
+    {
+      "path": "Some Sounds 2/067.wav",
+      "sha256": "e8b1dbb76a42df852fc7559934890fa101a3581d13b83f6cbfe02c34fd4f1d41",
+      "frames": 11549,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.261882,
+      "bytes": 23834
+    },
+    {
+      "path": "Some Sounds 2/068.wav",
+      "sha256": "968c71423cda8043a49693ee479428ecd1139c3661fe5c4af86db9aacb8e8037",
+      "frames": 42870,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.972109,
+      "bytes": 86476
+    },
+    {
+      "path": "Some Sounds 2/069.wav",
+      "sha256": "29e12a61b47723c37cad3ef7340f71452cd93369545c4239085e1a1ee785d71e",
+      "frames": 30791,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.698209,
+      "bytes": 62318
+    },
+    {
+      "path": "Some Sounds 2/070.wav",
+      "sha256": "cc587546a3241a826c0d5894b46437886827dcf85ebc79cafe060475e0a112f4",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/071.wav",
+      "sha256": "a57607b17c114c321b7489e14e4438b193bdb414e0006fcb2f0781a7b8638ba9",
+      "frames": 88084,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.99737,
+      "bytes": 176904
+    },
+    {
+      "path": "Some Sounds 2/072.wav",
+      "sha256": "fa0e5002519df03c73bc871466bb2212b26f33ab46f7eb37a9115c6653e748b1",
+      "frames": 101243,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.29576,
+      "bytes": 203222
+    },
+    {
+      "path": "Some Sounds 2/073.wav",
+      "sha256": "54f91ef6ba63b79d7a0da42e228840345af1b40fa4d224800d6282abd1736d25",
+      "frames": 123360,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.797279,
+      "bytes": 247456
+    },
+    {
+      "path": "Some Sounds 2/074.wav",
+      "sha256": "e045c9ac278b942346c5e05054b8936976b53d43b96e4e101ad91f15b9e9460c",
+      "frames": 121030,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.744444,
+      "bytes": 242796
+    },
+    {
+      "path": "Some Sounds 2/075.wav",
+      "sha256": "e5c8a10da4457c5304681d51641d01cd8b8d4d17f7b3fcfb69fa3944655f27b9",
+      "frames": 69722,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.580998,
+      "bytes": 140180
+    },
+    {
+      "path": "Some Sounds 2/076.wav",
+      "sha256": "ee0231c8dd88bebe7671a0d9da96e130ee476f83bf4f46408b8b03d957b385a2",
+      "frames": 89567,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.030998,
+      "bytes": 179870
+    },
+    {
+      "path": "Some Sounds 2/077.wav",
+      "sha256": "d101f13d016a02d1e448427576e1c28bac7eac6fbe5edc7b9b9e6bdbe2b7491d",
+      "frames": 111580,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.530159,
+      "bytes": 223896
+    },
+    {
+      "path": "Some Sounds 2/078.wav",
+      "sha256": "2ad75a8fc5b113a45947eb12334839669d1050b7b23531ad277cb339908ab83e",
+      "frames": 33433,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.758118,
+      "bytes": 67602
+    },
+    {
+      "path": "Some Sounds 2/079.wav",
+      "sha256": "ab98644ea8b04fb967b45729d32f4fc34da2f502fe791b7dcb2588fca92030bf",
+      "frames": 21421,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.485737,
+      "bytes": 43578
+    },
+    {
+      "path": "Some Sounds 2/080.wav",
+      "sha256": "799ee5b2eff2c65855f72ea7622f460f75e185c1786eca85b964a62bda4b2322",
+      "frames": 63548,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.440998,
+      "bytes": 127832
+    },
+    {
+      "path": "Some Sounds 2/081.wav",
+      "sha256": "318f3f487f775c1ed11f14d07d513bdfe8bd3a4dd3f02075a743bf8d98f8bc31",
+      "frames": 85479,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.938299,
+      "bytes": 171694
+    },
+    {
+      "path": "Some Sounds 2/082.wav",
+      "sha256": "1a9fd15bbc4d61f064079551dab58e39016c90eb8a2421db6f2566b66ea19e05",
+      "frames": 86946,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.971565,
+      "bytes": 174628
+    },
+    {
+      "path": "Some Sounds 2/083.wav",
+      "sha256": "5bb576f72db4e8a79f75b04b702ff6bd7a87312b7bd34b617ad1e11c1e84da24",
+      "frames": 88155,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.99898,
+      "bytes": 177046
+    },
+    {
+      "path": "Some Sounds 2/084.wav",
+      "sha256": "eda730213eb8e91adb85f36691c14f7e08bfaf11b9430a002947cd7137e624ab",
+      "frames": 134743,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.055397,
+      "bytes": 270222
+    },
+    {
+      "path": "Some Sounds 2/085.wav",
+      "sha256": "a423c6c808e9d6c6550258181ece80df6f144f2b54de8157c3b30ef329f561d2",
+      "frames": 104501,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.369637,
+      "bytes": 209738
+    },
+    {
+      "path": "Some Sounds 2/086.wav",
+      "sha256": "790ba82a70da6fce4d0229c138803692ede875e598a7b46156bff18abbf6797c",
+      "frames": 90343,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.048594,
+      "bytes": 181422
+    },
+    {
+      "path": "Some Sounds 2/087.wav",
+      "sha256": "0247482a284450bc2d066888ae4042a5edcfd274cbd3dbabc53e74fef84784fb",
+      "frames": 69493,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.575805,
+      "bytes": 139722
+    },
+    {
+      "path": "Some Sounds 2/088.wav",
+      "sha256": "71b3e7779651479f1ba354d0e11e1e72465312740f7c48dd0159d7ae38cb009d",
+      "frames": 77219,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.750998,
+      "bytes": 155174
+    },
+    {
+      "path": "Some Sounds 2/089.wav",
+      "sha256": "ec2507bcc2050a575abd3a4636cc41f38179dcefa2e0e0bfd9b07485e6bc37e2",
+      "frames": 77118,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.748707,
+      "bytes": 154972
+    },
+    {
+      "path": "Some Sounds 2/090.wav",
+      "sha256": "07c65b65324fcb4f71b8294c9b0614d7e0f9892a1655c10d4c7acc24e050d185",
+      "frames": 63928,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.449615,
+      "bytes": 128592
+    },
+    {
+      "path": "Some Sounds 2/091.wav",
+      "sha256": "02e192b7ca72b6e159b678afc44b304192891c7fc43524f366fe1899e5f3ebb2",
+      "frames": 130705,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.963832,
+      "bytes": 262146
+    },
+    {
+      "path": "Some Sounds 2/092.wav",
+      "sha256": "4c6fab14da696eaed4205e8ad25ea1e0eb26de05607fe17e049eca148890eeff",
+      "frames": 87803,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.990998,
+      "bytes": 176342
+    },
+    {
+      "path": "Some Sounds 2/093.wav",
+      "sha256": "07cbe7b9c83e90a9632ed5d9758a472e993ee5aa54cfca4d9e52fed3e8947b4f",
+      "frames": 94664,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.146576,
+      "bytes": 190064
+    },
+    {
+      "path": "Some Sounds 2/094.wav",
+      "sha256": "5439ec9bbf0af5f49839f958281a5f3b0ffb3e85a2fc86bab85b4380ba3d95b6",
+      "frames": 163894,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.716417,
+      "bytes": 328524
+    },
+    {
+      "path": "Some Sounds 2/095.wav",
+      "sha256": "84f937e07e101b54b38cf661b6f68cc5adde2c68b747f0615b2e2bb104d8c79a",
+      "frames": 82403,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.868549,
+      "bytes": 165542
+    },
+    {
+      "path": "Some Sounds 2/096.wav",
+      "sha256": "2b1d52b4f9eaa9040faa12ec1bc365898468f3847fdab896754be0cf198ad5d3",
+      "frames": 180854,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.100998,
+      "bytes": 362444
+    },
+    {
+      "path": "Some Sounds 2/097.wav",
+      "sha256": "a3f19e6cf37506858a968b10fa83a1ed9873f13ae3cb47d65c556974e261adf5",
+      "frames": 60602,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.374195,
+      "bytes": 121940
+    },
+    {
+      "path": "Some Sounds 2/098.wav",
+      "sha256": "95e1e801036b20ecd082ee2f43bd7fa5346d25692680e16f4d80ec926cd58bdd",
+      "frames": 61435,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.393084,
+      "bytes": 123606
+    },
+    {
+      "path": "Some Sounds 2/099.wav",
+      "sha256": "f5f0f73326be2f039a24c3efdedc8537e8ee31d924e0fa0ac9514ea568f4b4ea",
+      "frames": 73580,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.668481,
+      "bytes": 147896
+    },
+    {
+      "path": "Some Sounds 2/100.wav",
+      "sha256": "41b38f43675de02646eb17fa442125a95d86089013338c69062738b349405bc4",
+      "frames": 182585,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.140249,
+      "bytes": 365906
+    },
+    {
+      "path": "Some Sounds 2/101.wav",
+      "sha256": "5eb428f4688f5ab5e4f6211ccade9e86ffe384553669d84770bf9c85e9dbcdff",
+      "frames": 81401,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.845828,
+      "bytes": 163538
+    },
+    {
+      "path": "Some Sounds 2/102.wav",
+      "sha256": "690a2ed93d0ecd60950dca2924655fc2aa2ab9dc9cf320f44c7973ce43f705ae",
+      "frames": 50057,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.135079,
+      "bytes": 100850
+    },
+    {
+      "path": "Some Sounds 2/103.wav",
+      "sha256": "e568cd62f0dcd44ea5144cea0b3e6134af845129e3ee6bfb8a3d477ae765095d",
+      "frames": 69722,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.580998,
+      "bytes": 140180
+    },
+    {
+      "path": "Some Sounds 2/104.wav",
+      "sha256": "07c3263536a8437614eb043396e398b38905c2f1966310f98b6cfe3b3372f809",
+      "frames": 99049,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.246009,
+      "bytes": 198834
+    },
+    {
+      "path": "Some Sounds 2/105.wav",
+      "sha256": "330fe4b96bf530055b553c905534e21d9f735bed95d020569d216c215370cb03",
+      "frames": 70819,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.605873,
+      "bytes": 142374
+    },
+    {
+      "path": "Some Sounds 2/106.wav",
+      "sha256": "c3b224d6ff17a5532bd378dfbe3615d6b8ac40079303d6426dafded2ec5de211",
+      "frames": 66191,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.50093,
+      "bytes": 133118
+    },
+    {
+      "path": "Some Sounds 2/107.wav",
+      "sha256": "470e71df95b6e6907ac1a344faa36d23846dc2fa9aa4ef756e9423064aef1fb8",
+      "frames": 94423,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.141111,
+      "bytes": 189582
+    },
+    {
+      "path": "Some Sounds 2/108.wav",
+      "sha256": "11237907037f72eb7c6691802567f2c7b8333b2729e6bf609e6318e507a2ba63",
+      "frames": 42438,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.962313,
+      "bytes": 85612
+    },
+    {
+      "path": "Some Sounds 2/109.wav",
+      "sha256": "653ed9aef76c1fb9b2ce10a9013d7e916d48a307b915297fbf6acb1462da092a",
+      "frames": 38468,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.87229,
+      "bytes": 77672
+    },
+    {
+      "path": "Some Sounds 2/110.wav",
+      "sha256": "f41b790e1e377a2a2e912f63a28716eccb7becadcaee30301ee014f981b01afb",
+      "frames": 95308,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.161179,
+      "bytes": 191352
+    },
+    {
+      "path": "Some Sounds 2/111.wav",
+      "sha256": "1f6bac7406edda9609dfbd60e42fcc52ab97678c576573c68f67b380fc68ad12",
+      "frames": 127819,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.89839,
+      "bytes": 256374
+    },
+    {
+      "path": "Some Sounds 2/112.wav",
+      "sha256": "79a0da24913a26ead92eb07ee8d72213d63a24506d60a4c36568ee717972501e",
+      "frames": 119996,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.720998,
+      "bytes": 240728
+    },
+    {
+      "path": "Some Sounds 2/113.wav",
+      "sha256": "427ac5577ea829ad0278ebd1dee95895534c29e39a5758b3ba885b92d1803f26",
+      "frames": 83317,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.889274,
+      "bytes": 167370
+    },
+    {
+      "path": "Some Sounds 2/114.wav",
+      "sha256": "29bec497a04f2bf377f1757b136f06088c1a2d5d9661ef37b423b11716ee4a6f",
+      "frames": 27607,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.626009,
+      "bytes": 55950
+    },
+    {
+      "path": "Some Sounds 2/115.wav",
+      "sha256": "f7341352cea45a228b8378d875a22bc68e41e3d1fc356b9e230b96c96a8977c7",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/116.wav",
+      "sha256": "532ec55ffb321f33c38f56aef0da41ff14eca35f622fbcd9cfc216eb5041b9e2",
+      "frames": 82732,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.876009,
+      "bytes": 166200
+    },
+    {
+      "path": "Some Sounds 2/117.wav",
+      "sha256": "35230e2f06c6413c807e5db4f638c4e893f9da02549fe949a6cb75bbb46ca496",
+      "frames": 44144,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.000998,
+      "bytes": 89024
+    },
+    {
+      "path": "Some Sounds 2/118.wav",
+      "sha256": "b0ad8d623865d32c3aae9b726695ee646e4f994df72ec3e2e1fb8dd7f30fdf61",
+      "frames": 110297,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.501066,
+      "bytes": 221330
+    },
+    {
+      "path": "Some Sounds 2/119.wav",
+      "sha256": "e6e102d514b1230c7f7f89e792454b2b8680b2c16c1b8a7a1483c598e5e12537",
+      "frames": 40012,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.907302,
+      "bytes": 80760
+    },
+    {
+      "path": "Some Sounds 2/120.wav",
+      "sha256": "54a65fa747ea9268062ff887e711848bd374a9163a187b6b17ed2a0c135d7e60",
+      "frames": 50249,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.139433,
+      "bytes": 101234
+    },
+    {
+      "path": "Some Sounds 2/121.wav",
+      "sha256": "46087929dc258d8adb878a9ec44562268850baa6ea1264895530076c3b81d2e2",
+      "frames": 82701,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.875306,
+      "bytes": 166138
+    },
+    {
+      "path": "Some Sounds 2/122.wav",
+      "sha256": "1758bdadce5f28e26855ca3c442ce884d6e6c1b7e28683c0b6c339842137eb72",
+      "frames": 166398,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.773197,
+      "bytes": 333532
+    },
+    {
+      "path": "Some Sounds 2/123.wav",
+      "sha256": "dbbcdbef9c4b02eba6ccb816ed499a0a7acc66e12fa29819ebbf60b3b324a9d5",
+      "frames": 119716,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.714649,
+      "bytes": 240168
+    },
+    {
+      "path": "Some Sounds 2/124.wav",
+      "sha256": "9365295ed4c18312d98115d0ac1f7c97f58754d0ff6bec689c1fbb08ba2de0e9",
+      "frames": 49657,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.126009,
+      "bytes": 100050
+    },
+    {
+      "path": "Some Sounds 2/125.wav",
+      "sha256": "fe56279206777f4a815952557ae6f5aad68098b12b4b7669e97ea8e46ed425eb",
+      "frames": 27607,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.626009,
+      "bytes": 55950
+    },
+    {
+      "path": "Some Sounds 2/126.wav",
+      "sha256": "f2230a800e6e16144eaa857e54daa7e848b02eb5cf186f9983f44798c407bbd7",
+      "frames": 64250,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.456916,
+      "bytes": 129236
+    },
+    {
+      "path": "Some Sounds 2/127.wav",
+      "sha256": "48713405bdc6ae764833c648174677c490cf24c2a508fd67043b7a891798440b",
+      "frames": 60215,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.36542,
+      "bytes": 121166
+    },
+    {
+      "path": "Some Sounds 2/128.wav",
+      "sha256": "f52448f3e9cde9836058a6b05046dee34b3faeda0fdd3fb2901159ab94c01c15",
+      "frames": 66107,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.499025,
+      "bytes": 132950
+    },
+    {
+      "path": "Some Sounds 2/129.wav",
+      "sha256": "2286be9ea03702a6f7cea2c9a399951df533b60faac815dad7bd25d71d0da523",
+      "frames": 50281,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.140159,
+      "bytes": 101298
+    },
+    {
+      "path": "Some Sounds 2/130.wav",
+      "sha256": "0974db85bce36492f9e67d7e7f8ec54587c349f3ba685d12996cb49bfd623cf0",
+      "frames": 82732,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.876009,
+      "bytes": 166200
+    },
+    {
+      "path": "Some Sounds 2/131.wav",
+      "sha256": "7aca0c1fced4b84f235d52099e9495df1d6cea35f3613bd9abae9d8642bbb6c1",
+      "frames": 128287,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.909002,
+      "bytes": 257310
+    },
+    {
+      "path": "Some Sounds 2/132.wav",
+      "sha256": "4ec74dac12f1290414ce77b3fd3fbb5e65152b2d4a50970c1db24f84d45ad6c7",
+      "frames": 140359,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.182744,
+      "bytes": 281454
+    },
+    {
+      "path": "Some Sounds 2/133.wav",
+      "sha256": "bb0fe6524ae3eacb1f73ac04e9b176a7a54ffc0e4ab834d87bc1bf48544aa9d3",
+      "frames": 154394,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.500998,
+      "bytes": 309524
+    },
+    {
+      "path": "Some Sounds 2/134.wav",
+      "sha256": "46a3a9b7971dcd0be39c0c5a44959dffe8f6ff8d2778423e940a8a8931884922",
+      "frames": 137857,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.126009,
+      "bytes": 276450
+    },
+    {
+      "path": "Some Sounds 2/135.wav",
+      "sha256": "d71ecea39700e82751dbf483b0c08061dbe57fddebb4e25535b813820357229f",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/136.wav",
+      "sha256": "6165567efcd3e6714023942d06b13440f3728f07524b66ff9bf8925f3c4fb9a0",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/137.wav",
+      "sha256": "1c8c921973199f23e8a04ee71b05da628f4e8a713e7ea6c97ff1c0135c4033db",
+      "frames": 99269,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.250998,
+      "bytes": 199274
+    },
+    {
+      "path": "Some Sounds 2/138.wav",
+      "sha256": "c3b29a97bdd3c324af411bde6aa7b68550fd7305849a4a74c2fee74af3b716ec",
+      "frames": 77219,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.750998,
+      "bytes": 155174
+    },
+    {
+      "path": "Some Sounds 2/139.wav",
+      "sha256": "4e35a39047d1a9f00d8123a183c413032ca7b6c19dee17f2553a1ab05dccd741",
+      "frames": 66194,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.500998,
+      "bytes": 133124
+    },
+    {
+      "path": "Some Sounds 2/140.wav",
+      "sha256": "7b1591bb3d964df52b94ba2e299c18156a581d23d23a6ca1094560f6251765c6",
+      "frames": 93757,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.126009,
+      "bytes": 188250
+    },
+    {
+      "path": "Some Sounds 2/141.wav",
+      "sha256": "c7266aa8156fd0a9d5d82275739cb8bbb2d28ef442e3ffdd75b7a385cbfadd22",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/142.wav",
+      "sha256": "48a73fda6daf514673444d12883c99bfae92f4578d51376ece246f9d1ec0d3e8",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/143.wav",
+      "sha256": "b8c945676d3adf077918ca161728cce9c0c1f6366df4b6c7e463487003c66ed6",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/144.wav",
+      "sha256": "dc37178d90e3c45d44dac377a2f95e694f6ad167a794c3247c98c168a4a4ef65",
+      "frames": 59579,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.350998,
+      "bytes": 119894
+    },
+    {
+      "path": "Some Sounds 2/145.wav",
+      "sha256": "14444e391aa83e80aee5bd6170629d48f10692698c4b5ad0f43ded17c9b1e605",
+      "frames": 49657,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.126009,
+      "bytes": 100050
+    },
+    {
+      "path": "Some Sounds 2/146.wav",
+      "sha256": "119b31fca7162bffed58a1728ad4cdd21f610fea19e0c476be14000dc3f6fae9",
+      "frames": 183688,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.165261,
+      "bytes": 368112
+    },
+    {
+      "path": "Some Sounds 2/147.wav",
+      "sha256": "a89cd9bc8f2c272b3631150d11fb6fa0cb60988e6e8a9faa037f9085742bb637",
+      "frames": 170932,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.876009,
+      "bytes": 342600
+    },
+    {
+      "path": "Some Sounds 2/148.wav",
+      "sha256": "7d0cb1ebecae1d7c7cf0fb971e74fd16d707d7a64008705d9661721c45991d8a",
+      "frames": 204007,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.626009,
+      "bytes": 408750
+    },
+    {
+      "path": "Some Sounds 2/149.wav",
+      "sha256": "7b24deb41fe4d6bfec90ef312fecc57b04fd4d27a93972bbf130abe986b17840",
+      "frames": 126609,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.870952,
+      "bytes": 253954
+    },
+    {
+      "path": "Some Sounds 2/150.wav",
+      "sha256": "988e427a27ff346dfdfddbf5a6b67224400274886862a36b0bb2c2a21c68dd8f",
+      "frames": 92917,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.106961,
+      "bytes": 186570
+    },
+    {
+      "path": "Some Sounds 2/151.wav",
+      "sha256": "ec538e80ea7e5cd7fb7ac4b90a307b5ef2c71b9ca8902638af7c9abef9605d1b",
+      "frames": 213748,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.846893,
+      "bytes": 428232
+    },
+    {
+      "path": "Some Sounds 2/152.wav",
+      "sha256": "a6db6525eed79b6dc12f8631c188aa555b0dde59edcb76cd0ee8d526ca816d44",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/153.wav",
+      "sha256": "80a4eefd1c0d3092fde73cf6b6d45da8a7a67ac43795558a6f1241d9692be12d",
+      "frames": 44144,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.000998,
+      "bytes": 89024
+    },
+    {
+      "path": "Some Sounds 2/154.wav",
+      "sha256": "905d4b252b1d6cab4564e6b7ad93955874687ddc1cf77e5f52b99bb74ac8ac13",
+      "frames": 77219,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.750998,
+      "bytes": 155174
+    },
+    {
+      "path": "Some Sounds 2/155.wav",
+      "sha256": "181dba45ff670e052d27d49c50ff57d56bfb813066a260b2e41b99aee68cf59f",
+      "frames": 90204,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.045442,
+      "bytes": 181144
+    },
+    {
+      "path": "Some Sounds 2/156.wav",
+      "sha256": "3c9c4cdc18add3852dfbf9faf622bad880835121f211480ed4e3d9d7063eb3b9",
+      "frames": 270157,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.126009,
+      "bytes": 541050
+    },
+    {
+      "path": "Some Sounds 2/157.wav",
+      "sha256": "db2a803d341f1103d74199f281c13880d0983ef557c9b2cdbd874205e5864c21",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/158.wav",
+      "sha256": "e9dd29838ce5685da127b1156d9b30e335e27261f0c4d2a583f817c890cbba9b",
+      "frames": 44144,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.000998,
+      "bytes": 89024
+    },
+    {
+      "path": "Some Sounds 2/159.wav",
+      "sha256": "2a5bd163b16c56ceaa8ec2aff38205d752f98c8546ec772d702ddf59e33f2f6d",
+      "frames": 60682,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.376009,
+      "bytes": 122100
+    },
+    {
+      "path": "Some Sounds 2/160.wav",
+      "sha256": "b7ad671b80a8aa5bb160d0cc44da00bd9fd9abeea2e7a6d29c7b1efe085fc36b",
+      "frames": 74196,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.682449,
+      "bytes": 149128
+    },
+    {
+      "path": "Some Sounds 2/161.wav",
+      "sha256": "e25a87d331568187f1edc5e1f323ca883d5cc70a43a689d5d802a9fb905c29b1",
+      "frames": 241617,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.478844,
+      "bytes": 483970
+    },
+    {
+      "path": "Some Sounds 2/162.wav",
+      "sha256": "0455c38daf638bb2aa1e4498f1e1957b44e02544090c37017951071d231da34d",
+      "frames": 131028,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.971156,
+      "bytes": 262792
+    },
+    {
+      "path": "Some Sounds 2/163.wav",
+      "sha256": "bfb9fe7557437113ecdcd941eee5a4862f19e91477bbb4e7f74fd3d5d14c43fd",
+      "frames": 125840,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.853515,
+      "bytes": 252416
+    },
+    {
+      "path": "Some Sounds 2/164.wav",
+      "sha256": "6650e44dec0a586aa2798e3b3677c330efbac31fec89d0d104798584d8ae240b",
+      "frames": 27502,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.623628,
+      "bytes": 55740
+    },
+    {
+      "path": "Some Sounds 2/165.wav",
+      "sha256": "bdb57a31aca48de2dd61af54b88bbb58db9d0e248daf7ba5ac4a43117d3b39f9",
+      "frames": 71617,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.623968,
+      "bytes": 143970
+    },
+    {
+      "path": "Some Sounds 2/166.wav",
+      "sha256": "9e43b70ec08cf8b2a1bd8408e17f7292bb178cb5c5ef9b145fbbc1e071acd88e",
+      "frames": 16582,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.376009,
+      "bytes": 33900
+    },
+    {
+      "path": "Some Sounds 2/167.wav",
+      "sha256": "18463dab7f0cd5408ec5e21770b5caedbb4b0dc9193e29894800fe9321a8e1b9",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/168.wav",
+      "sha256": "d628b264f6139ace425f28538dfc5caa143a7ef1d6a5b42278b50b98a399a35f",
+      "frames": 363869,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 8.250998,
+      "bytes": 728474
+    },
+    {
+      "path": "Some Sounds 2/169.wav",
+      "sha256": "b5fab3c24804cb4d7ab834c9da9d37562c752a42c6e59aa9aeb52a2d2922d9e9",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/170.wav",
+      "sha256": "d76052c99a41108be8193e17ad112ba3bd7d66a38f32c0834e7c20b52f066057",
+      "frames": 33154,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.751791,
+      "bytes": 67044
+    },
+    {
+      "path": "Some Sounds 2/171.wav",
+      "sha256": "80a3b4e8420a857f70e924becb2c9987c2564af341dfa0a26c95d0b68d929980",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/172.wav",
+      "sha256": "2f72d528fb1a082c952f616171f9d674dd2ec7108474c76a138887d67535f7ea",
+      "frames": 22094,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.500998,
+      "bytes": 44924
+    },
+    {
+      "path": "Some Sounds 2/173.wav",
+      "sha256": "4785a98bb3ecf0570144ea3f1bfebb03f59eeaa176cf23bd57eade5b2ff25330",
+      "frames": 55169,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.250998,
+      "bytes": 111074
+    },
+    {
+      "path": "Some Sounds 2/174.wav",
+      "sha256": "049c75e503b0ce609e8c273681661756422e72485d0e4e051d0abb88f89f5ae7",
+      "frames": 286694,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.500998,
+      "bytes": 574124
+    },
+    {
+      "path": "Some Sounds 2/175.wav",
+      "sha256": "2084a2dd1695db4632da268ee06b1576878f696e2834326e5ccd7ec23e217204",
+      "frames": 286694,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.500998,
+      "bytes": 574124
+    },
+    {
+      "path": "Some Sounds 2/176.wav",
+      "sha256": "787fb47a029d7a4f473128bb894e0878fa26608a1b23fe52df5af655cb4e4cdd",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/177.wav",
+      "sha256": "f6258bf7db6c0bd7d1ed8385ac65a91b08c88c556b7e7a1804cde291f89ad353",
+      "frames": 102739,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.329683,
+      "bytes": 206214
+    },
+    {
+      "path": "Some Sounds 2/178.wav",
+      "sha256": "8063513ed2cae5118a94f2197283c5af2b40de4b450ffc5f2bcf51bd59e36518",
+      "frames": 99269,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.250998,
+      "bytes": 199274
+    },
+    {
+      "path": "Some Sounds 2/179.wav",
+      "sha256": "87ee1ed06174184ed03e7ad7cff407e0c16711ae17535ce6e39d07796fb4b061",
+      "frames": 143369,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.250998,
+      "bytes": 287474
+    },
+    {
+      "path": "Some Sounds 2/180.wav",
+      "sha256": "e510734ca8469ee99a446ee8d58a5e5b01a254ecd8dd3cc9ffcc974e5afa4375",
+      "frames": 341819,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 7.750998,
+      "bytes": 684374
+    },
+    {
+      "path": "Some Sounds 2/181.wav",
+      "sha256": "092fbe626d831d7d3aac0f9bfbd2d794e1786b754d365079e08f4448529267f4",
+      "frames": 33738,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.765034,
+      "bytes": 68212
+    },
+    {
+      "path": "Some Sounds 2/182.wav",
+      "sha256": "0f2d838e7f1975d69daccad1fdb33bde6a3b2bbc5dfe99d2dcc17a2b6e4d1b5c",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/183.wav",
+      "sha256": "8e98c3801310ee5449b70f09d3b2f473cd1d74a2a68b4be4155dd3b5413332bd",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/184.wav",
+      "sha256": "df08cbe0d72ecc794aa0264c859fa3a3d3b0e87269529eb9250d867f14cf3f3d",
+      "frames": 226224,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.129796,
+      "bytes": 453184
+    },
+    {
+      "path": "Some Sounds 2/185.wav",
+      "sha256": "7fd27a8249306797ece28b68b377ad188cd9bbf36dc0e59121bebfdff2047007",
+      "frames": 156068,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.538957,
+      "bytes": 312872
+    },
+    {
+      "path": "Some Sounds 2/186.wav",
+      "sha256": "d4f15c55290b982a5eff051caddfa78e44a29e30cbdd8bd8ac8dac31ea169ef6",
+      "frames": 132344,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.000998,
+      "bytes": 265424
+    },
+    {
+      "path": "Some Sounds 2/187.wav",
+      "sha256": "1b036e38352316682bb773b3e75d37f21419dac96c9d12f5994bf4f3762e1997",
+      "frames": 198494,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.500998,
+      "bytes": 397724
+    },
+    {
+      "path": "Some Sounds 2/188.wav",
+      "sha256": "3bba542b46d1c73b63c896ac0d557b05878270057b96d539a17f46cc8519c46f",
+      "frames": 79857,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.810816,
+      "bytes": 160450
+    },
+    {
+      "path": "Some Sounds 2/189.wav",
+      "sha256": "4e02577683b86b7281b286d5df018c2e8f70a98731f51da5cf5b990754d98d15",
+      "frames": 154394,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.500998,
+      "bytes": 309524
+    },
+    {
+      "path": "Some Sounds 2/190.wav",
+      "sha256": "89fadfa0e514b17ac365bc6044532c567e8bcceebe2324152ce029ee4bbf3fb3",
+      "frames": 55169,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.250998,
+      "bytes": 111074
+    },
+    {
+      "path": "Some Sounds 2/191.wav",
+      "sha256": "593fe84f81f8bc6185dbea9620759d38d1759f44257078602064dc0ac47467e9",
+      "frames": 198494,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.500998,
+      "bytes": 397724
+    },
+    {
+      "path": "Some Sounds 2/192.wav",
+      "sha256": "0cb6d0ed8b2389902e003f478edb07dc4613f5cd2734dfff2dca6b9b5dfe38a9",
+      "frames": 110294,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.500998,
+      "bytes": 221324
+    },
+    {
+      "path": "Some Sounds 2/193.wav",
+      "sha256": "9c3a2707e5c24477d60f05b6ddab2dfcf4aec9ae365fcbc7b1eb624d88d37fd2",
+      "frames": 154394,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.500998,
+      "bytes": 309524
+    },
+    {
+      "path": "Some Sounds 2/194.wav",
+      "sha256": "e92d21d604eac7ca997684b62aa4487b1f6d1dcdc93bd2f1a2863508564df2e7",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/195.wav",
+      "sha256": "3b748efe5c0c5a5e0eb0be8938f9f73bb1b6164f9e4e0a2a2b223f24f6d466ac",
+      "frames": 110294,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.500998,
+      "bytes": 221324
+    },
+    {
+      "path": "Some Sounds 2/196.wav",
+      "sha256": "85b0090ed752f9fe98be72eba4408018091dab4d237522240edd7c0cfcbe01c8",
+      "frames": 220544,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.000998,
+      "bytes": 441824
+    },
+    {
+      "path": "Some Sounds 2/197.wav",
+      "sha256": "98223314dd86ebe336c48ae284caa20899c9c0e1763c97f361e1851afad9c3bd",
+      "frames": 89269,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.02424,
+      "bytes": 179274
+    },
+    {
+      "path": "Some Sounds 2/198.wav",
+      "sha256": "d1dbafa1ed76f82097247197dda45fcdcb5cbb6f98c7b78ad8b968abdeb354da",
+      "frames": 74547,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.690408,
+      "bytes": 149830
+    },
+    {
+      "path": "Some Sounds 2/199.wav",
+      "sha256": "c1b76174ffde856c1baa19bcbc5270675d3d64b530ce81419c0b0a644579a3b5",
+      "frames": 83820,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.90068,
+      "bytes": 168376
+    },
+    {
+      "path": "Some Sounds 2/200.wav",
+      "sha256": "8b919485edecf1c5c5ad491bd43acef5a4c5d435090ea84fa49e7012ec76c6e5",
+      "frames": 44144,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.000998,
+      "bytes": 89024
+    },
+    {
+      "path": "Some Sounds 2/201.wav",
+      "sha256": "6794e36e57e0827d99ac95165f140c10a0638c073a04cdbebd43786b48d0a9df",
+      "frames": 198494,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.500998,
+      "bytes": 397724
+    },
+    {
+      "path": "Some Sounds 2/202.wav",
+      "sha256": "f1dbd8b573ceb9c808bc4a169d84b20300eda3824b1dc4a321b55b2a8293af5b",
+      "frames": 242594,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.500998,
+      "bytes": 485924
+    },
+    {
+      "path": "Some Sounds 2/203.wav",
+      "sha256": "a0245b471c14fdef4b50694e7d4bb8df04ffec82a3e200e90a3d1266e09d9480",
+      "frames": 126832,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.876009,
+      "bytes": 254400
+    },
+    {
+      "path": "Some Sounds 2/204.wav",
+      "sha256": "3f6bb292b8d9f9f1a29e51ee93f152c16038044ba56093fac9cb0c60a497a116",
+      "frames": 143369,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.250998,
+      "bytes": 287474
+    },
+    {
+      "path": "Some Sounds 2/205.wav",
+      "sha256": "c886172d2a62609cc4abeda4c28634e6d9e61cccf847c85bb24cb15cd862a532",
+      "frames": 242594,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.500998,
+      "bytes": 485924
+    },
+    {
+      "path": "Some Sounds 2/206.wav",
+      "sha256": "6664855ab31190c9495b23ba52880d50a31372b7e022d0bc947c27ba79342ba3",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/207.wav",
+      "sha256": "dd664501639cd6507c77bc4d169baa105321cad70473b435ad94bd73111ef6ac",
+      "frames": 288017,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.530998,
+      "bytes": 576770
+    },
+    {
+      "path": "Some Sounds 2/208.wav",
+      "sha256": "c182673b1b6ff0f35cf7d02920ef0b1df20c99a2bd12936597cb9db0187af275",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/209.wav",
+      "sha256": "9bcae0cbc07e432fe4ff5b70971b43e63a5172b13c49a92d79a9075a5a9a10ad",
+      "frames": 132344,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.000998,
+      "bytes": 265424
+    },
+    {
+      "path": "Some Sounds 2/210.wav",
+      "sha256": "4b079886b0e1daeb09574415a8809da1abadf4d592e48d949086735a9aadf6b0",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/211.wav",
+      "sha256": "4e6c99beac9f73ee6d96ef6084c595ea4c31c0b9a9b7de5e161efae805b3ff9c",
+      "frames": 187469,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.250998,
+      "bytes": 375674
+    },
+    {
+      "path": "Some Sounds 2/212.wav",
+      "sha256": "5a70d13af16fc1351043153ba8bf262932a9e7812634e6eaceabc9335eb012df",
+      "frames": 55169,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.250998,
+      "bytes": 111074
+    },
+    {
+      "path": "Some Sounds 2/213.wav",
+      "sha256": "0ab08ec1fefc6496058c2803345afd928c412008768b4f19b70bda9d8d8b7d92",
+      "frames": 105257,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.38678,
+      "bytes": 211250
+    },
+    {
+      "path": "Some Sounds 2/214.wav",
+      "sha256": "abcfd1d0db098cec6146cf729180407c707b42a5af0b4cec0f1d14b050396882",
+      "frames": 138621,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.143333,
+      "bytes": 277978
+    },
+    {
+      "path": "Some Sounds 2/215.wav",
+      "sha256": "735d25bfa33f46410bce767b8295a991ac2d53c35599388619cea14eba29fe1f",
+      "frames": 170321,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.862154,
+      "bytes": 341378
+    },
+    {
+      "path": "Some Sounds 2/216.wav",
+      "sha256": "b75908f4cb13d18322bf883b0a7750a1aa9eac0fa1c823b382714fc8bf0bab86",
+      "frames": 165419,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.750998,
+      "bytes": 331574
+    },
+    {
+      "path": "Some Sounds 2/217.wav",
+      "sha256": "23e0264186f22e688b4eb79d902ac35be16cee0d25d65d8c633bfac2831876a5",
+      "frames": 55169,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.250998,
+      "bytes": 111074
+    },
+    {
+      "path": "Some Sounds 2/218.wav",
+      "sha256": "a2cc67fa6b856135413b4141e8869cf04871cee23da6d98c68a56b00817d7e4b",
+      "frames": 231569,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.250998,
+      "bytes": 463874
+    },
+    {
+      "path": "Some Sounds 2/219.wav",
+      "sha256": "f9fb8b1846f096025591fe0be70165c31df3c460e217e193163d74ee0edb8567",
+      "frames": 154609,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.505873,
+      "bytes": 309954
+    },
+    {
+      "path": "Some Sounds 2/220.wav",
+      "sha256": "4a887c254eb4cbc43adc7837adf598843ce223ca2d9b38f16ccd4c6524d14761",
+      "frames": 224919,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.100204,
+      "bytes": 450574
+    },
+    {
+      "path": "Some Sounds 2/221.wav",
+      "sha256": "9695cbc72694fec3ad40382455a93987984d749ffe2745f45a02c79196fc933e",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/222.wav",
+      "sha256": "0eb91350440b88f01e8c1039b64a3a7c968e49d16db64cd4cc793edf03d1eb6c",
+      "frames": 154394,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.500998,
+      "bytes": 309524
+    },
+    {
+      "path": "Some Sounds 2/223.wav",
+      "sha256": "6de4a1e9ed9d4c521d22b67ac004124f6bd84dda51acc64701d5cd421d1992a5",
+      "frames": 176444,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.000998,
+      "bytes": 353624
+    },
+    {
+      "path": "Some Sounds 2/224.wav",
+      "sha256": "88fa895b7228a1c6f3b29616d74b4ffb29a1d9be2e36aef5200f92438c2cc05f",
+      "frames": 110294,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.500998,
+      "bytes": 221324
+    },
+    {
+      "path": "Some Sounds 2/225.wav",
+      "sha256": "f99f46f664424c2f01b2b0ef1d324a9ccb62b83006c374b9a98ccc75d6cdacbf",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/226.wav",
+      "sha256": "1df749838d3dbc67fd2ea85bbaf886b09c1e120f81b458adbe652eff114c86ff",
+      "frames": 38632,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.876009,
+      "bytes": 78000
+    },
+    {
+      "path": "Some Sounds 2/227.wav",
+      "sha256": "a4ce7648fa503b13ce466ae1d0d4a2b59ced9fff86aea568a935c7078e7761d1",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/228.wav",
+      "sha256": "738b2e99211faaf1776ed7e7551e46c1a527c2f1dcdeaf7afba94f71e7df325b",
+      "frames": 66194,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.500998,
+      "bytes": 133124
+    },
+    {
+      "path": "Some Sounds 2/229.wav",
+      "sha256": "1a893233ac38db5e8e18336fe900d218ca4d4ac71b3627e2fe929780d3ab7d95",
+      "frames": 154394,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.500998,
+      "bytes": 309524
+    },
+    {
+      "path": "Some Sounds 2/230.wav",
+      "sha256": "d5c227afd7c2a9d52eaa16eee36ab20ec1e88f45693afef31599e36a47ed10fb",
+      "frames": 68166,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.545714,
+      "bytes": 137068
+    },
+    {
+      "path": "Some Sounds 2/231.wav",
+      "sha256": "35d308559eebad2cb1e236bd9c0ce30f2aff18920150794a2237a95f1264e4ea",
+      "frames": 220544,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.000998,
+      "bytes": 441824
+    },
+    {
+      "path": "Some Sounds 2/232.wav",
+      "sha256": "01a31dd168c6ff54dcf5dfbae6f5e5bb499c3ed2bfdf5f6df70a8406d5c48feb",
+      "frames": 264644,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.000998,
+      "bytes": 530024
+    },
+    {
+      "path": "Some Sounds 2/233.wav",
+      "sha256": "62242b92bc28dd9045bd097d6f48f284fc37a42848abfe525fffe6e6c601ffb0",
+      "frames": 220544,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.000998,
+      "bytes": 441824
+    },
+    {
+      "path": "Some Sounds 2/234.wav",
+      "sha256": "2c4471f9e94eb4d23cc989c00fe22bf15f3bbd03b3187c28d5d4e1c65384ffd7",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/235.wav",
+      "sha256": "9f48e2ff4b317fd580769a926a5f93dc3cefdc965e354df8fe2276f0e9d1a455",
+      "frames": 198494,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.500998,
+      "bytes": 397724
+    },
+    {
+      "path": "Some Sounds 2/236.wav",
+      "sha256": "112da94696fe53a2551479952117d4e13125851b8a0dac87c9087aafcb4512c1",
+      "frames": 176444,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.000998,
+      "bytes": 353624
+    },
+    {
+      "path": "Some Sounds 2/237.wav",
+      "sha256": "fb8bb9ca25795ed3775f5e959b4a7ce47d3c7a14b085dd658128409727cf3eae",
+      "frames": 176444,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.000998,
+      "bytes": 353624
+    },
+    {
+      "path": "Some Sounds 2/238.wav",
+      "sha256": "f9dbb68a09c43215f770a7334b181d0d3577fc1f155e9d294af630b0c7adecba",
+      "frames": 33119,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 0.750998,
+      "bytes": 66974
+    },
+    {
+      "path": "Some Sounds 2/239.wav",
+      "sha256": "982954084efb9fa72a278a7e69c8fde9231382f701079152fc51745697e55eb4",
+      "frames": 264644,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.000998,
+      "bytes": 530024
+    },
+    {
+      "path": "Some Sounds 2/240.wav",
+      "sha256": "4dbd4aecf165ef9cd74d06c94c55700552b9f4db69e435f0c28cc3bd9f5863e0",
+      "frames": 198494,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 4.500998,
+      "bytes": 397724
+    },
+    {
+      "path": "Some Sounds 2/241.wav",
+      "sha256": "bd836c31a51d66ed561eeb712110d965a2d553fbf5f88b6e5c4fde3312023296",
+      "frames": 352844,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 8.000998,
+      "bytes": 706424
+    },
+    {
+      "path": "Some Sounds 2/242.wav",
+      "sha256": "f1d258d6456a82580a025dd91ce7bdc20a9380a25a8adc034608e2a3a336c9a2",
+      "frames": 115807,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.626009,
+      "bytes": 232350
+    },
+    {
+      "path": "Some Sounds 2/243.wav",
+      "sha256": "c80c0d79e48366d0d27b2f28ce76fec3295c8c9480239d17a66c9313ca962867",
+      "frames": 77219,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.750998,
+      "bytes": 155174
+    },
+    {
+      "path": "Some Sounds 2/244.wav",
+      "sha256": "ac0ac80afcaebc3a5b37a18e2c4fa5f93f0d11a6b14b425a07ff72bbe9337405",
+      "frames": 159907,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.626009,
+      "bytes": 320550
+    },
+    {
+      "path": "Some Sounds 2/245.wav",
+      "sha256": "22668f93f8dc2fa426dc6601f847da16b0a3f27e4f06a25bea692c5d65c65bbb",
+      "frames": 264644,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.000998,
+      "bytes": 530024
+    },
+    {
+      "path": "Some Sounds 2/246.wav",
+      "sha256": "995db17cfae65e8d582aa92ed41a63d3a100f3f952029058a85aa2f17568184f",
+      "frames": 110294,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.500998,
+      "bytes": 221324
+    },
+    {
+      "path": "Some Sounds 2/247.wav",
+      "sha256": "f456b426a7f145d5ff1be352cc083e0087cabdc85ca4034c915739e8e01d951a",
+      "frames": 110294,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.500998,
+      "bytes": 221324
+    },
+    {
+      "path": "Some Sounds 2/248.wav",
+      "sha256": "372d7ce3529e90b6b61fece5d5ceac1cf22456ea627269e3e946785b19d789e1",
+      "frames": 232443,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.270816,
+      "bytes": 465622
+    },
+    {
+      "path": "Some Sounds 2/249.wav",
+      "sha256": "e89c2a3d38405bfb804f7e9a816ba06a65b9b59187f276af235df843dc91cca9",
+      "frames": 286694,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 6.500998,
+      "bytes": 574124
+    },
+    {
+      "path": "Some Sounds 2/250.wav",
+      "sha256": "7af7aa475a5cca702cad0acd380e720e3f937bac6d0ef8022eb1154a88296177",
+      "frames": 136218,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.088844,
+      "bytes": 273172
+    },
+    {
+      "path": "Some Sounds 2/251.wav",
+      "sha256": "c72ed73b7035e9298a1ed33b98c486b950b4b7601ae169b5e026432f30f3b067",
+      "frames": 172536,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.912381,
+      "bytes": 345808
+    },
+    {
+      "path": "Some Sounds 2/252.wav",
+      "sha256": "78b4c83c5aac2b8518937137761945d0314270a35321f95895803fdaff2cfdd6",
+      "frames": 159907,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.626009,
+      "bytes": 320550
+    },
+    {
+      "path": "Some Sounds 2/253.wav",
+      "sha256": "79b6ea2a27678e4212dc908c41a971007cb67be910c1b9743e086e7d23e8ec4a",
+      "frames": 60682,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 1.376009,
+      "bytes": 122100
+    },
+    {
+      "path": "Some Sounds 2/254.wav",
+      "sha256": "f5b7a3e2ceb0906ed71d763c4133bba24917dfb6e5d4485e9303528f25134503",
+      "frames": 390770,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 8.860998,
+      "bytes": 782276
+    },
+    {
+      "path": "Some Sounds 2/255.wav",
+      "sha256": "33af91023a7cda103aeb74da4a5f89c2c1e6f9f803ec3e33ee447ae8661b83d6",
+      "frames": 111756,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.53415,
+      "bytes": 224248
+    },
+    {
+      "path": "Some Sounds 2/256.wav",
+      "sha256": "ea0c96f7e940289ec6d5eb455cc4e9cccab8371a62113465dbd1e79556d5b8ff",
+      "frames": 88244,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.000998,
+      "bytes": 177224
+    },
+    {
+      "path": "Some Sounds 2/257.wav",
+      "sha256": "7f14ca7b7bfce3a1ece08cf4820666f49663aed288174690477ba0feb9a6388b",
+      "frames": 242594,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 5.500998,
+      "bytes": 485924
+    },
+    {
+      "path": "Some Sounds 2/258.wav",
+      "sha256": "3430fd68a0a02ee011cf48255d2f5a2383812e9e71a41661bd4b4756460ef84b",
+      "frames": 411776,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 9.337324,
+      "bytes": 824288
+    },
+    {
+      "path": "Some Sounds 2/259.wav",
+      "sha256": "a17c9f469ee8d7019a2bd845b5d44c4181df779aa7e61cce18b4e42dcddf015c",
+      "frames": 327727,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 7.431451,
+      "bytes": 656190
+    },
+    {
+      "path": "Some Sounds 2/260.wav",
+      "sha256": "99b2ffcdc04504552d892b992f74cc529d5a1fcb1189cc3b36397b6fc5a69907",
+      "frames": 154394,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 3.500998,
+      "bytes": 309524
+    },
+    {
+      "path": "Some Sounds 2/261.wav",
+      "sha256": "40d93ecb9bb5ae73aa2124fc7b659b9b9978f58fae1fd2ed64308ca5f1469195",
+      "frames": 109989,
+      "rate": 44100,
+      "channels": 1,
+      "format": "WAV",
+      "seconds": 2.494082,
+      "bytes": 220714
+    },
+    {
+      "path": "Spell Sounds/healing.ogg",
+      "sha256": "4600822379d18992e9f526b718395dc752821b6218ca5728fb2d5ea9cf774c6d",
+      "frames": 992250,
+      "rate": 44100,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 22.5,
+      "bytes": 91152
+    },
+    {
+      "path": "Spell Sounds/teleport.ogg",
+      "sha256": "dc4e4d1ca3fff8b2a849df80cc38393abec833987ca9315c82d89738f60e7176",
+      "frames": 363825,
+      "rate": 44100,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 8.25,
+      "bytes": 77353
+    },
+    {
+      "path": "Spell Sounds/electricspell.ogg",
+      "sha256": "c1c3fa48c7c209f8b8abc7423b3bd3f17dc489af3c4a92eb1fa20fe2adc447dc",
+      "frames": 912897,
+      "rate": 44100,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 20.700612,
+      "bytes": 341572
+    },
+    {
+      "path": "Spell Sounds/electricspell2.ogg",
+      "sha256": "5fcb8824064d9dba2e3880d439a44b798ecdc2a58041cd028f094d774302a9a1",
+      "frames": 930305,
+      "rate": 44100,
+      "channels": 2,
+      "format": "OGG",
+      "seconds": 21.095351,
+      "bytes": 215995
+    },
+    {
+      "path": "Fire/fire_sound_effect_0.mp3",
+      "sha256": "aad754eed62c8016023211cf9a187e62f99253f67aa6912b605f99447e6ce3cb",
+      "frames": 368640,
+      "rate": 48000,
+      "channels": 2,
+      "format": "MP3",
+      "seconds": 7.68,
+      "bytes": 127206
+    }
+  ],
+  "originals": [
+    {
+      "source": "https://opengameart.org/content/80-cc0-rpg-sfx",
+      "page": "https://opengameart.org/node/86018",
+      "author": "rubberduck",
+      "bank": "80 CC0 RPG SFX",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/80-CC0-RPG-SFX_0.zip",
+      "original": "80-cc0-rpg-sfx.zip",
+      "sha256": "1c2f06ff4e8563b5b8b745b23cf213c1474142a69bb82bd8f5e10d9b3f7a7bbd",
+      "retrieved": "2026-12-17T19:59:55.170294+00:00",
+      "stored_at": "_sources/80-cc0-rpg-sfx.zip"
+    },
+    {
+      "source": "https://opengameart.org/content/fantasy-magic-spell",
+      "page": "https://opengameart.org/content/fantasy-magic-spell",
+      "author": "Almitory",
+      "bank": "Fantasy Magic Spell",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/fantasy_magic_button_1.mp3",
+      "original": "fantasy_magic_button_1.mp3",
+      "sha256": "b4e5b5c23e111929baccdaaf466fd09a5a26eb197a6b0cc6ca001b07c789a9c0",
+      "retrieved": "2026-12-17T19:59:53.111999+00:00",
+      "stored_at": "Fantasy Magic Spell/fantasy_magic_button_1.mp3"
+    },
+    {
+      "source": "https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx",
+      "page": "https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx",
+      "author": "Vehicle",
+      "bank": "Fantasy Sound Effects (Tinysized SFX)",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/tinysized.zip",
+      "original": "fantasy-sound-effects-tinysized-sfx.zip",
+      "sha256": "7f00e2b1dae15e68db0e1d6096767f03755e9e7c247128afc3e935e63774d7db",
+      "retrieved": "2026-12-17T20:02:13.965313+00:00",
+      "stored_at": "_sources/fantasy-sound-effects-tinysized-sfx.zip"
+    },
+    {
+      "source": "https://opengameart.org/content/some-sounds-2",
+      "page": "https://opengameart.org/content/some-sounds-2",
+      "author": "Ziph",
+      "bank": "Some sounds 2",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/all-in-one_1.zip",
+      "original": "some-sounds-2.zip",
+      "sha256": "30057ef906ed90d065c73b3518df41ed9e9ba9261b3fa9fbe0bf8104b083e226",
+      "retrieved": "2026-12-17T20:03:02.908047+00:00",
+      "stored_at": "_sources/some-sounds-2.zip"
+    },
+    {
+      "source": "https://opengameart.org/content/spell-sounds",
+      "page": "https://opengameart.org/content/spell-sounds",
+      "author": "HaelDB",
+      "bank": "Spell sounds",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/healing.ogg",
+      "original": "healing.ogg",
+      "sha256": "4600822379d18992e9f526b718395dc752821b6218ca5728fb2d5ea9cf774c6d",
+      "retrieved": "2026-12-17T19:59:53.122129+00:00",
+      "stored_at": "Spell Sounds/healing.ogg"
+    },
+    {
+      "source": "https://opengameart.org/content/spell-sounds",
+      "page": "https://opengameart.org/content/spell-sounds",
+      "author": "HaelDB",
+      "bank": "Spell sounds",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/teleport.ogg",
+      "original": "teleport.ogg",
+      "sha256": "dc4e4d1ca3fff8b2a849df80cc38393abec833987ca9315c82d89738f60e7176",
+      "retrieved": "2026-12-17T19:59:55.193868+00:00",
+      "stored_at": "Spell Sounds/teleport.ogg"
+    },
+    {
+      "source": "https://opengameart.org/content/spell-sounds",
+      "page": "https://opengameart.org/content/spell-sounds",
+      "author": "HaelDB",
+      "bank": "Spell sounds",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/electricspell.ogg",
+      "original": "electricspell.ogg",
+      "sha256": "c1c3fa48c7c209f8b8abc7423b3bd3f17dc489af3c4a92eb1fa20fe2adc447dc",
+      "retrieved": "2026-12-17T19:59:57.765711+00:00",
+      "stored_at": "Spell Sounds/electricspell.ogg"
+    },
+    {
+      "source": "https://opengameart.org/content/spell-sounds",
+      "page": "https://opengameart.org/content/spell-sounds",
+      "author": "HaelDB",
+      "bank": "Spell sounds",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/electricspell2.ogg",
+      "original": "electricspell2.ogg",
+      "sha256": "5fcb8824064d9dba2e3880d439a44b798ecdc2a58041cd028f094d774302a9a1",
+      "retrieved": "2026-12-17T20:00:00.104660+00:00",
+      "stored_at": "Spell Sounds/electricspell2.ogg"
+    },
+    {
+      "source": "https://opengameart.org/content/synthesized-fire-sound-effect",
+      "page": "https://opengameart.org/content/synthesized-fire-sound-effect",
+      "author": "Spring Spring",
+      "bank": "Synthesized Fire Sound Effect",
+      "license": "CC0-1.0",
+      "license_urls": [
+        "http://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "file": "https://opengameart.org/sites/default/files/fire_sound_effect_0.mp3",
+      "original": "fire_sound_effect_0.mp3",
+      "sha256": "aad754eed62c8016023211cf9a187e62f99253f67aa6912b605f99447e6ce3cb",
+      "retrieved": "2026-12-17T19:59:55.013559+00:00",
+      "stored_at": "Fire/fire_sound_effect_0.mp3"
+    }
+  ],
+  "excluded": []
+}

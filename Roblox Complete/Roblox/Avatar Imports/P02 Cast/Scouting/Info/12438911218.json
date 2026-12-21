@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 12438911218,
+    "name": "Cyberpunk Sushi Restaurant",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "A random cyberpunk restaurant made by me",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-02-10T11:19:52.907Z",
+    "updatedUtc": "2023-02-10T11:23:54.323Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 80436,
+        "vertices": 71921
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 23,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__structures",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Building",
+      "Restaurant"
+    ]
+  },
+  "creator": {
+    "id": 2350143477,
+    "name": "P_1k4czYT",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 26,
+    "downVotes": 4,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 30,
+    "upVotePercent": 88
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

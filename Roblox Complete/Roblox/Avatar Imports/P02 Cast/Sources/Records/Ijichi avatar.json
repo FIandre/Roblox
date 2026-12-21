@@ -1,0 +1,38 @@
+{
+  "name": "Ijichi",
+  "asset": "5557861053",
+  "url": "https://www.roblox.com/users/5557861053/profile",
+  "rig": "R15",
+  "shirt": 243258214,
+  "pants": 5165293992,
+  "face": 0,
+  "accessories": [
+    {
+      "id": 5163619571,
+      "type": "Hair",
+      "layered": false
+    },
+    {
+      "id": 6965372930,
+      "type": "Face",
+      "layered": false
+    },
+    {
+      "id": 11308949065,
+      "type": "Eyebrow",
+      "layered": true
+    },
+    {
+      "id": 15577572281,
+      "type": "Face",
+      "layered": false
+    },
+    {
+      "id": 71672293710289,
+      "type": "Hat",
+      "layered": false
+    }
+  ],
+  "account": "Ririho258",
+  "record": "Studio HumanoidDescription retrieved using the public profile ID"
+}

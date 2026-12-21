@@ -1,0 +1,114 @@
+{
+  "id": "606769",
+  "name": "Cat",
+  "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/606769/",
+  "section": "Animals",
+  "submitter": "Adverse56",
+  "formats": "dae, fbx, png",
+  "file_count": 18,
+  "aliases": [
+    "kitten"
+  ],
+  "archive": "PC _ Computer - Genshin Impact - Animals - Cat.zip",
+  "archive_sha256": "42c7383c0b52ab82110cd2933f2243a615e3002ddd5b11360021d7c9bdbc4ad3",
+  "source_dir": "Sources/Animals/606769",
+  "provider": "The Models Resource",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "counts": {
+    "png": 16,
+    "dae": 1,
+    "fbx": 1
+  },
+  "files": [
+    {
+      "path": "Cat/Alt 1/Animal_Cat_01_02_Tex_Diffuse.png",
+      "bytes": 89052,
+      "sha256": "4a103cee8c4b3dcd419cfb9f5071c836f3f517db89073425a545c40e9e08e818"
+    },
+    {
+      "path": "Cat/Alt 1/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Alt 2/Animal_Cat_01_02_Ghost_Tex_Diffuse.png",
+      "bytes": 148378,
+      "sha256": "8c4ea880e5f26eba70434515a04f3810e57f7689b7c3cf6b0be92441f61a9b3b"
+    },
+    {
+      "path": "Cat/Alt 2/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Alt 3/Animal_Cat_01_03_Tex_Diffuse.png",
+      "bytes": 106539,
+      "sha256": "0c4dbab6a76dd4ff528b11e65a07bb8f07fce0edac756ed13422f58027bc7bdd"
+    },
+    {
+      "path": "Cat/Alt 3/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Alt 4/Animal_Cat_01_04_Tex_Diffuse.png",
+      "bytes": 183022,
+      "sha256": "63bf68634672f0eb401ccd229b08ce2e451961e389d7131da95f8ead644505ae"
+    },
+    {
+      "path": "Cat/Alt 4/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Alt 5/Animal_Cat_01_05_Tex_Diffuse.png",
+      "bytes": 231448,
+      "sha256": "cfddd00bea75508a78c4cb2844ede2ffc802c37eac7b68f99929bf3aa34c13d9"
+    },
+    {
+      "path": "Cat/Alt 5/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Alt 6/Animal_Cat_01_06_Tex_Diffuse.png",
+      "bytes": 130159,
+      "sha256": "b87e966c9046acd79b8d8d479c692124e6a3fdf4b0c78860d7f3a19de19aae77"
+    },
+    {
+      "path": "Cat/Alt 6/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Alt 7/Animal_Cat_01_07_Tex_Diffuse.png",
+      "bytes": 61298,
+      "sha256": "638c0c20547541fca53bca3564b7c2bc1cd0ca8ba326ed9efc84a208a47cd291"
+    },
+    {
+      "path": "Cat/Alt 7/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Animal_Cat_01_01_Tex_Diffuse.png",
+      "bytes": 95839,
+      "sha256": "2349ceb21377dbb74864c3c53beaa0c62792cf81e6201188ab21f2f982ccd0fd"
+    },
+    {
+      "path": "Cat/Avatar_Tex_MetalMap.png",
+      "bytes": 14599,
+      "sha256": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1"
+    },
+    {
+      "path": "Cat/Cat.dae",
+      "bytes": 1149190,
+      "sha256": "405ad8cf187d6434a345d4e4ffca39d87d0bea0966a39140d7c990870a10a771"
+    },
+    {
+      "path": "Cat/Cat.fbx",
+      "bytes": 257708,
+      "sha256": "4f435c404d051bc115b0a600590eac9dee908feac5a3a9aed0e0516d0513e9e7"
+    }
+  ]
+}

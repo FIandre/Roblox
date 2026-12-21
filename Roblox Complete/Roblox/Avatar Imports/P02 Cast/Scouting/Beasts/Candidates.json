@@ -1,0 +1,202 @@
+{
+  "checked": "2026-12-18T03:36:18+07:00",
+  "status": "HOLD for owner and source review. Public Roblox metadata and thumbnails only. No purchases, model imports or rig tests. Listings do not establish permission to export or reuse.",
+  "sources": "See thumbnails.json for Roblox preview URLs. Each entry cites the saved Roblox Creator Store or Marketplace metadata used for it. Prices and availability can change.",
+  "Mahoraga": [
+    {
+      "id": 16649794476,
+      "preview": "16649794476.png",
+      "observation": "Full standing figure with winged face, wheel above the head and a blade on the right forearm. Check scale, sword reach and whether the wheel can rotate independently.",
+      "name": "Mahoraga",
+      "creator": "hhhinguyuhguguhuh",
+      "url": "https://create.roblox.com/store/asset/16649794476",
+      "type": "Creator Store model",
+      "published": true,
+      "available": true,
+      "free": true,
+      "meshParts": 5,
+      "triangles": 12106,
+      "scripts": 0,
+      "evidence": "Mahoraga details.json"
+    },
+    {
+      "id": 108798891186730,
+      "preview": "108798891186730.png",
+      "observation": "Alternate full figure in a crouch with a wheel and prominent blade. Rig appears in the title only and remains unverified.",
+      "name": "mahoraga mesh rig",
+      "creator": "gagmiddelmanverified",
+      "url": "https://create.roblox.com/store/asset/108798891186730",
+      "type": "Creator Store model",
+      "published": true,
+      "available": true,
+      "free": true,
+      "meshParts": 1,
+      "triangles": 19416,
+      "scripts": 0,
+      "evidence": "Mahoraga details.json"
+    }
+  ],
+  "Merged Beast Agito": {
+    "finding": "Two full public avatars identified via user search and Roblox thumbnails. Both differ from the full AvatarVerse accessory. No complete standalone Agito model verified on the Creator Store. AvatarVerse credits Fantagood. No electric or healing effects verified.",
+    "fullFigureAccessories": [
+      {
+        "id": 136043158578265,
+        "preview": "136043158578265.png",
+        "observation": "Shaded color figure with dark antlers, yellow eyes, orange fur and a curved serpent tail.",
+        "name": "Merged Beast Agito",
+        "creator": "AvatarVerse",
+        "url": "https://www.roblox.com/catalog/136043158578265",
+        "type": "Back accessory",
+        "listedRobux": 115,
+        "evidence": "Merged Beast Agito avatar query.json"
+      },
+      {
+        "id": 84886204030226,
+        "preview": "84886204030226.png",
+        "observation": "Flatter color finish with the same silhouette.",
+        "name": "Merged Beast Agito Anime",
+        "creator": "AvatarVerse",
+        "url": "https://www.roblox.com/catalog/84886204030226",
+        "type": "Back accessory",
+        "listedRobux": 115,
+        "evidence": "Merged Beast Agito avatar query.json"
+      },
+      {
+        "id": 77660694988351,
+        "preview": "77660694988351.png",
+        "observation": "Black-and-white manga finish.",
+        "name": "Merged Beast Agito Manga",
+        "creator": "AvatarVerse",
+        "url": "https://www.roblox.com/catalog/77660694988351",
+        "type": "Back accessory",
+        "listedRobux": 115,
+        "evidence": "Merged Beast Agito avatar query.json"
+      }
+    ],
+    "WhiteAshKit": {
+      "note": "The head listing identifies these six pieces as one set. The creator specifies the Roblox Girl Torso as a base. Fit and whole-body appearance are untested.",
+      "baseReferencedByCreator": "https://www.roblox.com/catalog/48474356/ROBLOX-Girl-Torso",
+      "parts": [
+        {
+          "id": 102444820834244,
+          "preview": "102444820834244.png",
+          "observation": "Antlered head and mane.",
+          "name": "Merged Beast Agito Head",
+          "creator": "WhiteAsh",
+          "url": "https://www.roblox.com/catalog/102444820834244",
+          "type": "Hat",
+          "listedRobux": 90,
+          "evidence": "Merged Beast Agito avatar query.json"
+        },
+        {
+          "id": 125851076120877,
+          "preview": "125851076120877.png",
+          "observation": "Striped chest and orange collar.",
+          "name": "Merged Beast Agito Torso",
+          "creator": "WhiteAsh",
+          "url": "https://www.roblox.com/catalog/125851076120877",
+          "type": "Front accessory",
+          "listedRobux": 55,
+          "evidence": "Merged Beast Agito avatar query.json"
+        },
+        {
+          "id": 109051133548598,
+          "preview": "109051133548598.png",
+          "observation": "Left arm covering.",
+          "name": "Agito (Left)",
+          "creator": "WhiteAsh",
+          "url": "https://www.roblox.com/catalog/109051133548598",
+          "type": "Shoulder accessory",
+          "listedRobux": 55,
+          "evidence": "Agito JJK avatar query.json"
+        },
+        {
+          "id": 81418527100047,
+          "preview": "81418527100047.png",
+          "observation": "Right arm covering.",
+          "name": "Merged Beast Agito (Right)",
+          "creator": "WhiteAsh",
+          "url": "https://www.roblox.com/catalog/81418527100047",
+          "type": "Shoulder accessory",
+          "listedRobux": 55,
+          "evidence": "Merged Beast Agito avatar query.json"
+        },
+        {
+          "id": 96981486452283,
+          "preview": "96981486452283.png",
+          "observation": "Dark pants.",
+          "name": "Merged Beast Agito Pants",
+          "creator": "WhiteAsh",
+          "url": "https://www.roblox.com/catalog/96981486452283",
+          "type": "Waist accessory",
+          "listedRobux": 60,
+          "evidence": "Merged Beast Agito avatar query.json"
+        },
+        {
+          "id": 92728371402990,
+          "preview": "92728371402990.png",
+          "observation": "Curled white serpent tail.",
+          "name": "Merged Beast Agito Tail",
+          "creator": "WhiteAsh",
+          "url": "https://www.roblox.com/catalog/92728371402990",
+          "type": "Back accessory",
+          "listedRobux": 65,
+          "evidence": "Merged Beast Agito avatar query.json"
+        }
+      ]
+    },
+    "excluded": [
+      {
+        "id": 103412846415483,
+        "preview": "103412846415483.png",
+        "observation": "The preview pairs Mahoraga with a plain avatar labelled as a placeholder for Agito.",
+        "name": "Mahoraga n agto",
+        "creator": "11ybolivia",
+        "url": "https://create.roblox.com/store/asset/103412846415483",
+        "type": "Creator Store model",
+        "published": true,
+        "available": true,
+        "free": true,
+        "meshParts": 7,
+        "triangles": 26081,
+        "scripts": 0,
+        "evidence": "Mahoraga details.json"
+      }
+    ],
+    "publicAvatars": [
+      {
+        "id": 5805264543,
+        "username": "MergedBeast",
+        "url": "https://www.roblox.com/users/5805264543/profile",
+        "preview": "5805264543.png",
+        "observation": "Full avatar. Black antlers, gold spiral eyes, white mane, black stripes on a white chest, feathered shoulders and dark pants. A dark point is visible behind the legs. Snake tail remains unconfirmed."
+      },
+      {
+        "id": 11526908852,
+        "username": "Jjk_Agito",
+        "url": "https://www.roblox.com/users/11526908852/profile",
+        "preview": "11526908852.png",
+        "observation": "Full block-style avatar. Orange head and upper body, angular yellow eyes and black-striped torso. No clear white mane or tail in the front view."
+      }
+    ],
+    "evidence": "Agito public search.json and Agito high resolution previews.json record the usernames, IDs and URLs of the two 720px Roblox previews. Agito alternate titles.json holds relevant search matches for alternate spellings. Public avatars can change."
+  },
+  "Rabbit Escape": [
+    {
+      "id": 101399687967330,
+      "preview": "101399687967330.png",
+      "observation": "White block-style rabbits in a group. One MeshPart is reported for the entire swarm. Individual movement is unverified.",
+      "name": "Rabbit Escape",
+      "creator": "ilushok12",
+      "url": "https://create.roblox.com/store/asset/101399687967330",
+      "type": "Creator Store model",
+      "published": true,
+      "available": true,
+      "free": true,
+      "meshParts": 1,
+      "triangles": 9984,
+      "scripts": 0,
+      "evidence": "Rabbit Escape details.json"
+    }
+  ]
+}

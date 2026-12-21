@@ -1,0 +1,22 @@
+{
+  "i": 41,
+  "profile": "campus",
+  "name": "Straight Auburn Hair",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_auburn/part0.obj",
+  "status": "approved",
+  "source_sha256": "2d5c01d896e94b3396ab6844769d9669f7f8cb288b53cd953b513c4b6851ac02",
+  "preview_sha256": "e4fa48d2067167170377fa338b96e6c1aab658bdfeac10e3484654f267867d17",
+  "meshes": 1,
+  "triangles": 1096,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

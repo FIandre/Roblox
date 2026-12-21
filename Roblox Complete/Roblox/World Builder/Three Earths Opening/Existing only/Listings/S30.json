@@ -1,0 +1,177 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 2,
+  "createdAt": "2018-12-01T19:56:27.416362",
+  "embedUrl": "https://sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/embed",
+  "faceCount": 5488,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 64,
+  "name": "Simple Water Ripple Animation",
+  "publishedAt": "2018-12-01T20:17:05.946336",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ripple",
+      "slug": "ripple",
+      "uri": "https://api.sketchfab.com/v3/tags/ripple"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "3d",
+      "slug": "3d",
+      "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+      "name": "3dsmax",
+      "slug": "3dsmax",
+      "uri": "https://api.sketchfab.com/v3/tags/3dsmax"
+    },
+    {
+      "name": "texture",
+      "slug": "texture",
+      "uri": "https://api.sketchfab.com/v3/tags/texture"
+    },
+    {
+      "name": "animation",
+      "slug": "animation",
+      "uri": "https://api.sketchfab.com/v3/tags/animation"
+    },
+    {
+      "name": "bumpmap",
+      "slug": "bumpmap",
+      "uri": "https://api.sketchfab.com/v3/tags/bumpmap"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "6bd98a4943074093a62071ad7845f6ec",
+        "width": 1920,
+        "height": 1080,
+        "size": 511677,
+        "url": "https://media.sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/thumbnails/e73ae54093d64f96991a89d2c5698f46/18de21656bff42938e6da803e01bb4e0.jpeg"
+      },
+      {
+        "uid": "c0f0ad2c98204bc4bfa8d407c886f7f1",
+        "width": 1024,
+        "height": 576,
+        "size": 79102,
+        "url": "https://media.sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/thumbnails/e73ae54093d64f96991a89d2c5698f46/923a6d9f4aca4d63bac05e99f39dacbc.jpeg"
+      },
+      {
+        "uid": "4fbfae9820054baf876f2f0ee955f959",
+        "width": 720,
+        "height": 405,
+        "size": 34286,
+        "url": "https://media.sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/thumbnails/e73ae54093d64f96991a89d2c5698f46/dcc52ce1cc0646238d189d27be836d9a.jpeg"
+      },
+      {
+        "uid": "edabf4697d6a40ffb265739ccc9d1a1f",
+        "width": 256,
+        "height": 144,
+        "size": 5182,
+        "url": "https://media.sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/thumbnails/e73ae54093d64f96991a89d2c5698f46/31698848ffa749dd822758f91878421f.jpeg"
+      },
+      {
+        "uid": "75b3f9f54d4f4cdeb304d708658e214e",
+        "width": 64,
+        "height": 36,
+        "size": 941,
+        "url": "https://media.sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/thumbnails/e73ae54093d64f96991a89d2c5698f46/c9f4d632297746fbb0bebe9a48b879f8.jpeg"
+      }
+    ]
+  },
+  "uid": "95b4acb701944b0e984f119b2ca17fdd",
+  "uri": "https://api.sketchfab.com/v3/models/95b4acb701944b0e984f119b2ca17fdd",
+  "user": {
+    "uid": "0e0c195effa7483aa10059bcd1d3c4c5",
+    "username": "Yanez-Designs",
+    "displayName": "Yanez Designs",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/Yanez-Designs",
+    "avatar": {
+      "uid": "9cc22e8cbe5148dfb08d72b996884555",
+      "uri": "https://api.sketchfab.com/v3/avatars/9cc22e8cbe5148dfb08d72b996884555",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3722,
+          "url": "https://media.sketchfab.com/avatars/9cc22e8cbe5148dfb08d72b996884555/6169f69fed9940c1b67ff8487f33ab41.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3176,
+          "url": "https://media.sketchfab.com/avatars/9cc22e8cbe5148dfb08d72b996884555/95e8f7b164b742f2ae65c505f6b856d3.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1256,
+          "url": "https://media.sketchfab.com/avatars/9cc22e8cbe5148dfb08d72b996884555/b661a5ad67a847c5b6e6ab8c693de1e4.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 716,
+          "url": "https://media.sketchfab.com/avatars/9cc22e8cbe5148dfb08d72b996884555/7205870b6b0f4f8c9f83f4dea5274b94.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/0e0c195effa7483aa10059bcd1d3c4c5"
+  },
+  "vertexCount": 2801,
+  "viewCount": 8819,
+  "viewerUrl": "https://sketchfab.com/3d-models/simple-water-ripple-animation-95b4acb701944b0e984f119b2ca17fdd",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "A simple water ripple effect made in 3ds max free for download.\n\nI have a Patreon Join now! :https://www.patreon.com/user?u=14434838",
+  "price": null,
+  "downloadCount": 1341,
+  "editorUrl": "https://sketchfab.com/models/95b4acb701944b0e984f119b2ca17fdd/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website-archived",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-19T06:38:46.506117",
+  "pbrType": null,
+  "textureCount": 3,
+  "materialCount": 3
+}

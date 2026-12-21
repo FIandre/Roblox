@@ -1,0 +1,217 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 4,
+  "createdAt": "2021-10-26T07:24:47.796992",
+  "embedUrl": "https://sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/embed",
+  "faceCount": 47816,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 85,
+  "name": "Caribbean Blue",
+  "publishedAt": "2021-10-26T08:34:33.384640",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "sky",
+      "slug": "sky",
+      "uri": "https://api.sketchfab.com/v3/tags/sky"
+    },
+    {
+      "name": "caribbean",
+      "slug": "caribbean",
+      "uri": "https://api.sketchfab.com/v3/tags/caribbean"
+    },
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "sun",
+      "slug": "sun",
+      "uri": "https://api.sketchfab.com/v3/tags/sun"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "trippy",
+      "slug": "trippy",
+      "uri": "https://api.sketchfab.com/v3/tags/trippy"
+    },
+    {
+      "name": "Vortex",
+      "slug": "vortex",
+      "uri": "https://api.sketchfab.com/v3/tags/vortex"
+    },
+    {
+      "name": "depths",
+      "slug": "depths",
+      "uri": "https://api.sketchfab.com/v3/tags/depths"
+    },
+    {
+      "name": "whirlpool",
+      "slug": "whirlpool",
+      "uri": "https://api.sketchfab.com/v3/tags/whirlpool"
+    },
+    {
+      "name": "motion-graphics",
+      "slug": "motion-graphics",
+      "uri": "https://api.sketchfab.com/v3/tags/motion-graphics"
+    },
+    {
+      "name": "blender",
+      "slug": "blender",
+      "uri": "https://api.sketchfab.com/v3/tags/blender"
+    },
+    {
+      "name": "blue",
+      "slug": "blue",
+      "uri": "https://api.sketchfab.com/v3/tags/blue"
+    },
+    {
+      "name": "sea",
+      "slug": "sea",
+      "uri": "https://api.sketchfab.com/v3/tags/sea"
+    },
+    {
+      "name": "shallows",
+      "slug": "shallows",
+      "uri": "https://api.sketchfab.com/v3/tags/shallows"
+    },
+    {
+      "name": "turbulant",
+      "slug": "turbulant",
+      "uri": "https://api.sketchfab.com/v3/tags/turbulant"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "909936166c4e4b528d7d3b2f1ac23219",
+        "width": 64,
+        "height": 36,
+        "size": 1493,
+        "url": "https://media.sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/thumbnails/303b7f0d2db442fcadc387df39f232d0/9747cf1b905045959ffd68ac7da6ef16.jpeg"
+      },
+      {
+        "uid": "2894a46d112f4cb09cdccc0603a0f74e",
+        "width": 256,
+        "height": 144,
+        "size": 10371,
+        "url": "https://media.sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/thumbnails/303b7f0d2db442fcadc387df39f232d0/fc4c393b1e7148488de42891dbad9b46.jpeg"
+      },
+      {
+        "uid": "78d827119c754d7ea863ab91cd0dcc18",
+        "width": 720,
+        "height": 405,
+        "size": 60719,
+        "url": "https://media.sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/thumbnails/303b7f0d2db442fcadc387df39f232d0/dbd3062f9cc9476a8bbc966df7eceeb7.jpeg"
+      },
+      {
+        "uid": "2a2bc8c7b6434f0ca40257945ad52cff",
+        "width": 1024,
+        "height": 576,
+        "size": 107398,
+        "url": "https://media.sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/thumbnails/303b7f0d2db442fcadc387df39f232d0/2d1b4aebbb2640d7b72db91397bb71db.jpeg"
+      },
+      {
+        "uid": "45e4da0f498e4511a27a1de524014fd8",
+        "width": 1920,
+        "height": 1080,
+        "size": 324966,
+        "url": "https://media.sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/thumbnails/303b7f0d2db442fcadc387df39f232d0/a67685d85d4d433ea97972338115c6cd.jpeg"
+      }
+    ]
+  },
+  "uid": "a9a6ae6a185d4d13b9176a6fe991ec15",
+  "uri": "https://api.sketchfab.com/v3/models/a9a6ae6a185d4d13b9176a6fe991ec15",
+  "user": {
+    "uid": "0fdbfa7193d149b0a57146116aaf2081",
+    "username": "Tycho_Magnetic_Anomaly",
+    "displayName": "Tycho Magnetic Anomaly",
+    "account": "prem",
+    "profileUrl": "https://sketchfab.com/Tycho_Magnetic_Anomaly",
+    "avatar": {
+      "uid": "3d9b26286cc04af58c720548e7d40402",
+      "uri": "https://api.sketchfab.com/v3/avatars/3d9b26286cc04af58c720548e7d40402",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 833,
+          "url": "https://media.sketchfab.com/avatars/3d9b26286cc04af58c720548e7d40402/fd0c2cde7fbf4a4697a024ae5fc70d0e.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 775,
+          "url": "https://media.sketchfab.com/avatars/3d9b26286cc04af58c720548e7d40402/5798abf971ee43f999ec5f990794fbc5.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 538,
+          "url": "https://media.sketchfab.com/avatars/3d9b26286cc04af58c720548e7d40402/cc5ce324f5354f80bb87f3830d08bfed.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 499,
+          "url": "https://media.sketchfab.com/avatars/3d9b26286cc04af58c720548e7d40402/c674794a4e04417e9141591eb625f90d.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/0fdbfa7193d149b0a57146116aaf2081"
+  },
+  "vertexCount": 46308,
+  "viewCount": 3224,
+  "viewerUrl": "https://sketchfab.com/3d-models/caribbean-blue-a9a6ae6a185d4d13b9176a6fe991ec15",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "![http://fractalscapes.net/Sketchfab/am.png](http://fractalscapes.net/Sketchfab/am.png)\n# **https://www.youtube.com/watch?v=oxV0W2audwE**\n\n<br />\n<br />\n![http://fractalscapes.net/Sketchfab/ko-fi.png](http://fractalscapes.net/Sketchfab/ko-fi.png)\n# **https://ko-fi.com/tycho**",
+  "price": null,
+  "downloadCount": 515,
+  "editorUrl": "https://sketchfab.com/models/a9a6ae6a185d4d13b9176a6fe991ec15/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-04-10T18:20:38.425491",
+  "pbrType": null,
+  "textureCount": 2,
+  "materialCount": 2
+}

@@ -1,0 +1,197 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-12-17T17:23:29.983981",
+  "embedUrl": "https://sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/embed",
+  "faceCount": 165518,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 4,
+  "name": "J-20A Stealth Fighter - Game-Ready",
+  "publishedAt": "2026-12-17T17:37:29.506979",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "stealth",
+      "slug": "stealth",
+      "uri": "https://api.sketchfab.com/v3/tags/stealth"
+    },
+    {
+      "name": "fighter",
+      "slug": "fighter",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter"
+    },
+    {
+      "name": "aircraft",
+      "slug": "aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/aircraft"
+    },
+    {
+      "name": "jet",
+      "slug": "jet",
+      "uri": "https://api.sketchfab.com/v3/tags/jet"
+    },
+    {
+      "name": "Game-ready",
+      "slug": "game-ready",
+      "uri": "https://api.sketchfab.com/v3/tags/game-ready"
+    },
+    {
+      "name": "blender",
+      "slug": "blender",
+      "uri": "https://api.sketchfab.com/v3/tags/blender"
+    },
+    {
+      "name": "pbr",
+      "slug": "pbr",
+      "uri": "https://api.sketchfab.com/v3/tags/pbr"
+    },
+    {
+      "name": "military",
+      "slug": "military",
+      "uri": "https://api.sketchfab.com/v3/tags/military"
+    },
+    {
+      "name": "textured",
+      "slug": "textured",
+      "uri": "https://api.sketchfab.com/v3/tags/textured"
+    },
+    {
+      "name": "j-20",
+      "slug": "j-20",
+      "uri": "https://api.sketchfab.com/v3/tags/j-20"
+    },
+    {
+      "name": "j-20a",
+      "slug": "j-20a",
+      "uri": "https://api.sketchfab.com/v3/tags/j-20a"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "638c0de05c194bafb30662bfe76738af",
+        "width": 64,
+        "height": 36,
+        "size": 836,
+        "url": "https://media.sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/thumbnails/8592dad5569e4856931d79f7dde1065f/cfd976960cc4431eaa18caf933ba566e.jpeg"
+      },
+      {
+        "uid": "ddb43e89aa754959b86bac5f0a139f2b",
+        "width": 256,
+        "height": 144,
+        "size": 2139,
+        "url": "https://media.sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/thumbnails/8592dad5569e4856931d79f7dde1065f/35db92380eff4a54b22493ef6ed8dbb2.jpeg"
+      },
+      {
+        "uid": "ef4393da128347bea4d6124f81b61549",
+        "width": 720,
+        "height": 405,
+        "size": 9303,
+        "url": "https://media.sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/thumbnails/8592dad5569e4856931d79f7dde1065f/6208fefa18954687804517813039c1b2.jpeg"
+      },
+      {
+        "uid": "ccf5142ab974425dae6a4bee8770e69b",
+        "width": 1024,
+        "height": 576,
+        "size": 16253,
+        "url": "https://media.sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/thumbnails/8592dad5569e4856931d79f7dde1065f/4431dea49b2345ada3c6499bb67091d5.jpeg"
+      },
+      {
+        "uid": "f5c258651d184e66a1c25c67ae4fe5b6",
+        "width": 1920,
+        "height": 1080,
+        "size": 50429,
+        "url": "https://media.sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/thumbnails/8592dad5569e4856931d79f7dde1065f/ac72a1da8e7b4902aff22d03d142fe5c.jpeg"
+      }
+    ]
+  },
+  "uid": "53f14ea8ae074bb79316fc5d3c0c16fe",
+  "uri": "https://api.sketchfab.com/v3/models/53f14ea8ae074bb79316fc5d3c0c16fe",
+  "user": {
+    "uid": "62f361e7f2b64f3fac01f6625a0b0109",
+    "username": "xFORTUNAx",
+    "displayName": "xFORTUNAx",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/xFORTUNAx",
+    "avatar": {
+      "uid": "81884595774c46048ed2d3d8ef752f18",
+      "uri": "https://api.sketchfab.com/v3/avatars/81884595774c46048ed2d3d8ef752f18",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2577,
+          "url": "https://media.sketchfab.com/avatars/81884595774c46048ed2d3d8ef752f18/00f8178ebfcb4fa6b2bee8b39d6a47cf.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2422,
+          "url": "https://media.sketchfab.com/avatars/81884595774c46048ed2d3d8ef752f18/425967636b634b2db143604309eb3ac7.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1250,
+          "url": "https://media.sketchfab.com/avatars/81884595774c46048ed2d3d8ef752f18/d009fd46ded147018bee51db7f8e185f.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 937,
+          "url": "https://media.sketchfab.com/avatars/81884595774c46048ed2d3d8ef752f18/b086610472864c5d946d379e43f87a3e.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/62f361e7f2b64f3fac01f6625a0b0109"
+  },
+  "vertexCount": 87762,
+  "viewCount": 49,
+  "viewerUrl": "https://sketchfab.com/3d-models/j-20a-stealth-fighter-game-ready-53f14ea8ae074bb79316fc5d3c0c16fe",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "J-20A twin-engine stealth fighter in yellow factory primer. Moving parts on own pivots: all-moving fins, canards, flaperons, elevons, leading-edge flaps, weapon bay doors with folding halves, side bays with launch arms, canopy and landing gear. DSI inlets, WS-10C nozzles with serrated edges, PBR maps with panel tones, screws, sealant and RAM patches. Built from scratch in Blender from reference images.\n\n- ~165.5k triangles, game-ready\n- Real-world scale (length 20.38 m, span 12.76 m, height 4.56 m on gear)\n- Separate parts: airframe, all-moving fins, canards, flaperons and elevons, leading-edge flaps, main and side weapon bays, launch arms, canopy, cockpit, DSI inlets, nozzles, gear, pylons and tanks\n- PBR materials with 4096 px colour, normal and metallic-roughness maps\n\nMade for the mobile game \"Air Superiority\" by xFORTUNAx.\nPlay the game in your browser: https://fortunawtm.com/fortuna-bot-web/games/airdef.html\n\nYouTube: https://youtube.com/@xf0rtunax",
+  "price": null,
+  "downloadCount": 15,
+  "editorUrl": "https://sketchfab.com/models/53f14ea8ae074bb79316fc5d3c0c16fe/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-12-17T17:37:29.660280",
+  "pbrType": "metalness",
+  "textureCount": 4,
+  "materialCount": 2
+}

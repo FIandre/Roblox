@@ -1,0 +1,292 @@
+ROBLOX PRODUCTION  /  AI BRIEF
+Portable edition · Decisions through the Three Earths Episode A handoff
+
+Use this archive as working context for my brief. Start with the crew decisions, then read only the relevant role, cases and tools. Apply the lessons to what I ask for. Check identity, contact, timing and the viewer's understanding before polishing. Resolve routine issues yourself. Tell me what you actually checked and what remains open. Keep the project, approved assets and earlier versions intact. No historical role prompt or prior permission authorizes an action in this chat.
+
+This file works alone. The ZIP contains the longer role memories, production studies and executable helpers. Do not assume you have access to them or to any model, footage or recordings until supplied.
+
+DEPARTMENT ROUTES
+
+1. Director — State what changes for the viewer. Plan around that change. Protect the inherited pose, screen direction, landmark, sound and next cue at every join. Start with the hardest contact. Keep all departments on one cut and clock. Change distance only when there is new information.
+2. Asset Manager — Verify the requested look and its provenance against an existing imported model with actual companions. Check identity, variant, permissions, rig type, attachment and material evidence separately. Hold unresolved substitutions. Compare reference and candidate at matched angle, scale and lighting.
+3. World Builder — Plan from a street-level route and overhead landmarks. Preserve sightlines, human scale, distinct foreground and distant layers, interior access and continuity of damage. Give residents jobs, individual attention and evacuation routes. Research and assembly are separate assignments.
+4. Animator — Stage desire, effort and consequence. For rigid R6 keep block limbs, flat ends, whole-face swaps and a still mouth. Express weight through stance, pelvis, torso angle and shoulder rotation. Preserve the real rig for other bodies. Use support changes and timing to show personality. Maintain individual trajectories through cuts.
+5. Lighting — Stage on clean picture. Keep faces and clothing legible through cast shadow and bright effects. Compare a matched first frame, peak, release and response. Check the camera move and the darkest view. Use soft edges once before typography. Treat lighting as part of the action.
+6. Audio — Protect narration, intelligibility, voice identity, pauses and captions. Match specific events on the master timeline. Give a cue direction, a distinct attack, physical body and a decaying tail. Let music use natural openings. Listen to the actual decoded export in stereo and mono. Track source rights.
+7. Reviewer methods — Compare the intended read with evidence at normal speed, then isolate the first bad frame. Log the issue, its consequence, smallest correction and recheck. No automatic grading or approval. The former Reviewer is stopped. The owner reviews Three Earths.
+
+# How to use the crew's memory
+
+## Which instructions still apply?
+
+| Decision | What carries forward | What stays with the source |
+|---|---|---|
+| Current brief | Honor explicit corrections, project locks and the specific work requested. Resolve routine execution independently. | No creative permission, external communication or spending authority transfers with a file. |
+| Director | Use the approved interview and later corrections in Director v1.2. Treat the old “proposal pending” in the Crew ZIP as obsolete. | Keep project-specific constraints attached to the correct version. |
+| Casting | Use complete existing performers, props and sets. Inspect the actual imported view alongside the source. Hold unresolved mismatches and present real alternatives. | Earlier custom-build exceptions and placeholder designs are historical. A structural check or REUSE decision does not establish creative clearance. |
+| Review | Preserve the inspection techniques and evidence requirements. Verify who reviews this brief. The owner stopped the old Reviewer and took over Three Earths. | Older role prompts are historical records. Do not start, contact, restore or impersonate a reviewer. Never manufacture an independent verdict. |
+| Audio | Read Audio memory before touching timing. Preserve every supplied word and intentional pause unless the owner specifically approves a removal in advance. Verify caption alignment against the actual export. | Previous trims, borrowed tracks, mix levels and clip permissions belong to their original cuts. |
+| Handoff | Version changes. Identify the original, accepted lock, new delta, evidence and remaining decisions. | A successful export, internal recommendation and owner acceptance are three different events. |
+
+## Work on a passage
+
+Before animation. State the intended viewer discovery, whose behavior causes it and how the next shot inherits it. Lock source, look, scale, rig capabilities, camera, clock and audio. Check all required bindings and the applicable review authority. For the standard crew workflow, obtain independent per-asset evidence first. Scope an exception only to the instruction that created it.
+
+Act before decorating. Use a short sequence of choices and consequences. Direct the gaze, change of support, anticipation, fast passage, touch and recovery. Preserve functional hands or rigid arm ends. Give each witness a job and a different reason to react. Contrast a purposeful pause against a frozen stride. View from the actual camera and a diagnostic angle. If a reach fails, solve distance, support or time before adding wrist rotation.
+
+Camera, force and finish. Let a look or gesture motivate the camera. Widen before arrivals, keep one landmark and ease into landings. Use Butterfly Storm’s quick responses with Rescue Flow’s readable handoffs. In fast flight, bend the pursuit, leave pressure behind the dash and separate the luminous attack from the surface collision. Carry skid and debris into the next push. A 0.5× lens is a brief experiment, never an assertion about the source lens. Keep a warm key against blue-violet cel shadows, weighted contact, selective rim and restrained bloom. At night separate moonlight from practicals. Apply Red Tide Soft Lines once to clean picture. Finish UI, titles and subtitles afterward.
+
+First viewing. For standard crew productions, work on overlapping 10–30 second sections on one clock, respecting shorter briefs and locks. Hand-key the hardest exchange early. Play the actual shot through both joins with captions hidden, then with the full sound and type. If a smile persists through a catastrophe, breathing cannot fix it. Address the acting or surface the missing expression asset. Recheck consequences across later views. Record the selected take and review evidence per the active brief. Watch the integrated cut at delivery size before calling it ready.
+
+## Record a change
+
+Copy this record into the current project's notes when a correction affects future work.
+
+- Scope — global preference, department rule, specific production, version, shot or trial
+- Earlier problem — timestamp or frame and what the viewer experienced
+- Decision — who requested or accepted what, when, and what changed
+- Keep — the reason it worked, relevant source, reference, tool and parameters
+- Verify — tested frames, visible result, decoded output, unresolved issue, reviewer and approval scope
+- Supersedes — prior decision and why, or leave it intact when it applies to another version
+
+Recheck changed dependencies. Reuse valid evidence for identical inputs when the current process permits. Avoid repeating a full review without a changed input or a specific unanswered question.
+
+
+CHARACTER INTAKE
+
+
+
+# Import Chara
+
+Start with the exact requested source and the intended use. Separate four questions. Is it the correct snapshot? Does it match the role? Is the target rig usable? Has the owner approved this use? Record each independently.
+
+1. Identify the look. Compare the supplied profile, saved still, native model and production brief. Check existing local packages first. An account's outfit can change. Preserve the dated snapshot, item IDs, versions where available, scales, colors, hair, face, clothing layers, equipment and attachment assignments. For an unresolved match, show actual candidates with differences. Hold substitutions. For this owner's Roblox productions use complete existing models. No bare-body stand-ins or invented styling.
+2. Keep two sources. Save an untouched native character with its joints and a separate selection export for Blender. Work in a disposable scene. Preserve the appearance record, part hierarchy, joint transforms, attachment transforms, original maps, OBJ and MTL together. Inspect third-party scripts before use. Do not run untrusted content. Keep review copies separate. Record unavailable maps and retry the original before searching for replacements.
+3. Verify the transfer. Check the OBJ bundle. Preserve mesh groups and original UV corners. Account for coordinate and unit conversion once. Compare transformed vertices, face assignments, normals, silhouettes, alpha, accessory parents, map bytes and cut-specific scale. Reopen the packed file and check the target collection. Compare front, back, side and a matched close-up. A valid file can still be the wrong character.
+4. Classify the rig. A pivoted OBJ is a static export. R15 does not establish R6 compatibility. Check actual joint endpoints and influence or rigid attachments in the target, including carry items and hair. For crew work, require independent per-asset review before any blocking or motion test. After clearance, test a representative turn, plant and reach with the intended controller. Keep the approved source unchanged.
+5. Handle exceptions locally. See case notes for disappearing arms under clothing, tiny face islands and expression overlays. Preserve the original when adding variants. Keep a known-good fallback. For a face-only change, compare geometry, motion, cameras, timings, dialogue, captions and unaffected frames independently.
+6. Hand off. Fill the record. Mark what is verified, what is on hold and where to look. Use the Animator's motion checks only after source and rig questions are resolved for the intended use. Keep historical choices with their cut. No old approval permits new distribution.
+
+For a study or archive request, read the evidence and stop at documentation. No scene edits, publications, communications or session creation follow from reading this skill.
+
+
+BODY MECHANICS AND ACTING
+
+
+
+# Animate the decision and the weight
+
+Take responsibility for the motion choices. Infer ordinary details from the shot, inspect the available rig and make a first pass. Ask only if an unresolved choice changes the performance or delivery. Preserve the brief, locked frames, existing style and source files. Work on a copy.
+
+Before keying, identify the cue, what the character wants, what resists them and what changes by the end. Write one line per meaningful beat in working notes. Track *frames at actual fps | intention | support and release | pelvis or mass path | leading and trailing landmarks | contact and consequence*. Name left and right from the actor's perspective. If the character drops a bag, for instance, the arm can recoil only once the load leaves.
+
+## Build in passes
+
+1. Calibrate. Inspect rest pose, proportions, permitted joints, local axes, limits, scale, ground, parent spaces, solver switches and camera. Use Body mechanics for any weight-bearing action. Measure reach before choosing a target. Resolve impossible staging by moving the body, changing the target if movable, adding a step or retiming the move. Preserve bone lengths unless the design explicitly permits deformation.
+2. Block the outcome. Freeze the story poses and any necessary anticipation. Can the viewer infer effort and direction from the silhouette with effects off? Check a second angle for cheats. Place the load and support first. Key a coherent pose on the relevant writable controls together. Avoid stamping driven channels or disturbing unrelated layers.
+3. Design the journey. Following Sampson's lessons, work near the departing pose, then near the arrival. Decide what starts and what is still catching up. Pose the fastest passage when needed. Trace the actual nose, elbow, knuckles or toe. Adjust the path and the distance traveled per frame independently. Give a hold an intention. If the next action already starts, carry it through.
+4. Interpolate deliberately. Compare stepped blocking and interpolated playback at delivery speed. Protect event frames. Inspect parent motion before editing child curves. Preserve hard changes at impacts, speed across pass-throughs and quiet areas around a thought. Add secondary motion only where the prior action supplies energy.
+5. Check and repair. Scrub both sides of each plant, release, cut, loop seam and solver switch. Test full-speed readability, then step individual frames from a fixed side or front view and from the delivery camera. Fix the earliest cause, re-evaluate its descendants and recheck adjacent beats. Repeat until observable faults are resolved or a specific constraint prevents correction.
+
+## Match the available tools
+
+- Editable animation or code — implement the shot or repair when requested. Inspect evaluated samples after interpolation, constraints and export. Use Measurement tools when positions are accessible. Run checks on the real take and inspect the picture separately. Preserve the original.
+- Frame or video review — report the first visible fault, likely cause, smallest change and how to verify it. Distinguish visible evidence from hidden joint guesses. A camera pan can mimic a sliding foot.
+- Prompt-only system — use Worked shots. Give short chronological instructions in seconds, stable body sides, ground landmarks, force and recovery. Split overloaded actions at a stable handoff pose if the medium allows. Judge the returned clip if available. Without playback, state what remains unverified.
+
+Return the requested result. Keep any review short and specific to the shot. State what you actually tested, unresolved issues and deliberate exceptions. A passing measurement never establishes believable acting or complete physical validity.
+
+
+# Body mechanics for animators
+
+Use the character's actual construction, movement reference and shot scale. Identify any stylization the brief permits and what must stay physically anchored.
+
+## Put the weight somewhere
+
+Mark contacts on a floor plan and a side view. Track the approximate center of mass of the whole body plus any carried load. The pelvis is a useful first sketch. A deep fold, raised legs or heavy prop can shift mass away from it.
+
+- Quiet balance. On level ground with gravity alone, drop a vertical line from combined mass. It should meet the area spanned by the loaded contacts. A toe pivot shrinks that area. A chair, wall, rope or handrail changes the support forces. Draw which way it can push or pull. A palm on a smooth wall cannot support the same load as a grip.
+- Motion. A runner can leave that area. Show the momentum and the next catch, push or fall. Before a slow step, load the stance leg until the swing foot can unload. To stop a run, place a braking contact ahead of the traveling mass, carry the pelvis through flexion, then recover or take another step. Do not freeze the pelvis on first touch.
+- Plant. Define a patch, start, end and reference object. Heel strike, flat sole, ball pivot and toe release have different anchors. During a flat plant check heel, toe and an outside edge for rotation or lift. During a turn release the heel before pivoting over the ball. On moving ground track the same material point directly beneath the contact. A distant marker on a rotating platform can move relative to the foot in world axes even with perfect traction. Give a deliberate skid a direction, resistance and end.
+- Stride. Check the passing foot clears both ground and stance leg. Match forward travel to stance displacement. For an in-place loop reconstruct intended world travel before judging slip. Walks generally transfer through double support. Runs may have flight. Loop through the seam twice, comparing velocity and support as well as pose.
+- Impact. Locate the first frame of contact in both bodies. The receiver may brace early, but an impact-driven response starts at contact. Route the force through the struck mass into its support. Allow follow-through, compression, a catch step or rebound. Keep contact, deepest compression and recovery distinct when time allows.
+
+## Respect the chain
+
+| Inspect | Local repair |
+|---|---|
+| Shoulder to wrist or hip to ankle | Measure joint centers. For segment lengths a and b, target distance d must satisfy ABS(a − b) ≤ d ≤ a + b. A target inside this shell can still violate joint or collision limits. Offset a palm target to the required wrist position first. |
+| Knee and elbow | Derive the allowed bend direction from rest pose, reference and pole target. Keep the pole clear of the line between endpoints. Near full extension, preserve bend-plane continuity across frames. A backwards knee can have the same unsigned angle as a good one. |
+| Pelvis, spine and neck | Spread a large turn through available joints. Have the feet and hips reorient when a planted twist would bind. Use a compensating neck rotation to keep focus as the chest arrives. |
+| Shoulder and hand | Let the collarbone and shoulder blade travel for a high reach. Distribute palm rotation through forearm and shoulder. Check the upper arm clears the ribs and the wrist remains credible under load. |
+| Feet and hands on objects | Match position and orientation before switching IK, FK or parent space. A rigid grasp keeps relative transform until release. Inspect fingers and prop thickness. When both hands bind, solve the prop and torso together, then each elbow. |
+| Simplified rig | On a block rig with no elbows or knees, use whole-limb angle, torso lean, stance width and another step. Shorten the stride or lower the target. Do not invent hinges, pull limbs out of sockets or silently enable stretch. |
+| Skin and collision | Check front, side and camera views at maximum fold and between keys. Look for corkscrew forearms, collapsing shoulders, thigh through torso, fingertips through an object and feet below ground. Fix the parent or contact before corrective shapes. |
+
+Use authored local limits where known. Compare against the rig's rest axes and signed flexion, twist and abduction in that convention. Never copy global Euler bounds between skeletons. If the rig omits limits, verify the specific pose against matched performance reference. Avoid claiming verified anatomy from a single projection.
+
+## Give speed changes a cause
+
+For an unpowered flight with negligible drag, the combined center of mass follows projectile motion. In seconds and consistent units, p(t) = p₀ + v₀t + ½gt². Given endpoints separated by time T, solve v₀ = (p₁ − p₀)/T − ½gT. Use actual scene gravity. On equal-height Earth-like takeoff and touch, rise = 9.81 T² / 8 metres. Doubling hang time at equal height needs four times the rise. A tuck changes the outline and rotation rate. It cannot redirect the free center of mass.
+
+Get speed from the push before release. Horizontal travel continues through the apex. Open for the landing before ground contact. Fold through ankle, knee and hip as available. A rigid leg needs a different pose or catch step. When the character strikes a surface, releases an object, uses thrust or receives a hit, end that free-flight segment. Establish a new path with the changed velocity. For stylized dashes show the force cue, preserve a landmark and pay off the incoming speed at the next contact.
+
+## Fix in causal order
+
+1. Confirm fps, scale, camera motion, parent space, retargeting and root travel. A doubled root offset can imitate skating.
+2. Place contacts and path of mass. Resolve collisions, impossible reach and load changes.
+3. Solve limb planes and joint limits, then spacing, arcs, drag and gaze. An elbow pop can originate in an overly distant pelvis key.
+4. Recheck in playback after baking or resampling. If a problem appears only after export, compare transforms at the same seconds on both sides of the conversion before changing the acting.
+
+
+# Three lessons to use at the right moment
+
+These are applications of Chester Sampson's three lessons, studied through their English automatic captions. Times are approximate. The examples, physical constraints and software checks in this package are original adaptations.
+
+## When two good poses make a bad transition
+
+[The Ultimate Animation Workflow for Beginners](https://youtu.be/v71G6TCw_0M) gives a construction order. The order in which you author poses differs from the order you play them.
+
+| Author in this order | Decision to make |
+|---|---|
+| [1. Story poses, 1:03](https://youtu.be/v71G6TCw_0M?t=63) | Choose the drawings that explain the change. A windup can deserve its own story pose. |
+| [2. Departure, 2:33](https://youtu.be/v71G6TCw_0M?t=153) | Bias toward A. Let one part break away. [Track a visible edge, 4:38](https://youtu.be/v71G6TCw_0M?t=278), including on rotating controls. |
+| [3. Arrival, 5:46](https://youtu.be/v71G6TCw_0M?t=346) | Bias toward B. Leave a different part behind. Let a free part pass its destination only if it can return. |
+| [4. Midpoint, 6:54](https://youtu.be/v71G6TCw_0M?t=414) | Start between those breakdowns. Reshape the fast passage to preserve lead, clearance and arcs. |
+| [5. Ease, 7:56](https://youtu.be/v71G6TCw_0M?t=476) | Add progressively smaller steps near each end that needs slowing. |
+| [6. Moving hold, 10:25](https://youtu.be/v71G6TCw_0M?t=625) | Leave a near-final pose in place, then move the final key later so a selected part finishes quietly. |
+
+Spacing exercise. At equal time intervals, try a turn passing through 0, 3, 14, 48, 82, 96, 100 percent of a chosen arc. Successive distances are 3, 11, 34, 34, 14, 4. Pulling the breakdowns nearer the ends at the same times makes the middle faster. Equal percentages on every joint make a mannequin. Let the gaze arrive earlier and the sleeve later. This is an illustrative ease for a voluntary turn. A fall into contact should still be gaining speed.
+
+## When applying all six steps makes the acting stiff
+
+[The Animation Cheat Sheet – Workflow Demo](https://youtu.be/kjMxB7lOejo) shows how the choices change within one performance.
+
+- [2:16–4:00](https://youtu.be/kjMxB7lOejo?t=136) Compare the bend through the spine, the proportions of the silhouette box and the supporting leg. A suspicious glance can stay inside the original pose. Save the larger shape change for recognition.
+- [5:44–8:36](https://youtu.be/kjMxB7lOejo?t=344) Equal exposures while blocking help reveal spacing. Compare distances only over equal time or divide by elapsed time. Revisit exposure after the action reads.
+- [9:02](https://youtu.be/kjMxB7lOejo?t=542) and [15:56](https://youtu.be/kjMxB7lOejo?t=956) A small look can skip the extra midpoint. Reintroduce it when a large shape change needs design.
+- [21:22–22:53](https://youtu.be/kjMxB7lOejo?t=1282) If a reaction turns directly into preparation, let one part start the next arc while the previous motion resolves. An automatic hold would interrupt the thought.
+- [31:51](https://youtu.be/kjMxB7lOejo?t=1911), [33:28](https://youtu.be/kjMxB7lOejo?t=2008) and [45:05](https://youtu.be/kjMxB7lOejo?t=2705) A sharp departure can have few easing poses. A descending foot can lead its toe. Reserve the long settle for the actual end. On a rigid human rig use compression and extension through joints where a cartoon could stretch.
+
+## When the curves look smooth and the result pops
+
+[How to use the Graph Editor for 3D Animation](https://youtu.be/uf2RJejY5sc) connects the editor to the rig.
+
+1. [0:49–3:16](https://youtu.be/uf2RJejY5sc?t=49) Identify the space a channel stores. A rotated object gizmo can point across several parent axes. Move a test control on a copy, check which channels change and undo. For a value curve, slope gives signed channel velocity. It rarely tells the full speed of a hand in space.
+2. [3:16–7:16](https://youtu.be/uf2RJejY5sc?t=196) Inspect Euler axes in gimbal mode. Separate an equivalent full-turn wrap from two axes aligning. Filter only unintended wraps after saving a copy. For alignment, choose an order less exposed to that pose and convert while preserving evaluated orientations. Verify intended spins and in-betweens. A filter alone cannot restore an absent degree of freedom.
+3. [7:33–9:25](https://youtu.be/uf2RJejY5sc?t=453) A child can move on flat channels and need active compensation to stay still. Inspect the parent first. Match the world transform across any space change. Keep inherited motion when it helps the gesture.
+4. [9:48–12:45](https://youtu.be/uf2RJejY5sc?t=588) Isolate the offending channel and compare successive poses. Repair a hitch only when it disrupts the intended spacing. Preserve small compensations and compare with the blocked take.
+5. [12:51–15:25](https://youtu.be/uf2RJejY5sc?t=771) Equal normalized progress on two straight axes draws a diagonal. Offset one component to bow the path. For a head turn, try the pitch extremum near peak yaw speed, check the nose trace and restore the eyeline. Do not offset a planted contact to beautify a curve.
+
+
+REAL EXAMPLES AND BOUNDARIES
+
+# Import decisions from five exchanges
+
+Use the evidence for the decision being made. File names here describe the private source library. This package carries the method and tools. No account details or character media are needed to learn it.
+
+### 1 · Save the exact look
+
+The first Director handout recorded a 15-part body, five accessories, 20 mesh groups, 16,853 triangles, 50,559 UV corners and six original maps. The packed avatar faced −Y with feet at Z zero and one Blender unit per stud. Those conventions belong to this export. The face was a shell, the coat followed the lower torso and a floating companion followed the upper torso. Eyes, alpha edges, the companion's side and the coat back were stronger identity tests than polygon count. Shading on overlapping surfaces made a false stripe. The fix preserved geometry. Record inherited collapsed UVs instead of quietly replacing the layout.
+
+### 2 · Distinguish the source from the casting choice
+
+In the paired handoff the supplied antagonist was accurate to the account but in the wrong host body for P02. Preserve both facts. A layered robe also suppressed arm and torso geometry. For the costume reveal the team made a temporary native copy, removed the coat there and re-exported. Align the second export to the original joints, verify retained face, hair and fabric maps byte-for-byte and keep the dressed version. Hiding the coat in Blender alone would expose holes.
+
+### 3 · Resolve the whole cast
+
+Compare every story appearance with actual model previews. A listing can be a wearable object rather than a standalone performer. In P02 ten roles and three additional deliverables were recorded. A missing tail, separate instrument choice and geometry-only rabbit remained distinct issues. Record one row per appearance, including damaged states, held props and animal effects. A successful file-open test does not resolve a visual discrepancy.
+
+### 4 · Restore detail before replacing identity
+
+For the face review the shared atlas allocated roughly 113 × 108 visible pixels. Recovering the original 1024² image preserved the design. Compare the same front and three-quarter cameras with the exact hairline and forehead marks. Keep one material copy per candidate and retain the atlas UVs for fallback. Three alternatives remained separate. The original HD artwork alone advanced to the film.
+
+### 5 · Prove the boundaries of a revision
+
+In Flashpoint 09 → 10 the full sheet was 1024 × 512 and the face rectangle was (774, 136, 116, 112) from the upper left. For bottom-origin normalized UVs with that flipped image convention, try
+
+```text
+native_u = (u * W - x) / w
+native_v = (v * H - (H - y - h)) / h
+```
+
+Test all four corners and an asymmetric mark. Other loaders may invert V. Bind the transform to the selected face material alone. Keep color and emission aligned. Preserve overlay coordinates for the separate guard and smile and leave other atlas users untouched. A 1024² upscale of the cropped atlas cannot recover the source.
+
+The revision record shows 787 actor frames, 783 changed clean frames and 1,619 unaffected frames matching. It compared all 2,406 motion records. The first 1,536 frames played at 24 fps, the rest at 30 fps. Compare source timestamps across the 64 s boundary. Inspect the expression change at frames 2037–2038, close-ups after compression, every unaffected clean frame and the preserved audio and captions. The next lighting revision inherited the face. This history establishes no new casting, release or edit approval.
+
+
+# Which cut and clock?
+
+A familiar title is insufficient to bind a source. The file name, cut, time basis and outcome belong together. Use these notes to select the right earlier evidence, then verify the actual source. They describe historical work and authorize no new content, distribution or casting.
+
+## Red Tide, Full, Director’s Cut and Rescue Flow
+
+Two Quiet JSON production ZIPs have the same duration and frame rate, 178 s at 24 fps. Full has 74 shots across 18 scenes. The Soft Lines Director’s Cut has 73 across 18. Reconcile by story event and source clock. Never join them by shot number alone. The separate Rescue Flow study uses 138/5 fps source timing. Its camera inherits a look at 18.70 s in the study. Compare that cause-and-response against the other cut before reusing it. The 4,249-frame Battle Mix and 4,261-frame Sea Breeze edit have their own sound and caption timing. A later mix can be a review alternative while the selected master remains unchanged.
+
+## Flashpoint and the combat board
+
+P01 and P02 are pre-production proposals. The backup preceding the lighting change and the revised P02 are distinct. The 34-sequence Full Fight board uses inclusive frame ranges. The P02 outgoing boundary is exclusive. Convert once by adding one frame to an inclusive last frame when mapping to an exclusive end. Preserve original shot names, clocks and review status. A line through a tower can set up recognition of a later injury. The audience needs to see where the attack traveled before they can understand its return. Repeating an effect alone loses the setup.
+
+The face revision in Flashpoint 10 runs 93 seconds with 2,406 frames and a rate change at 64 seconds. See the Import Chara case notes. The music revision in Flashpoint 20 instead runs 89 seconds with 2,322 frames and changes from 24 to 30 fps at 58 seconds. The same number can represent a different instant. For frame f at or after a switch at second S, use time = S + (f − 24S)/30. Preserve the picture and verify the pair of newly encoded outputs when the change is audio only.
+
+## Three Earths
+
+The first Full 01 review overvalued technical success. The owner rated it 4/10. The earlier reviewer withdrew the 9.03 score. Do not inherit that recommendation. The chosen V12 planetary opening protected equal projected gaps while the camera moved. Watching the whole change exposed faults that selected stills missed. For the console gesture distinguish a hand sweeping past, withdrawing, looking and deliberately tapping. Use the viewer's ability to see the choice as the test.
+
+In the later Episode A the owner took over review. The earlier first 1,800 compressed pictures and 2,880,000 stereo sample pairs were kept, with six supplied appearances, captioned cutaways and effects only. At 30 fps the return card starts at frame 5250 of 5400. The owner's approval of the complete episode is unconfirmed. Do not add speech, substitute actors, reinstate the old reviewer or turn a department delivery into a final verdict.
+
+## Campus variants, Pagoda and Glass
+
+The Night Market revisions demonstrate why matched scale matters. The v3 handoff compares a 4.56-stud silhouette with the preceding 5.57-stud appearance at one scale. Check the same foot plane, camera and framing. A model filling a thumbnail is weak evidence of its size. Reuse this test while following the current rule on existing assets.
+
+Keep the earlier campus background and hall packages, the four branching episode builds, endings-only exports, review builds and deployment bundles distinct. Verify branch timing, returning poses and audio state on each path. A streaming archive is distribution evidence only. Use the editing kit and audit report for construction decisions.
+
+GLASS narration and Animator 2 editing packages are separate inputs. The Glass Hero Eclipse Moon ZIP describes a Director review edit with two musical versions. The owner preferred the direction of Lighting 02 over the later Lighting 03 comparison. Retain the comparable views and the decision reason. Higher version numbers do not confer approval.
+
+## Banks and historical kits
+
+The fight sound guide separates 1,090 CC0 effects, 245 effects under separate terms and 38 reference tracks. Verify source licenses before use. Keep raw libraries and references outside redistributed packages. The same separation applies to third-party texture, mesh, costume, environment, music and footage archives.
+
+The Roblox Animation Starter Kit teaches staged approval, source intake and shot verification. Nixon, R6, the old Crew ZIP and legacy tools are historical teaching sets. Use the latest saved department rules, current role status and the named project’s actual manifest for any execution. The project-specific tools in prior packages require their original data or an explicit adaptation.
+
+
+# Recovered production decisions
+
+The numbers follow the 23 main groups in the crew library’s December 21 recovery index. I sampled owner requests and corrections from each group and checked closing reports for context. A request records intent. A reported delivery still needs inspection. Explicit approvals apply only to the named version, asset or step.
+
+Apply the latest brief and locks first. For this owner’s Roblox productions, use complete existing assets, hold unresolved substitutions and obtain independent asset review before animation. Preserve all supplied narration and intentional pauses. Any removal or new vocal performance needs the owner’s explicit approval. These newer directions supersede earlier improvisation and trimming advice.
+
+| Group | Topic | Decision to reuse and its limits |
+|---|---|---|
+| 01 | Studio connections and retakes | Check Studio, Blender, the renderer and the actual export separately. A proposed repair list put the vase break and closing doors before lighting polish. Preserve a comparison cut. |
+| 02 | Episode workflow | The generic camera brief produced an unsatisfactory test. Study one relevant passage, name the trigger for the move and stagger each actor’s response before scaling up. |
+| 03 | Horror script coverage | A revision missed cast members. Track who is visible, who speaks and who is heard off-screen on every shot card. Reconcile dialogue with the script. |
+| 04 | Branching episodes | The request covered Episodes 2–4. Check the music through every branch, dialogue and scripted silence. The 40% music setting belonged to this edit. |
+| 05 | Pagoda continuity | Episode 1 blocking received approval, followed by specific corrections. Preserve the bark wipe through both sides of the join, stage separate walking lanes and turn the body before the large head turn. Recheck later episodes independently. |
+| 06 | Campus performance | The requested revision expanded scrolling at 0:14 and made the phone presentation visible at 0:19. Show the prop changing direction toward its audience and leave their reaction readable. |
+| 07 | Campus setting | Fix ground flicker and extend terrain beyond the tower. The owner requested a fuller calendar, readable floating equations and no motion blur for this cut. |
+| 08 | Exam story | Slow the high approach enough to identify the entrance. Show hands or rigid arm ends actually holding the phone and papers coming out of bags. Let a notification finish before speech. |
+| 09 | Parody casting | A movement reference was mistaken for a design reference. Separate performance from casting. Confirm costume, proportions and face together, especially after a reference is replaced. |
+| 10 | Music performance | The opening changed from a warm wash to directional afternoon sun with deeper shadows. Check highlights on faces and compare screen inserts against the real equipment workflow. |
+| 11 | Product editing | Sync color changes with musical accents. The final request for this spot specified a 15-second cut and a marketplace logo instead of the earlier website. Check the latest end card before export. |
+| 12 | Sample to full film | The owner requested a 2:58 portrait cut using the sample’s cast, prop assignments, shooting script and six voice takes. Verify the epilogue and keep this timeline separate from later editions. |
+| 13 | Battle and rescue revisions | Keep the chosen rescue staging and narrow the flare correction to the obscured impact. The owner designated a master and later requested a separate fountain-opening edition. Preserve both. |
+| 14 | Audio | Strengthen battle transients, add collapse sounds at the visible fall and let music rise in speech gaps. The 0:36 transition and later theme boost belong to that mix. A reference bank carries no blanket reuse clearance. |
+| 15 | Glass battle | The requested 0:07 barrage had to cross the full enclosure. Show scale with endpoints and a continuous slash path even if the actor disappears briefly. The line-specific voice request applies only to that production. |
+| 16 | Direction and master selection | A skipped rescue passage prompted a continuous camera correction. The owner selected the smoother revision as a new master and retained the original. In later stories vary locations when the script moves. |
+| 17 | Creature handoff | The owner supplied the mesh, material and texture and specified purple fire. Keep companions together and identify the sample’s integration purpose. The later request preferred a short written handoff over a PDF. |
+| 18 | Monster duel | The lead avatar alone received explicit casting approval. Preserve the R6 shape, flat arm ends and complete expression swaps. Increase tension through camera travel and action instead of multiplying cuts. |
+| 19 | Lighting review | The owner preferred one of three tests and asked for stronger alternatives. Compare matching frames before, during and after the burst. A later glare-reduction recommendation remained a review finding. |
+| 20 | Aerial fight direction | The full-fight attempt fell below expectations. The owner requested focused 10–30 second sections, beginning with a 30-second handoff and a wait for scene direction. That pause was specific to this fight. |
+| 21 | Pre-production | Group source panels by changes in viewer understanding. Document evidence, the proposed shot, assigned work and a review question. A handoff report alone cannot establish that every video reference was inspected. |
+| 22 | City research | Sample long footage broadly, then concentrate on one district. Match bridges, trees and building silhouettes to candidate models. A comparison board records options pending actual import checks. |
+| 23 | Room sourcing | The supplied bedroom and later correction superseded the initial freedom to generate other rooms. Search existing assets first. Preserve the selected geometry and create mood variants through lighting and dressing with approved assets. |
+
+Coverage limits. The recovery index records 369 linked sessions, including three without saved dialogue. Two have activity records and one has no stored item. This summary does not reconstruct those conversations, validate every attachment or establish current approval for any new production. Historical assignments grant no authority to restart projects or contact previous recipients.
+
+
+TOOL USE
+
+The full ZIP includes a read-only source-bundle checker, a Blender collection check, a world-space motion sampler and a configurable motion audit. Use measured tracks and rig-specific limits. If working from images only, describe visible faults, infer causes cautiously and state what is unverified. If writing prompts only, give stable landmarks, ordered actions, times, explicit support and release, a visible consequence and an end pose. Never claim playback or tool use without evidence.
+
+The source record comprises three Chester Sampson lessons studied via timed captions, the five Import Chara exchanges and saved handoffs, all seven role memories, project notes, archive manifests and selected decisions from 23 recovered chat groups. This is a reusable synthesis. The private library, project files, licenses and native media remain with the owner.

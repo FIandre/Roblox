@@ -1,0 +1,141 @@
+{
+  "input": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\homa\\StaffOfHoma.fbx",
+  "blender": "4.2.3 LTS",
+  "scene": "Scene",
+  "collection": null,
+  "frame": 1,
+  "unit_scale": 1.0,
+  "grid": null,
+  "axes": null,
+  "pivot": null,
+  "mesh_objects": 2,
+  "mesh_datablocks": 2,
+  "triangles": 5176,
+  "objects": [
+    {
+      "object": "Equip_Pole_Homa",
+      "mesh": "Equip_Pole_Homa_Model",
+      "vertices": 2931,
+      "faces": 2588,
+      "triangles": 2588,
+      "geometry_sha256": "d5ba74fee7c6fb3ff4894ad1cd722df5900bd17e269d065d701510043f4f247c",
+      "bounds": {
+        "min": [
+          -0.12673316895961761,
+          -0.061811041388046196,
+          -1.030772805213881
+        ],
+        "max": [
+          0.1267331838607788,
+          0.06181154824923223,
+          1.027916908264126
+        ],
+        "dimensions": [
+          0.2534663528203964,
+          0.12362258963727843,
+          2.0586897134780067
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UV0",
+          "uv_sha256": "0f13c8ecc04b143699cd01b132169ed2707ffc2046b769a9390e81bc1c08ae65",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 4
+        }
+      ],
+      "active_uv": "UV0",
+      "materials": [
+        "Equip_Pole_Homa"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Equip_Pole_Homa_UV1",
+      "mesh": "Equip_Pole_Homa_Model.002",
+      "vertices": 2931,
+      "faces": 2588,
+      "triangles": 2588,
+      "geometry_sha256": "d5ba74fee7c6fb3ff4894ad1cd722df5900bd17e269d065d701510043f4f247c",
+      "bounds": {
+        "min": [
+          -0.12673316895961761,
+          -0.061811041388046196,
+          -1.030772805213881
+        ],
+        "max": [
+          0.1267331838607788,
+          0.06181154824923223,
+          1.027916908264126
+        ],
+        "dimensions": [
+          0.2534663528203964,
+          0.12362258963727843,
+          2.0586897134780067
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UV1",
+          "uv_sha256": "29a8a11aec5445ff717c260da197c06024af0cff7b068e14eaadd448df8dbd48",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 326
+        }
+      ],
+      "active_uv": "UV1",
+      "materials": [
+        "Equip_Pole_Homa"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    }
+  ],
+  "materials": {
+    "Equip_Pole_Homa": [
+      {
+        "image": "Equip_Pole_Homa_01_Tex_Diffuse.png",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\homa\\Equip_Pole_Homa_01_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Equip_Pole_Homa_01_Tex_Diffuse.png.002",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\homa\\Equip_Pole_Homa_01_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ]
+  },
+  "armatures": {},
+  "file_actions": [],
+  "duplicate_candidates": [
+    {
+      "objects": [
+        "Equip_Pole_Homa",
+        "Equip_Pole_Homa_UV1"
+      ],
+      "same_world_matrix": true,
+      "same_uv_coordinates": false
+    }
+  ],
+  "high_low_pairs": {}
+}

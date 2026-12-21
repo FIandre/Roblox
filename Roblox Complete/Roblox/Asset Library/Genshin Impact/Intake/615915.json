@@ -1,0 +1,64 @@
+{
+  "id": "615915",
+  "name": "Stone Lantern: Fudoumyou's Light",
+  "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615915/",
+  "section": "Furniture",
+  "submitter": "Adverse56",
+  "formats": "dae, fbx, png",
+  "file_count": 8,
+  "aliases": [
+    "stone lamp"
+  ],
+  "archive": "PC _ Computer - Genshin Impact - Furniture - Stone Lantern_ Fudoumyou's Light.zip",
+  "archive_sha256": "12d82c793b1c26e89dadcad444f9002473b067e8dc33087de6ea3cfae07232e0",
+  "source_dir": "Sources/Furniture/615915",
+  "provider": "The Models Resource",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "counts": {
+    "png": 6,
+    "dae": 1,
+    "fbx": 1
+  },
+  "files": [
+    {
+      "path": "Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Diffuse.png",
+      "bytes": 2459929,
+      "sha256": "bdacc98da548ea2e78b008338a860f0d95c9b152a27b44d14b0336c8143ff8e3"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Normal.png",
+      "bytes": 2835553,
+      "sha256": "7921ce2f654bf7499efb3bd771ad307757e45e4bc7836ebf8de9c7abf81b9029"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Normal_B.png",
+      "bytes": 1054730,
+      "sha256": "da58b1d2389523d80726742fcaed05f92530dbfb67c3090aa6963cceef0e42cf"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_SMBE_B.png",
+      "bytes": 21259,
+      "sha256": "1a114c8d2a2e9e57bfea9cc745ccb7fdd36e97210d4c7563b9fca73e87efd134"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_SMBE_G.png",
+      "bytes": 159878,
+      "sha256": "16b11fca29010d7dce447bae6b93473966b60d9e4a59375f3bc8e88e73b0afcb"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_SMBE_R.png",
+      "bytes": 3406001,
+      "sha256": "96c46bea602e4a7246a6d64013f56fbe3891dafb9a0533c69fb0b0bfbc11d026"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.dae",
+      "bytes": 86401,
+      "sha256": "6eb5e436f5f16e36f2875e1d6ea4cb50efcc586ce29fafd363ee51990bed057e"
+    },
+    {
+      "path": "Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx",
+      "bytes": 42796,
+      "sha256": "a49a5b9c18fb52697f2ab424654005c97d5b613219f4379ec911141cd6031780"
+    }
+  ]
+}

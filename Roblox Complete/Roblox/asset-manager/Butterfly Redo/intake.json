@@ -1,0 +1,255 @@
+{
+  "thread": "01a273bd-5ccc-7910-b18f-5aaab911d2b9",
+  "date": "2026-12-14",
+  "attachments": [
+    "Roblox-2026-12-14-03-14-In-this-town,-everyone-gets-the-power-of-their-f (1).mp3",
+    "Roblox-2026-12-14-03-15-Well…-I-chose-a-butterfly.-Yeah,-I-know.-Pretty.mp3",
+    "Roblox-2026-12-14-03-22-Together,-they-unleashed-everything-they-had.-Bu.mp3",
+    "Roblox-2026-12-14-03-23-And-somehow,-we-were-both-alive.-That's-when-I-n.mp3",
+    "Roblox-2026-12-14-03-24-Every-movement.-Every-possibility.-Every-consequ.mp3",
+    "Roblox-2026-12-14-03-25-After-I-defeated-Vorath,-things-around-town-chan.mp3",
+    "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip",
+    "PC _ Computer - Genshin Impact - Weapons (Polearms) - Primordial Jade Winged-Spear.zip",
+    "PC _ Computer - Genshin Impact - Weapons (Polearms) - Staff of Homa.zip"
+  ],
+  "live_snapshot": {
+    "place": "Place1",
+    "mode": "Edit",
+    "nixon_templates": {
+      "shirt": "http://www.roblox.com/asset/?id=112360805316100",
+      "pants": "http://www.roblox.com/asset/?id=12099260200",
+      "face": "rbxassetid://144080495"
+    },
+    "cast": [
+      {
+        "name": "Instructor",
+        "path": "Workspace.Butterfly_Cast_Review.Instructor",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Brooding Black"
+        ]
+      },
+      {
+        "name": "Driver",
+        "path": "Workspace.Butterfly_Cast_Review.Driver",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "BoyNormalHair1"
+        ]
+      },
+      {
+        "name": "Hooded hero",
+        "path": "Workspace.Butterfly_Cast_Review.Hooded hero",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Accessory (Shadow Face Black Hood)"
+        ]
+      },
+      {
+        "name": "Vendor",
+        "path": "Workspace.Butterfly_Cast_Review.Vendor",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "news"
+        ]
+      },
+      {
+        "name": "Harbor worker",
+        "path": "Workspace.Butterfly_Cast_Review.Harbor worker",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "CaptainHat",
+          "Brooding Black"
+        ]
+      },
+      {
+        "name": "Child",
+        "path": "Workspace.Butterfly_Cast_Review.Child",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "BoyNormalHair1"
+        ]
+      },
+      {
+        "name": "Reinhart",
+        "path": "Workspace.Butterfly_Cast_Review.Reinhart",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Short Blonde Bob"
+        ]
+      },
+      {
+        "name": "Historian",
+        "path": "Workspace.Butterfly_Cast_Review.Historian",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Accessory (BaldingBossHair)"
+        ]
+      },
+      {
+        "name": "Eagle student",
+        "path": "Workspace.Butterfly_Cast_Review.Eagle student",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "huge angel wings",
+          "BrownCharmerHair"
+        ]
+      },
+      {
+        "name": "James",
+        "path": "Workspace.Butterfly_Cast_Review.James",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Slicked Back hair bwAccessory"
+        ]
+      },
+      {
+        "name": "Girl",
+        "path": "Workspace.Butterfly_Cast_Review.Girl",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Pigtails"
+        ]
+      },
+      {
+        "name": "Mother",
+        "path": "Workspace.Butterfly_Cast_Review.Mother",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Y2K Silver Butterfly Necklace 1.0",
+          "Blue_GirlHair"
+        ]
+      },
+      {
+        "name": "Nixon",
+        "path": "Workspace.Butterfly_Cast_Review.Nixon",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Accessory (HandleAccessory)",
+          "Elegant Nerd Glasses Black",
+          "Accessory (MeshPartAccessory)"
+        ]
+      },
+      {
+        "name": "Young Nixon",
+        "path": "Workspace.Butterfly_Cast_Review.Young Nixon",
+        "parts": [
+          "Head",
+          "Torso",
+          "Left Arm",
+          "Right Arm",
+          "Left Leg",
+          "Right Leg",
+          "HumanoidRootPart"
+        ],
+        "accessories": [
+          "Accessory (MeshPartAccessory)"
+        ]
+      }
+    ]
+  }
+}

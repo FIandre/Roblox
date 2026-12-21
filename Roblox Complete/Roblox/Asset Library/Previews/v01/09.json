@@ -1,0 +1,32 @@
+{
+  "i": 9,
+  "profile": "campus",
+  "name": "Pagoda shore",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_pagoda_shore.glb",
+  "status": "in-use",
+  "source_sha256": "38ac1c7d13aae51f37f8e4d5091914a753b3bffad1a28d23ec09c4f6044e57d2",
+  "preview_sha256": "ecb289a565c6b319c8a8609273cc3430a3ed655c59631afd5940a09240f1d04c",
+  "meshes": 220,
+  "triangles": 30427,
+  "materials": 29,
+  "images": [
+    "BGtex_BG_cream",
+    "BGtex_BG_lattice",
+    "BGtex_BG_lawn",
+    "BGtex_BG_red_brick",
+    "BGtex_BG_roof_grey",
+    "BGtex_BG_roof_red",
+    "BGtex_BG_roof_tile",
+    "BGtex_BG_stone_grey",
+    "BGtex_BG_stone_light",
+    "BGtex_BG_stone_path",
+    "retro_studs_nor"
+  ],
+  "hidden": [],
+  "view": [
+    36,
+    32
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

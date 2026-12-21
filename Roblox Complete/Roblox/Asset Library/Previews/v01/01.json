@@ -1,0 +1,25 @@
+{
+  "i": 1,
+  "profile": "campus",
+  "name": "Amel",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/amel.glb",
+  "status": "unknown",
+  "source_sha256": "2669d67855c6527727d720c21687da22f600fcfca8290d2fddd21b24b88f72c8",
+  "preview_sha256": "4c1bae319b2c2372877671ceab405364bfbfb6c35c7557011c40887af6206ee1",
+  "meshes": 18,
+  "triangles": 7472,
+  "materials": 10,
+  "images": [
+    "amel_face",
+    "amel_legs_flat_4x",
+    "amel_upper_flat_4x",
+    "part0"
+  ],
+  "hidden": [],
+  "view": [
+    20,
+    10
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

@@ -1,0 +1,217 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-06-02T09:32:39.951759",
+  "embedUrl": "https://sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/embed",
+  "faceCount": 1344,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 2,
+  "name": "Tornado – Low Poly Stylized Vortex",
+  "publishedAt": "2025-06-02T09:37:43.441197",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "school",
+      "slug": "school",
+      "uri": "https://api.sketchfab.com/v3/tags/school"
+    },
+    {
+      "name": "wind",
+      "slug": "wind",
+      "uri": "https://api.sketchfab.com/v3/tags/wind"
+    },
+    {
+      "name": "project",
+      "slug": "project",
+      "uri": "https://api.sketchfab.com/v3/tags/project"
+    },
+    {
+      "name": "storm",
+      "slug": "storm",
+      "uri": "https://api.sketchfab.com/v3/tags/storm"
+    },
+    {
+      "name": "reality",
+      "slug": "reality",
+      "uri": "https://api.sketchfab.com/v3/tags/reality"
+    },
+    {
+      "name": "tornado",
+      "slug": "tornado",
+      "uri": "https://api.sketchfab.com/v3/tags/tornado"
+    },
+    {
+      "name": "Mixed",
+      "slug": "mixed",
+      "uri": "https://api.sketchfab.com/v3/tags/mixed"
+    },
+    {
+      "name": "weather",
+      "slug": "weather",
+      "uri": "https://api.sketchfab.com/v3/tags/weather"
+    },
+    {
+      "name": "Vortex",
+      "slug": "vortex",
+      "uri": "https://api.sketchfab.com/v3/tags/vortex"
+    },
+    {
+      "name": "hololens",
+      "slug": "hololens",
+      "uri": "https://api.sketchfab.com/v3/tags/hololens"
+    },
+    {
+      "name": "blender",
+      "slug": "blender",
+      "uri": "https://api.sketchfab.com/v3/tags/blender"
+    },
+    {
+      "name": "lowpoly",
+      "slug": "lowpoly",
+      "uri": "https://api.sketchfab.com/v3/tags/lowpoly"
+    },
+    {
+      "name": "low",
+      "slug": "low",
+      "uri": "https://api.sketchfab.com/v3/tags/low"
+    },
+    {
+      "name": "poly",
+      "slug": "poly",
+      "uri": "https://api.sketchfab.com/v3/tags/poly"
+    },
+    {
+      "name": "stylized",
+      "slug": "stylized",
+      "uri": "https://api.sketchfab.com/v3/tags/stylized"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "40f9e25922264371b1dffbe3e2e51837",
+        "width": 64,
+        "height": 36,
+        "size": 1025,
+        "url": "https://media.sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/thumbnails/18c070068dec41bfa28ad843a370434d/c97a1b0fa6b34d9f818d84bea4a178de.jpeg"
+      },
+      {
+        "uid": "214ef4f08a6340edae5cb26fe578d7b9",
+        "width": 256,
+        "height": 144,
+        "size": 3699,
+        "url": "https://media.sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/thumbnails/18c070068dec41bfa28ad843a370434d/a557e841e51b404ba2ec4578460543c9.jpeg"
+      },
+      {
+        "uid": "940dba001ee04efdb6b976b038bec438",
+        "width": 720,
+        "height": 405,
+        "size": 23268,
+        "url": "https://media.sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/thumbnails/18c070068dec41bfa28ad843a370434d/abec99c80e2346949b487454108c4d8f.jpeg"
+      },
+      {
+        "uid": "9a8f26cac4fc4b2db47790c92b4e3024",
+        "width": 1024,
+        "height": 576,
+        "size": 53236,
+        "url": "https://media.sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/thumbnails/18c070068dec41bfa28ad843a370434d/4c121a2da4d7461796fb97bbb6ce1602.jpeg"
+      },
+      {
+        "uid": "c3ca302301c5446b89d38a925c397f89",
+        "width": 1920,
+        "height": 1080,
+        "size": 474571,
+        "url": "https://media.sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/thumbnails/18c070068dec41bfa28ad843a370434d/6e6699afbad24c6a86b95cc0b130a3c0.jpeg"
+      }
+    ]
+  },
+  "uid": "c47fed4bef75417e9dd056a2f75b23fc",
+  "uri": "https://api.sketchfab.com/v3/models/c47fed4bef75417e9dd056a2f75b23fc",
+  "user": {
+    "uid": "7be58e5425bf44dbbb638232bd517b79",
+    "username": "Jimmy_Johansson",
+    "displayName": "Jimmy Johansson",
+    "account": "pro",
+    "profileUrl": "https://sketchfab.com/Jimmy_Johansson",
+    "avatar": {
+      "uid": "d60fb403daf044c3bf7215abe7a483d8",
+      "uri": "https://api.sketchfab.com/v3/avatars/d60fb403daf044c3bf7215abe7a483d8",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 16627,
+          "url": "https://media.sketchfab.com/avatars/d60fb403daf044c3bf7215abe7a483d8/7f5c2dd29ce94058978b8b24c23221fe.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 14049,
+          "url": "https://media.sketchfab.com/avatars/d60fb403daf044c3bf7215abe7a483d8/d398141c90b64fb4ab0009526abe60af.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 5041,
+          "url": "https://media.sketchfab.com/avatars/d60fb403daf044c3bf7215abe7a483d8/1725709353034d48932d8eb3f5137d33.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2616,
+          "url": "https://media.sketchfab.com/avatars/d60fb403daf044c3bf7215abe7a483d8/ced677297f124299b8db3439e8a2920a.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/7be58e5425bf44dbbb638232bd517b79"
+  },
+  "vertexCount": 768,
+  "viewCount": 849,
+  "viewerUrl": "https://sketchfab.com/3d-models/tornado-low-poly-stylized-vortex-c47fed4bef75417e9dd056a2f75b23fc",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "A stylized 3D tornado model designed for use in a mixed reality board game.\nCreated for a HoloLens-based university project exploring natural forces as interactive gameplay elements.",
+  "price": null,
+  "downloadCount": 187,
+  "editorUrl": "https://sketchfab.com/models/c47fed4bef75417e9dd056a2f75b23fc/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-09-07T18:00:11.792682",
+  "pbrType": null,
+  "textureCount": 2,
+  "materialCount": 1
+}

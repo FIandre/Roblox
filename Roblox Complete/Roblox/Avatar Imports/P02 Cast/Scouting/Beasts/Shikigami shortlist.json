@@ -1,0 +1,416 @@
+[
+  {
+    "asset": {
+      "id": 87868960153883,
+      "name": "Shikigami jjs test",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "for jjs mesh\n\n",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-04-15T16:32:31.033Z",
+      "updatedUtc": "2026-04-15T16:32:31.091Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 168,
+          "vertices": 336
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 7523927990,
+      "name": "LEAK_EditZ",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 113997852825964,
+      "name": "Dagon shikigami 1",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Dagon shikigami 1",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-02-23T11:53:46.056Z",
+      "updatedUtc": "2026-02-23T11:53:46.143Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 2126,
+          "vertices": 5706
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 4952836822,
+      "name": "general_grievous0123",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 16912457083,
+      "name": "Shikigami Official Uniform",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Uniform for the game Revengers Dream",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2024-03-28T22:24:56.643Z",
+      "updatedUtc": "2024-03-28T22:25:39.493Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 2092,
+          "vertices": 2353
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 4,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 1432742255,
+      "name": "Spriiggs",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 127366142865887,
+      "name": "Dhruv shikigami 2",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Dhruv shikigami 2",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-05-24T19:31:00.688Z",
+      "updatedUtc": "2026-05-24T19:31:00.75Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 202,
+          "vertices": 380
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 1,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 1872524624,
+      "name": "applemansmiley",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 109359160354833,
+      "name": "Dhruv shikigami 1",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Dhruv shikigami 1",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-05-24T19:30:48.22Z",
+      "updatedUtc": "2026-05-24T19:30:48.286Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 296,
+          "vertices": 525
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 1,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__vehicles",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 1872524624,
+      "name": "applemansmiley",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 17519836660,
+      "name": "Disaster Curses + Shikigami Anim Pack #1",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Made By DuboLuboLubo On Youtube\nPackage Includes\n\r-Dagon\n-Mahoraga\n-Agito\n-Garuda\n-Divine Dogs: Totality\n-Judgeman\n-Particle Effects",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 1,
+      "createdUtc": "2024-05-17T13:11:28.817Z",
+      "updatedUtc": "2024-05-17T14:15:01.863Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 17596,
+          "vertices": 25836
+        },
+        "instanceCounts": {
+          "script": 1,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 3,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "gameplay__mechanics",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 182282741,
+      "name": "DuboFr",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 100
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Asset Library"
+  short_description: "Catalog, pack and reuse Blender assets"
+  default_prompt: "Use $blender-asset-library to package this asset in a reusable Blender catalog and verify it in a new scene."

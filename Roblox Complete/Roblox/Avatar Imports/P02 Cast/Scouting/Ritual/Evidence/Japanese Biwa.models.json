@@ -1,0 +1,2341 @@
+{
+  "url": "https://apis.roblox.com/toolbox-service/v1/marketplace/10?keyword=Japanese+Biwa",
+  "totalResults": 426,
+  "filteredKeyword": "Japanese Biwa",
+  "spellCheckerResult": {
+    "correctionState": 0
+  },
+  "queryFacets": {
+    "appliedFacets": [],
+    "availableFacets": []
+  },
+  "nextPageCursor": "MV8xXzFfMzA=_b11798d6ea4f26dad5b2a33c298c48ea",
+  "data": [
+    {
+      "id": 104289985971463,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 124356636620687,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 81273260983089,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11883850208,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 114504146869109,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 131261853387480,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 3244496027,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14138825419,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14467930467,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 273210446,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 108204984242791,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 135365819126633,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 97842232951408,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10248473645,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 93828931499241,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 92031876876103,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17525469751,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8200131607,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13038729763,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 87130138747388,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 447086458,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 4464016420,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 15383441728,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8134397061,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 210892918,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 182644868,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8268958455,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 89985979334814,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14418160033,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8387531994,
+      "searchResultSource": "LexicalWithSort"
+    }
+  ],
+  "details": {
+    "url": "https://apis.roblox.com/toolbox-service/v1/items/details?assetIds=104289985971463,124356636620687,81273260983089,11883850208,114504146869109,131261853387480,3244496027,14138825419,14467930467,273210446,108204984242791,135365819126633,97842232951408,10248473645,93828931499241,92031876876103,17525469751,8200131607,13038729763,87130138747388,447086458,4464016420,15383441728,8134397061,210892918,182644868,8268958455,89985979334814,14418160033,8387531994",
+    "data": [
+      {
+        "asset": {
+          "id": 104289985971463,
+          "name": "Pipa",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "a stylized pipa",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-11-22T00:46:02.391Z",
+          "updatedUtc": "2026-12-03T03:10:30.284Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14070,
+              "vertices": 20181
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Pipa",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 35466458,
+          "name": "cube3D",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 2599219036,
+          "latestGroupUpdaterUserName": "9times9is98"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 124356636620687,
+          "name": "Oud",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "this is basically a retexture of the cancelled Lute gear from 2009.\n\nYou can change the tune by pressing F, G, H, J, K or L",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-10-05T19:01:04.236Z",
+          "updatedUtc": "2026-10-05T19:01:04.299Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 860,
+              "vertices": 659
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 6,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Oud",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 753485165,
+          "name": "Sandisgamer24",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 81273260983089,
+          "name": "Banjo Sys For ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Banjo Sys For ",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 4,
+          "createdUtc": "2024-11-29T07:20:12.807Z",
+          "updatedUtc": "2024-11-29T07:20:12.827Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10033,
+              "vertices": 12924
+            },
+            "instanceCounts": {
+              "script": 4,
+              "meshPart": 13,
+              "animation": 1,
+              "decal": 0,
+              "audio": 6,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__weapons",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Banjo",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 1756876671,
+          "name": "Dev_5vx",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11883850208,
+          "name": "عود",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-12-21T23:47:27.757Z",
+          "updatedUtc": "2022-12-21T23:47:27.76Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4966,
+              "vertices": 6639
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 2,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "String Instrument"
+          ]
+        },
+        "creator": {
+          "id": 1319232130,
+          "name": "BXB6000",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 114504146869109,
+          "name": "Theorbo (Playable)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Theorbo (Playable)",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-10-04T14:45:33.643Z",
+          "updatedUtc": "2026-10-04T14:45:33.705Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5656,
+              "vertices": 10032
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 6,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Theorbo",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 753485165,
+          "name": "Sandisgamer24",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 131261853387480,
+          "name": "Lute",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "a stylized lute",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-11-22T00:45:32.673Z",
+          "updatedUtc": "2026-12-03T02:59:35.299Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 21760,
+              "vertices": 32571
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Lute",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 35466458,
+          "name": "cube3D",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 2599219036,
+          "latestGroupUpdaterUserName": "9times9is98"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 3244496027,
+          "name": "Lute (Working)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "This is an unreleased gear made by Roblox back in 2009. i made this using the Banjo code. You can switch the tune using the keys F, G and H.",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2019-06-01T15:49:00.053Z",
+          "updatedUtc": "2024-04-17T06:32:48.98Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 860,
+              "vertices": 659
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 6,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Lute",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 83080722,
+          "name": "KenzoAmano99",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14138825419,
+          "name": "Stupid Lute",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Horrendous beast",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2023-07-21T06:56:18.373Z",
+          "updatedUtc": "2023-07-21T06:56:18.38Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2129,
+              "vertices": 3644
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 6,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "Lute"
+          ]
+        },
+        "creator": {
+          "id": 37379293,
+          "name": "cynicalsix",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14467930467,
+          "name": "عود",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2023-08-17T09:41:32.333Z",
+          "updatedUtc": "2023-08-17T09:41:32.337Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4966,
+              "vertices": 6639
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 2,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1849734059,
+          "name": "nnn_511",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 273210446,
+          "name": "Lute",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "A tool used by bards during the medieval era to raise the moral of friendlies within its area of effect (AOE) in order to defeat hefty opponents such as goblins, ents, giant rats, and dragons. This tool was also used to increase the charisma of the user in order to lower deals with sellers and traders. (Sources: Personal experience, MMORPGs, the Twilight saga, my foot, three garden gnomes, four hundred twenty)",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2015-07-22T08:20:49.74Z",
+          "updatedUtc": "2015-07-22T08:25:10.45Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2404,
+              "vertices": 2625
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Lute",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 10525307,
+          "name": "Hypermatter",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 108204984242791,
+          "name": "Mandolin",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "a stylized mandolin",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-11-22T00:45:35.31Z",
+          "updatedUtc": "2026-12-03T03:00:19.484Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 8956,
+              "vertices": 11039
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Mandolin",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 35466458,
+          "name": "cube3D",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 2599219036,
+          "latestGroupUpdaterUserName": "9times9is98"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 135365819126633,
+          "name": "พิณ 2 สาย",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "พิณ 2 สาย",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-10-25T12:10:07.822Z",
+          "updatedUtc": "2026-10-25T12:10:07.883Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 12772,
+              "vertices": 14452
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 11228431919,
+          "name": "NAMO2557_TH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 97842232951408,
+          "name": "Sapeh",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "a stylized sapeh",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-11-22T00:46:07.998Z",
+          "updatedUtc": "2026-12-03T03:19:20.513Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5014,
+              "vertices": 6963
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "String Instrument"
+          ]
+        },
+        "creator": {
+          "id": 35466458,
+          "name": "cube3D",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 2599219036,
+          "latestGroupUpdaterUserName": "9times9is98"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10248473645,
+          "name": "Kaito/Biwaki stylized biwa",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-07-16T18:11:09.417Z",
+          "updatedUtc": "2022-07-16T18:11:09.447Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9236,
+              "vertices": 8792
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Instrument",
+            "Musical"
+          ]
+        },
+        "creator": {
+          "id": 1734185289,
+          "name": "just_saimerl90",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 93828931499241,
+          "name": "Theorbo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "The theorbo is type of giant lute with a very long neck and a lot of strings",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-10-01T17:34:48.394Z",
+          "updatedUtc": "2026-10-01T17:34:48.455Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5492,
+              "vertices": 9321
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 753485165,
+          "name": "Sandisgamer24",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 92031876876103,
+          "name": "Erhu (static)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Erhu",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-01-23T06:01:59.373Z",
+          "updatedUtc": "2025-06-30T01:34:22.42Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2820,
+              "vertices": 3050
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 7,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "String Instrument"
+          ]
+        },
+        "creator": {
+          "id": 1397814441,
+          "name": "staticleelee",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17525469751,
+          "name": "Lute",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-05-18T00:10:29.247Z",
+          "updatedUtc": "2024-05-18T00:10:29.25Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 358,
+              "vertices": 455
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Lute",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 3886527055,
+          "name": "HKMCplayer",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8200131607,
+          "name": "Smashed Guitar 2",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 8,
+          "createdUtc": "2021-12-07T23:03:21.257Z",
+          "updatedUtc": "2021-12-07T23:03:21.273Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 19150,
+              "vertices": 20828
+            },
+            "instanceCounts": {
+              "script": 8,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__weapons",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1166666966,
+          "name": "WildJoshington",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13038729763,
+          "name": "조선제일소리꾼트로피",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-04-08T04:35:23.817Z",
+          "updatedUtc": "2023-04-08T04:35:23.82Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3972,
+              "vertices": 6075
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 3,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "Lute"
+          ]
+        },
+        "creator": {
+          "id": 1368976298,
+          "name": "Asset_Combat",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 87130138747388,
+          "name": "Erhu",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "a stylized erhu",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-11-22T00:45:08.773Z",
+          "updatedUtc": "2026-12-03T02:39:23.938Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3558,
+              "vertices": 6809
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "String Instrument"
+          ]
+        },
+        "creator": {
+          "id": 35466458,
+          "name": "cube3D",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 2599219036,
+          "latestGroupUpdaterUserName": "9times9is98"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 447086458,
+          "name": "Medieval Boat",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "[ Content Deleted ]",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2016-07-03T14:11:21.887Z",
+          "updatedUtc": "2016-07-03T14:11:21.903Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2600,
+              "vertices": 3775
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Boat",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 20231057,
+          "name": "Blockfacebomb",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 4464016420,
+          "name": "pipa",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2019-11-27T15:57:05.507Z",
+          "updatedUtc": "2019-11-27T15:57:05.507Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3024,
+              "vertices": 2508
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 6,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "Stringed Instrument"
+          ]
+        },
+        "creator": {
+          "id": 429905381,
+          "name": "jehonatoner",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 15383441728,
+          "name": "ukulele or whatever the hell",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "I give up",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-11-18T01:04:00.4Z",
+          "updatedUtc": "2023-11-18T01:04:00.403Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2208,
+              "vertices": 2778
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ukulele",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 588558656,
+          "name": "Gamer_Kitten451",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8134397061,
+          "name": "The Lazy Banjo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "A bad banjo or something i created while I was bored.",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2021-11-29T15:07:10.333Z",
+          "updatedUtc": "2021-11-29T15:07:10.4Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 264,
+              "vertices": 372
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "Banjo"
+          ]
+        },
+        "creator": {
+          "id": 337112665,
+          "name": "WilIiamOasis",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 210892918,
+          "name": "playable lute",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 5,
+          "createdUtc": "2015-02-01T07:09:33.067Z",
+          "updatedUtc": "2015-02-01T07:09:33.13Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3474,
+              "vertices": 4200
+            },
+            "instanceCounts": {
+              "script": 5,
+              "meshPart": 0,
+              "animation": 2,
+              "decal": 0,
+              "audio": 5,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__weapons",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Lute",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 6694180,
+          "name": "ErisXynnColton",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 182644868,
+          "name": "Lute (Updated)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2014-10-16T21:52:16.36Z",
+          "updatedUtc": "2015-08-03T17:48:20.1Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3474,
+              "vertices": 4200
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 2,
+              "decal": 0,
+              "audio": 6,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Lute",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 1514456,
+          "name": "Notom",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 80
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8268958455,
+          "name": "Star Wars Jedi Challenges: GR-75",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2021-12-17T01:45:48.807Z",
+          "updatedUtc": "2021-12-17T01:45:48.83Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2755,
+              "vertices": 3644
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 3,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Spaceship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 2033401114,
+          "name": "RIP_Reset32176482",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 89985979334814,
+          "name": "Banjo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "a stylized banjo",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-11-22T00:44:30.296Z",
+          "updatedUtc": "2026-12-03T02:16:04.503Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7342,
+              "vertices": 8718
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__weapons",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Banjo",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 35466458,
+          "name": "cube3D",
+          "type": 2,
+          "isVerifiedCreator": true,
+          "latestGroupUpdaterUserId": 2599219036,
+          "latestGroupUpdaterUserName": "9times9is98"
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14418160033,
+          "name": "THAIจะเข้",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-08-13T08:02:12.217Z",
+          "updatedUtc": "2023-08-13T08:02:12.22Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7756,
+              "vertices": 5924
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Instrument",
+            "Musical"
+          ]
+        },
+        "creator": {
+          "id": 1140327626,
+          "name": "AustonAston",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8387531994,
+          "name": "Axe Silzous",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2021-12-28T20:41:58.043Z",
+          "updatedUtc": "2021-12-28T20:41:58.073Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3708,
+              "vertices": 4224
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 0,
+              "audio": 3,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__weapons",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Axe",
+            "Weapon"
+          ]
+        },
+        "creator": {
+          "id": 2377666874,
+          "name": "RealyRedginal",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 875762761,
+    "name": "Gamebrine's M4A1 God",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "This M4A1 is the MOST OP GUN OF BloxFire, and free for use!\r\n\r\nHey ppl! these people saying that: ''\u200c[\u200cW\u200cO\u200cR\u200cK\u200c\u200cS\u200c] \u200cGe\u200ct \u200c\u200cR\u200c$ \u200cju\u200cst \u200c\u200c \u200cente\u200c\u200cr y\u200c\u200cour na\u200c\u200cme @\u200c therobuxapp. com'' is scammers, will make you join the site just to get money,and no robux you get.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 1,
+    "createdUtc": "2017-06-20T23:36:54.023Z",
+    "updatedUtc": "2018-09-28T01:51:21.357Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 69404,
+        "vertices": 43394
+      },
+      "instanceCounts": {
+        "script": 1,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 1,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__weapons",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Monster"
+    ]
+  },
+  "creator": {
+    "id": 79770373,
+    "name": "IoILavender",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

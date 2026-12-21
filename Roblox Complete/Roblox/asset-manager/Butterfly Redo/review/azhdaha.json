@@ -1,0 +1,326 @@
+{
+  "input": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Azhdaha.fbx",
+  "blender": "4.2.3 LTS",
+  "scene": "Scene",
+  "collection": null,
+  "frame": 1,
+  "unit_scale": 1.0,
+  "grid": null,
+  "axes": null,
+  "pivot": null,
+  "mesh_objects": 4,
+  "mesh_datablocks": 4,
+  "triangles": 110348,
+  "objects": [
+    {
+      "object": "Body",
+      "mesh": "Body",
+      "vertices": 44021,
+      "faces": 41878,
+      "triangles": 41878,
+      "geometry_sha256": "1f9851f3d75a81fd5668e9717827748baa2a433b6bb126c521c23d303aa89e21",
+      "bounds": {
+        "min": [
+          -5.1648380822393545,
+          -8.258419006555698,
+          1.043471231380711
+        ],
+        "max": [
+          5.164838545873439,
+          26.58302828201829,
+          10.419372494366058
+        ],
+        "dimensions": [
+          10.329676628112793,
+          34.84144728857399,
+          9.375901262985348
+        ],
+        "origin": [
+          1.9073485191256623e-07,
+          -4.1961678221014154e-07,
+          -5.340575626178179e-07
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UV0",
+          "uv_sha256": "6ad0daa2a5f8ae304bc3c49db6d86b78120b3ac7e39cfcada228057c04307135",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 421,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UV0",
+      "materials": [
+        "Monster_Dahaka_Back_Mat",
+        "Monster_Dahaka_Head_Mat",
+        "Monster_Dahaka_Belly_Mat",
+        "Monster_Dahaka_Leaves_Mat"
+      ],
+      "armature": "Monster_Dahaka",
+      "vertex_groups": 81,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    },
+    {
+      "object": "Body_UV1",
+      "mesh": "Body.002",
+      "vertices": 44021,
+      "faces": 41878,
+      "triangles": 41878,
+      "geometry_sha256": "1f9851f3d75a81fd5668e9717827748baa2a433b6bb126c521c23d303aa89e21",
+      "bounds": {
+        "min": [
+          -5.1648380822393545,
+          -8.258419006555698,
+          1.043471231380711
+        ],
+        "max": [
+          5.164838545873439,
+          26.58302828201829,
+          10.419372494366058
+        ],
+        "dimensions": [
+          10.329676628112793,
+          34.84144728857399,
+          9.375901262985348
+        ],
+        "origin": [
+          1.9073485191256623e-07,
+          -4.1961678221014154e-07,
+          -5.340575626178179e-07
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UV1",
+          "uv_sha256": "bc30c4366a97dad6fbb97c2695f786f2dfcbbff9057d69fdc5dd37d820ecdddc",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 41878
+        }
+      ],
+      "active_uv": "UV1",
+      "materials": [
+        "Monster_Dahaka_Back_Mat",
+        "Monster_Dahaka_Head_Mat",
+        "Monster_Dahaka_Belly_Mat",
+        "Monster_Dahaka_Leaves_Mat"
+      ],
+      "armature": "Monster_Dahaka",
+      "vertex_groups": 81,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    },
+    {
+      "object": "Foot",
+      "mesh": "Foot",
+      "vertices": 12266,
+      "faces": 13296,
+      "triangles": 13296,
+      "geometry_sha256": "483ee38f877950b8c5720b83e3c462c125daf510c746e5ccc2e36c7ea1cd62fb",
+      "bounds": {
+        "min": [
+          -5.157665557799881,
+          -6.034547659086915,
+          -0.11842080253565095
+        ],
+        "max": [
+          5.1576659012455295,
+          5.370881444378011,
+          6.603299556408947
+        ],
+        "dimensions": [
+          10.31533145904541,
+          11.405429103464925,
+          6.721720358944598
+        ],
+        "origin": [
+          1.9073485191256623e-07,
+          -4.1961678221014154e-07,
+          -5.340575626178179e-07
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UV0",
+          "uv_sha256": "3301c5ac06c75cd783c03478a99533799e6c3ee4844bf0cc0b5429d61abb8d12",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UV0",
+      "materials": [
+        "Monster_Dahaka_Body_Mat"
+      ],
+      "armature": "Monster_Dahaka",
+      "vertex_groups": 72,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    },
+    {
+      "object": "Foot_UV1",
+      "mesh": "Foot.002",
+      "vertices": 12266,
+      "faces": 13296,
+      "triangles": 13296,
+      "geometry_sha256": "483ee38f877950b8c5720b83e3c462c125daf510c746e5ccc2e36c7ea1cd62fb",
+      "bounds": {
+        "min": [
+          -5.157665557799881,
+          -6.034547659086915,
+          -0.11842080253565095
+        ],
+        "max": [
+          5.1576659012455295,
+          5.370881444378011,
+          6.603299556408947
+        ],
+        "dimensions": [
+          10.31533145904541,
+          11.405429103464925,
+          6.721720358944598
+        ],
+        "origin": [
+          1.9073485191256623e-07,
+          -4.1961678221014154e-07,
+          -5.340575626178179e-07
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UV1",
+          "uv_sha256": "8905eb0a53545589f4463172c22df1a58262a8a5b26489ea71672211846dc8a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 7790
+        }
+      ],
+      "active_uv": "UV1",
+      "materials": [
+        "Monster_Dahaka_Body_Mat"
+      ],
+      "armature": "Monster_Dahaka",
+      "vertex_groups": 72,
+      "modifiers": [
+        "ARMATURE"
+      ]
+    }
+  ],
+  "materials": {
+    "Monster_Dahaka_Back_Mat": [
+      {
+        "image": "Monster_Dahaka_Back_Tex_Diffuse.png",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Back_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Monster_Dahaka_Back_Tex_Diffuse.png.002",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Back_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ],
+    "Monster_Dahaka_Head_Mat": [
+      {
+        "image": "Monster_Dahaka_Head_Tex_Diffuse.png",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Head_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Monster_Dahaka_Head_Tex_Diffuse.png.002",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Head_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ],
+    "Monster_Dahaka_Belly_Mat": [
+      {
+        "image": "Monster_Dahaka_Belly_Tex_Diffuse.png",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Belly_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Monster_Dahaka_Belly_Tex_Diffuse.png.002",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Belly_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ],
+    "Monster_Dahaka_Leaves_Mat": [
+      {
+        "image": "Monster_Dahaka_Leaves_Tex_Diffuse.png",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Leaves_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Monster_Dahaka_Leaves_Tex_Diffuse.png.002",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Leaves_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ],
+    "Monster_Dahaka_Body_Mat": [
+      {
+        "image": "Monster_Dahaka_Body_Tex_Diffuse.png",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Body_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Monster_Dahaka_Body_Tex_Diffuse.png.002",
+        "path": "C:\\Users\\janss\\Downloads\\Roblox\\asset-manager\\Butterfly Redo\\models\\azhdaha\\Monster_Dahaka_Body_Tex_Diffuse.png",
+        "state": "on_disk",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ]
+  },
+  "armatures": {
+    "Monster_Dahaka": {
+      "bones": 125,
+      "deform_bones": 125
+    }
+  },
+  "file_actions": [],
+  "duplicate_candidates": [
+    {
+      "objects": [
+        "Body",
+        "Body_UV1"
+      ],
+      "same_world_matrix": true,
+      "same_uv_coordinates": false
+    },
+    {
+      "objects": [
+        "Foot",
+        "Foot_UV1"
+      ],
+      "same_world_matrix": true,
+      "same_uv_coordinates": false
+    }
+  ],
+  "high_low_pairs": {}
+}

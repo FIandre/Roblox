@@ -1,0 +1,110 @@
+[
+  {
+    "file": "Gojo vs Sukuna - Flashpoint 20.mp4",
+    "source": "Gojo vs Sukuna - Flashpoint 19.mp4",
+    "sha256": "ee0d4ee274124ed724bc9af83f69816d1a818136e7babfa2a0192a58c8ce0bf8",
+    "bytes": 418957036,
+    "stream": "#dimensions 0: 1080x1920",
+    "timebase": "#tb 0: 1/12000",
+    "identical_h264_packets_and_timestamps": 2322,
+    "audio": {
+      "loudness_LUFS": -14.0,
+      "true_peak_dBTP": -1.2,
+      "sample_rate": 48000,
+      "audio_samples_per_channel": 4272000,
+      "aac_padding": 0,
+      "mix_correlation_mono": 0.9998592685012155,
+      "cues": {
+        "0.2": {
+          "track": "Gojo",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 7.12
+        },
+        "5": {
+          "track": "Narrator",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 10.88
+        },
+        "72": {
+          "track": "Narrator",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 8.85
+        },
+        "84.4": {
+          "track": "Gojo",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 5.65
+        },
+        "36.35": {
+          "track": "Fusion",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": -1.72
+        },
+        "58": {
+          "track": "Contact",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": -1.76
+        },
+        "83.8": {
+          "track": "Music",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": -0.69
+        }
+      }
+    }
+  },
+  {
+    "file": "Flashpoint 20 - Phone.mp4",
+    "source": "Flashpoint 19 - Phone.mp4",
+    "sha256": "22dc3802dc112e5fe232a23dcf33d8f9fa24eeca77d25ede44ea52af53b061ee",
+    "bytes": 47900931,
+    "stream": "#dimensions 0: 720x1280",
+    "timebase": "#tb 0: 1/12000",
+    "identical_h264_packets_and_timestamps": 2322,
+    "audio": {
+      "loudness_LUFS": -14.0,
+      "true_peak_dBTP": -1.2,
+      "sample_rate": 48000,
+      "audio_samples_per_channel": 4272000,
+      "aac_padding": 0,
+      "mix_correlation_mono": 0.9998592685012155,
+      "cues": {
+        "0.2": {
+          "track": "Gojo",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 7.12
+        },
+        "5": {
+          "track": "Narrator",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 10.88
+        },
+        "72": {
+          "track": "Narrator",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 8.85
+        },
+        "84.4": {
+          "track": "Gojo",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": 5.65
+        },
+        "36.35": {
+          "track": "Fusion",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": -1.72
+        },
+        "58": {
+          "track": "Contact",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": -1.76
+        },
+        "83.8": {
+          "track": "Music",
+          "lag_samples": 0,
+          "margin_over_remaining_mono_dB": -0.69
+        }
+      }
+    }
+  }
+]

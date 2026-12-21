@@ -1,0 +1,22 @@
+{
+  "i": 34,
+  "profile": "campus",
+  "name": "Cheezburger",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_cheezburger/part0.obj",
+  "status": "approved",
+  "source_sha256": "619cc517ec00908b20290c407da7e27af8f001dbb8f9041d010a628468920107",
+  "preview_sha256": "3ce79926bca7b9dbbf6ef8e0bdba21b72c8ad8de39fa513eb774e890987e557f",
+  "meshes": 1,
+  "triangles": 636,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    23,
+    19
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

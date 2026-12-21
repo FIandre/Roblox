@@ -1,0 +1,160 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2021-04-09T02:35:32.370968",
+  "embedUrl": "https://sketchfab.com/models/85a1338a698e45708551448176f1207b/embed",
+  "faceCount": 123012,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 100,
+  "name": "water splash",
+  "publishedAt": "2021-04-09T02:40:51.851491",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "b1955a2e2dd84ee78856d20de00e52df",
+        "width": 64,
+        "height": 36,
+        "size": 884,
+        "url": "https://media.sketchfab.com/models/85a1338a698e45708551448176f1207b/thumbnails/e871f08d9de94961921631abcf69beff/adb26f263d334a1fb2e969dd3202a59f.jpeg"
+      },
+      {
+        "uid": "adb2e0d66d5443b1a0f062abe852f65b",
+        "width": 256,
+        "height": 144,
+        "size": 5058,
+        "url": "https://media.sketchfab.com/models/85a1338a698e45708551448176f1207b/thumbnails/e871f08d9de94961921631abcf69beff/33b9d81503484dcbb827d842062aac3f.jpeg"
+      },
+      {
+        "uid": "63661f2948534348804dbbf543ed7637",
+        "width": 720,
+        "height": 405,
+        "size": 25292,
+        "url": "https://media.sketchfab.com/models/85a1338a698e45708551448176f1207b/thumbnails/e871f08d9de94961921631abcf69beff/3f7ff115cacd4933a355b3fff529c47e.jpeg"
+      },
+      {
+        "uid": "788ad3b66d47417a99f24aacc9e5b0b0",
+        "width": 1024,
+        "height": 576,
+        "size": 42715,
+        "url": "https://media.sketchfab.com/models/85a1338a698e45708551448176f1207b/thumbnails/e871f08d9de94961921631abcf69beff/e1551f785baf4d75afacb8874c2fa8e6.jpeg"
+      },
+      {
+        "uid": "fb2ae03b460349f8ba42eddc9774a8e6",
+        "width": 1920,
+        "height": 1080,
+        "size": 117459,
+        "url": "https://media.sketchfab.com/models/85a1338a698e45708551448176f1207b/thumbnails/e871f08d9de94961921631abcf69beff/75e527dcebb0491c88f32f03095c08b4.jpeg"
+      }
+    ]
+  },
+  "uid": "85a1338a698e45708551448176f1207b",
+  "uri": "https://api.sketchfab.com/v3/models/85a1338a698e45708551448176f1207b",
+  "user": {
+    "uid": "a123b4bcd3fa4db6b062643afc88238a",
+    "username": "kangjing0310",
+    "displayName": "KANG",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/kangjing0310",
+    "avatar": {
+      "uid": "4d298137129c429989081df863505bcd",
+      "uri": "https://api.sketchfab.com/v3/avatars/4d298137129c429989081df863505bcd",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3127,
+          "url": "https://media.sketchfab.com/avatars/4d298137129c429989081df863505bcd/273a8df7cfaf4c80bba4ea8facc9c5fd.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2605,
+          "url": "https://media.sketchfab.com/avatars/4d298137129c429989081df863505bcd/22b7f068270c47ab90ec8cfa5bf5176e.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1167,
+          "url": "https://media.sketchfab.com/avatars/4d298137129c429989081df863505bcd/2647a768f6074eb18f904f60e627c7fb.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 773,
+          "url": "https://media.sketchfab.com/avatars/4d298137129c429989081df863505bcd/51e80c6d3aeb4ee2af023b519f6a84ad.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/a123b4bcd3fa4db6b062643afc88238a"
+  },
+  "vertexCount": 61508,
+  "viewCount": 7364,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-splash-85a1338a698e45708551448176f1207b",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "",
+  "price": null,
+  "downloadCount": 2401,
+  "editorUrl": "https://sketchfab.com/models/85a1338a698e45708551448176f1207b/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-21T09:39:22.162086",
+  "pbrType": "metalness",
+  "textureCount": 5,
+  "materialCount": 1
+}

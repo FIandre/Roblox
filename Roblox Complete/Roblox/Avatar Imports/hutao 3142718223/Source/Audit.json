@@ -1,0 +1,1017 @@
+{
+  "input": "C:\\Users\\janss\\Downloads\\Roblox\\Avatar Imports\\hutao 3142718223\\Avatar.blend",
+  "blender": "4.2.3 LTS",
+  "scene": "hutao | R15",
+  "collection": null,
+  "frame": 1,
+  "unit_scale": 1.0,
+  "grid": null,
+  "axes": null,
+  "pivot": null,
+  "mesh_objects": 20,
+  "mesh_datablocks": 20,
+  "triangles": 16853,
+  "objects": [
+    {
+      "object": "Funeral Director Coat Tail",
+      "mesh": "Funeral Director Coat Tail",
+      "vertices": 1013,
+      "faces": 1124,
+      "triangles": 1124,
+      "geometry_sha256": "d4fb58db5d9414a6f76949a66bac92af929ed19345bb7a80ced53b8f1eba3f99",
+      "bounds": {
+        "min": [
+          -0.8285639308332975,
+          0.28969940543174744,
+          0.8829179406166077
+        ],
+        "max": [
+          0.8285890795350497,
+          0.6820000112056732,
+          2.7204787731170654
+        ],
+        "dimensions": [
+          1.6571530103683472,
+          0.3923006057739258,
+          1.8375608325004578
+        ],
+        "origin": [
+          1.2574350876093376e-05,
+          0.4858492314815521,
+          1.8016984462738037
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "35c435936d8c0586b80b874d0e5ae44f4b14f8aab79234cf6c8a9fc8b3adc4d3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 24
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Funeral Director Coat Tail"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Head",
+      "mesh": "Head",
+      "vertices": 454,
+      "faces": 720,
+      "triangles": 720,
+      "geometry_sha256": "2ce575a6198378b92e573a26aec480d6e203441f00babaa260e8ffa702822ab2",
+      "bounds": {
+        "min": [
+          -0.5327490076301729,
+          -0.5326995849609375,
+          4.623428821563721
+        ],
+        "max": [
+          0.5327489867927397,
+          0.5326995849609375,
+          5.717799186706543
+        ],
+        "dimensions": [
+          1.0654979944229126,
+          1.065399169921875,
+          1.0943703651428223
+        ],
+        "origin": [
+          -2.488372956577223e-07,
+          0.0,
+          4.71462345123291
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "36cfb8588ef4210815d7a078437abda00924ec1d424e2f74a87133026c468d2a",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 108
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Head | skin 125"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Hutao Hat",
+      "mesh": "Hutao Hat",
+      "vertices": 3436,
+      "faces": 3792,
+      "triangles": 3792,
+      "geometry_sha256": "18873945f969f89acf47b4c7b3e982b908785876dbf03bac23426a0c5c68e597",
+      "bounds": {
+        "min": [
+          -1.2593697988777421,
+          -0.823300763964653,
+          4.1320390701293945
+        ],
+        "max": [
+          1.2602401292533614,
+          1.3145995885133743,
+          6.576359272003174
+        ],
+        "dimensions": [
+          2.5196099281311035,
+          2.1379003524780273,
+          2.4443202018737793
+        ],
+        "origin": [
+          0.00043504597852006555,
+          0.24564893543720245,
+          5.354198932647705
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "e20f803efcbcdc2fede298bfbd380f52f5567123448a76d1e88efe6b9cd395f5",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Hutao Hat"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftFoot",
+      "mesh": "LeftFoot",
+      "vertices": 174,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "d67cd4c43c41706fafef9dd6bbb603f0223110cdd82ef82d66d966dd6bc2ce34",
+      "bounds": {
+        "min": [
+          -0.13925796747207642,
+          -0.471099853515625,
+          -1.1622905731201172e-06
+        ],
+        "max": [
+          0.7250480651855469,
+          0.471099853515625,
+          0.3512318432331085
+        ],
+        "dimensions": [
+          0.8643060326576233,
+          0.94219970703125,
+          0.35123300552368164
+        ],
+        "origin": [
+          0.2928946614265442,
+          -1.9073486328125e-06,
+          0.29496514797210693
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "e5e8dff135e0322dbcde9c5f5016a4302535abaa9d02e1ec25f92acdb3c2c2a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftHand",
+      "mesh": "LeftHand",
+      "vertices": 450,
+      "faces": 254,
+      "triangles": 254,
+      "geometry_sha256": "6b16df2b8f6543d377cd8b9597e175b7e330d2d976dda444da6da171fdddb0f4",
+      "bounds": {
+        "min": [
+          1.0114799737930298,
+          -0.5614004135131836,
+          2.061828851699829
+        ],
+        "max": [
+          1.46288001537323,
+          -0.026599884033203125,
+          2.755798816680908
+        ],
+        "dimensions": [
+          0.4514000415802002,
+          0.5348005294799805,
+          0.6939699649810791
+        ],
+        "origin": [
+          1.147462248802185,
+          -0.1926727294921875,
+          2.6049084663391113
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "56dc9fd10173baff3cbe5f40b5d26184124a3e1988ea08450e097258d789fe0d",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftLowerArm",
+      "mesh": "LeftLowerArm",
+      "vertices": 271,
+      "faces": 148,
+      "triangles": 148,
+      "geometry_sha256": "181392d4b8ad8f6a48e5c0c391687c2be5cb1e167ad3b3348c3526ed5127a05f",
+      "bounds": {
+        "min": [
+          0.7125219702720642,
+          -0.2838001251220703,
+          2.5432288646698
+        ],
+        "max": [
+          1.2822799682617188,
+          0.2721996307373047,
+          3.6486988067626953
+        ],
+        "dimensions": [
+          0.5697579979896545,
+          0.555999755859375,
+          1.1054699420928955
+        ],
+        "origin": [
+          0.8361769318580627,
+          0.0626688003540039,
+          3.5353806018829346
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "c98b93a71e31d421644514198c562384538d79925f8cbcb7c576772fd04cd394",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftLowerLeg",
+      "mesh": "LeftLowerLeg",
+      "vertices": 501,
+      "faces": 332,
+      "triangles": 332,
+      "geometry_sha256": "694f08a1a6393fb0bd327f9d7264908a13c3fa62d268d0d4a929fb2d0f119fde",
+      "bounds": {
+        "min": [
+          -0.12358802556991577,
+          -0.4401998519897461,
+          0.23050880432128906
+        ],
+        "max": [
+          0.7093760371208191,
+          0.4401998519897461,
+          1.7874388694763184
+        ],
+        "dimensions": [
+          0.8329640626907349,
+          0.8803997039794922,
+          1.5569300651550293
+        ],
+        "origin": [
+          0.29289424419403076,
+          0.0,
+          1.50357186794281
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "1ff1a7bc6e8af9a228d39c37a41237c674faac405b88e6b867547af775e877fe",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftUpperArm",
+      "mesh": "LeftUpperArm",
+      "vertices": 270,
+      "faces": 148,
+      "triangles": 148,
+      "geometry_sha256": "2320e08b6df55ff574986adc750d249702495dd6bcabdacd314e3456e215b7d1",
+      "bounds": {
+        "min": [
+          0.37629902362823486,
+          -0.27700042724609375,
+          3.267798900604248
+        ],
+        "max": [
+          1.0205600261688232,
+          0.2746000289916992,
+          4.3559088706970215
+        ],
+        "dimensions": [
+          0.6442610025405884,
+          0.551600456237793,
+          1.0881099700927734
+        ],
+        "origin": [
+          0.49282538890838623,
+          -9.5367431640625e-07,
+          4.214871406555176
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "3d544d6a9e4eec93959cbe6fceb7d31f24e6592594ed31007d7fd8b23a9d70ac",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftUpperLeg",
+      "mesh": "LeftUpperLeg",
+      "vertices": 371,
+      "faces": 344,
+      "triangles": 344,
+      "geometry_sha256": "f36c861386fccbaa9a06f7bb3ea6c660ee1ae3e5243c0e39bd01c4b6a7919cfd",
+      "bounds": {
+        "min": [
+          -0.12358802556991577,
+          -0.4401998519897461,
+          1.2218888998031616
+        ],
+        "max": [
+          0.7093760371208191,
+          0.4401998519897461,
+          2.875858783721924
+        ],
+        "dimensions": [
+          0.8329640626907349,
+          0.8803997039794922,
+          1.6539698839187622
+        ],
+        "origin": [
+          0.29289400577545166,
+          0.0,
+          2.6209278106689453
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "321e5b17db9ebea6114ef8be78ee55efad0331d77ef27c82791dd524814a4a7f",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LowerTorso",
+      "mesh": "LowerTorso",
+      "vertices": 182,
+      "faces": 252,
+      "triangles": 252,
+      "geometry_sha256": "4c996500c6ef4ec2258a27481460f6e5745f3e88e40af116d378557fcb9a9998",
+      "bounds": {
+        "min": [
+          -0.5560200025661857,
+          -0.36369991302490234,
+          2.62566876411438
+        ],
+        "max": [
+          0.5560180137530892,
+          0.31779956817626953,
+          3.0773887634277344
+        ],
+        "dimensions": [
+          1.112038016319275,
+          0.6814994812011719,
+          0.4517199993133545
+        ],
+        "origin": [
+          3.168956368426734e-07,
+          0.0,
+          2.3417720794677734
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "df10be64ac2692160a1360ff190c6d66b14cc05dec719e7fead72b8cc1e4a015",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Plum Blossom Eyes",
+      "mesh": "Plum Blossom Eyes",
+      "vertices": 573,
+      "faces": 846,
+      "triangles": 846,
+      "geometry_sha256": "0244521e291c2e1ccea11e32ea131b9a33fdc214a880c1cd7a60e1cae4589dd6",
+      "bounds": {
+        "min": [
+          -0.5335490256591129,
+          -0.5336002438962169,
+          4.621609210968018
+        ],
+        "max": [
+          0.5335469692902279,
+          0.5334993273318105,
+          5.719839096069336
+        ],
+        "dimensions": [
+          1.0670959949493408,
+          1.0670995712280273,
+          1.0982298851013184
+        ],
+        "origin": [
+          -1.0281844424753217e-06,
+          -4.998144504497759e-05,
+          5.170724391937256
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "9f91b049b43be91f9414c881216936e0c4e843444cce5105c5141c97a35dc1c3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 540
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Plum Blossom Eyes"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Red Ghost",
+      "mesh": "Red Ghost",
+      "vertices": 2278,
+      "faces": 3583,
+      "triangles": 3583,
+      "geometry_sha256": "a73d428a4b9e58f0479dbe6045abb7dfabf0879b72668a0c86019b4fb556dde6",
+      "bounds": {
+        "min": [
+          -3.058479905128479,
+          0.5877997875213623,
+          2.231929063796997
+        ],
+        "max": [
+          0.15895211696624756,
+          2.6702992916107178,
+          7.062169075012207
+        ],
+        "dimensions": [
+          3.2174320220947266,
+          2.0824995040893555,
+          4.83024001121521
+        ],
+        "origin": [
+          -1.4497638940811157,
+          1.6290490627288818,
+          4.6470489501953125
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "e0dc04b42cf62203e1635eb48f5a566074560bc4459a78962579a4f2d4c07e2d",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Red Ghost"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightFoot",
+      "mesh": "RightFoot",
+      "vertices": 169,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "1ef3134e200b04c78a17f04dbeb2e92767bf5e58239bdc37d9b3284df192a92b",
+      "bounds": {
+        "min": [
+          -0.7250460386276245,
+          -0.471099853515625,
+          7.063150405883789e-06
+        ],
+        "max": [
+          0.13926002383232117,
+          0.471099853515625,
+          0.3512398302555084
+        ],
+        "dimensions": [
+          0.8643060624599457,
+          0.94219970703125,
+          0.35123276710510254
+        ],
+        "origin": [
+          -0.29289305210113525,
+          6.580352783203125e-05,
+          0.2949732542037964
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "3c92c7864677befa56158d362a324a212c3f0ebe443bcc03311df62c26ae21f0",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightHand",
+      "mesh": "RightHand",
+      "vertices": 450,
+      "faces": 254,
+      "triangles": 254,
+      "geometry_sha256": "6bc3c0dcdf295ae65592a1ffeaf0037725d5ea87f8b1ffe11d38c08eb39ea435",
+      "bounds": {
+        "min": [
+          -1.4635000228881836,
+          -0.5614004135131836,
+          2.061828851699829
+        ],
+        "max": [
+          -1.0120999813079834,
+          -0.026599884033203125,
+          2.755798816680908
+        ],
+        "dimensions": [
+          0.4514000415802002,
+          0.5348005294799805,
+          0.6939699649810791
+        ],
+        "origin": [
+          -1.1633059978485107,
+          -0.19266986846923828,
+          2.604907989501953
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "c67edd74c22fd5c9c5258fe1bb7fa09f676d6013ebd63620b223c6d644cb3e1e",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightLowerArm",
+      "mesh": "RightLowerArm",
+      "vertices": 272,
+      "faces": 148,
+      "triangles": 148,
+      "geometry_sha256": "41879ede6a5068a2d4d369a224f27a1de275812552a5725601e22119b560538f",
+      "bounds": {
+        "min": [
+          -1.2822799682617188,
+          -0.2838001251220703,
+          2.5432288646698
+        ],
+        "max": [
+          -0.7125219702720642,
+          0.2721996307373047,
+          3.6486988067626953
+        ],
+        "dimensions": [
+          0.5697579979896545,
+          0.555999755859375,
+          1.1054699420928955
+        ],
+        "origin": [
+          -0.8361767530441284,
+          0.06267070770263672,
+          3.5352470874786377
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "439ff62354882a2973488525f5605ed2ae9727b32324ef023f1d644dda5f557d",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightLowerLeg",
+      "mesh": "RightLowerLeg",
+      "vertices": 503,
+      "faces": 332,
+      "triangles": 332,
+      "geometry_sha256": "24214007a2436bf4628c12994a0431c9c68635e2ccf998ffa2ca579c321c86c8",
+      "bounds": {
+        "min": [
+          -0.7093750834465027,
+          -0.4401998519897461,
+          0.23051679134368896
+        ],
+        "max": [
+          0.12358903884887695,
+          0.4401998519897461,
+          1.7874488830566406
+        ],
+        "dimensions": [
+          0.8329641222953796,
+          0.8803997039794922,
+          1.5569320917129517
+        ],
+        "origin": [
+          -0.29289335012435913,
+          2.09808349609375e-05,
+          1.5037833452224731
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "2aa3fe7cc211f0e0c3eb212142b891f47e9be26e6a60be46b83ccb10ea36345e",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightUpperArm",
+      "mesh": "RightUpperArm",
+      "vertices": 271,
+      "faces": 148,
+      "triangles": 148,
+      "geometry_sha256": "fa95796903ec4e792d59d500fd19115f3a1eb57dadf7b7d89b8eb31df25a255e",
+      "bounds": {
+        "min": [
+          -1.0205600261688232,
+          -0.27700042724609375,
+          3.267798900604248
+        ],
+        "max": [
+          -0.3762979805469513,
+          0.2746000289916992,
+          4.3559088706970215
+        ],
+        "dimensions": [
+          0.644262045621872,
+          0.551600456237793,
+          1.0881099700927734
+        ],
+        "origin": [
+          -0.49282562732696533,
+          0.0,
+          4.214871406555176
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "164d870d9efff8af23e431207d5ff457bfb61af183f606fa82daa1416013f8e9",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightUpperLeg",
+      "mesh": "RightUpperLeg",
+      "vertices": 374,
+      "faces": 344,
+      "triangles": 344,
+      "geometry_sha256": "c7070abd3fe40faadb7405d9a885352185bcedd54ec43d15072337c59fb9fa7c",
+      "bounds": {
+        "min": [
+          -0.7093750834465027,
+          -0.4401998519897461,
+          1.2218788862228394
+        ],
+        "max": [
+          0.12358802556991577,
+          0.4401998519897461,
+          2.875858783721924
+        ],
+        "dimensions": [
+          0.8329631090164185,
+          0.8803997039794922,
+          1.6539798974990845
+        ],
+        "origin": [
+          -0.2928936183452606,
+          -1.811981201171875e-05,
+          2.620927333831787
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "38bde96bfc283b79bd8c3f764301fa27e505d4f18b5bb8482cd642f7504521a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "UpperTorso",
+      "mesh": "UpperTorso",
+      "vertices": 402,
+      "faces": 598,
+      "triangles": 598,
+      "geometry_sha256": "bace82013ee518eb5b609846e81bde834d4e6f62f5b63c5874f67fefcb90d8e7",
+      "bounds": {
+        "min": [
+          -0.5237390616592137,
+          -0.47080039978027344,
+          2.7735888957977295
+        ],
+        "max": [
+          0.5237389585319789,
+          0.3278999328613281,
+          4.84083890914917
+        ],
+        "dimensions": [
+          1.0474780201911926,
+          0.7987003326416016,
+          2.0672500133514404
+        ],
+        "origin": [
+          9.74479945625717e-08,
+          -0.07418251037597656,
+          2.965468645095825
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "1841b0af39176bad04c5ecd58427bef67e701db2c171260fdbe7f2b10a1c29e8",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 20
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Walnut Hair",
+      "mesh": "Walnut Hair",
+      "vertices": 3232,
+      "faces": 3262,
+      "triangles": 3262,
+      "geometry_sha256": "99e519d87dfee11f0951f661a6f8de1ac699b9d565a4d93d7af0ee9c2849ca29",
+      "bounds": {
+        "min": [
+          -1.0322299890460158,
+          -0.6544002499431372,
+          4.138699054718018
+        ],
+        "max": [
+          1.0322300500927781,
+          0.6708999667316675,
+          5.876338958740234
+        ],
+        "dimensions": [
+          2.064460039138794,
+          1.3253002166748047,
+          1.7376399040222168
+        ],
+        "origin": [
+          3.052338115594466e-08,
+          0.008248904719948769,
+          5.007518768310547
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "baffd28d6c964620449d99297d9788684a991fa9da3062c6d4324bc8adfec067",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Walnut Hair"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    }
+  ],
+  "materials": {
+    "Funeral Director Coat Tail": [
+      {
+        "image": "Handle4_diff.png",
+        "path": "//Source\\OBJ\\Handle4_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "Head | skin 125": [],
+    "Hutao Hat": [
+      {
+        "image": "Handle2_diff.png",
+        "path": "//Source\\OBJ\\Handle2_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "Outfit and skin": [
+      {
+        "image": "Hutao31427182231_diff.png",
+        "path": "//Source\\OBJ\\Hutao31427182231_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "Plum Blossom Eyes": [
+      {
+        "image": "Handle5_diff.png",
+        "path": "//Source\\OBJ\\Handle5_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "Red Ghost": [
+      {
+        "image": "Handle3_diff.png",
+        "path": "//Source\\OBJ\\Handle3_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "Walnut Hair": [
+      {
+        "image": "Handle1_diff.png",
+        "path": "//Source\\OBJ\\Handle1_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ]
+  },
+  "armatures": {},
+  "file_actions": [],
+  "duplicate_candidates": [],
+  "high_low_pairs": {}
+}

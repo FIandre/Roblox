@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 10393911432,
+    "name": "Potted plant 3",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2022-07-28T20:23:00.097Z",
+    "updatedUtc": "2022-08-06T00:44:10.997Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 2274,
+        "vertices": 1800
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 3,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__props-and-decor",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Plant",
+      "Furniture"
+    ]
+  },
+  "creator": {
+    "id": 843149,
+    "name": "plzcometobrasil",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

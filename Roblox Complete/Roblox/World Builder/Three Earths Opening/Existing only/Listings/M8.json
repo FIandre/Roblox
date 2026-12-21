@@ -1,0 +1,196 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "86f23935367b4a1f9647c8a20e03d716",
+      "name": "Cultural Heritage & History",
+      "slug": "cultural-heritage-history",
+      "uri": "https://api.sketchfab.com/v3/categories/86f23935367b4a1f9647c8a20e03d716",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/bb22d75450272105e64c47756c323f1f-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 1,
+  "createdAt": "2018-04-01T14:57:43.226827",
+  "embedUrl": "https://sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/embed",
+  "faceCount": 0,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/b9ddc40b93e34cdca1fc152f39b9f375",
+    "label": "CC Attribution-ShareAlike",
+    "fullName": "Creative Commons Attribution-ShareAlike",
+    "requirements": "Author must be credited. Modified versions must have the same license. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by-sa/4.0/",
+    "slug": "by-sa"
+  },
+  "likeCount": 174,
+  "name": "St Davids Bishops Palace staircase",
+  "publishedAt": "2018-04-01T15:30:31.568448",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ruin",
+      "slug": "ruin",
+      "uri": "https://api.sketchfab.com/v3/tags/ruin"
+    },
+    {
+      "name": "st",
+      "slug": "st",
+      "uri": "https://api.sketchfab.com/v3/tags/st"
+    },
+    {
+      "name": "wales",
+      "slug": "wales",
+      "uri": "https://api.sketchfab.com/v3/tags/wales"
+    },
+    {
+      "name": "davids",
+      "slug": "davids",
+      "uri": "https://api.sketchfab.com/v3/tags/davids"
+    },
+    {
+      "name": "photogrammetry",
+      "slug": "photogrammetry",
+      "uri": "https://api.sketchfab.com/v3/tags/photogrammetry"
+    },
+    {
+      "name": "staircase",
+      "slug": "staircase",
+      "uri": "https://api.sketchfab.com/v3/tags/staircase"
+    },
+    {
+      "name": "stone",
+      "slug": "stone",
+      "uri": "https://api.sketchfab.com/v3/tags/stone"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "2a572868273f497aaef51e162069f0d0",
+        "width": 64,
+        "height": 36,
+        "size": 604,
+        "url": "https://media.sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/thumbnails/45d7a3b1a3ce4f1eb80c729a8526928a/81fb0b51d6874444b697808cc544aebd.jpeg"
+      },
+      {
+        "uid": "bcbf73cd77754306bd9ff3d8ec9176d4",
+        "width": 256,
+        "height": 144,
+        "size": 3578,
+        "url": "https://media.sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/thumbnails/45d7a3b1a3ce4f1eb80c729a8526928a/7543980cb97640028146dd0dc8e09b8c.jpeg"
+      },
+      {
+        "uid": "7bf64194f9f24cd8bbe3e2ae31bc51b8",
+        "width": 720,
+        "height": 405,
+        "size": 33752,
+        "url": "https://media.sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/thumbnails/45d7a3b1a3ce4f1eb80c729a8526928a/fb0886a424aa441fbb66f42670dd530f.jpeg"
+      },
+      {
+        "uid": "67a72a1dc3b7460db70e88884d86fd31",
+        "width": 1024,
+        "height": 576,
+        "size": 87118,
+        "url": "https://media.sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/thumbnails/45d7a3b1a3ce4f1eb80c729a8526928a/cd36c77f99014e5c8a2fc228d65c10a6.jpeg"
+      },
+      {
+        "uid": "8442e12ae1fe4653953ede6f356910ea",
+        "width": 1920,
+        "height": 1080,
+        "size": 492649,
+        "url": "https://media.sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/thumbnails/45d7a3b1a3ce4f1eb80c729a8526928a/2c240e9f7fc747d29df97683974b7ced.jpeg"
+      }
+    ]
+  },
+  "uid": "80e4123f209a4fb0b8d1f7ca7924a465",
+  "uri": "https://api.sketchfab.com/v3/models/80e4123f209a4fb0b8d1f7ca7924a465",
+  "user": {
+    "uid": "78cfa7c44c6b4b73bd46d5df0739c8ff",
+    "username": "fredpalmer101",
+    "displayName": "fredpalmer101",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/fredpalmer101",
+    "avatar": {
+      "uid": "b3b82d2bfb87459ea0c84db73fff5717",
+      "uri": "https://api.sketchfab.com/v3/avatars/b3b82d2bfb87459ea0c84db73fff5717",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2344,
+          "url": "https://media.sketchfab.com/avatars/b3b82d2bfb87459ea0c84db73fff5717/1ce9bd0c32ee446f91d7b272813d2721.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 1939,
+          "url": "https://media.sketchfab.com/avatars/b3b82d2bfb87459ea0c84db73fff5717/acf7b429a654442dbc304d0c7c04e2e9.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 769,
+          "url": "https://media.sketchfab.com/avatars/b3b82d2bfb87459ea0c84db73fff5717/3b104d9170fd4945babb424b269b0f55.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 509,
+          "url": "https://media.sketchfab.com/avatars/b3b82d2bfb87459ea0c84db73fff5717/28af6409900e4ed9b6c71d44e647bf33.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/78cfa7c44c6b4b73bd46d5df0739c8ff"
+  },
+  "vertexCount": 381585,
+  "viewCount": 6907,
+  "viewerUrl": "https://sketchfab.com/3d-models/st-davids-bishops-palace-staircase-80e4123f209a4fb0b8d1f7ca7924a465",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "St Davids Bishops Palace  (Welsh: Llys yr Esgob Tyddewi) is a ruined medieval palace located adjacent to St Davids Cathedral in the city of St Davids, Pembrokeshire, one of the most important ecclesiastical sites in Wales. The site dates back to the 6th century, although the building that stands today dates largely from the late 13th and 14th centuries.\n\nhttps://en.wikipedia.org/wiki/St_Davids_Bishops_Palace",
+  "price": null,
+  "downloadCount": 717,
+  "editorUrl": "https://sketchfab.com/models/80e4123f209a4fb0b8d1f7ca7924a465/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website-archived",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-19T12:45:15.111468",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

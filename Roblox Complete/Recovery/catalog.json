@@ -1,0 +1,256 @@
+{
+  "packs": {
+    "records": {
+      "file": "records.zip",
+      "sha256": "c31152b411c6e0956badbe25dd7af76deb4c3c2f2899a0349dc355bc3f2f7ccb",
+      "bytes": 53653921,
+      "entries": 6636
+    },
+    "aerial": {
+      "file": "aerial.zip",
+      "sha256": "d9e6353dbaab153ba08dd1d101718835c85a60ee883a0569dac2fe0d21d2e636",
+      "bytes": 353179990,
+      "entries": 481
+    }
+  },
+  "counts": {
+    "agent": 369,
+    "background": 1437,
+    "chat": 23,
+    "file": 467,
+    "history": 197,
+    "media": 216,
+    "memory": 977,
+    "owner": 440,
+    "page": 67,
+    "reply": 254,
+    "skill": 45,
+    "snippet": 225,
+    "tool": 4541,
+    "update": 1284
+  },
+  "skills": {
+    "animation-sound-design": [
+      [
+        "Skills/animation-sound-design/SKILL.md",
+        "15b312b214aed9bd4557ba48e9cca3b760fcac6e336bb25108b27f61c670eed1"
+      ],
+      [
+        "Workspace/animation-sound-design/SKILL.md",
+        "15b312b214aed9bd4557ba48e9cca3b760fcac6e336bb25108b27f61c670eed1"
+      ]
+    ],
+    "blender-asset-library": [
+      [
+        "Skills/blender-asset-library/SKILL.md",
+        "75ef6999f3f4e408ef7d507045ed1adb733d201669d702e8c909dd8286830ab1"
+      ],
+      [
+        "Workspace/blender-asset-library/SKILL.md",
+        "75ef6999f3f4e408ef7d507045ed1adb733d201669d702e8c909dd8286830ab1"
+      ]
+    ],
+    "game-asset-workflow": [
+      [
+        "Skills/game-asset-workflow/SKILL.md",
+        "61ce8bda460ea12ea4e7f80d05c270b36a7874e9169aeb02f381f6caad63beee"
+      ],
+      [
+        "Workspace/game-asset-workflow/SKILL.md",
+        "61ce8bda460ea12ea4e7f80d05c270b36a7874e9169aeb02f381f6caad63beee"
+      ]
+    ],
+    "promo-video-editing": [
+      [
+        "Skills/promo-video-editing/SKILL.md",
+        "068b1204f3af5e82b247cecaae965f9954fa9ad4d52a430f8b640a673a3eece6"
+      ],
+      [
+        "Workspace/promo-video-editing/SKILL.md",
+        "068b1204f3af5e82b247cecaae965f9954fa9ad4d52a430f8b640a673a3eece6"
+      ]
+    ],
+    "r6-film-director": [
+      [
+        "Skills/r6-film-director/SKILL.md",
+        "4616bf0f26793ae98c1e8da5c105ab87e9ad9d5a8489e9c5406783e7be03ffdd"
+      ],
+      [
+        "Workspace/r6-film-director/SKILL.md",
+        "4616bf0f26793ae98c1e8da5c105ab87e9ad9d5a8489e9c5406783e7be03ffdd"
+      ]
+    ],
+    "restore-roblox-crew": [
+      [
+        "Skills/restore-roblox-crew/SKILL.md",
+        "3d2441fc86817b6796b0de1ee6d76093bab479f0dee0b821218d7f3a212ace57"
+      ]
+    ],
+    "roblox-animation-direction": [
+      [
+        "Skills/roblox-animation-direction/SKILL.md",
+        "ebacb1a310d9d7b82fa844336f4f16492db71189d05a13b275dcbf385ec43fe3"
+      ],
+      [
+        "Workspace/Campus Animation/_Work/town45/revised-skill.md",
+        "e2a2675db4b172f737aecaa3c42dc5d140b8e96dab69a0e65934c9138ea77d7c"
+      ],
+      [
+        "Workspace/Nixon Animation Kit/roblox-animation-direction/SKILL.md",
+        "5f55755c944f40a1e1984640fd7242f7427a58190544c3417a1d206c57672660"
+      ],
+      [
+        "Workspace/roblox-animation-direction/SKILL.md",
+        "ebacb1a310d9d7b82fa844336f4f16492db71189d05a13b275dcbf385ec43fe3"
+      ]
+    ],
+    "uv-guided-texturing": [
+      [
+        "Skills/uv-guided-texturing/SKILL.md",
+        "8b52a9bffe89576ca0b49f0537242ee52eebb7808b45186ece83caaebd12f8c7"
+      ],
+      [
+        "Workspace/uv-guided-texturing/SKILL.md",
+        "8b52a9bffe89576ca0b49f0537242ee52eebb7808b45186ece83caaebd12f8c7"
+      ]
+    ],
+    "world-builder": [
+      [
+        "Skills/world-builder/SKILL.md",
+        "f5b545426709d23e166ca09dc38e4acbd1db41e4e6bf18df8315655638bed5c1"
+      ],
+      [
+        "Workspace/world-builder/SKILL.md",
+        "f5b545426709d23e166ca09dc38e4acbd1db41e4e6bf18df8315655638bed5c1"
+      ]
+    ],
+    "james-roblox-story": [
+      [
+        "Workspace/Campus Animation/_Packages/_archive/james_roblox_story_pkg_v2/SKILL.md",
+        "5e3e321ac26e346e36f1af6f1a90ac9a39b8f076a1a56f40bcd821b0f0f6327a"
+      ]
+    ],
+    "gwen-outfit": [
+      [
+        "Workspace/Campus Animation/_Packages/gwen_outfit_package/SKILL.md",
+        "365c1edd6d8bfa96ba175afbb12a196da8964aeda8297a308a997411d00bf7dc"
+      ]
+    ],
+    "james-animate-upgraded-assets": [
+      [
+        "Workspace/Campus Animation/_Packages/james_texture_upgrade_v1/SKILL.md",
+        "cbbd38992f00715e0a5840b400cfcdd80e1d8e3aa30e57758d960a68bb90bb6c"
+      ],
+      [
+        "Workspace/Campus Animation/_Packages/production_hub_v3/manifests/james_texture_upgrade_v1/SKILL.md",
+        "cbbd38992f00715e0a5840b400cfcdd80e1d8e3aa30e57758d960a68bb90bb6c"
+      ],
+      [
+        "Workspace/Campus Animation/_Packages/production_hub_v3/skills/animate_upgraded_assets_SKILL.md",
+        "cbbd38992f00715e0a5840b400cfcdd80e1d8e3aa30e57758d960a68bb90bb6c"
+      ]
+    ],
+    "james-texture-upgrade": [
+      [
+        "Workspace/Campus Animation/_Packages/james_texture_upgrade_v1/skills/texture-upgrade/SKILL.md",
+        "4157c8f15c8d06889fa6eb130bcb4d1a6f03f75bc836f5ef3ddc76456a884a53"
+      ],
+      [
+        "Workspace/Campus Animation/_Packages/production_hub_v3/skills/texture_upgrade_SKILL.md",
+        "4157c8f15c8d06889fa6eb130bcb4d1a6f03f75bc836f5ef3ddc76456a884a53"
+      ]
+    ],
+    "roblox-ugc-hair": [
+      [
+        "Workspace/Campus Animation/_Packages/jr_studio/characters/_method/hair/SKILL.md",
+        "fee624050a069c52e1acfc2c131ed67da45114a91fc95e1a22c60c707e1dd0c0"
+      ]
+    ],
+    "roblox-hair-base-edit": [
+      [
+        "Workspace/Campus Animation/_Packages/jr_studio/characters/_method/hair/skills/roblox-hair-base-edit/SKILL.md",
+        "010fa96fbcb3b46e5d5395b1b435360a2095fbebf043f9b7503a99b20e6a1ea2"
+      ]
+    ],
+    "roblox-hair-procedural": [
+      [
+        "Workspace/Campus Animation/_Packages/jr_studio/characters/_method/hair/skills/roblox-hair-procedural/SKILL.md",
+        "c5947fe67a6e925a7af1bdf54cc38a26bef90ae71f12f2c12df58b3cd9a3af4a"
+      ]
+    ],
+    "roblox-hair-references": [
+      [
+        "Workspace/Campus Animation/_Packages/jr_studio/characters/_method/hair/skills/roblox-hair-references/SKILL.md",
+        "237c61b915a787fb8092e63565273fc05fa30a3d5ac64828ac17d14823dd08fc"
+      ]
+    ],
+    "roblox-hair-render-review": [
+      [
+        "Workspace/Campus Animation/_Packages/jr_studio/characters/_method/hair/skills/roblox-hair-render-review/SKILL.md",
+        "7abe59b3beba35a36f73f79b7213eea4cfc1c8cab7b3a9084d7128283a380b47"
+      ]
+    ],
+    "roblox-studio-hair-accessory": [
+      [
+        "Workspace/Campus Animation/_Packages/jr_studio/characters/_method/hair/skills/roblox-studio-hair-accessory/SKILL.md",
+        "41ac0c6f750d08802acd51a19ae82331932da30217b134d85d7e31e282edb2b3"
+      ]
+    ],
+    "bg-texture-tiles": [
+      [
+        "Workspace/Campus Animation/_Work/texture_bg/SKILL.md",
+        "ffede0b4a312f5141194d6b78184f7327ee7c47082eb85466a9e0fd7914ff7ff"
+      ]
+    ],
+    "pagoda-animation": [
+      [
+        "Workspace/Pagoda-Animator-Kit/skills/pagoda-animation/SKILL.md",
+        "5da5d92f7b6e089373b3f99cf34b0743ecee56214da4ac873dc0d7a4c8ad2f0d"
+      ]
+    ],
+    "pagoda-director": [
+      [
+        "Workspace/Pagoda-Pipeline-Audit/skills/pagoda-director/SKILL.md",
+        "19688e8c353acbaac7d3de2ed5aabaad8a60aa3a5995bba9286e3e59467b13df"
+      ]
+    ],
+    "pipeline-audit": [
+      [
+        "Workspace/Pagoda-Pipeline-Audit/skills/pipeline-audit/SKILL.md",
+        "4ea608d3627febab43f60126ae78aee62953a1e1b3f3d27aa0a884d2231ef23e"
+      ]
+    ],
+    "animation-lighting": [
+      [
+        "Workspace/The Glass Hero/Eclipse/Lighting/v01/animation-lighting/SKILL.md",
+        "0d69e8bc1387289a0fd179a49cf72bbbe89a7b350986969579daa78205d30dda"
+      ]
+    ]
+  },
+  "titles": {
+    "1": "Check Roblox Studio connection",
+    "2": "Design episode 1 workflow",
+    "3": "Update Roblox horror script",
+    "4": "Recreate Roblox animation episodes",
+    "5": "Continue Claude Code task",
+    "6": "Create Roblox campus story animation",
+    "7": "Continue Claude Code session",
+    "8": "Create Nixon Roblox animation",
+    "9": "Create Roblox parody animation",
+    "10": "Create Janssen Roblox animation",
+    "11": "Learn promo video editing",
+    "12": "Animator",
+    "13": "Asset Manager",
+    "14": "Audio",
+    "15": "Animator 2",
+    "16": "Director",
+    "17": "Animator 2 (2)",
+    "18": "NIXON VS MONSTER",
+    "19": "Lighting",
+    "20": "Action Director",
+    "21": "Pre-production",
+    "22": "World builder",
+    "23": "World Builder (2)"
+  },
+  "index_sha": "5c0ad57c7608a3fe2e7fba67e034094f0b70e18cbecf91726099b2bfb505848d"
+}

@@ -1,0 +1,122 @@
+{
+  "Accessory (Anime Girl Hat)": {
+    "target": [
+      "Head"
+    ],
+    "attachment": "HatAttachment",
+    "children": [
+      [
+        "AvatarPartScaleType",
+        "StringValue"
+      ],
+      [
+        "HatAttachment",
+        "Attachment"
+      ],
+      [
+        "OriginalSize",
+        "Vector3Value"
+      ],
+      [
+        "AccessoryRigidConstraint",
+        "RigidConstraint"
+      ]
+    ]
+  },
+  "Plum Blossom Eyes": {
+    "target": [
+      "Head"
+    ],
+    "attachment": "FaceCenterAttachment",
+    "children": [
+      [
+        "AvatarPartScaleType",
+        "StringValue"
+      ],
+      [
+        "FaceCenterAttachment",
+        "Attachment"
+      ],
+      [
+        "OriginalSize",
+        "Vector3Value"
+      ],
+      [
+        "AccessoryRigidConstraint",
+        "RigidConstraint"
+      ]
+    ]
+  },
+  "Walnut Hair": {
+    "target": [
+      "Head"
+    ],
+    "attachment": "HairAttachment",
+    "children": [
+      [
+        "AvatarPartScaleType",
+        "StringValue"
+      ],
+      [
+        "HairAttachment",
+        "Attachment"
+      ],
+      [
+        "OriginalSize",
+        "Vector3Value"
+      ],
+      [
+        "AccessoryRigidConstraint",
+        "RigidConstraint"
+      ]
+    ]
+  },
+  "Funeral Director Coat Tail": {
+    "target": [
+      "LowerTorso"
+    ],
+    "attachment": "WaistBackAttachment",
+    "children": [
+      [
+        "AvatarPartScaleType",
+        "StringValue"
+      ],
+      [
+        "WaistBackAttachment",
+        "Attachment"
+      ],
+      [
+        "OriginalSize",
+        "Vector3Value"
+      ],
+      [
+        "AccessoryRigidConstraint",
+        "RigidConstraint"
+      ]
+    ]
+  },
+  "Accessory (Red Ghost)": {
+    "target": [
+      "UpperTorso"
+    ],
+    "attachment": "BodyBackAttachment",
+    "children": [
+      [
+        "AvatarPartScaleType",
+        "StringValue"
+      ],
+      [
+        "BodyBackAttachment",
+        "Attachment"
+      ],
+      [
+        "OriginalSize",
+        "Vector3Value"
+      ],
+      [
+        "AccessoryRigidConstraint",
+        "RigidConstraint"
+      ]
+    ]
+  }
+}

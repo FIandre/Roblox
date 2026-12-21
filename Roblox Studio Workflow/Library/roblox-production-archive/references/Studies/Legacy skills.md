@@ -1,0 +1,26 @@
+# Legacy skills worth keeping
+
+Numbers identify guide entries in the private Roblox Crew Library. Use them with the local lookup tool’s read operation. This summary stands alone. The old tools depend on their original projects and have not been run here.
+
+**Current boundary.** For this owner’s Roblox productions, use complete existing performers and assets. Missing items stay on hold pending a real alternative or specific owner exception. The 20 December 2026 correction supersedes older permission to invent missing pieces. Inspect actual imported assets with the independent Reviewer before motion. Preserve every narration word unless the owner explicitly approves its removal. Historical examples authorize no downloads, uploads, publication, spending or changes to a live place.
+
+## Hair and outfit fit
+
+- **#914, #929, #927.** Compare existing candidates by silhouette, part, fringe, length, volume and color. Reject scripted accessories. For an exact avatar preserve its original choice. For a requested alternative show the closest matches and differences. Keep personal reference images private. The archived candidate_sheet.py and shortlist.py take candidate images or IDs and a reference. Inspect any network dependencies before reuse.
+- **#927, #931.** Record the actual Handle, texture, attachment offset and pivot. Check the exported mesh group exists. The earlier base_prepare.py uses a Studio OBJ, group prefix, export offset and attachment coordinates to align a Classic R15 proxy in Blender. Compare detached islands, torso interference, normals and bounds. Check the actual imported attachment and visible fit again in Studio. The old 4,000-triangle and 1.875-stud limits were that project’s targets. Verify current requirements for a new brief. The earlier accessory stub contains a stale axis note.
+- **#930, #928.** Inspect front, three-quarter, profile and rear views with backface culling. Review with compare_refs.py using matched views. The old turntable example was 150 frames at 30 fps. mp4_check.py checks media structure. Also inspect the moving silhouette and loop seam. The procedural fallback used overlapping tapered locks. Its look was rejected. Retain it as diagnostic history only. Keep third-party edits private.
+- **#814.** The archived R6 outfit excluded hair. Check the outfit specification, positioned part exports, attachment transforms and penetration report. Match the source’s scale and handedness. Never assume an accessory aligned on the R15 proxy will fit an R6 head. Check the whole approved performer in context.
+
+## Texture upgrade and background tiles
+
+**#825 and #818.** Read the texture report and category assignments first. Reuse approved surfaces. Choose repeating tiles for broad ground, role-based sheets for comparable structures and a dedicated layout for each garment. Keep the layout registered to the actual mesh. Separate outward trim from inward folds in the edge guide. Check transparency and preserve silhouette. Treat normal and roughness maps as data. Test normal orientation under moving light.
+
+The historical glb_patch.py accepted an input GLB, separate output, image mappings and material overrides. Prefer a narrow surface change when rig identity matters. Verify skeleton, hierarchy, pivots, skins, face swaps and mesh data against the original. Recheck environment selectors separately. That upgrade regrouped houses even though character rigs stayed unchanged. Its web package omitted the 17 campus backgrounds. Verify dependencies before claiming a shot is reproducible.
+
+**#2044.** The tile tools used Blender, Python, NumPy, Pillow and SciPy. Match tile size in world units, align projection across modules and compare mean albedo to preserve the existing palette. Test seams and three matched viewpoints with check_tiles.py and compare_sheet.py. Use the actual camera transform where the old metadata points straight down. Recheck anchors, vertex counts, emissive, transparent and decal materials after export. Do not compensate for a texture mismatch by changing the grade.
+
+## Lighting and story continuity
+
+**#5176.** For a flat face, check whether the cel shader responds to scene lights. Try changing key direction before increasing intensity. To diagnose opaque-looking glass, reduce broad glow and follow a moving landmark through the pane. With two identically transformed sets of numbered frames, lightcheck.py compares dimensions, luma, highlights and optional motion records. A fixed crop works only while it contains the same subject. Use pairboard.py for paired views. Both require Python and Pillow. Treat brightness jumps as review leads and check playback around the hit and recovery.
+
+**#795, #2084 and #3464.** Link each correction to affected shots, exact source revision and word timings. The historical pkg.py roadmap and context functions organized a 14-shot plan. Its opening demonstration covered three seconds. A roadmap does not establish completed footage. Preserve visible state changes through prop variants and physical consequences. Test pose paths before easing, check reverse angles for contacts and watch joins silently and with sound. The older continuous camera and retro grade belong to their original brief. Current direction and locked shots take precedence.

@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 101412677179858,
+    "name": "BLOODCHAIN COMBAT SYSTEM [V1.1]",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "BLOODCHAIN COMBAT SYSTEM [V1.1]\n\nUnleash deadly crimson chains to dominate the battlefield! This free, easy-to-use combat kit lets players summon segmented red chains with a single keybind to fight enemies\u2014perfect for anime, fantasy, and action-packed Roblox games.\n\n\u2728 FEATURES:\n\u2022 Instant Keybind Activation: Press a key to summon your Bloodchains.\n\u2022 Smooth Combat Mechanics: Ready-to-use attacks and damage system.\n\u2022 Custom Segmented Models: Detailed red chains with sharp blade tips included.\n\u2022 Beginner Friendly: Well-organized folders with a clear README guide inside.\n\n\ud83d\udee0\ufe0f HOW TO SETUP:\n1. Insert the model into Roblox Studio.\n2. Open the included README script for step-by-step instructions.\n3. Ungroup the folders into their indicated services (ReplicatedStorage, ServerScriptService, etc.).\n4. Hit Play and enjoy!\n\n\ud83d\udd04 CHANGELOG [V1.1]:\n\u2022 Improved chain responsiveness and combat feel.\n\u2022 General bug fixes and code optimization.\n\n\ud83d\udc64 CREDITS:\nCreated by Leo60r_6",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 6,
+    "createdUtc": "2026-12-16T21:02:34.129Z",
+    "updatedUtc": "2026-12-17T18:23:18.44Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 84855,
+        "vertices": 82307
+      },
+      "instanceCounts": {
+        "script": 6,
+        "meshPart": 10,
+        "animation": 0,
+        "decal": 2,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 4705170227,
+    "name": "Leo60r_6",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,2262 @@
+{
+  "url": "https://apis.roblox.com/toolbox-service/v1/marketplace/10?keyword=Biwa",
+  "totalResults": 445,
+  "filteredKeyword": "Biwa",
+  "spellCheckerResult": {
+    "correctionState": 0
+  },
+  "queryFacets": {
+    "appliedFacets": [],
+    "availableFacets": []
+  },
+  "nextPageCursor": "MV8xXzFfMzA=_f9ee14d0de9f4401a5548618ff5dda17",
+  "data": [
+    {
+      "id": 10254809516,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10519454470,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10778173600,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9996255174,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10288477169,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9654002524,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8973476194,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14215124722,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10267015991,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9791387031,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9739589236,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10248473645,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9434978678,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9201532212,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14752529081,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10453142615,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13174832503,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9554112793,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8097718116,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11719652881,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11719637074,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 99900255793209,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 4277512319,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10464573299,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8989107722,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8315951472,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9823497634,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10787685355,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11662139012,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13204902056,
+      "searchResultSource": "LexicalWithSort"
+    }
+  ],
+  "details": {
+    "url": "https://apis.roblox.com/toolbox-service/v1/items/details?assetIds=10254809516,10519454470,10778173600,9996255174,10288477169,9654002524,8973476194,14215124722,10267015991,9791387031,9739589236,10248473645,9434978678,9201532212,14752529081,10453142615,13174832503,9554112793,8097718116,11719652881,11719637074,99900255793209,4277512319,10464573299,8989107722,8315951472,9823497634,10787685355,11662139012,13204902056",
+    "data": [
+      {
+        "asset": {
+          "id": 10254809516,
+          "name": "kaito biwa (THE MIMIC)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 4,
+          "createdUtc": "2022-07-17T07:19:27.093Z",
+          "updatedUtc": "2022-07-17T07:19:27.133Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14649,
+              "vertices": 12987
+            },
+            "instanceCounts": {
+              "script": 4,
+              "meshPart": 18,
+              "animation": 5,
+              "decal": 0,
+              "audio": 3,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Musical Instrument"
+          ]
+        },
+        "creator": {
+          "id": 3641411274,
+          "name": "FryingPan1_2",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10519454470,
+          "name": "Biwaki",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-08-08T07:14:35.04Z",
+          "updatedUtc": "2022-08-08T07:14:35.073Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 20,
+              "animation": 1,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1595652629,
+          "name": "emjayy1106",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10778173600,
+          "name": "Biwaki (animations made by me)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 4,
+          "createdUtc": "2022-08-31T18:04:03.31Z",
+          "updatedUtc": "2022-08-31T18:04:03.347Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 4,
+              "meshPart": 20,
+              "animation": 4,
+              "decal": 0,
+              "audio": 3,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1513450289,
+          "name": "zagriss",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 50
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9996255174,
+          "name": "Biwa and ########",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-06-23T03:24:12.797Z",
+          "updatedUtc": "2022-06-23T03:24:12.813Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1176,
+              "vertices": 1908
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 2,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "Stringed Instrument"
+          ]
+        },
+        "creator": {
+          "id": 1717166863,
+          "name": "Casy3814",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10288477169,
+          "name": "Mimic Biwaki Revamp",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-07-20T02:16:44.77Z",
+          "updatedUtc": "2022-08-27T03:34:46.293Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 20,
+              "animation": 1,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2034272293,
+          "name": "carlocfemia40",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9654002524,
+          "name": "biwa Music",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-05-17T12:21:36.93Z",
+          "updatedUtc": "2022-05-17T12:21:36.95Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 3508914900,
+          "name": "slimeballgamerball",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8973476194,
+          "name": "Biwa anim",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-02-28T23:42:28.087Z",
+          "updatedUtc": "2022-02-28T23:42:28.117Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1994,
+              "vertices": 3206
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 2,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 33413762,
+          "name": "argeve",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14215124722,
+          "name": "Nakime Biwa ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "O castelo infinito emerge ",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-07-27T18:14:49.723Z",
+          "updatedUtc": "2023-07-27T18:14:49.727Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__structures",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1549511976,
+          "name": "kmGamer00056",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10267015991,
+          "name": "Biwaki's biwa + Kaito's biwa (spot the diference)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-07-18T08:35:07.593Z",
+          "updatedUtc": "2022-07-18T08:35:07.623Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9742,
+              "vertices": 9434
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__weapons",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 3598461340,
+          "name": "lemonmaestroe",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9791387031,
+          "name": "mexican woman with biwa",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "This monster is ONLY based on The Mimic",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-06-01T17:43:12.637Z",
+          "updatedUtc": "2022-06-06T17:50:00.777Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14422,
+              "vertices": 19231
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 12,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Musical Instrument",
+            "3D Model"
+          ]
+        },
+        "creator": {
+          "id": 1198384219,
+          "name": "atebahopants",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9739589236,
+          "name": "versions of biwa 😈",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-05-27T15:04:56.43Z",
+          "updatedUtc": "2022-05-27T15:04:56.447Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 32630,
+              "vertices": 34748
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 10,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 574313554,
+          "name": "ZildjianKhaleed",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10248473645,
+          "name": "Kaito/Biwaki stylized biwa",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-07-16T18:11:09.417Z",
+          "updatedUtc": "2022-07-16T18:11:09.447Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9236,
+              "vertices": 8792
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Instrument",
+            "Musical"
+          ]
+        },
+        "creator": {
+          "id": 1734185289,
+          "name": "just_saimerl90",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9434978678,
+          "name": "Mote Mariachi ######### Hiachi Biwa Girl/Biwaki",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 13,
+          "createdUtc": "2022-04-22T11:11:17.567Z",
+          "updatedUtc": "2022-04-22T11:11:17.597Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 154017,
+              "vertices": 147447
+            },
+            "instanceCounts": {
+              "script": 13,
+              "meshPart": 37,
+              "animation": 15,
+              "decal": 37,
+              "audio": 21,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1568163456,
+          "name": "ELIJAHGAMINGMONTAGE",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9201532212,
+          "name": "Biwaki Fanmade Lantern",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-03-26T14:51:10.95Z",
+          "updatedUtc": "2022-03-27T05:51:08.29Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7408,
+              "vertices": 8898
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar Accessory",
+            "Headpiece"
+          ]
+        },
+        "creator": {
+          "id": 3421071346,
+          "name": "itslikeiminparadise",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14752529081,
+          "name": "Biwaki sound",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-09-11T16:45:08.223Z",
+          "updatedUtc": "2023-09-11T16:45:08.227Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2289993367,
+          "name": "waevoer",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10453142615,
+          "name": "Biwaki anim yes",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-08-02T15:44:16.52Z",
+          "updatedUtc": "2022-08-02T15:44:16.54Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 20,
+              "animation": 1,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1768655307,
+          "name": "CDM50811",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13174832503,
+          "name": "Biwaki",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2023-04-18T19:19:40.913Z",
+          "updatedUtc": "2023-04-18T19:19:40.917Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 20,
+              "animation": 1,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Figure"
+          ]
+        },
+        "creator": {
+          "id": 2978858912,
+          "name": "anumy_love12",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9554112793,
+          "name": "Biwaki new animation",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "The mimic biwaki",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-05-06T05:10:33.62Z",
+          "updatedUtc": "2022-05-06T05:10:33.7Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16587,
+              "vertices": 17892
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 16,
+              "animation": 1,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2695763255,
+          "name": "booplespider",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8097718116,
+          "name": "Biwaki fanmade remake",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2021-11-25T20:44:10.623Z",
+          "updatedUtc": "2021-11-25T20:44:10.66Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 22814,
+              "vertices": 22929
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 9,
+              "animation": 4,
+              "decal": 12,
+              "audio": 6,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 582044524,
+          "name": "Iotuvq",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11719652881,
+          "name": "Biwaki With Hiachi Fanmade Anims",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-12-02T15:02:07.75Z",
+          "updatedUtc": "2022-12-02T15:02:07.753Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 20,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 2735878634,
+          "name": "GUGUDEBOCHADO",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11719637074,
+          "name": "Biwaki With Hiachi Anims",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-12-02T14:59:41.933Z",
+          "updatedUtc": "2022-12-02T14:59:41.937Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 20,
+              "animation": 0,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2735878634,
+          "name": "GUGUDEBOCHADO",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 99900255793209,
+          "name": "Biwaki",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "please add a rig to it, or else it wont work.",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-03-08T09:59:12.989Z",
+          "updatedUtc": "2026-03-08T09:59:13.053Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 94578,
+              "vertices": 75695
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 18,
+              "animation": 0,
+              "decal": 130,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4588886420,
+          "name": "mikey_326520",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 4277512319,
+          "name": "biwak ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "nil",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2019-11-02T12:29:21Z",
+          "updatedUtc": "2019-11-02T12:29:21.03Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 192,
+              "vertices": 306
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__props-and-decor",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 487045639,
+          "name": "ProZet9",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10464573299,
+          "name": "Biwaki FOR KLOXFOXPL",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-08-03T15:15:28.503Z",
+          "updatedUtc": "2022-08-03T15:15:28.537Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16459,
+              "vertices": 16779
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 20,
+              "animation": 1,
+              "decal": 0,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 921283820,
+          "name": "LittleBabyJAW",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8989107722,
+          "name": "The Mimic Biwaki Rickey Rat",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "The Mimic Rickey Rat",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 5,
+          "createdUtc": "2022-03-02T18:58:23.007Z",
+          "updatedUtc": "2022-03-02T18:58:23.027Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 15162,
+              "vertices": 22478
+            },
+            "instanceCounts": {
+              "script": 5,
+              "meshPart": 4,
+              "animation": 2,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1218843168,
+          "name": "ARTHURMPLREAL100",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8315951472,
+          "name": "Hana / biwaki ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2021-12-22T14:04:24.243Z",
+          "updatedUtc": "2021-12-22T14:04:24.283Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 92366,
+              "vertices": 87476
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 20,
+              "animation": 0,
+              "decal": 222,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 191094130,
+          "name": "MalayGamer2007",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9823497634,
+          "name": "Kaito-Niko-Mihari-Biwaki Masahige Family",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Don't ask. Niko model belongs to @KatsuteriAlt. All respective characters and models (except Niko who has a fanmade model) belongs to ########",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 17,
+          "createdUtc": "2022-06-05T05:42:04.71Z",
+          "updatedUtc": "2022-06-05T05:42:04.75Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 130653,
+              "vertices": 146557
+            },
+            "instanceCounts": {
+              "script": 17,
+              "meshPart": 66,
+              "animation": 7,
+              "decal": 9,
+              "audio": 7,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Characters",
+            "Figures"
+          ]
+        },
+        "creator": {
+          "id": 2246107872,
+          "name": "RiamuRatesX",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10787685355,
+          "name": " Biwaki with a hand animation",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 13,
+          "createdUtc": "2022-09-01T19:42:53.7Z",
+          "updatedUtc": "2022-09-01T19:42:53.727Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 92366,
+              "vertices": 87476
+            },
+            "instanceCounts": {
+              "script": 13,
+              "meshPart": 20,
+              "animation": 2,
+              "decal": 222,
+              "audio": 2,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 2940067512,
+          "name": "xretinal",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11662139012,
+          "name": "Hiachi With Biwaki Anims",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-11-25T18:31:27.453Z",
+          "updatedUtc": "2022-11-25T18:31:27.463Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10772,
+              "vertices": 9350
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 16,
+              "animation": 0,
+              "decal": 0,
+              "audio": 7,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2735878634,
+          "name": "GUGUDEBOCHADO",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13204902056,
+          "name": "Sentry Siren Co, BiWailing",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-04-21T17:10:19.753Z",
+          "updatedUtc": "2023-04-22T08:06:29.653Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {},
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2048446144,
+          "name": "JanekJozwik",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      }
+    ]
+  }
+}

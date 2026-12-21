@@ -1,0 +1,209 @@
+[
+  {
+    "map": "Gojo vs Sukuna",
+    "reviewer": "asset-manager",
+    "review_key": "77edc674456c2e39ef8f",
+    "decision": "HOLD",
+    "reason": "WB01 • Pages 24–27 show a striped tiled span with fine rails, torn ends and a ribbed underside. No verified local model or selector provides that detachable span.",
+    "evidence": {
+      "proposal": {
+        "Item_ID": "WB01",
+        "Item_name": "Elevated pedestrian bridge",
+        "Area": "Shinjuku • approach",
+        "Reference_URL_and_time": "972503960-Gojo-vs-Sukuna-Manga.pdf • PDF p. 25 • ch. 224",
+        "Screen_position": "Central detached rectangle, rails on both sides and Gojo in the right foreground.",
+        "Other_views": "World Builder/Gojo vs Sukuna/Views/p-23.jpg|World Builder/Gojo vs Sukuna/Views/p-24.jpg|World Builder/Gojo vs Sukuna/Views/p-26.jpg|World Builder/Gojo vs Sukuna/Views/p-27.jpg",
+        "Visible_design": "Rectangular paving with a dark longitudinal strip, fine vertical rail bars and thick ribbed underside. Jagged ends stay visible as the slab rotates.",
+        "Unknowns": "Deck thickness, support spacing and exact break points.",
+        "Distinct_placements": "One moving span between two torn ends. Stairs precede it.",
+        "Landmark_and_facing": "Keep the dark strip running toward the far break. Gojo stays clear of the deck as Sukuna drops with it.",
+        "Scale_estimate_and_basis": "Roughly 3–4 standing heights wide against the figure on p. 25. Foreshortening makes this approximate.",
+        "Intended_use": "Read the vertical drop before Blue pushes the slab sideways. Keep clear air between the deck edge and the escape roof.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "No verified local binding for this project.",
+        "Differences": "Local nature-kit stone and wood bridge filenames lack evidence of this urban deck, rail pattern and broken underside.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "Local search only. Model and dependencies unverified.",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which existing place or export contains the tiled walkway and its metal rails?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna/Views/p-25.jpg",
+        "Search_terms": "Shinjuku|pedestrian bridge|footbridge|walkway|bridge|overpass"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna/Views/p-25.jpg": "c717834293adcdfbbf4179db50844822996e6eb377879e056a62ad96c8f9393c",
+        "World Builder/Gojo vs Sukuna/Views/p-23.jpg": "e818a335de3f785803356c370a0a235da1872707468578488925f3a35fef5bc5",
+        "World Builder/Gojo vs Sukuna/Views/p-24.jpg": "036d53e00158fe37bcfe3841a95174ba62556b4b4ba428971a1f6f81cf03f88a",
+        "World Builder/Gojo vs Sukuna/Views/p-26.jpg": "fc7e9e915cf688ad3dc38dc4d22d9a0a86f850e413a5a9e1669a54b8870dc8ae",
+        "World Builder/Gojo vs Sukuna/Views/p-27.jpg": "8c2f3d5a03338a14bfe0f19b54b487145e3b000903ea342109a4842f442f76a3"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "77edc674456c2e39ef8f"
+    }
+  },
+  {
+    "map": "Gojo vs Sukuna",
+    "reviewer": "asset-manager",
+    "review_key": "d709d5c54303e3a0cbc7",
+    "decision": "HOLD",
+    "reason": "WB02 • Pages 27–28 show a clear landing strip below the collision and a cross-braced launch area. The campus roof search yielded a tile texture only. Roof geometry and clearance remain unverified.",
+    "evidence": {
+      "proposal": {
+        "Item_ID": "WB02",
+        "Item_name": "Escape rooftop",
+        "Area": "Shinjuku • launch",
+        "Reference_URL_and_time": "972503960-Gojo-vs-Sukuna-Manga.pdf • PDF p. 27 • ch. 224",
+        "Screen_position": "Lower foreground under Sukuna. Slab impact is behind and above him.",
+        "Other_views": "World Builder/Gojo vs Sukuna/Views/p-26.jpg|World Builder/Gojo vs Sukuna/Views/p-28.jpg|World Builder/Gojo vs Sukuna/Views/p-29.jpg",
+        "Visible_design": "Broad flat roof with low parapet, rectangular equipment and fine crossed rails or trusses.",
+        "Unknowns": "Relationship of roof levels and truss heights. No exact plan view.",
+        "Distinct_placements": "One landing roof. Adjacent gridded impact wall is visible separately.",
+        "Landmark_and_facing": "Place the roof below the incoming slab line. Face the next launch across the roof toward Gojo in open air.",
+        "Scale_estimate_and_basis": "Wide enough for several body lengths of slide and recovery on p. 27. Start by testing two body lengths clear of rooftop equipment.",
+        "Intended_use": "Show the escape landing and slab impact in a wide view. Leave his next line of attack unobstructed.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "No verified local binding for this project.",
+        "Differences": "No Shinjuku roof variant with the cross-braced utility area verified in the local sources.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "Local search only. Model and dependencies unverified.",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which saved roof variant has the low parapet and open landing strip?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna/Views/p-27.jpg",
+        "Search_terms": "rooftop|flat roof|city roof|Shinjuku"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna/Views/p-27.jpg": "8c2f3d5a03338a14bfe0f19b54b487145e3b000903ea342109a4842f442f76a3",
+        "World Builder/Gojo vs Sukuna/Views/p-26.jpg": "fc7e9e915cf688ad3dc38dc4d22d9a0a86f850e413a5a9e1669a54b8870dc8ae",
+        "World Builder/Gojo vs Sukuna/Views/p-28.jpg": "8fa96d9863400ca5cb798e0cc8f5224833f94c594a8f5c4bb26915f3b7c3b74a",
+        "World Builder/Gojo vs Sukuna/Views/p-29.jpg": "017f23c3f436e974dc27dc3369c004492b5244afdf9f6b74634ea3769d62133d"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "d709d5c54303e3a0cbc7"
+    }
+  },
+  {
+    "map": "Gojo vs Sukuna",
+    "reviewer": "asset-manager",
+    "review_key": "7ddf4d272a389793e1c6",
+    "decision": "HOLD",
+    "reason": "WB03 • Pages 29–31 show a gridded facade, a separated upper section and a breach through a window band. Lakeside Lawn has arched openings. No matching tower or interior connection was verified.",
+    "evidence": {
+      "proposal": {
+        "Item_ID": "WB03",
+        "Item_name": "Split office tower",
+        "Area": "Shinjuku • exterior",
+        "Reference_URL_and_time": "972503960-Gojo-vs-Sukuna-Manga.pdf • PDF p. 29 • ch. 224",
+        "Screen_position": "Behind airborne Gojo, upper left across the tall light facade.",
+        "Other_views": "World Builder/Gojo vs Sukuna/Views/p-28.jpg|World Builder/Gojo vs Sukuna/Views/p-30.jpg|World Builder/Gojo vs Sukuna/Views/p-31.jpg|World Builder/Gojo vs Sukuna/Views/p-34.jpg",
+        "Visible_design": "Tiled grid with a column of projecting landings or ledges and dark horizontal window bands. The cut separates the upper mass.",
+        "Unknowns": "Exact building identity, number of floors, distance to roof and relation to the earlier impact wall.",
+        "Distinct_placements": "One cut target. Preserve a distinct visual cue for the earlier collision wall.",
+        "Landmark_and_facing": "Layer Sukuna in front, Gojo in the middle, tower behind him. Keep an upright neighboring edge visible when the upper mass tips.",
+        "Scale_estimate_and_basis": "Multiple stories span the shot. Use a floor bay as a repeating unit. Perspective across the air gap rules out a reliable absolute height.",
+        "Intended_use": "Let the line reach the wall, then show Gojo checking behind him. Keep the incoming punch separate from the drop and follow the breach into WB04.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "No verified local binding for this project.",
+        "Differences": "Lakeside Lawn preview shows arched stone windows and trees. Campus bell tower records do not establish a modern gridded facade.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "Local search only. Model and dependencies unverified.",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which tower source has the window grid and an identifiable floor for the interior entry?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna/Views/p-29.jpg",
+        "Search_terms": "office tower|skyscraper|Shinjuku|office block|tower"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna/Views/p-29.jpg": "017f23c3f436e974dc27dc3369c004492b5244afdf9f6b74634ea3769d62133d",
+        "World Builder/Gojo vs Sukuna/Views/p-28.jpg": "8fa96d9863400ca5cb798e0cc8f5224833f94c594a8f5c4bb26915f3b7c3b74a",
+        "World Builder/Gojo vs Sukuna/Views/p-30.jpg": "c97a52990e03110bd1cfc6d0c5873b3a0509159919497cd0413c4730ca5b4644",
+        "World Builder/Gojo vs Sukuna/Views/p-31.jpg": "fc5195f14e6e38b72d38534a3c3aeb6077827d42c72ead2142d0d2f7f1291079",
+        "World Builder/Gojo vs Sukuna/Views/p-34.jpg": "0159223fff06111d8d21b7668e9bf574c06106aaefddbccd121fc1fd2e7c27d1"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "7ddf4d272a389793e1c6"
+    }
+  },
+  {
+    "map": "Gojo vs Sukuna",
+    "reviewer": "asset-manager",
+    "review_key": "3aa0f3e4ee19e88150ba",
+    "decision": "HOLD",
+    "reason": "WB04 • Pages 32–33 show a narrow corridor and a lever door sweeping over Gojo. RC4 is a broad glass vestibule. The ZIBS classroom door nodes do not establish the lever, release or sweep clearance.",
+    "evidence": {
+      "proposal": {
+        "Item_ID": "WB04",
+        "Item_name": "Falling corridor and door",
+        "Area": "Shinjuku • interior",
+        "Reference_URL_and_time": "972503960-Gojo-vs-Sukuna-Manga.pdf • PDF p. 33 • ch. 224",
+        "Screen_position": "Handle at upper right, leaf across the center, Gojo slipping under its edge below.",
+        "Other_views": "World Builder/Gojo vs Sukuna/Views/p-31.jpg|World Builder/Gojo vs Sukuna/Views/p-32.jpg|World Builder/Gojo vs Sukuna/Views/p-34.jpg|World Builder/Gojo vs Sukuna/Views/p-35.jpg",
+        "Visible_design": "Long corridor with repeated frames and dark inserts. A plain rectangular door has a lever on a plate. Track its edge through the turn.",
+        "Unknowns": "Hinge side, wall thickness, full corridor length and pivot location.",
+        "Distinct_placements": "One active leaf within a row of openings.",
+        "Landmark_and_facing": "Carry the exterior tilt into the receding corridor. Keep the handle on one edge when the door comes free. Leave clear space beneath the leaf for the duck.",
+        "Scale_estimate_and_basis": "Treat the door as roughly adult height in its frame. Check its full diagonal sweep against both figures before setting final clearance.",
+        "Intended_use": "Show the grip, release, short screen wipe and low windup. Pull wide for the simultaneous blow and collapse, then let two walkers emerge.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "No verified local binding for this project.",
+        "Differences": "The RC4 preview is a broad glass vestibule. ZIBS lists walnut frames and classroom door leaves. Neither establishes this falling floor and detachable lever door.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "Local search only. Model and dependencies unverified.",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which matching interior and separate door leaf should accompany the tower?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna/Views/p-33.jpg",
+        "Search_terms": "corridor|hallway|office door|door|Shinjuku"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna/Views/p-33.jpg": "560e496fb6c3f6db3971dc3dbb1786ceaaee04206bdf63115ecf284bcfe655f2",
+        "World Builder/Gojo vs Sukuna/Views/p-31.jpg": "fc5195f14e6e38b72d38534a3c3aeb6077827d42c72ead2142d0d2f7f1291079",
+        "World Builder/Gojo vs Sukuna/Views/p-32.jpg": "f90a222336e5a739c5c01e288bc711bccdfcfa8a012772ff5f59bd7039047b49",
+        "World Builder/Gojo vs Sukuna/Views/p-34.jpg": "0159223fff06111d8d21b7668e9bf574c06106aaefddbccd121fc1fd2e7c27d1",
+        "World Builder/Gojo vs Sukuna/Views/p-35.jpg": "009406bc6aa6a9c5936c3c964107f15107d82ced9c58cd85ed2c19d52553fbae"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "3aa0f3e4ee19e88150ba"
+    }
+  }
+]

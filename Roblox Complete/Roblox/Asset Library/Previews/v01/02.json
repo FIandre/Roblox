@@ -1,0 +1,25 @@
+{
+  "i": 2,
+  "profile": "campus",
+  "name": "Dad",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/dad.glb",
+  "status": "approved",
+  "source_sha256": "af2854e0c9f78636366595578e94371939a681721eccce557fc867829ff912bc",
+  "preview_sha256": "a1c9095db8229ce9164d9eb687ffba8aa8b44df689be50611b7298c00093ae7c",
+  "meshes": 8,
+  "triangles": 3104,
+  "materials": 5,
+  "images": [
+    "dad_pants",
+    "dad_shirt",
+    "part0",
+    "rbx_hmmm"
+  ],
+  "hidden": [],
+  "view": [
+    18,
+    10
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

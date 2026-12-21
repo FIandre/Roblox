@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 14066463541,
+    "name": "gm_bigcity test",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "test",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-07-14T21:36:11.373Z",
+    "updatedUtc": "2023-07-14T21:38:27.247Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 175158,
+        "vertices": 342383
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 437,
+        "animation": 0,
+        "decal": 247,
+        "audio": 2,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__maps",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "City",
+      "Environment"
+    ]
+  },
+  "creator": {
+    "id": 310618833,
+    "name": "zoobVEVO",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 8,
+    "downVotes": 2,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 82
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

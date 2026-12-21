@@ -1,0 +1,121 @@
+{
+  "map": "Jinzhou",
+  "reviewer": "asset-manager",
+  "items": [
+    {
+      "review_key": "caa6e8396a268be939c8",
+      "decision": "HOLD",
+      "reason": "The illustrated circular opening and rising cap fit well. Its thick warm surround and green tiles differ from the thin dark rim. Model files remain unverified."
+    },
+    {
+      "review_key": "773b1412a741f9fc056e",
+      "decision": "HOLD",
+      "reason": "The illustration shows one roof with a finial, stairs and railings. Jinzhou has two separate roof levels over an open rooftop bay."
+    },
+    {
+      "review_key": "8febf7fc5c5738f4f3e3",
+      "decision": "HOLD",
+      "reason": "The illustrated porch and lateral wing are promising. The symmetrical roof misses the tall offset gable."
+    },
+    {
+      "review_key": "200fe757d4e990e61ea8",
+      "decision": "HOLD",
+      "reason": "The illustrated offset roof heights are useful. The compact house, chimney and timber lattice differ from the long pale hall."
+    },
+    {
+      "review_key": "2ca12cc85fdf4aa559ad",
+      "decision": "HOLD",
+      "reason": "The pitched roof and awning lack the tall ribbed screen, exposed pipe and stepped dark caps visible from the street."
+    },
+    {
+      "review_key": "afad088aa7e6879fd7a9",
+      "decision": "HOLD",
+      "reason": "The illustrated blue roof and pale gable resemble the street frontage. The overhang is smaller and the yellow awnings are absent."
+    },
+    {
+      "review_key": "b4fdeaa254515bd797b7",
+      "decision": "HOLD",
+      "reason": "The rendered shutter has similar horizontal slats and a rectangular frame. The upper screen and adjacent sign are separate. The external package remains unverified."
+    },
+    {
+      "review_key": "3cf70c5364bc4bfa7f50",
+      "decision": "HOLD",
+      "reason": "The rendered bridge has warm crosswise boards and a curved deck. Its tall plain rails omit the low triangular openings visible over the pond."
+    },
+    {
+      "review_key": "cc18d5814f4943166427",
+      "decision": "HOLD",
+      "reason": "Verified all 383 bridge records in rows 105–487 against the compressed transfer. The set overview shows heavier posts and rails. A close view of the selected bridge is missing."
+    },
+    {
+      "review_key": "7a837a3757ba72d3819f",
+      "decision": "HOLD",
+      "reason": "The rendered road slab is straight with solid parapets and dashed markings. The approach curves between thin open rails."
+    },
+    {
+      "review_key": "b3f516a3646e55c029bf",
+      "decision": "HOLD",
+      "reason": "The illustrated blue eaves resemble the gateway. The pale side bays, hanging panels and long gold curves are missing."
+    },
+    {
+      "review_key": "ab87c2511906083d267e",
+      "decision": "HOLD",
+      "reason": "Verified the Qingce collection, bark and leaf meshes and nine PNG companions. The single dense crown differs from the staggered pond-side group. Plant height and spacing remain unresolved."
+    },
+    {
+      "review_key": "1b6abe6fb3b95f6f50e9",
+      "decision": "HOLD",
+      "reason": "The illustrated bamboo has an extended bare stem and high crown. The pond planting carries foliage closer to the water. Model files remain unverified."
+    },
+    {
+      "review_key": "6f96631e1d546699ca4f",
+      "decision": "HOLD",
+      "reason": "The rendered pine captures the spreading tiers. Its smooth solid foliage and round base differ from the textured garden planting."
+    },
+    {
+      "review_key": "3024d91bf60d0af32ec7",
+      "decision": "HOLD",
+      "reason": "The illustrated tree has a broad fork but a continuous yellow-green crown. The reference has distinct low dark layers over the rocks."
+    },
+    {
+      "review_key": "dcc74d8caca3c210ab41",
+      "decision": "HOLD",
+      "reason": "The illustrated tree has a bending trunk and separate foliage masses. Its upright violet crown differs from the pale horizontal branches beside the gateway."
+    },
+    {
+      "review_key": "797f1001f750190dd2d9",
+      "decision": "HOLD",
+      "reason": "The illustrated hedge has a similar low profile. Its softer ends and missing planter rim leave the border assembly unresolved. The model is unverified."
+    },
+    {
+      "review_key": "ec80527c4c1220e7f1cc",
+      "decision": "HOLD",
+      "reason": "Verified the Four Corners collection, lamp mesh and seven PNG companions. The wide cap and glowing panel fit, but its tall pedestal differs from the short feet at the curb."
+    },
+    {
+      "review_key": "901b421d2d70f6e5e264",
+      "decision": "HOLD",
+      "reason": "The illustrated bench has light boards and splayed legs. The wall-side seats have dark boards supported by solid pale end blocks."
+    },
+    {
+      "review_key": "abc692fb52e48b7bdaa5",
+      "decision": "HOLD",
+      "reason": "The illustrated wall has similar proportions. Its diamond ornament and green coping differ from the round medallions and dark narrow cap."
+    },
+    {
+      "review_key": "49a47a30829e2f7100a6",
+      "decision": "HOLD",
+      "reason": "The illustrated fence has an upright fan motif. The elevated walkway uses a flowing horizontal wave beneath a straight brown cap."
+    },
+    {
+      "review_key": "66d96561e7dda50407cd",
+      "decision": "HOLD",
+      "reason": "The rendered rock group has irregular peaks but a faceted surface and broad flat base. The dark openings visible at the waterline are unconfirmed."
+    },
+    {
+      "review_key": "cc0ed8ba65a84a09fa64",
+      "decision": "HOLD",
+      "reason": "The rendered cluster has floating pads and pink flowers. It lacks the large raised leaves on thin stems visible beside the bamboo. Model files remain unverified."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 23,
+  "createdAt": "2021-09-12T10:59:33.916052",
+  "embedUrl": "https://sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/embed",
+  "faceCount": 5438,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 1567,
+  "name": "New York Buildings",
+  "publishedAt": "2021-09-12T11:14:45.082632",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "buildings",
+      "slug": "buildings",
+      "uri": "https://api.sketchfab.com/v3/tags/buildings"
+    },
+    {
+      "name": "skyscraper",
+      "slug": "skyscraper",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscraper"
+    },
+    {
+      "name": "newyork",
+      "slug": "newyork",
+      "uri": "https://api.sketchfab.com/v3/tags/newyork"
+    },
+    {
+      "name": "skyscrapers",
+      "slug": "skyscrapers",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscrapers"
+    },
+    {
+      "name": "empirestatebuilding",
+      "slug": "empirestatebuilding",
+      "uri": "https://api.sketchfab.com/v3/tags/empirestatebuilding"
+    },
+    {
+      "name": "empirestate",
+      "slug": "empirestate",
+      "uri": "https://api.sketchfab.com/v3/tags/empirestate"
+    },
+    {
+      "name": "building",
+      "slug": "building",
+      "uri": "https://api.sketchfab.com/v3/tags/building"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "de5e2265023d430db85fa5449a8e2f02",
+        "width": 64,
+        "height": 36,
+        "size": 1413,
+        "url": "https://media.sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/thumbnails/b388c8f632b445c4b5b1624ea2694bfb/8bf0c8eabbed4d8b8ca6ee4cc3049f51.jpeg"
+      },
+      {
+        "uid": "5e27bca3ab08465897453c09ef06d1b7",
+        "width": 256,
+        "height": 144,
+        "size": 6056,
+        "url": "https://media.sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/thumbnails/b388c8f632b445c4b5b1624ea2694bfb/ea21df102c034fd2948067cbcd04d39e.jpeg"
+      },
+      {
+        "uid": "3acddd4eb0a94fa383a8e878de322cdb",
+        "width": 720,
+        "height": 405,
+        "size": 33770,
+        "url": "https://media.sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/thumbnails/b388c8f632b445c4b5b1624ea2694bfb/799b6604cbad45f3b15a5405b18f81c9.jpeg"
+      },
+      {
+        "uid": "fbbc3fc72d104ab7b8439a7c7e8f747e",
+        "width": 1024,
+        "height": 576,
+        "size": 62575,
+        "url": "https://media.sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/thumbnails/b388c8f632b445c4b5b1624ea2694bfb/3d56c318bcc442e6bd8621818871d407.jpeg"
+      },
+      {
+        "uid": "edd025527d5142e6a1936ab7d82a88ea",
+        "width": 1920,
+        "height": 1080,
+        "size": 204685,
+        "url": "https://media.sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/thumbnails/b388c8f632b445c4b5b1624ea2694bfb/a2f2b51c52f146c793599f9b6fb2241d.jpeg"
+      }
+    ]
+  },
+  "uid": "e7922fe0f7b14ed786f84529f9217dac",
+  "uri": "https://api.sketchfab.com/v3/models/e7922fe0f7b14ed786f84529f9217dac",
+  "user": {
+    "uid": "933449a36c894f1d9e1fcc8ba3df2b15",
+    "username": "sumitmangela",
+    "displayName": "sumitmangela",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/sumitmangela",
+    "avatar": {
+      "uid": "0495ec2234af41889dde8022e45b7a44",
+      "uri": "https://api.sketchfab.com/v3/avatars/0495ec2234af41889dde8022e45b7a44",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3245,
+          "url": "https://media.sketchfab.com/avatars/0495ec2234af41889dde8022e45b7a44/472a1afbead64a7d9b40df9d51e08511.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2869,
+          "url": "https://media.sketchfab.com/avatars/0495ec2234af41889dde8022e45b7a44/4d100b6543db45eda8e8e39f59b824e2.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1355,
+          "url": "https://media.sketchfab.com/avatars/0495ec2234af41889dde8022e45b7a44/2a5635dc5d4f477d99175126cd7225ae.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1031,
+          "url": "https://media.sketchfab.com/avatars/0495ec2234af41889dde8022e45b7a44/95bd0013ecb04889873ac546ec6cee57.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/933449a36c894f1d9e1fcc8ba3df2b15"
+  },
+  "vertexCount": 2631,
+  "viewCount": 108983,
+  "viewerUrl": "https://sketchfab.com/3d-models/new-york-buildings-e7922fe0f7b14ed786f84529f9217dac",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Low poly textured new york buildings.\nIt includes famous buildings like empire state, tower one and much more",
+  "price": null,
+  "downloadCount": 38325,
+  "editorUrl": "https://sketchfab.com/models/e7922fe0f7b14ed786f84529f9217dac/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-21T12:27:42.425846",
+  "pbrType": null,
+  "textureCount": 15,
+  "materialCount": 22
+}

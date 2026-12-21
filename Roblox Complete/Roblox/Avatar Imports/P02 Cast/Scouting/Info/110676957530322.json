@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 110676957530322,
+    "name": "Mini-Arthur",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "ns",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 2,
+    "createdUtc": "2024-09-06T23:07:28.017Z",
+    "updatedUtc": "2024-09-06T23:07:28.023Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 15273,
+        "vertices": 22275
+      },
+      "instanceCounts": {
+        "script": 2,
+        "meshPart": 0,
+        "animation": 9,
+        "decal": 2,
+        "audio": 9,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 5587374460,
+    "name": "Arthurfpv_7",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

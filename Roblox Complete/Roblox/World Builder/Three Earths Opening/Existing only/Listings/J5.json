@@ -1,0 +1,196 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "d7cebaeca8604ebab1480e413404b679",
+      "name": "Electronics & Gadgets",
+      "slug": "electronics-gadgets",
+      "uri": "https://api.sketchfab.com/v3/categories/d7cebaeca8604ebab1480e413404b679",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/336c224334b7e53e277d236a8355e90a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/d7cebaeca8604ebab1480e413404b679/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/d7cebaeca8604ebab1480e413404b679/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "17d20ca7b35243d4a45171838b50704c",
+      "name": "Science & Technology",
+      "slug": "science-technology",
+      "uri": "https://api.sketchfab.com/v3/categories/17d20ca7b35243d4a45171838b50704c",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/86b1bae49e0ed3f43b2d59b26700234e-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-06-10T03:34:54.281434",
+  "embedUrl": "https://sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/embed",
+  "faceCount": 161208,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 5,
+  "name": "JF-17 Thunder – Ultra-Realistic 4K Fighter Jet",
+  "publishedAt": "2025-06-10T03:45:33.384931",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "fighter-jet",
+      "slug": "fighter-jet",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-jet"
+    },
+    {
+      "name": "jf",
+      "slug": "jf",
+      "uri": "https://api.sketchfab.com/v3/tags/jf"
+    },
+    {
+      "name": "fighter-plane",
+      "slug": "fighter-plane",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-plane"
+    },
+    {
+      "name": "aircrat",
+      "slug": "aircrat",
+      "uri": "https://api.sketchfab.com/v3/tags/aircrat"
+    },
+    {
+      "name": "war",
+      "slug": "war",
+      "uri": "https://api.sketchfab.com/v3/tags/war"
+    },
+    {
+      "name": "jf17thunder",
+      "slug": "jf17thunder",
+      "uri": "https://api.sketchfab.com/v3/tags/jf17thunder"
+    },
+    {
+      "name": "aviationsecurity",
+      "slug": "aviationsecurity",
+      "uri": "https://api.sketchfab.com/v3/tags/aviationsecurity"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "20b198f8bec848f5b2f70cc915d39124",
+        "width": 64,
+        "height": 36,
+        "size": 994,
+        "url": "https://media.sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/thumbnails/08e8e5275a68439b8a39819bc57090b7/c9a22a8e233645aaafb71c78c157f3b1.jpeg"
+      },
+      {
+        "uid": "4b3a9ee1b2c849458e8d3169d8ea1bb1",
+        "width": 256,
+        "height": 144,
+        "size": 3276,
+        "url": "https://media.sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/thumbnails/08e8e5275a68439b8a39819bc57090b7/1e294da41bbe48edb9aaa75d8be38ebb.jpeg"
+      },
+      {
+        "uid": "ab5fb80bb2924b3d8759a2d5e3ee79f7",
+        "width": 720,
+        "height": 405,
+        "size": 14592,
+        "url": "https://media.sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/thumbnails/08e8e5275a68439b8a39819bc57090b7/dd3f2059693c444e9aad8c6682faf1fc.jpeg"
+      },
+      {
+        "uid": "034819454a2f4578969b3fc70a65c7b7",
+        "width": 1024,
+        "height": 576,
+        "size": 24880,
+        "url": "https://media.sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/thumbnails/08e8e5275a68439b8a39819bc57090b7/23741275a9254666a9058f878f29bf57.jpeg"
+      },
+      {
+        "uid": "eb59943dce6e433abb8f036b3923b5a5",
+        "width": 1920,
+        "height": 1080,
+        "size": 71812,
+        "url": "https://media.sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/thumbnails/08e8e5275a68439b8a39819bc57090b7/d9c83ee6fd6f4818a11d060c081e0c87.jpeg"
+      }
+    ]
+  },
+  "uid": "716c3534e933435797d68d3eb65f9d1e",
+  "uri": "https://api.sketchfab.com/v3/models/716c3534e933435797d68d3eb65f9d1e",
+  "user": {
+    "uid": "94e3588eef7e45b898d6bf57134412f4",
+    "username": "ansarihaiqaarif",
+    "displayName": "Haiqa Arif",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/ansarihaiqaarif",
+    "avatar": {
+      "uid": "ed18840f60f740958d1c5b5891294b36",
+      "uri": "https://api.sketchfab.com/v3/avatars/ed18840f60f740958d1c5b5891294b36",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4442,
+          "url": "https://media.sketchfab.com/avatars/ed18840f60f740958d1c5b5891294b36/558d035da89a43ac9c919d296dd1e86d.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3876,
+          "url": "https://media.sketchfab.com/avatars/ed18840f60f740958d1c5b5891294b36/35c23d7a41c64af99d9019c29a92a953.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1648,
+          "url": "https://media.sketchfab.com/avatars/ed18840f60f740958d1c5b5891294b36/5d916d1a3a0540cf8e78484bf7ff71b4.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1112,
+          "url": "https://media.sketchfab.com/avatars/ed18840f60f740958d1c5b5891294b36/9e84bde690374373a82e5b3262221caf.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/94e3588eef7e45b898d6bf57134412f4"
+  },
+  "vertexCount": 80577,
+  "viewCount": 842,
+  "viewerUrl": "https://sketchfab.com/3d-models/jf-17-thunder-ultra-realistic-4k-fighter-jet-716c3534e933435797d68d3eb65f9d1e",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Experience precision and realism with this ultra-detailed 3D model of the JF-17 Thunder fighter jet. Designed in crisp 4K resolution and optimized for real-time rendering, this model features:\n\n* Accurate dimensions and high-poly mesh.\n* PBR textures (metal, gloss, roughness, normals) for ultra realism.\n* Fully detailed cockpit, missile mounts, landing gear, and tail fins.\n* Ideal for defense simulations, AR/VR experiences, animations, or PowerPoint presentations.",
+  "price": null,
+  "downloadCount": 125,
+  "editorUrl": "https://sketchfab.com/models/716c3534e933435797d68d3eb65f9d1e/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-11-30T14:03:56.393450",
+  "pbrType": "metalness",
+  "textureCount": 4,
+  "materialCount": 1
+}

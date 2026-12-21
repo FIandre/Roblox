@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Asset Workflow"
+  short_description: "Build, retopologize and check game assets"
+  default_prompt: "Use $game-asset-workflow to inspect this model, identify production risks and prepare it for the target engine."

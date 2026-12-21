@@ -1,0 +1,54 @@
+{
+  "asset": {
+    "id": 83958072273262,
+    "name": "e8a09ff1-f14f-4984-b412-8bac30051f11",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Image",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-12-15T20:39:10.163Z",
+    "updatedUtc": "2025-12-15T20:39:10.207Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 134044883587684,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 10779170,
+    "name": "RB_Studio's",
+    "type": 2,
+    "isVerifiedCreator": true,
+    "latestGroupUpdaterUserId": 1571701310,
+    "latestGroupUpdaterUserName": "yamiror"
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

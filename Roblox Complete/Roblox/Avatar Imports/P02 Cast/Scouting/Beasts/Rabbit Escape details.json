@@ -1,0 +1,2158 @@
+{
+  "data": [
+    {
+      "asset": {
+        "id": 101399687967330,
+        "name": "Rabbit Escape",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Rabbits Escape",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-03-21T16:16:06.916Z",
+        "updatedUtc": "2026-03-21T16:16:06.985Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 9984,
+            "vertices": 11520
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1259111718,
+        "name": "ilushok12",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 5114909543,
+        "name": "Demonic 2.0 Updated",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 15,
+        "createdUtc": "2020-05-31T04:05:44.733Z",
+        "updatedUtc": "2020-05-31T04:05:44.523Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 11437,
+            "vertices": 13203
+          },
+          "instanceCounts": {
+            "script": 15,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Enclosure",
+          "Structure"
+        ]
+      },
+      "creator": {
+        "id": 59779259,
+        "name": "ChickenTheBirdo",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 1280582675,
+        "name": "V2 ",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "yes",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 1,
+        "createdUtc": "2017-12-29T01:39:58.85Z",
+        "updatedUtc": "2017-12-29T01:39:58.867Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 24370,
+            "vertices": 26201
+          },
+          "instanceCounts": {
+            "script": 1,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 2,
+            "audio": 1,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Robot",
+          "Machine"
+        ]
+      },
+      "creator": {
+        "id": 110132419,
+        "name": "Z1SM",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 682465532,
+        "name": "PG IN WITHERED SPRINGBONNIE",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 20,
+        "createdUtc": "2017-03-05T18:00:59.287Z",
+        "updatedUtc": "2017-03-05T18:05:25.007Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 23406,
+            "vertices": 27785
+          },
+          "instanceCounts": {
+            "script": 20,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 28,
+            "audio": 7,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Robot"
+        ]
+      },
+      "creator": {
+        "id": 122816374,
+        "name": "Gam3rforever",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 114180585326008,
+        "name": "Bunny and spawn points",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Bunny and spawn points",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 6,
+        "createdUtc": "2026-06-05T00:14:37.947Z",
+        "updatedUtc": "2026-06-05T00:14:38.009Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 1848,
+            "vertices": 1570
+          },
+          "instanceCounts": {
+            "script": 6,
+            "meshPart": 2,
+            "animation": 0,
+            "decal": 0,
+            "audio": 1,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Bunny",
+          "Spawn Points"
+        ]
+      },
+      "creator": {
+        "id": 435808661,
+        "name": "strawterrymilk",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 1418551744,
+        "name": "Animated Rabbit Morph",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 2,
+        "createdUtc": "2018-02-13T17:49:11.973Z",
+        "updatedUtc": "2018-02-13T17:49:11.973Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 12972,
+            "vertices": 8844
+          },
+          "instanceCounts": {
+            "script": 2,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Rabbit",
+          "Animal"
+        ]
+      },
+      "creator": {
+        "id": 157408090,
+        "name": "xSelinaRose",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 3,
+        "downVotes": 7,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 10,
+        "upVotePercent": 38
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 132830855468319,
+        "name": "Cute Quick Fluffy Hop Bunny Thief Sneak Steal NPC",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 4,
+        "createdUtc": "2026-03-26T06:17:54.19Z",
+        "updatedUtc": "2026-03-26T06:17:54.25Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 6760,
+            "vertices": 6700
+          },
+          "instanceCounts": {
+            "script": 4,
+            "meshPart": 14,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 10522007910,
+        "name": "cowabungayaheardme",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 75789971623342,
+        "name": "Bunny Zombie",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Cleaned model",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 5,
+        "createdUtc": "2026-04-02T18:12:22.193Z",
+        "updatedUtc": "2026-04-02T18:12:24.469Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3646,
+            "vertices": 2258
+          },
+          "instanceCounts": {
+            "script": 5,
+            "meshPart": 0,
+            "animation": 10,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 10405256369,
+        "name": "Runealix73",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 12830902375,
+        "name": "Easter Event Assets",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2023-03-19T03:03:05.303Z",
+        "updatedUtc": "2023-03-19T03:03:05.307Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 533164,
+            "vertices": 424361
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 88,
+            "animation": 7,
+            "decal": 10,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Rabbit",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 372527794,
+        "name": "nickmaharaj7",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 5009201873,
+        "name": "Out tub \ud83d\udec0\ud83c\udffc",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "enjoy :)\n",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2020-05-09T22:25:32.857Z",
+        "updatedUtc": "2020-05-10T14:34:44.183Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 537780,
+            "vertices": 617951
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 35,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Animal",
+          "Mascot"
+        ]
+      },
+      "creator": {
+        "id": 176940688,
+        "name": "xBunzyx",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 24902526,
+        "name": "egg hunt map",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 9,
+        "createdUtc": "2010-04-02T22:48:56.01Z",
+        "updatedUtc": "2010-04-02T22:48:56.027Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 34346,
+            "vertices": 36676
+          },
+          "instanceCounts": {
+            "script": 9,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Rabbit",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 2652974,
+        "name": "RumbleTheRaptor",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 577826870,
+        "name": "Bailey",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 5,
+        "createdUtc": "2016-12-17T22:59:54.463Z",
+        "updatedUtc": "2016-12-17T22:59:54.463Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3540,
+            "vertices": 2425
+          },
+          "instanceCounts": {
+            "script": 5,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Figure",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 44441754,
+        "name": "Arduina",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 15292085315,
+        "name": "npc rabbit Spawner",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 6,
+        "createdUtc": "2023-11-07T13:24:35.723Z",
+        "updatedUtc": "2023-11-07T13:24:35.727Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 6950,
+            "vertices": 4588
+          },
+          "instanceCounts": {
+            "script": 6,
+            "meshPart": 0,
+            "animation": 9,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Rabbit",
+          "NPC"
+        ]
+      },
+      "creator": {
+        "id": 2764973912,
+        "name": "Emprohak",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 1950674730,
+        "name": "Bunny Bee & Bear (Bee Swarm Simulator)",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Just a suggestion",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 2,
+        "createdUtc": "2018-06-18T14:57:36.757Z",
+        "updatedUtc": "2018-06-18T15:22:08.34Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3882,
+            "vertices": 4921
+          },
+          "instanceCounts": {
+            "script": 2,
+            "meshPart": 14,
+            "animation": 0,
+            "decal": 13,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Animal"
+        ]
+      },
+      "creator": {
+        "id": 101369796,
+        "name": "ChrisShazaam",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 83
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 5624059246,
+        "name": "blue living",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "a nice blue and white living roo, with a dog,couch,shelf,table,arrows",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2020-08-28T15:45:55.953Z",
+        "updatedUtc": "2020-09-02T22:58:18.007Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {},
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 5700306,
+        "name": "Hedgehog fam",
+        "type": 2,
+        "isVerifiedCreator": true,
+        "latestGroupUpdaterUserId": 1596972989,
+        "latestGroupUpdaterUserName": "da1ikon"
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 87410718509104,
+        "name": "all roads lead to rome",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "all roads lead to rome",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-09-01T18:09:37.288Z",
+        "updatedUtc": "2026-09-01T18:09:37.354Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 7354,
+            "vertices": 5647
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 6,
+            "animation": 0,
+            "decal": 3,
+            "audio": 1,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 9695992150,
+        "name": "grilledcheeesepower",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 538702468,
+        "name": "meh.",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 40,
+        "createdUtc": "2016-11-06T02:41:37.457Z",
+        "updatedUtc": "2016-11-06T02:41:37.473Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 94360,
+            "vertices": 122302
+          },
+          "instanceCounts": {
+            "script": 40,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 1,
+            "audio": 10,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 103409626,
+        "name": "LiveIy_Lucario",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 106406415142608,
+        "name": "Severed Rabbit's Head",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "It's fake, of course. It'd be a lot more red and smelly if it were real.",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-04-08T11:57:11.445Z",
+        "updatedUtc": "2026-04-08T11:57:11.505Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 2076,
+            "vertices": 3717
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 333803019,
+        "name": "lotakune",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 7940275543,
+        "name": "easter egg",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "egg egg egg egggggggggg",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 1,
+        "createdUtc": "2021-11-08T13:26:23.57Z",
+        "updatedUtc": "2021-11-08T13:26:23.587Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 1136,
+            "vertices": 1132
+          },
+          "instanceCounts": {
+            "script": 1,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1614901046,
+        "name": "ConteWGF01",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 2837430294,
+        "name": "Easter stage",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "epic",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2019-02-09T17:23:03.297Z",
+        "updatedUtc": "2019-02-09T17:23:03.437Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 35700,
+            "vertices": 28251
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Stage",
+          "Environment"
+        ]
+      },
+      "creator": {
+        "id": 49163420,
+        "name": "Ardeturo",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 121194115532847,
+        "name": "slugcat npcs (rain world)",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "if you are going to use this give credit pls",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 56,
+        "createdUtc": "2025-02-01T18:56:07.457Z",
+        "updatedUtc": "2025-10-19T21:42:54.567Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 42238,
+            "vertices": 50330
+          },
+          "instanceCounts": {
+            "script": 56,
+            "meshPart": 0,
+            "animation": 126,
+            "decal": 28,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Creature"
+        ]
+      },
+      "creator": {
+        "id": 5089548524,
+        "name": "TROLL_9103",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 373183182,
+        "name": "Brown Bunny",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "dogchaser11",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 10,
+        "createdUtc": "2016-02-27T20:30:49.423Z",
+        "updatedUtc": "2016-04-09T03:37:40.66Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 246,
+            "vertices": 189
+          },
+          "instanceCounts": {
+            "script": 10,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Animal",
+          "Figure"
+        ]
+      },
+      "creator": {
+        "id": 35100778,
+        "name": "norron",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 81421220841058,
+        "name": "MLG093391 (As a rabbit)",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Cleaned model",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 1,
+        "createdUtc": "2026-04-02T18:12:30.703Z",
+        "updatedUtc": "2026-04-02T18:12:32.898Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 9613,
+            "vertices": 12167
+          },
+          "instanceCounts": {
+            "script": 1,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 10405256369,
+        "name": "Runealix73",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 109528266965348,
+        "name": "[\ud83d\udd25] Summer Bunny Model",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Trending Tags - [IGNORE] Couch Sofa Table Lounge Vibe, Chill Seating Furniture, Cozy Living Room Set, Comfortable Sectional, Recliner, Ottoman, Coffee Table, End Table, Relaxation, Leisure, Calm, Serene, Home Decor, Living Space, Lounge Chair, Sofa Bed, Sleeper, Conversation, Hangout Spot, Cyber Sushi, Digital Food, Restaurant, Japanese Cuisine, Tech Dining Experience, Futuristic Eats, Tasty Bites, Innovative, Delicious, Classic, Roblox Tower, Legendary, Iconic, Skyscraper, Building, Epic Obby, Adventure, Fun Play, Game Updated, Grow A Garden, Troll, Slap, Pinning, Chaps, Button, Brainrot, Steal A Brainrot, Survive 99 Nights In The Forest, Brookhaven, Rivals, Arsenal, Tycoon, Roleplay, RP, Military, Base, Bunker, Zombie Survival, Gun Fight, Racing, Parkour, City Life, Camping, Escape, Horror",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 2,
+        "createdUtc": "2026-04-25T14:28:25.482Z",
+        "updatedUtc": "2026-04-25T14:28:25.544Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3510,
+            "vertices": 2335
+          },
+          "instanceCounts": {
+            "script": 2,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Bunny",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 10421289213,
+        "name": "Lunaron90",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 25017109,
+        "name": "The Egg eater",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 16,
+        "createdUtc": "2010-04-04T17:52:03.503Z",
+        "updatedUtc": "2010-04-04T17:52:03.52Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 660,
+            "vertices": 809
+          },
+          "instanceCounts": {
+            "script": 16,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Cart",
+          "Vehicle"
+        ]
+      },
+      "creator": {
+        "id": 272088,
+        "name": "KawaiiSongbird01",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 5631956872,
+        "name": "BUNNYS   STOR",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 5,
+        "createdUtc": "2020-08-30T13:48:50.927Z",
+        "updatedUtc": "2020-08-30T13:48:51.033Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 58738,
+            "vertices": 38384
+          },
+          "instanceCounts": {
+            "script": 5,
+            "meshPart": 8,
+            "animation": 1,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1710224107,
+        "name": "ImagineExavier",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 25017281,
+        "name": "Equipment Collector",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 16,
+        "createdUtc": "2010-04-04T17:55:03.187Z",
+        "updatedUtc": "2010-04-05T02:39:51.727Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 660,
+            "vertices": 809
+          },
+          "instanceCounts": {
+            "script": 16,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Cart",
+          "Vehicle"
+        ]
+      },
+      "creator": {
+        "id": 272088,
+        "name": "KawaiiSongbird01",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 12147750534,
+        "name": "Model",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 30,
+        "createdUtc": "2023-01-14T08:08:16.737Z",
+        "updatedUtc": "2023-01-14T08:08:16.74Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 46092,
+            "vertices": 51411
+          },
+          "instanceCounts": {
+            "script": 30,
+            "meshPart": 2,
+            "animation": 0,
+            "decal": 2,
+            "audio": 530,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Booth",
+          "Structure"
+        ]
+      },
+      "creator": {
+        "id": 292026441,
+        "name": "gamepolitie123",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 102999543111154,
+        "name": "Cute Cube Pets Pack",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Cute Snake, Unicorn, Rabbit and Wolf Cube Pets.",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-09-29T21:46:04.14Z",
+        "updatedUtc": "2026-09-29T21:46:04.206Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 6048,
+            "vertices": 13112
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 4,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 5748097496,
+        "name": "ReborneAngel",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 2990000000,
+            "exponent": -9
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": false
+      }
+    },
+    {
+      "asset": {
+        "id": 129028088661331,
+        "name": "Max and Ruby 0004",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Max and Ruby 0004",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 8,
+        "createdUtc": "2026-07-02T21:29:11.722Z",
+        "updatedUtc": "2026-07-02T21:29:11.785Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 38008,
+            "vertices": 38880
+          },
+          "instanceCounts": {
+            "script": 8,
+            "meshPart": 4,
+            "animation": 19,
+            "decal": 14,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 7045023968,
+        "name": "TreckXD_Real",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    }
+  ]
+}

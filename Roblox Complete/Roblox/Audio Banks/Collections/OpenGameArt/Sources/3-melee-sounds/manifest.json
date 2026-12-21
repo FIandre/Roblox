@@ -1,0 +1,18 @@
+{
+  "bank": "3 Melee sounds",
+  "creator": "Iwan Gabovitch (qubodup), edited by remaxim",
+  "source": "https://opengameart.org/content/3-melee-sounds",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/melee%20sounds.zip",
+      "name": "melee sounds.zip",
+      "file": "01.zip",
+      "bytes": 247705,
+      "sha256": "7825110b47d599b7ccdb492939806e18726ca36d1e76f06468ebbec14fc63393"
+    }
+  ],
+  "page_sha256": "7b654b31d7b76f02cf1bbcc84cac6a86e4c7d28616aaa400dc2a0ac39937cbb3"
+}

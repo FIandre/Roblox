@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R6 · Exposure sheet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121619;color:#f3f3ed;font:15px/1.45 "Segoe UI",Arial,sans-serif;--teal:#8be2d3;--amber:#ffc887;--muted:#adbac0;--line:#364047}
+main{max-width:1160px;margin:0 auto;padding:36px clamp(16px,4vw,50px) 48px}
+header,.row,.controls,.legend,.transport{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.row{justify-content:space-between}
+header{padding-bottom:22px;border-bottom:1px solid var(--line)}h1{font-size:clamp(32px,5vw,50px);font-weight:620;letter-spacing:-.045em;line-height:1.1;margin:9px 0}
+h2{font-size:17px;letter-spacing:-.01em;margin:0 0 8px}p{color:var(--muted);margin:0;max-width:720px}
+.tag,.mono,output,.tick{font:13px/1.5 Consolas,monospace;font-variant-numeric:tabular-nums}.tag{text-transform:uppercase;letter-spacing:.14em;color:var(--teal);font-size:12px}
+button,select,input[type=number]{background:#242c31;color:#f4f6f5;border-radius:7px;border:1px solid #47545b;font:inherit;padding:8px 12px;max-width:100%}
+button{cursor:pointer}button:hover,select:hover{border-color:var(--teal)}:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+button.primary{background:var(--teal);color:#142422;font-weight:650;border:0;padding:12px 18px}input{accent-color:var(--teal)}input[type=number]{width:74px;margin-left:5px}input[type=checkbox]{width:17px;height:17px;vertical-align:text-bottom}
+.controls{padding:20px 0;gap:12px 24px} .card{background:#192024;border:1px solid var(--line);border-radius:13px;padding:20px;min-width:0}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:16px}.legend{font-size:13px;color:#c0cacc;gap:16px}.line{display:inline-block;vertical-align:middle;margin-right:6px;width:18px;height:3px;background:var(--teal)}.base{background:#9eabb3}.cue{background:var(--amber);width:7px;height:7px;transform:rotate(45deg)}.warn{color:var(--amber)}.ok{color:var(--teal)}
+svg{display:block;width:100%;margin:8px 0;height:auto;touch-action:pan-y;cursor:crosshair}.transport{margin:14px 0;gap:8px}.transport input{flex:1;min-width:64px}.transport button{padding:4px 12px;font-weight:bold}
+#readout{padding:12px 0;border-top:1px solid var(--line);display:flex;min-height:54px;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#events{max-height:346px;overflow:auto;margin-top:14px}.event{display:grid;width:100%;grid-template-columns:46px 1fr 15px;gap:4px;text-align:left;align-items:center;background:none;border:1px solid transparent;border-radius:6px;padding:8px 5px;font-size:14px}.event.active{background:#2b3b40}.tick{color:var(--teal)}.end{border-top:1px solid var(--line);padding-top:16px;margin-top:20px;font-size:14px}small{color:var(--muted)}#status{margin-bottom:10px}#hint{font-size:14px}#chartTitle{font-weight:600}#channel{max-width:100%;min-width:0}.stats{color:var(--teal);white-space:nowrap}button:disabled{opacity:.45;cursor:default}
+@media(max-width:830px){.layout{grid-template-columns:1fr}#events{max-height:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr))}.card{padding:14px}.controls{gap:12px}.legend{gap:9px}main{padding-top:22px}}
+</style></head>
+<body><main>
+<header><div><div class="tag">R6 animation &nbsp; / &nbsp; Exposure sheet</div><h1 id="title"></h1><p id="meta" class="mono"></p></div><button class="primary" id="download">Save pose track ↓</button></header>
+<div class="controls"><label>Channel &nbsp;<select id="channel"></select></label><label>Frame step<input type="number" id="step" min="1" step="1"></label><label><input id="protect" type="checkbox"> Keep cue frames</label><button id="reset">Reset</button></div>
+<div class="layout">
+<section class="card">
+<div class="row"><div class="legend"><span><i class="line base"></i>Original</span><span><i class="line"></i>Displayed</span><span><i class="line cue"></i>Cue</span></div><span class="mono stats" id="count"></span></div>
+<svg id="graph" viewBox="0 0 720 285" role="img" aria-label="Channel values by frame. Scrub using the slider below."></svg>
+<div class="transport"><button id="prev" aria-label="Previous frame">‹</button><input id="playhead" aria-label="Frame" type="range" min="0" step="1"><button id="next" aria-label="Next frame">›</button><output id="current"></output></div>
+<div id="readout"><span class="mono" id="value"></span><button id="keep">Keep this frame</button></div>
+<p id="hint"></p>
+</section>
+<aside class="card"><h2>Story cues</h2><p id="status" aria-live="polite"></p><div id="events"></div></aside>
+</div>
+<div class="end row"><p id="tail"></p><small>Frame numbers start at zero · Local file</small></div>
+<p class="end" id="notes"></p>
+</main>
+<script>
+'use strict'
+/*__TOOL__*/
+const $=id=>document.getElementById(id)
+const {track,poses}=input, cues=track.cues||{}, count=track.frames, last=count-1
+const manual=new Set(input.manual), e=$('graph'), slider=$('playhead'), stepEl=$('step'), protectEl=$('protect')
+const keys=Object.keys(track.channels)
+let plan, f=Number(Object.keys(cues).find(k=>k%input.step!==0)??Object.keys(cues)[0]??0)
+$('title').textContent=track.name||'Pose study'
+document.title=$('title').textContent+' · R6 exposure sheet'
+$('meta').textContent=count+' frames   /   '+track.fps+' fps   /   '+(count/track.fps).toFixed(3)+' s'
+$('notes').textContent=track.notes||'Inspect the full rig and the projected arc before accepting a timing change.'
+for(const name of keys)$('channel').add(new Option(name,name))
+slider.max=last;stepEl.max=count
+function draw(){
+ const ch=$('channel').value, vals=poses.map(p=>p[ch]),shown=plan.source.map(i=>vals[i])
+ const lo=vals.reduce((a,v)=>Math.min(a,v)),hi=vals.reduce((a,v)=>Math.max(a,v))
+ const X=i=>62+i*635/Math.max(1,last),Y=v=>hi===lo?135:230-190*(v-lo)/(hi-lo)
+ let g=''
+ for(let i=0;i<5;i++){
+  const v=lo+(hi-lo)*i/4,y=Y(v)
+  g+='<path stroke="#334046" d="M62 '+y+'H697"/><text x="52" y="'+(y+5)+'" text-anchor="end">'+Number(v.toFixed(3))+'</text>'
+  if(hi===lo)break
+ }
+ for(const i of new Set(Array.from({length:7},(_,i)=>Math.round(last*i/6))))
+  g+='<text x="'+X(i)+'" y="267" text-anchor="middle">'+i+'</text>'
+ for(const k of Object.keys(cues)){
+  const x=X(+k)
+  g+='<path stroke="#ffc887" opacity=".18" stroke-dasharray="3 5" d="M'+x+' 29V238"/><path fill="#ffc887" d="M'+x+' 12l5 5-5 5-5-5z"/>'
+ }
+ g+='<path stroke="#9eabb3" fill="none" stroke-width="2" d="'+vals.map((v,i)=>(i?'L':'M')+X(i)+' '+Y(v)).join('')+'"/>'
+ g+='<path stroke="#8be2d3" fill="none" stroke-linejoin="round" stroke-width="2.8" d="'+shown.map((v,i)=>i?'H'+X(i)+'V'+Y(v):'M62 '+Y(v)).join('')+'"/>'
+ g+='<path stroke="#eef3ee" opacity=".7" d="M'+X(f)+' 26V241"/><circle cx="'+X(f)+'" cy="'+Y(shown[f])+'" r="6" fill="#8be2d3" stroke="#192024" stroke-width="2"/>'
+ e.innerHTML='<g fill="#aebdc5" font-family="Consolas,monospace" font-size="13">'+g+'</g>'
+ slider.value=f;$('current').textContent='F'+f+' · '+(f/track.fps).toFixed(3)+' s'
+ const held=plan.source[f],u=ch.endsWith('Deg')?'°':''
+ $('value').textContent='F'+held+' shown   '+Number(shown[f].toFixed(4))+u+'   /   original '+Number(vals[f].toFixed(4))+u
+ $('hint').textContent=(cues[f]?cues[f]+'. ':'')+(held===f?'This frame is sampled.':'This frame repeats pose '+held+'. Pin it to preserve the original value.')
+ $('keep').disabled=f%plan.step===0||(protectEl.checked&&Object.hasOwn(cues,f))
+ $('keep').textContent=$('keep').disabled?'Included':manual.has(f)?'Remove pin':'Pin this frame'
+ for(const b of $('events').children)b.classList.toggle('active',Number(b.dataset.f)===f)
+}
+function refresh(){
+ const step=Number(stepEl.value)
+ if(!Number.isInteger(step)||step<1||step>count){stepEl.value=plan?.step||1;return}
+ plan=timing(track,step,manual,protectEl.checked)
+ const missed=plan.missedAfterProtection.length,fixed=plan.missedBeforeProtection.length
+ $('count').textContent=plan.selected.length+' / '+count+' sampled'
+ $('tail').textContent=track.loop?'Loop closure checked separately at F'+count+'.':plan.framesAfterLastKey+' displayed frames after the last authored key at F'+plan.lastKey+'. Check the intended hold.'
+ $('status').textContent=missed?missed+' cues use an earlier pose.':fixed?fixed+' extra cue frames kept.':'All cue frames sampled.'
+ $('status').className=missed?'warn':'ok'
+ $('events').replaceChildren()
+ for(const [k,label] of Object.entries(cues)){
+  const b=document.createElement('button');b.className='event';b.dataset.f=k
+  const off=plan.source[k]!==Number(k)
+  b.innerHTML='<span class="tick">F'+k+'</span><span></span><span class="'+(off?'warn':'ok')+'">'+(off?'!':'✓')+'</span>'
+  b.children[1].textContent=label;b.onclick=()=>go(+k);$('events').append(b)
+ }
+ draw()
+}
+function go(i){f=Math.max(0,Math.min(last,i));draw()}
+function reset(){manual.clear();input.manual.forEach(x=>manual.add(x));stepEl.value=input.step;protectEl.checked=input.protect;refresh()}
+$('reset').onclick=reset;stepEl.onchange=protectEl.onchange=refresh;$('channel').onchange=draw
+$('keep').onclick=()=>{if(!manual.delete(f))manual.add(f);refresh()}
+slider.oninput=()=>go(+slider.value);$('prev').onclick=()=>go(f-1);$('next').onclick=()=>go(f+1)
+e.onclick=ev=>{const p=new DOMPoint(ev.clientX,ev.clientY).matrixTransform(e.getScreenCTM().inverse());go(Math.round((p.x-62)/635*last))}
+$('download').onclick=()=>{
+ const t=makeTrack(track,poses,plan)
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(t,null,2)],{type:'application/json'}))
+ a.download='selected-poses.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+reset()
+</script></body></html>

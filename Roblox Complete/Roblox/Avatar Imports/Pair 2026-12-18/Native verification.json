@@ -1,0 +1,36 @@
+{
+  "sha256": "cfbfa3ba099f74e4554fd01e6336d77b66fa8cfd9a00098f773e123dc202022f",
+  "names": [
+    "GOJO 7600721691",
+    "SUKUNA 10149751091"
+  ],
+  "instances": {
+    "Accessory": 3,
+    "AccessoryDescription": 3,
+    "Animation": 55,
+    "AnimationConstraint": 30,
+    "Animator": 2,
+    "Attachment": 109,
+    "BallSocketConstraint": 28,
+    "BindableFunction": 2,
+    "BodyColors": 2,
+    "BodyPartDescription": 12,
+    "FaceControls": 2,
+    "Humanoid": 2,
+    "HumanoidDescription": 2,
+    "LocalScript": 2,
+    "MeshPart": 33,
+    "Model": 2,
+    "NoCollisionConstraint": 38,
+    "NumberValue": 37,
+    "Pants": 2,
+    "Part": 2,
+    "RigidConstraint": 3,
+    "Shirt": 2,
+    "StringValue": 43,
+    "SurfaceAppearance": 1,
+    "Vector3Value": 143,
+    "WrapLayer": 1,
+    "WrapTarget": 30
+  }
+}

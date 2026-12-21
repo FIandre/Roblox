@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 8439783730,
+    "name": "W_D industrial props",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "I will soon upload more props\nthere is only crates,boxes,shelfs,barrel\n\n\nsome of these model are not made by me\nplease comment if you are the creator of these.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2022-01-03T06:38:12.963Z",
+    "updatedUtc": "2022-01-03T06:38:13.013Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 65022,
+        "vertices": 104795
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 4,
+        "animation": 0,
+        "decal": 22,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__props-and-decor",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Warehouse",
+      "Storage"
+    ]
+  },
+  "creator": {
+    "id": 2271532327,
+    "name": "Wonderfull_dreamer",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 52191574,
+    "name": "Mansion Deco",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2011-05-21T02:11:06.637Z",
+    "updatedUtc": "2011-05-21T02:11:06.637Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 1020,
+        "vertices": 666
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__props-and-decor",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Plant",
+      "Decoration"
+    ]
+  },
+  "creator": {
+    "id": 8763017,
+    "name": "3rdkingben",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

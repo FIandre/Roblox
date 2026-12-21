@@ -1,0 +1,25 @@
+{
+  "i": 3,
+  "profile": "campus",
+  "name": "Mom",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/mom.glb",
+  "status": "approved",
+  "source_sha256": "c698e5ee18fc3164a9931cf2ce95877eb11852df0c2ff59ff8634e01dacc5ff1",
+  "preview_sha256": "3377fdd7c142eea4086a046e17755b5bfc9c74bd9034d20b6275164d8ba734c1",
+  "meshes": 8,
+  "triangles": 2222,
+  "materials": 5,
+  "images": [
+    "mom_pants",
+    "mom_shirt",
+    "part0",
+    "rbx_check_it"
+  ],
+  "hidden": [],
+  "view": [
+    18,
+    10
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

@@ -1,0 +1,29 @@
+{
+  "i": 17,
+  "profile": "campus",
+  "name": "Exam Hall A",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/exam_hall.glb",
+  "status": "in-use",
+  "source_sha256": "849bf26e20032fcead40afe341dc69401bd20a546109276495dbf59075e8c230",
+  "preview_sha256": "702a9917484a2a63c57f27be0b7a587fec87213fc11c249c0c75d4f9cc8564e9",
+  "meshes": 19,
+  "triangles": 12456,
+  "materials": 15,
+  "images": [],
+  "hidden": [],
+  "view": [
+    [
+      -5.85,
+      -74,
+      10
+    ],
+    [
+      -5.85,
+      -28,
+      3
+    ],
+    23
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

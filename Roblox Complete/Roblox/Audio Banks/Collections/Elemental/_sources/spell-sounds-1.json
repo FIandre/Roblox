@@ -1,0 +1,15 @@
+{
+  "source": "https://opengameart.org/content/spell-sounds",
+  "page": "https://opengameart.org/content/spell-sounds",
+  "author": "HaelDB",
+  "bank": "Spell sounds",
+  "license": "CC0-1.0",
+  "license_urls": [
+    "http://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "file": "https://opengameart.org/sites/default/files/healing.ogg",
+  "original": "healing.ogg",
+  "sha256": "4600822379d18992e9f526b718395dc752821b6218ca5728fb2d5ea9cf774c6d",
+  "retrieved": "2026-12-17T19:59:53.122129+00:00",
+  "stored_at": "Spell Sounds/healing.ogg"
+}

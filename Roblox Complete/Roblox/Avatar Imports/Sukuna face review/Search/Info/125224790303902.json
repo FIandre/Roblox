@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 125224790303902,
+    "name": "fraud hair",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "fraud hair",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-04-06T08:11:44.13Z",
+    "updatedUtc": "2025-04-06T08:11:44.133Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 3967,
+        "vertices": 10213
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 1,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Hair",
+      "Accessory"
+    ]
+  },
+  "creator": {
+    "id": 4302997023,
+    "name": "erc4o",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

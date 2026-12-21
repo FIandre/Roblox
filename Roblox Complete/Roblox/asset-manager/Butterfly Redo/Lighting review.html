@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red Tide · Lighting review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10151d;color:#f1f4f8;font:15px/1.45 "Segoe UI",sans-serif}main{width:min(1080px,96vw);margin:auto;padding:20px 0}header,nav,.pair,.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:14px}h1{font-size:clamp(20px,3vw,30px);letter-spacing:-.04em;margin:0}small,figcaption,footer{font-size:13px;color:#b5c3d3}a{color:#88e4f8}nav{gap:6px;padding-bottom:16px;border-bottom:1px solid #323b4b}button,select{background:#202a38;border:1px solid #394558;padding:9px 12px;color:inherit;font:inherit;cursor:pointer;border-radius:6px}button[aria-pressed=true]{background:#b7eff5;color:#12212c;border-color:transparent;font-weight:600}button:hover,select:hover{border-color:#b7eff5}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ffcd77}section{display:grid;grid-template-columns:1fr 290px;gap:24px;padding:16px 0}.pair{align-items:start;flex-wrap:nowrap;justify-content:center}figure{min-width:0;flex:1;margin:0;max-width:min(44vh,360px)}img{width:100%;display:block;aspect-ratio:9/16;background:#151c27;border-radius:4px}figcaption{display:flex;justify-content:space-between;padding:9px 0;gap:6px}aside{align-self:center}h2{font:600 23px/1.17 "Segoe UI",sans-serif;letter-spacing:-.03em;margin:8px 0 14px}.meta{color:#93e4f2;font:13px Consolas,monospace}p{margin:10px 0 18px;color:#d4dce9}select{width:100%;margin:0 0 10px}.controls{justify-content:space-between;gap:5px}.controls button{flex:1}footer{border-top:1px solid #323b4b;padding-top:14px}footer a{margin-right:16px}@media(max-width:800px){main{padding:10px 2px}section{display:block;padding-top:10px}aside{padding:5px 3px}nav{padding-bottom:10px}button,select{padding:7px 9px;font-size:14px}figure{max-width:28vh}figcaption{font-size:12px}h2{font-size:20px}p{margin-bottom:10px}.pair{gap:6px}}
+</style>
+<main>
+<header><h1>Red Tide <span style="color:#89a3bd">/</span> Lighting review</h1><small>2:58 &nbsp; · &nbsp; 24 fps &nbsp; · &nbsp; Portrait &nbsp; · &nbsp; 14 Dec 2026</small></header>
+<nav aria-label="Sequence"></nav>
+<section>
+<div class="pair"><figure><a target="_blank"><img alt=""></a><figcaption></figcaption></figure><figure><a target="_blank"><img alt=""></a><figcaption></figcaption></figure></div>
+<aside><div class="meta" id="time"></div><h2 id="title"></h2><p id="note"></p><select aria-label="Choose a shot"></select>
+<div class="controls"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+<p><small>Open either image at full size. Use the arrow keys to move between shots.</small></p></aside>
+</section>
+<footer><a href="Preview%20review.md">Review notes</a> <a href="Full%20film.md">Asset sources</a> <a href="../../Butterfly%20-%20Red%20Tide/Revision%202/review/Revision%202.jpg">Revision 2 reference</a>Images load directly from the local workspace.</footer>
+</main>
+<script>
+const root='../../Red Tide Full/',r2='../../Butterfly - Red Tide/Revision 2/',file=n=>String(n).padStart(4,'0')+'.jpg'
+const parts=[['Opening',0],['Return',924],['Revision 2',1740],['Climax',2604],['Epilogue',3768]]
+function frame(f){const [name,k]=parts.filter(([,a])=>a<=f).at(-1);return (name==='Revision 2'?r2:root+name+'/')+'render/'+file(f-k)}
+function baseline(f){const [name,k]=parts.filter(([,a])=>a<=f).at(-1);return name==='Climax'?root+'Climax/reviewBefore/'+file(f-k):'review/lighting/'+name.toLowerCase()+'-'+(f-k)+'.jpg'}
+const groups={
+'Lighting':[
+[2892,'Nixon in firelight','The new light casts a diagonal shadow across the glasses and cheek. Look for a thin cool edge in the hair and detail in the jacket.'],
+[257,'Reinhart in daylight','Check the transition from the warm forehead to the cooler shadow on the cheek. The face and yellow clothing come from the same rig.'],
+[727,'The hooded hero','The moon separates the dark hood from Vorath. The face remains concealed.'],
+[924,'“And me?”','The new cut moves closer to Nixon. His glasses and ID stay visible. This comparison includes the revised camera as well as the lighting.'],
+[1018,'The choice','The border of the Studio butterfly should stay blue and distinct against the sleeve.'],
+[1514,'The return','Cool edges separate the single-headed creature from the red sky. Watch the contrast around the eye and mouth.'],
+[1647,'James under the moon','Compare the cool side of the red jacket with the warm window light and the pavement.'],
+[2676,'The earlier hero','The blue wing illuminates the glove and hood. The warm edge separates the figure from the street.'],
+[3016,'The memory','Mother and Young Nixon share a warm key. The shadow on the clothes adds depth without dimming the sky.'],
+[3330,'A single choice','The wing lights the hand. Check the glasses and the edge of the jacket at phone size.'],
+[3659,'After the storm','The warm light returns. The cast shadow from the hair gives the face shape.'],
+[3907,'The new statue','The bronze Nixon keeps his glasses and ID. The early memorial depicts the hooded hero.'],
+[4130,'Passing it on','The butterfly reads against the yellow coat and the blue-green jacket. The gesture is the focus.']
+],
+'Four joins':[
+[923,924,'Opening to Return','The closer view makes the change of background intentional. The same pose used to jump in brightness.'],
+[1739,1740,'Into Revision 2','Compare the moonlit street, red horizon and both runners. The original 36 seconds begin on the right.'],
+[2603,2604,'Out of Revision 2','Follow the roof, the two lamps, the wing and the outline of Vorath over the cut.'],
+[3767,3768,'Into daylight','The bright wash is a transition. Nixon and the blue butterfly carry the scene into the town.']
+],
+'Revision 2':[
+[1965,2011,'Warrior disappearance','The fighters give way to their coloured particles.'],
+[2247,2314,'Wide rescue','The framing holds across the collapse.'],
+[2315,2342,'Blue escape','The blue light under the rubble leads to the swarm.'],
+[2508,2531,'The shoulder view','The original 32–33 second angle stays behind Nixon.'],
+[2576,2577,'“It looked afraid.”','The last close frame and first aerial frame show the blue butterfly against the same single-headed Vorath.']
+],
+'Follow-up':[
+[923,924,'First pass at the join','The older framing held Nixon almost still as the fort vanished. Compare this original cut with the revised first pair in Four joins.',true],
+[2820,3204,'Clear views restored','Debris obscured an early run and an early vision. In the revised frames both subjects are visible.'],
+[4168,4168,'Space for the butterfly','On the left, the blue wing crosses the student’s face. The revised background gives it room to rise without changing the girl’s gesture.','compare'],
+[4168,4180,'Clear of the crowd','The blue wing clears the student as the camera moves upward.']
+]}
+let group='Lighting',i=0
+const select=document.querySelector('select'),nav=document.querySelector('nav'),el=id=>document.getElementById(id)
+function show(){
+ const row=groups[group][i],ab=group==='Lighting', [a,b,title,note,old]=ab?[row[0],row[0],row[1],row[2],false]:row
+ const compare=ab||old==='compare', stamp=f=>Math.floor(f/1440)+':'+((f%1440)/24).toFixed(2).padStart(5,'0')
+ el('time').textContent=stamp(a)+(compare?'':' → '+stamp(b));el('title').textContent=title;el('note').textContent=note
+ document.querySelectorAll('figure').forEach((fig,j)=>{
+ const f=j?b:a,src=(old===true||compare&&!j)?baseline(f):frame(f),label=compare?(j?'Revised':'Before'):(j?'Later':'Earlier')
+ fig.querySelector('a').href=src;const img=fig.querySelector('img');img.alt=title+' · '+label+' · frame '+f;img.src=src
+ const cap=fig.querySelector('figcaption');cap.textContent=label;const num=document.createElement('span');num.textContent='f'+f;cap.append(num)
+ })
+ select.selectedIndex=i
+}
+function switchTo(name){group=name;i=0;select.replaceChildren(...groups[name].map((row,j)=>new Option((j+1)+'  ·  '+row[name==='Lighting'?1:2],j)));for(let b of nav.children)b.setAttribute('aria-pressed',String(b.textContent===name));show()}
+for(let name in groups){const b=document.createElement('button');b.textContent=name;b.onclick=()=>switchTo(name);nav.append(b)}
+function move(delta){const n=groups[group].length;i=(i+delta+n)%n;show()}
+select.onchange=()=>{i=select.selectedIndex;show()};el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1)
+document.addEventListener('keydown',e=>{if(e.target===select)return;if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)})
+switchTo(group)
+</script></html>

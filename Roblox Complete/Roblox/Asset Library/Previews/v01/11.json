@@ -1,0 +1,22 @@
+{
+  "i": 11,
+  "profile": "campus",
+  "name": "Poster",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/f05_poster.glb",
+  "status": "in-use",
+  "source_sha256": "58916b598fc71627aa73743ba4854e3e7c9cacae83b0ba6ab84b301694034b60",
+  "preview_sha256": "db5ff05284fa6b5283080df3844751cf19223d6e75c7aa7df24a7d94a7b4f188",
+  "meshes": 4,
+  "triangles": 1356,
+  "materials": 2,
+  "images": [
+    "f05_poster_tex"
+  ],
+  "hidden": [],
+  "view": [
+    -4,
+    1
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

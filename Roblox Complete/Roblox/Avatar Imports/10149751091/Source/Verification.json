@@ -1,0 +1,157 @@
+{
+  "profile": "https://www.roblox.com/users/10149751091/profile",
+  "blender": "4.2.3 LTS",
+  "blend_sha256": "661e430b600a9303132d335c7ab2affe1467d7a246b5373fe757bcdde94074a6",
+  "meshes": {
+    "Handle1": {
+      "name": "Sukuna | hair, face and scarf",
+      "parent": "Head",
+      "max_vertex_error": 6.435162687805052e-07,
+      "triangles": 3772,
+      "vertices": 9550,
+      "material": "SUKUNA | Sukuna | hair, face and scarf",
+      "UV corners": 11316
+    },
+    "Sukuna101497510911": {
+      "name": "Head",
+      "parent": "UpperTorso",
+      "max_vertex_error": 6.143906154658885e-07,
+      "triangles": 1802,
+      "vertices": 1161,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 5406
+    },
+    "Sukuna1014975109110": {
+      "name": "RightUpperArm",
+      "parent": "UpperTorso",
+      "max_vertex_error": 5.623090941939713e-07,
+      "triangles": 306,
+      "vertices": 383,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 918
+    },
+    "Sukuna1014975109111": {
+      "name": "LeftUpperArm",
+      "parent": "UpperTorso",
+      "max_vertex_error": 5.623090941939713e-07,
+      "triangles": 306,
+      "vertices": 377,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 918
+    },
+    "Sukuna1014975109112": {
+      "name": "RightLowerArm",
+      "parent": "RightUpperArm",
+      "max_vertex_error": 5.364935406266061e-07,
+      "triangles": 306,
+      "vertices": 397,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 918
+    },
+    "Sukuna1014975109113": {
+      "name": "LeftLowerArm",
+      "parent": "LeftUpperArm",
+      "max_vertex_error": 5.364935406266061e-07,
+      "triangles": 306,
+      "vertices": 394,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 918
+    },
+    "Sukuna1014975109114": {
+      "name": "RightHand",
+      "parent": "RightLowerArm",
+      "max_vertex_error": 5.092623081992585e-07,
+      "triangles": 112,
+      "vertices": 193,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 336
+    },
+    "Sukuna1014975109115": {
+      "name": "LeftHand",
+      "parent": "LeftLowerArm",
+      "max_vertex_error": 5.092623081992585e-07,
+      "triangles": 112,
+      "vertices": 193,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 336
+    },
+    "Sukuna101497510912": {
+      "name": "RightUpperLeg",
+      "parent": "LowerTorso",
+      "max_vertex_error": 4.482748793509997e-07,
+      "triangles": 344,
+      "vertices": 374,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 1032
+    },
+    "Sukuna101497510913": {
+      "name": "LowerTorso",
+      "parent": "Avatar | SUKUNA",
+      "max_vertex_error": 4.5393545066499166e-07,
+      "triangles": 108,
+      "vertices": 172,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 324
+    },
+    "Sukuna101497510914": {
+      "name": "RightLowerLeg",
+      "parent": "RightUpperLeg",
+      "max_vertex_error": 4.77317356987282e-07,
+      "triangles": 332,
+      "vertices": 503,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 996
+    },
+    "Sukuna101497510915": {
+      "name": "RightFoot",
+      "parent": "RightLowerLeg",
+      "max_vertex_error": 4.2067748944440794e-07,
+      "triangles": 112,
+      "vertices": 169,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 336
+    },
+    "Sukuna101497510916": {
+      "name": "LeftUpperLeg",
+      "parent": "LowerTorso",
+      "max_vertex_error": 4.482748793509997e-07,
+      "triangles": 344,
+      "vertices": 371,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 1032
+    },
+    "Sukuna101497510917": {
+      "name": "UpperTorso",
+      "parent": "LowerTorso",
+      "max_vertex_error": 5.127385417844431e-07,
+      "triangles": 296,
+      "vertices": 312,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 888
+    },
+    "Sukuna101497510918": {
+      "name": "LeftLowerLeg",
+      "parent": "LeftUpperLeg",
+      "max_vertex_error": 4.77317356987282e-07,
+      "triangles": 332,
+      "vertices": 501,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 996
+    },
+    "Sukuna101497510919": {
+      "name": "LeftFoot",
+      "parent": "LeftLowerLeg",
+      "max_vertex_error": 4.2067748944440794e-07,
+      "triangles": 112,
+      "vertices": 174,
+      "material": "SUKUNA | Outfit and skin",
+      "UV corners": 336
+    }
+  },
+  "packed_originals": {
+    "Handle1_diff.png": "72aa1be02c15751bb4723714f138ba9ac8d13fb4288a03065228ace171793112",
+    "Sukuna101497510911_diff.png": "41b68b49acd9ddb33adf12e006c5b0b4fc0f32044eae7bfca1927d158c05a8fd"
+  },
+  "max_error": 6.435162687805052e-07,
+  "UV corners checked against Studio OBJ": 27006
+}

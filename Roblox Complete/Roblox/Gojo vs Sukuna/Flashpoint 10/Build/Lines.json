@@ -1,0 +1,38 @@
+{
+  "Gojo vs Sukuna - Flashpoint 10.mp4": {
+    "Opening": {
+      "lag_samples": 0,
+      "correlation": 0.9999573342672332
+    },
+    "Narrator": {
+      "lag_samples": 0,
+      "correlation": 0.99992157763258
+    },
+    "Narrator return": {
+      "lag_samples": 0,
+      "correlation": 0.9999065704558668
+    },
+    "Closing": {
+      "lag_samples": 0,
+      "correlation": 0.9998637749553484
+    }
+  },
+  "Flashpoint 10 - Phone.mp4": {
+    "Opening": {
+      "lag_samples": 0,
+      "correlation": 0.9993982034094362
+    },
+    "Narrator": {
+      "lag_samples": 0,
+      "correlation": 0.999100189132342
+    },
+    "Narrator return": {
+      "lag_samples": 0,
+      "correlation": 0.999099015026772
+    },
+    "Closing": {
+      "lag_samples": 0,
+      "correlation": 0.9986012613390823
+    }
+  }
+}

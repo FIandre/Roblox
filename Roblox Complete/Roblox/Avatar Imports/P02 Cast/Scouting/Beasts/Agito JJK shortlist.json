@@ -1,0 +1,593 @@
+[
+  {
+    "asset": {
+      "id": 125139268615987,
+      "name": "sukuna heian era ",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "sukuna heian era ",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-02-08T08:00:19.071Z",
+      "updatedUtc": "2026-02-08T08:00:19.16Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 14,
+          "vertices": 28
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 1,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 1192633835,
+      "name": "HK_Laxx",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 100
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 13700949370,
+      "name": "Dough Pirate-V2",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2023-06-09T17:41:25.077Z",
+      "updatedUtc": "2023-06-09T17:41:25.08Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 10262,
+          "vertices": 18818
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Avatar",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 1554954037,
+      "name": "Pizza159a",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 8542963490,
+      "name": "Hisoka",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Kinda hisoka",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2022-01-15T07:02:45.193Z",
+      "updatedUtc": "2022-01-15T07:02:45.223Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 31176,
+          "vertices": 46479
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 23,
+          "animation": 16,
+          "decal": 1,
+          "audio": 39,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Character",
+        "Avatar"
+      ]
+    },
+    "creator": {
+      "id": 341468466,
+      "name": "elejj",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 100
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 126755181620086,
+      "name": "Sukuna's Domain Expansion",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "domain expansion. malevolent shrine.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 3,
+      "createdUtc": "2026-05-31T03:27:41.616Z",
+      "updatedUtc": "2026-06-01T04:55:45.565Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 14,
+          "vertices": 28
+        },
+        "instanceCounts": {
+          "script": 3,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 1,
+          "audio": 13,
+          "tool": 1
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "gameplay__mechanics",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Character",
+        "Avatar"
+      ]
+    },
+    "creator": {
+      "id": 81536685,
+      "name": "calimar28",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 10,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 10,
+      "upVotePercent": 100
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 15602714851,
+      "name": "Itadori3",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2023-12-10T21:18:27.597Z",
+      "updatedUtc": "2023-12-10T21:18:27.603Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 5776,
+          "vertices": 11967
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 1,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Character",
+        "Avatar"
+      ]
+    },
+    "creator": {
+      "id": 1099270109,
+      "name": "Noahs_allt",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 75
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 100549412923102,
+      "name": "Sukuna World Cutting Slash Dismantle / Cleave JJK",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Highly Customizable World Cutting Slash Tool made to copy the power of Sukuna, with all the following features and more:\n- Never need to enter the Script, can modify everything via Attributes in a Configuration\n- Everything is bundled into 1 Tool, neatly divided with Folders\n- Can easily change the Speed and Rotation Offsets using Attributes in the Configuration\n- Added functionality of going towards the Mouse's Position\n- Has VFX included, easily changeable\n- Has Sounds for both the Cast and the Slash itself included\n- Works in both R6/R15\n- Does not use any Deprecated Instances\n- Fully written in --!strict mode with easily modifiable functions\n- Readable and easily editable code\n\nReport bugs, give suggestions, and see version updates in the community server found in the Social Links.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 4,
+      "createdUtc": "2026-05-02T09:17:28.061Z",
+      "updatedUtc": "2026-05-02T22:20:19.935Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 0,
+          "vertices": 0
+        },
+        "instanceCounts": {
+          "script": 4,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 1,
+          "audio": 2,
+          "tool": 1
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [
+          81605447878848,
+          137794041509466,
+          77069388970670,
+          127381261862800,
+          116273656923899
+        ],
+        "videoPreviewAssets": [
+          97653778576912
+        ]
+      },
+      "categoryPath": "gameplay__mechanics",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Character",
+        "Avatar"
+      ]
+    },
+    "creator": {
+      "id": 149639411,
+      "name": "Nogora22",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 75
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 3990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 16965668979,
+      "name": "Awakened Sukuna",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2024-04-01T05:32:42.77Z",
+      "updatedUtc": "2024-04-01T05:32:42.78Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 55430,
+          "vertices": 106528
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 4,
+          "animation": 0,
+          "decal": 2,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Character",
+        "Avatar"
+      ]
+    },
+    "creator": {
+      "id": 1583737847,
+      "name": "5H1NI",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 17,
+      "downVotes": 3,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 20,
+      "upVotePercent": 88
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 16617732616,
+      "name": "sukuna(base)",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "YOU JUJUTSU SORCCERERS\nbtw could someone teach me how to unblur models pws\nsukuna model fr",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 1,
+      "createdUtc": "2024-03-03T22:17:45.633Z",
+      "updatedUtc": "2024-03-03T22:17:45.637Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 9670,
+          "vertices": 14317
+        },
+        "instanceCounts": {
+          "script": 1,
+          "meshPart": 0,
+          "animation": 9,
+          "decal": 2,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Avatar",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 3298858478,
+      "name": "NoDont30",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 6,
+      "downVotes": 4,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 10,
+      "upVotePercent": 69
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  }
+]

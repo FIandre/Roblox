@@ -1,0 +1,212 @@
+{
+  "Meguna": {
+    "file": "Meguna.blend",
+    "collection": "Meguna 17831030739",
+    "sha256": "d802b75b80646955172e2d512bc3627cc962cfdd40965d16c236890316b63e87",
+    "mesh_groups": 9,
+    "vertices": 18670,
+    "triangles": 10497,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 7.539457464619587e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle1_diff.png": "62d2b9cc7c182842065d452e5efb65c9aec60c73e1d98e4c3c3422a2680e76a7"
+    }
+  },
+  "Ijichi": {
+    "file": "Ijichi.blend",
+    "collection": "Ijichi 5557861053",
+    "sha256": "1962a7686eb488ae29b6b6ba48da6eb5f71961fb9167ca03da6c4d2ae2e6c997",
+    "mesh_groups": 20,
+    "vertices": 11966,
+    "triangles": 10302,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 7.5183345125127754e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle4_diff.png": "a4fc6b399a94f84ad6beca494d4f410b08f1caa66432bb48c112594fef309e18",
+      "Handle4_nmap.png": "673c622f4b0cb697c81eedf54874454b29e2dcbfac1414d82b5dc7fc64e41a04",
+      "Handle5_diff.png": "bea74ca9e694cbf5cb912f3d4f3a5799b2308bae703a41b90f810147718fa88e",
+      "Handle6_diff.png": "93f894a54616daa056412726b676aaf5182c779b3d2c3a1767f6d9c3620231ba",
+      "Handle7_diff.png": "40bdcc3e40d653dad2eab473b717d3f7af8ed892c2c6a168fe5c5d825ccb2d5a",
+      "Handle8_diff.png": "616f48b4d4f086420c19f23b9404a62c160085515e4898fb511a4748b40de6d6",
+      "Ijichi1_diff.png": "83741b5b9b97b8e95bdda5206f19835370d6e3359fdc02f1fb703cc1bdf4059a"
+    }
+  },
+  "Utahime": {
+    "file": "Utahime.blend",
+    "collection": "Utahime 7626035478",
+    "sha256": "6be14c3e4b778413aa054d2f4b60ca3d744df95b5105b554b9dc61911bafb03c",
+    "mesh_groups": 17,
+    "vertices": 14637,
+    "triangles": 9568,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 7.484545811804272e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle10_diff.png": "ce70251df1f1cb31f93cd4a08f20d16783b230d0c058ea6358d286bde2f0d1ca",
+      "Handle9_diff.png": "c26012e657e781cb13e76c85cadee5d262d7eacf6f10b48c5cdf485157288bc5",
+      "Utahime1_diff.png": "8e2e3bcaa3948227a50a86f7d0554a9b1874ef88943b7e93b00edcb9d50925da"
+    }
+  },
+  "Gakuganji": {
+    "file": "Gakuganji.blend",
+    "collection": "Gakuganji 124379706739677",
+    "sha256": "7ab78bd8cee0f234090a43b011a92f9a64ec8344d7cdb093f129199a0e9f10ac",
+    "mesh_groups": 9,
+    "vertices": 7511,
+    "triangles": 6406,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 7.684523780066982e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "LanWangjigakuganjiverified1_diff.png": "f189dc0c59df9866e8493e101f77c2fe34ca9468966be6e767f65bf4ce199bce",
+      "Meshpart1_diff.png": "28ba2fc49eaa81d38f04de63cc924213b3c84e7c5b435b77868cdb7c3b09ae76",
+      "Meshpart2_diff.png": "db9bf7d633357d6f8af7e0a73466cad33952018270a424507bfa68588ba654d5",
+      "Handle4_diff.png": "a4fc6b399a94f84ad6beca494d4f410b08f1caa66432bb48c112594fef309e18",
+      "Handle4_nmap.png": "673c622f4b0cb697c81eedf54874454b29e2dcbfac1414d82b5dc7fc64e41a04"
+    }
+  },
+  "Uraume": {
+    "file": "Uraume.blend",
+    "collection": "Uraume 5684481828",
+    "sha256": "891bd6c546f6f16990c43387fa1a7bda837bedb572341cd95162c341847b52be",
+    "mesh_groups": 8,
+    "vertices": 13888,
+    "triangles": 6767,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 7.691259466912926e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle11_diff.png": "19b2b2b571b439a1be7899f7aed33214696ccf2440f6cba5d922cd8cf29a7984"
+    }
+  },
+  "Megumi": {
+    "file": "Megumi.blend",
+    "collection": "Megumi 10578914773",
+    "sha256": "aa9518f01d795df4ffbce828bcb7c950871d1380db9b0c98904c20ae210c0214",
+    "mesh_groups": 18,
+    "vertices": 24336,
+    "triangles": 13987,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 7.70337521191294e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle13_diff.png": "aedfd0f47b1a43daafca54ac3eb1d668b200ad4ae8b0bf7ed70df1da6755e6c6",
+      "Handle14_diff.png": "edb8f9849cbf1a8547a037720f3a6148fafdd12da1adbbb2ce50d665d2371a82",
+      "Handle15_diff.png": "35f81d507a4c2bd412d99a5279241dd5f3dafa53ff939f3fc5d15831042f499a",
+      "Megumi1_diff.png": "354ad0beb25b06b6ec4c11f2c2c89f458593fc7b65cd95bd8aa07427136938c3"
+    }
+  },
+  "Agito": {
+    "file": "Agito.blend",
+    "collection": "Agito 5805264543",
+    "sha256": "fabf12dab83a4b58555ace16d5c987d72d8a296426b1effad7136d0abf7e70c0",
+    "mesh_groups": 23,
+    "vertices": 32218,
+    "triangles": 21802,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 8.331974654342221e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Agito2_diff.png": "662e15b23266246d1f87e5903846d1a2f4f46a338d829bd1d8729a447cbd5c23",
+      "Handle16_diff.png": "a0606d88a35a88462bb7d3a2b2230f77bec00e5bb4ae3d9bc506449c14ca1f55",
+      "Handle17_diff.png": "dc293b79609eea4409470da71087423802c0b0a3f9c128f775d1273738684971",
+      "Handle18_diff.png": "dd108633634f33fbbf19c460cbc1d01d66bb0a18667cc45417c1248dcb96c674",
+      "Handle19_diff.png": "ba0e6151a37571748fee387d13153b0d8b9f47c0ed75b2d6e605ebe507fb03f0",
+      "Handle20_diff.png": "e028bc8eb27a4436ab84d95d68b1bae02b5ebda0ecb283aeb3ad0c7129f40421",
+      "Handle21_diff.png": "841f695be5f6367af6acd0ea3337e90b9aa0bc5ed84d3c72f11d9798f0b21f58",
+      "Handle22_diff.png": "99a67fb139ed85f8ac5243ae8f4996cc07e12040510e2608be9167b3c02a42db"
+    }
+  },
+  "Geto": {
+    "file": "Geto.blend",
+    "collection": "Geto 17251068038",
+    "sha256": "1c6f823ccc72a58b2b3c181b78ab3b73be75102c4e9e7ce85de422f49df55cda",
+    "mesh_groups": 11,
+    "vertices": 14452,
+    "triangles": 11655,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 8.322962182280529e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "GetoSuguru1_diff.png": "7e584901e9c03e4b44a9ae5698c30c20cdf43c14e7065719be5b3b4f673c31e6",
+      "Handle24_diff.png": "0403b74544061216617b311a6705098978ed2f5ba0620fadd2e56062311f91ca",
+      "Handle25_diff.png": "efb7d6f9060696abb9d1f7dc1116cbc08e03960331760ce6e539b94b8b57fbfb",
+      "Handle26_diff.png": "8987272cecdb3ec8fa57075667438fc36c85eb7d61217c78e2991da4922dd817",
+      "Handle27_diff.png": "8e7374df8e75fc397cdc2d61b76f5f037e56652b6c5d1ef9c1c3118f302162ce",
+      "Handle28_diff.png": "c723f20cc2c355829c0b69db304e2775692bcd576e0faab1e9582a14b4af226c"
+    }
+  },
+  "YoungGojo": {
+    "file": "YoungGojo.blend",
+    "collection": "YoungGojo 11697968465",
+    "sha256": "c5d6449106604f76f5497682586ce0a98cfc8265486614de41b13c088f895660",
+    "mesh_groups": 7,
+    "vertices": 11485,
+    "triangles": 5939,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 8.356044538590646e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle29_diff.png": "cf1a573d003266bda67bb90a5d218816e2de6c04580f1caadc4e96d76087d31e"
+    }
+  },
+  "DamagedMeguna": {
+    "file": "DamagedMeguna.blend",
+    "collection": "DamagedMeguna 10612633756",
+    "sha256": "2ad308e301a1be5e6ae490340faba838c758c210870c6bed42213b05702e9c21",
+    "mesh_groups": 17,
+    "vertices": 12723,
+    "triangles": 11334,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 8.324882816639587e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Handle30_diff.png": "1bf1ce40a473e80ea1514734ba8613c059c3925096b7f611b1a4df0eb7083dad",
+      "Handle31_diff.png": "15c70153167d1d9ca031f5df8d94d62e51baad3320e2e30ca8cfa0927ca8ee8a",
+      "Megunadamaged1_diff.png": "c4b4f16fa438d10bce67dc4551c207777cd12bd9ea1b014773af7e599566d879"
+    }
+  },
+  "Biwa": {
+    "file": "Biwa.blend",
+    "collection": "Biwa 10248473645",
+    "sha256": "28af779a771e29e5c2a37239464607be60b5c93180cdd7443a23f67539ac2d14",
+    "mesh_groups": 1,
+    "vertices": 8792,
+    "triangles": 9229,
+    "repeated_faces_removed": 7,
+    "max_position_difference_studs": 8.139120777682006e-06,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Biwa1_diff.png": "4f5b507004c2dc00cbbacb63eabde2f8fca188d0b80ebd46e6e52a1d2d452db0",
+      "Biwa1_nmap.png": "3d412614d7554292623e9ef8ce631cbeab61eb65fed037ec714e49ef94dabd3a"
+    }
+  },
+  "Mahoraga": {
+    "file": "Mahoraga.blend",
+    "collection": "Mahoraga 16649794476",
+    "sha256": "794a1765bafe8e2e4981e3ed6568710fc13572dfd6662ac31b7482eed21eb404",
+    "mesh_groups": 5,
+    "vertices": 9116,
+    "triangles": 12106,
+    "repeated_faces_removed": 0,
+    "max_position_difference_studs": 1.1121817843985625e-05,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {
+      "Rolemoxuluofeilun1_diff.png": "7469dca00d1c646f66ae22f4b09ec5cff9bfb5af9596710ad2e18ddbb90e854a"
+    }
+  },
+  "Rabbits": {
+    "file": "Rabbits.blend",
+    "collection": "Rabbits 101399687967330",
+    "sha256": "6e3e75c1bb504a6d07a8d40572961148a65bdc64b2e4dc7e0f5f314682d78320",
+    "mesh_groups": 1,
+    "vertices": 11520,
+    "triangles": 5760,
+    "repeated_faces_removed": 4224,
+    "max_position_difference_studs": 1.1384682191805776e-05,
+    "max_uv_difference": 0.0,
+    "packed_png_sha256": {}
+  }
+}

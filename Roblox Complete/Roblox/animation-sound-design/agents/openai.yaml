@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animation Sound Design"
+  short_description: "Preserve narration and mix music, Foley and effects"
+  default_prompt: "Use $animation-sound-design to prepare a separate mix for the Director and verify every narrated word against my recordings. Never remove narration without my explicit prior approval."

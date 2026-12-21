@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 1235072778,
+    "name": "For SomeOneDie",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Noobs Vs Zombies Realish,Someonedie,Something.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 2,
+    "createdUtc": "2017-12-10T17:03:32.48Z",
+    "updatedUtc": "2017-12-10T17:03:32.493Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 106708,
+        "vertices": 159158
+      },
+      "instanceCounts": {
+        "script": 2,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 49,
+        "audio": 5,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__maps",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 434894781,
+    "name": "AkaiRenegade",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "i": 1,
+    "profile": "campus",
+    "name": "Amel",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/amel.glb",
+    "status": "unknown"
+  },
+  {
+    "i": 2,
+    "profile": "campus",
+    "name": "Dad",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/dad.glb",
+    "status": "approved"
+  },
+  {
+    "i": 3,
+    "profile": "campus",
+    "name": "Mom",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/mom.glb",
+    "status": "approved"
+  },
+  {
+    "i": 4,
+    "profile": "campus",
+    "name": "Girl",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/girl.glb",
+    "status": "approved"
+  },
+  {
+    "i": 5,
+    "profile": "campus",
+    "name": "Kid",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/kid.glb",
+    "status": "approved"
+  },
+  {
+    "i": 6,
+    "profile": "campus",
+    "name": "Mika placeholder",
+    "path": "Campus Animation/_Work/pagoda_after_1am/out/chars/archive_mika_placeholder/mika_engine.glb",
+    "status": "superseded"
+  },
+  {
+    "i": 7,
+    "profile": "campus",
+    "name": "Old Pagoda Interior",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.glb",
+    "status": "superseded"
+  },
+  {
+    "i": 8,
+    "profile": "campus",
+    "name": "Campus windows",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_campus_windows.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 9,
+    "profile": "campus",
+    "name": "Pagoda shore",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_pagoda_shore.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 10,
+    "profile": "campus",
+    "name": "Plaza lamps",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_plaza_lamps.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 11,
+    "profile": "campus",
+    "name": "Poster",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/f05_poster.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 12,
+    "profile": "campus",
+    "name": "Clock",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/f06_clock.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 13,
+    "profile": "campus",
+    "name": "Full bowl",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_bowl_full.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 14,
+    "profile": "campus",
+    "name": "Half bowl",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_bowl_half.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 15,
+    "profile": "campus",
+    "name": "Milk tea",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_milktea.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 16,
+    "profile": "campus",
+    "name": "Flashlight",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st02_flashlight.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 17,
+    "profile": "campus",
+    "name": "Exam Hall A",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/exam_hall.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 18,
+    "profile": "campus",
+    "name": "Scientific calculator",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/calculator.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 19,
+    "profile": "campus",
+    "name": "Energy can",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/energy_can.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 20,
+    "profile": "campus",
+    "name": "Smirnoff No. 21",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/smirnoff.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 21,
+    "profile": "campus",
+    "name": "Earlier vodka prop",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/vodka.glb",
+    "status": "superseded"
+  },
+  {
+    "i": 22,
+    "profile": "campus",
+    "name": "RC4 drone shell",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/rc4_drone_shell.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 23,
+    "profile": "campus",
+    "name": "Nixon result bag",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/result_bag_nixon.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 24,
+    "profile": "campus",
+    "name": "Narrator result bag",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/result_bag_narrator.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 25,
+    "profile": "campus",
+    "name": "ZIBS door landing",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/zibs_door_landing.glb",
+    "status": "unknown"
+  },
+  {
+    "i": 26,
+    "profile": "campus",
+    "name": "Finals dorm nixon v4",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon_v4.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 27,
+    "profile": "campus",
+    "name": "Finals dorm nixon",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 28,
+    "profile": "campus",
+    "name": "Finals dorm narrator",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_narrator.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 29,
+    "profile": "campus",
+    "name": "Finals dorm student",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_student.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 30,
+    "profile": "campus",
+    "name": "Finals Week v5 stage",
+    "path": "Campus Animation/_Work/nixon_finals/blender/Finals Week - Nixon v5.blend",
+    "status": "in-use"
+  },
+  {
+    "i": 31,
+    "profile": "campus",
+    "name": "Maple Street",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/town.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 32,
+    "profile": "campus",
+    "name": "Burger bite stages",
+    "path": "Campus Animation/_Packages/jr_studio/engine/assets/props.glb",
+    "status": "in-use"
+  },
+  {
+    "i": 33,
+    "profile": "campus",
+    "name": "Bloxy Cola",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_bloxy_cola/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 34,
+    "profile": "campus",
+    "name": "Cheezburger",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_cheezburger/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 35,
+    "profile": "campus",
+    "name": "Double Cheezburger",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_double_cheezburger/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 36,
+    "profile": "campus",
+    "name": "Brooding Black Hair",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_brooding_black/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 37,
+    "profile": "campus",
+    "name": "Charming Brown-haired Fellow",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_charming_brown/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 38,
+    "profile": "campus",
+    "name": "Crimson Bed Head Hair",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_crimson_bed_head/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 39,
+    "profile": "campus",
+    "name": "Normal Boy Hair",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_normal_boy/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 40,
+    "profile": "campus",
+    "name": "Pal Hair",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_pal/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 41,
+    "profile": "campus",
+    "name": "Straight Auburn Hair",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_auburn/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 42,
+    "profile": "campus",
+    "name": "Straight Blonde Hair",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_blonde/part0.obj",
+    "status": "approved"
+  },
+  {
+    "i": 43,
+    "profile": "campus",
+    "name": "Blocky Character base",
+    "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox/BlockyCharacter.fbx",
+    "status": "unknown"
+  },
+  {
+    "i": 44,
+    "profile": "red-tide",
+    "name": "Homa",
+    "path": "Butterfly - Red Tide/source/models/homa.glb",
+    "status": "in-use"
+  }
+]

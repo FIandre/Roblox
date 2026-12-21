@@ -1,0 +1,209 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 24,
+  "createdAt": "2016-02-11T23:26:13.255873",
+  "embedUrl": "https://sketchfab.com/models/0ba0611f6e0e4c038ec676caf9ef5660/embed",
+  "faceCount": 417407,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/bbfe3f7dbcdd4122b966b85b9786a989",
+    "label": "CC Attribution-NonCommercial",
+    "fullName": "Creative Commons Attribution-NonCommercial",
+    "requirements": "Author must be credited. No commercial use.",
+    "url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "slug": "by-nc"
+  },
+  "likeCount": 301,
+  "name": "Animated Ocean Scene",
+  "publishedAt": "2016-02-12T00:50:12.865082",
+  "soundCount": 0,
+  "staffpickedAt": "2016-02-12T09:35:25.487839",
+  "tags": [
+    {
+      "name": "scene",
+      "slug": "scene",
+      "uri": "https://api.sketchfab.com/v3/tags/scene"
+    },
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "hovercraft",
+      "slug": "hovercraft",
+      "uri": "https://api.sketchfab.com/v3/tags/hovercraft"
+    },
+    {
+      "name": "shape-keys",
+      "slug": "shape-keys",
+      "uri": "https://api.sketchfab.com/v3/tags/shape-keys"
+    },
+    {
+      "name": "3dhaupt",
+      "slug": "3dhaupt",
+      "uri": "https://api.sketchfab.com/v3/tags/3dhaupt"
+    },
+    {
+      "name": "blender",
+      "slug": "blender",
+      "uri": "https://api.sketchfab.com/v3/tags/blender"
+    },
+    {
+      "name": "blender3d",
+      "slug": "blender3d",
+      "uri": "https://api.sketchfab.com/v3/tags/blender3d"
+    },
+    {
+      "name": "ship",
+      "slug": "ship",
+      "uri": "https://api.sketchfab.com/v3/tags/ship"
+    },
+    {
+      "name": "animated",
+      "slug": "animated",
+      "uri": "https://api.sketchfab.com/v3/tags/animated"
+    },
+    {
+      "name": "boat",
+      "slug": "boat",
+      "uri": "https://api.sketchfab.com/v3/tags/boat"
+    },
+    {
+      "name": "noai",
+      "slug": "noai",
+      "uri": "https://api.sketchfab.com/v3/tags/noai"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "a7f7d970fb444de893875535eef730d4",
+        "width": 64,
+        "height": 36,
+        "size": 998,
+        "url": "https://media.sketchfab.com/models/0ba0611f6e0e4c038ec676caf9ef5660/thumbnails/24d0714a4ee94e8293319f04acf5df97/64x36.jpeg"
+      },
+      {
+        "uid": "22817658d18048b8b2b80a3130589efd",
+        "width": 256,
+        "height": 144,
+        "size": 6432,
+        "url": "https://media.sketchfab.com/models/0ba0611f6e0e4c038ec676caf9ef5660/thumbnails/24d0714a4ee94e8293319f04acf5df97/256x144.jpeg"
+      },
+      {
+        "uid": "450755bb58bb4c3788541300a525b322",
+        "width": 720,
+        "height": 405,
+        "size": 40197,
+        "url": "https://media.sketchfab.com/models/0ba0611f6e0e4c038ec676caf9ef5660/thumbnails/24d0714a4ee94e8293319f04acf5df97/720x405.jpeg"
+      },
+      {
+        "uid": "f83cfe5f6df1442a92ba67da00708fc7",
+        "width": 1024,
+        "height": 576,
+        "size": 83040,
+        "url": "https://media.sketchfab.com/models/0ba0611f6e0e4c038ec676caf9ef5660/thumbnails/24d0714a4ee94e8293319f04acf5df97/1024x576.jpeg"
+      }
+    ]
+  },
+  "uid": "0ba0611f6e0e4c038ec676caf9ef5660",
+  "uri": "https://api.sketchfab.com/v3/models/0ba0611f6e0e4c038ec676caf9ef5660",
+  "user": {
+    "uid": "83382125ae65434cab541af2ed626ac4",
+    "username": "dennish2010",
+    "displayName": "3DHaupt",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/dennish2010",
+    "avatar": {
+      "uid": "550dce884cec49bb9e90987e7353463d",
+      "uri": "https://api.sketchfab.com/v3/avatars/550dce884cec49bb9e90987e7353463d",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3634,
+          "url": "https://media.sketchfab.com/avatars/550dce884cec49bb9e90987e7353463d/e8a39f0af97144f4a9a2bc537d5a866d.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3180,
+          "url": "https://media.sketchfab.com/avatars/550dce884cec49bb9e90987e7353463d/c7c33c5b0ace4e5e9747ba3ef89544d3.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1340,
+          "url": "https://media.sketchfab.com/avatars/550dce884cec49bb9e90987e7353463d/063ef703f82b4c5796590f6188828449.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 850,
+          "url": "https://media.sketchfab.com/avatars/550dce884cec49bb9e90987e7353463d/546d89ba90d341dfa0983131daf77294.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/83382125ae65434cab541af2ed626ac4"
+  },
+  "vertexCount": 295452,
+  "viewCount": 31950,
+  "viewerUrl": "https://sketchfab.com/3d-models/animated-ocean-scene-0ba0611f6e0e4c038ec676caf9ef5660",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Here is an [animated ocean scene](https://3dhaupt.com/3d-model-vehicle-military-hovercraft-animated-ocean-high-poly-blender-animation/) made with 40 shape keys in  [Blender](https://www.blender.org/download/) :D\n\n![](https://3dartdh.files.wordpress.com/2016/02/ocean-scene.jpg?w=600)\n\nIf someone want to make something like this, here is a link to my tutorial where I will explain the basics: \n\nhttp://blog.sketchfab.com/post/140804619644/tutorial-creating-an-animated-ocean-scene-in\n\n![](https://3dartdh.files.wordpress.com/2016/02/ocean-scene_2.jpg?w=600)\n\n\nThe animation loop is not perfect this can be done better but I am relatively happy with the result.\nhttps://www.youtube.com/watch?v=VaDLjF75KLc&feature=youtu.be\n\n![](https://3dartdh.files.wordpress.com/2016/02/ocean-scene_3.jpg?w=600)\n![](https://3dartdh.files.wordpress.com/2016/02/ocean-scene_4.jpg?w=600)",
+  "price": null,
+  "downloadCount": 4519,
+  "editorUrl": "https://sketchfab.com/models/0ba0611f6e0e4c038ec676caf9ef5660/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2023-11-21T15:35:32.156482",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 16
+}

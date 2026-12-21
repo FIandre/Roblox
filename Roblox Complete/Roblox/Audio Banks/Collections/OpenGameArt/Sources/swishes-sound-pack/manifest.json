@@ -1,0 +1,18 @@
+{
+  "bank": "Swishes Sound Pack",
+  "creator": "artisticdude",
+  "source": "https://opengameart.org/content/swishes-sound-pack",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/swishes.zip",
+      "name": "swishes.zip",
+      "file": "01.zip",
+      "bytes": 385150,
+      "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693"
+    }
+  ],
+  "page_sha256": "de809626b147396bcdaf5bde8276cfc763c02b1678d473d9d4c3fbfce5ae9b99"
+}

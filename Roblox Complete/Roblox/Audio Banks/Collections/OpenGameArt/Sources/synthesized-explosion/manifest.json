@@ -1,0 +1,18 @@
+{
+  "bank": "Synthesized explosion",
+  "creator": "qubodup",
+  "source": "https://opengameart.org/content/synthesized-explosion",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/synthetic_explosion_1.flac",
+      "name": "synthetic_explosion_1.flac",
+      "file": "01.flac",
+      "bytes": 164444,
+      "sha256": "54b42deac4e2180f68bc87c86fd325b5b5896be3d35882ecaefd06fc756565b1"
+    }
+  ],
+  "page_sha256": "01d8679153d02e943fb6666a8b4db17af00d40a3b9f9998d4983078e08f7f963"
+}

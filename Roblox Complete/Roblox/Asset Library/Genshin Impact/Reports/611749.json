@@ -1,0 +1,98 @@
+{
+  "id": "611749",
+  "name": "Hardened Glazed Vase",
+  "blend": "Blender/Furniture/611749 Hardened Glazed Vase.blend",
+  "collections": [
+    "Hardened Glazed Vase"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Furniture",
+  "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/611749/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Furniture",
+    "611749",
+    "The Models Resource",
+    "vase"
+  ],
+  "inputs": {
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_Diffuse.png": "a871950bed46a1b9072218c7f186595b994390319a7ccc7b93b8e8477ff9a2bc",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_Normal.png": "ddb82bc3a844e29f3e8bd76af41e994346a9122ca2d7629e4d175678693e3afb",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_Normal_B.png": "4a8065e0ac030f3a28bb10ba209522b5ffb65f3e8a7b33ae20e2ad8529a91aed",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_SMBE_G.png": "17f0c18d50e9368a3e0022606b8e890c1ed287584097bc339654b785b9cc1f6f",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_SMBE_R.png": "8dd576924f2d49cb19960ba4c00bfa0f6b17f513f5123a80b962fec926b2f9ec",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_Diffuse.png": "c746ce9a788cd19847611491383ed853cd9ad8234933d0c73af9a9331f445cd4",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_Diffuse_A.png": "c7406335a2efbddc31f0a43d12dd3740dfcd0558b1eb462126e22b42d13171cd",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_Normal.png": "a63c697d53955b8875c5cc6542aa2eb30bee0a67935fc3f11a5e3644f3eef565",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_Normal_B.png": "314980d7aa265e1e1e476a5cca6e2c022741c0b9b25b2d6bd1c064d157490e70",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_SMBE_G.png": "a033721bb87ab0f258de2fbb0f0b518314304f0ea0da530865ed655f59c2162f",
+    "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget_SMBE_R.png": "7ef45ba3fe6e1d72c012c92780bbd1a64874577cd4f02266abfa59610ccdcd38",
+    "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.dae": "c91123354963a48a98e6308c2d25db85efd0d60af5453680b56c5365a02f2cd1",
+    "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.fbx": "7afcbc8c8ca185a0251339b5b65e49283c208c54d4f5ad6ae0d7cdfe09fbb923",
+    "Previews/611749.png": "a1e9ff7d56eb633d72f57a37140f352b799512f3e051e05ad8b9e20b837617b4"
+  },
+  "models": {
+    "Hardened Glazed Vase": "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.fbx"
+  },
+  "previews": {
+    "Hardened Glazed Vase": "Previews/611749.png"
+  },
+  "image_sources": {
+    "Area_MdProps_Gadget01_Diffuse.png": "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_Diffuse.png",
+    "Area_MdProps_Gadget01_Diffuse.png.002": "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_Diffuse.png",
+    "Area_MdProps_Gadget01_Normal.png": "Sources/Furniture/611749/Hardened Glazed Vase/Area_MdProps_Gadget01_Normal.png"
+  },
+  "stats": {
+    "Hardened Glazed Vase": {
+      "objects": 1,
+      "meshes": 1,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Homeworld_Exterior_Common_Decoration_Vase_09_Lod0": {
+          "geometry": "b25099d7bff03e7238bd0904518a77e388d9aef116ce06bfe361ed979fc65d87",
+          "vertices": 1105,
+          "triangles": 1260,
+          "uv": {
+            "UV0": "b7635eff4985a2da023b06aa2f3e1aa4e1bb8bacc1cffd8054310087be35d46e"
+          },
+          "materials": [
+            "Area_MdProps_Gadget01_Diffuse"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 1260,
+      "visible_triangles": 1260
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 2,
+  "bounds": {
+    "min": [
+      -0.7250358462333679,
+      -0.6473116874694824,
+      -0.0016438536113128066
+    ],
+    "max": [
+      0.7250358462333679,
+      0.6473124027252197,
+      1.1789590120315552
+    ]
+  },
+  "packed_images": 3,
+  "blend_sha256": "a5a42445148e3df7f9f11255ba1abca9d01f3f9bc598c2b78c2ad0a76616648b"
+}

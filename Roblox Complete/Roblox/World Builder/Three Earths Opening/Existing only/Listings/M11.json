@@ -1,0 +1,241 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "c51b29706d4e4e93a82e5eea7cbe6f91",
+      "name": "Places & Travel",
+      "slug": "places-travel",
+      "uri": "https://api.sketchfab.com/v3/categories/c51b29706d4e4e93a82e5eea7cbe6f91",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/49547fe422db0fdef3c06c199f367b2a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 3,
+  "createdAt": "2024-08-22T05:57:59.830758",
+  "embedUrl": "https://sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/embed",
+  "faceCount": 194414,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/72eb2b1960364637901eacce19283624",
+    "label": "Free Standard",
+    "fullName": "Free Standard",
+    "requirements": "Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works",
+    "url": "https://sketchfab.com/licenses",
+    "slug": "free-st"
+  },
+  "likeCount": 60,
+  "name": "Broken Stairs | Concrete | High Poly",
+  "publishedAt": "2024-08-22T06:16:35.135539",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "abandoned",
+      "slug": "abandoned",
+      "uri": "https://api.sketchfab.com/v3/tags/abandoned"
+    },
+    {
+      "name": "stairs",
+      "slug": "stairs",
+      "uri": "https://api.sketchfab.com/v3/tags/stairs"
+    },
+    {
+      "name": "mystery",
+      "slug": "mystery",
+      "uri": "https://api.sketchfab.com/v3/tags/mystery"
+    },
+    {
+      "name": "concrete",
+      "slug": "concrete",
+      "uri": "https://api.sketchfab.com/v3/tags/concrete"
+    },
+    {
+      "name": "broken",
+      "slug": "broken",
+      "uri": "https://api.sketchfab.com/v3/tags/broken"
+    },
+    {
+      "name": "high-poly",
+      "slug": "high-poly",
+      "uri": "https://api.sketchfab.com/v3/tags/high-poly"
+    },
+    {
+      "name": "old",
+      "slug": "old",
+      "uri": "https://api.sketchfab.com/v3/tags/old"
+    },
+    {
+      "name": "Cement",
+      "slug": "cement",
+      "uri": "https://api.sketchfab.com/v3/tags/cement"
+    },
+    {
+      "name": "pbr-texturing",
+      "slug": "pbr-texturing",
+      "uri": "https://api.sketchfab.com/v3/tags/pbr-texturing"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "stair",
+      "slug": "stair",
+      "uri": "https://api.sketchfab.com/v3/tags/stair"
+    },
+    {
+      "name": "staircase",
+      "slug": "staircase",
+      "uri": "https://api.sketchfab.com/v3/tags/staircase"
+    },
+    {
+      "name": "asset",
+      "slug": "asset",
+      "uri": "https://api.sketchfab.com/v3/tags/asset"
+    },
+    {
+      "name": "blender",
+      "slug": "blender",
+      "uri": "https://api.sketchfab.com/v3/tags/blender"
+    },
+    {
+      "name": "horror",
+      "slug": "horror",
+      "uri": "https://api.sketchfab.com/v3/tags/horror"
+    },
+    {
+      "name": "gameready",
+      "slug": "gameready",
+      "uri": "https://api.sketchfab.com/v3/tags/gameready"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "c7e0fc6b25ac48c29f24fbe44be82ff6",
+        "width": 64,
+        "height": 36,
+        "size": 1204,
+        "url": "https://media.sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/thumbnails/66c602b681664aa29cbf16dd076d4797/e84a086d6ce048a8a9289d9dd3b0fffa.jpeg"
+      },
+      {
+        "uid": "c794f6895adc4658b8f71ad3dce2e397",
+        "width": 256,
+        "height": 144,
+        "size": 4909,
+        "url": "https://media.sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/thumbnails/66c602b681664aa29cbf16dd076d4797/d6c9fd2a58fa4218840365f9c8679d1d.jpeg"
+      },
+      {
+        "uid": "e0f36c63b6c24971ae96fb63bfd05fb4",
+        "width": 720,
+        "height": 405,
+        "size": 22807,
+        "url": "https://media.sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/thumbnails/66c602b681664aa29cbf16dd076d4797/59cccfeaa7114795b461d85421cb9aee.jpeg"
+      },
+      {
+        "uid": "c8ce882f7d8548969134b77292674e8b",
+        "width": 1024,
+        "height": 576,
+        "size": 39892,
+        "url": "https://media.sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/thumbnails/66c602b681664aa29cbf16dd076d4797/0b50c6354fe8498f8a18e3b0f7b2bcf7.jpeg"
+      },
+      {
+        "uid": "e7d6846e71a84ea0b50d32da2ede008a",
+        "width": 1920,
+        "height": 1080,
+        "size": 134518,
+        "url": "https://media.sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/thumbnails/66c602b681664aa29cbf16dd076d4797/9f32cfd20bc34be590e9bb227a9c90e2.jpeg"
+      }
+    ]
+  },
+  "uid": "52b5e08f8faa4ed698032c7b4190ca48",
+  "uri": "https://api.sketchfab.com/v3/models/52b5e08f8faa4ed698032c7b4190ca48",
+  "user": {
+    "uid": "e6eefeea04404c428958c5a9725ed446",
+    "username": "intelkid",
+    "displayName": "intelkid",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/intelkid",
+    "avatar": {
+      "uid": "353c9714738546bfb444278da59756e0",
+      "uri": "https://api.sketchfab.com/v3/avatars/353c9714738546bfb444278da59756e0",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3461,
+          "url": "https://media.sketchfab.com/avatars/353c9714738546bfb444278da59756e0/931b0c4984204e56b19e1095b3a8677a.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3004,
+          "url": "https://media.sketchfab.com/avatars/353c9714738546bfb444278da59756e0/51122c2f77754adcb4e0014d29c8e302.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1389,
+          "url": "https://media.sketchfab.com/avatars/353c9714738546bfb444278da59756e0/316268d07ba94f4a803f4d1454f3043b.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1011,
+          "url": "https://media.sketchfab.com/avatars/353c9714738546bfb444278da59756e0/afd7b945c6564b7bb744390ed2ad6e2d.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/e6eefeea04404c428958c5a9725ed446"
+  },
+  "vertexCount": 97214,
+  "viewCount": 2398,
+  "viewerUrl": "https://sketchfab.com/3d-models/broken-stairs-concrete-high-poly-52b5e08f8faa4ed698032c7b4190ca48",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Game ready broken concrete staircase model. High poly PBR textured asset.\n\n# Use cases\n* Old buildings\n* Abandoned places\n* Adventure missions\n* Old temples\n* Forest/Mountain buildings\n\n**Made in Blender**\n**Compatible for Unity & Unreal**",
+  "price": null,
+  "downloadCount": 842,
+  "editorUrl": "https://sketchfab.com/models/52b5e08f8faa4ed698032c7b4190ca48/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-08-22T06:26:50.012071",
+  "pbrType": null,
+  "textureCount": 3,
+  "materialCount": 1
+}

@@ -1,0 +1,22 @@
+{
+  "i": 39,
+  "profile": "campus",
+  "name": "Normal Boy Hair",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_normal_boy/part0.obj",
+  "status": "approved",
+  "source_sha256": "22143a2107832e3e2b32330fd527277140ebdefc2496e5195f357df56c78d430",
+  "preview_sha256": "4c8f727043b95ff6b358f8e342eb9741638aa5654d4104bd55a27bf56650063d",
+  "meshes": 1,
+  "triangles": 650,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

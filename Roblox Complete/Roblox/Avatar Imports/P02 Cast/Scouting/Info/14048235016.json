@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 14048235016,
+    "name": "gojo rigged",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "blindfold and hair are animatable",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 1,
+    "createdUtc": "2023-07-13T06:25:14.12Z",
+    "updatedUtc": "2026-11-10T00:45:59.131Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 20122,
+        "vertices": 16817
+      },
+      "instanceCounts": {
+        "script": 1,
+        "meshPart": 5,
+        "animation": 1,
+        "decal": 3,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 99537878,
+    "name": "iamphel",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 9,
+    "downVotes": 1,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 93
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

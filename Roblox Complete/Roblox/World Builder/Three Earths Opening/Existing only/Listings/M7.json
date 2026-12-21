@@ -1,0 +1,226 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2020-06-27T11:04:48.705369",
+  "embedUrl": "https://sketchfab.com/models/763e8c052b224b8784270e38f4946378/embed",
+  "faceCount": 496115,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 134,
+  "name": "Ruined Staircase  .::RAWscan::.",
+  "publishedAt": "2020-06-27T11:13:39.428428",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "abandoned",
+      "slug": "abandoned",
+      "uri": "https://api.sketchfab.com/v3/tags/abandoned"
+    },
+    {
+      "name": "concrete",
+      "slug": "concrete",
+      "uri": "https://api.sketchfab.com/v3/tags/concrete"
+    },
+    {
+      "name": "ruined",
+      "slug": "ruined",
+      "uri": "https://api.sketchfab.com/v3/tags/ruined"
+    },
+    {
+      "name": "old",
+      "slug": "old",
+      "uri": "https://api.sketchfab.com/v3/tags/old"
+    },
+    {
+      "name": "hole",
+      "slug": "hole",
+      "uri": "https://api.sketchfab.com/v3/tags/hole"
+    },
+    {
+      "name": "step",
+      "slug": "step",
+      "uri": "https://api.sketchfab.com/v3/tags/step"
+    },
+    {
+      "name": "pothole",
+      "slug": "pothole",
+      "uri": "https://api.sketchfab.com/v3/tags/pothole"
+    },
+    {
+      "name": "photogrammetry",
+      "slug": "photogrammetry",
+      "uri": "https://api.sketchfab.com/v3/tags/photogrammetry"
+    },
+    {
+      "name": "stair",
+      "slug": "stair",
+      "uri": "https://api.sketchfab.com/v3/tags/stair"
+    },
+    {
+      "name": "staircase",
+      "slug": "staircase",
+      "uri": "https://api.sketchfab.com/v3/tags/staircase"
+    },
+    {
+      "name": "low",
+      "slug": "low",
+      "uri": "https://api.sketchfab.com/v3/tags/low"
+    },
+    {
+      "name": "poly",
+      "slug": "poly",
+      "uri": "https://api.sketchfab.com/v3/tags/poly"
+    },
+    {
+      "name": "3dscan",
+      "slug": "3dscan",
+      "uri": "https://api.sketchfab.com/v3/tags/3dscan"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "e4f059e0b9d34b6d8eee3c23062aad8e",
+        "width": 64,
+        "height": 36,
+        "size": 1093,
+        "url": "https://media.sketchfab.com/models/763e8c052b224b8784270e38f4946378/thumbnails/aa7ab03b21d5433a874e8fe3cd77f37b/afb2830b4607495daae0ee8d78951414.jpeg"
+      },
+      {
+        "uid": "303dc5960dfa4f6ba5f8bd3bfa8b6d3c",
+        "width": 256,
+        "height": 144,
+        "size": 8039,
+        "url": "https://media.sketchfab.com/models/763e8c052b224b8784270e38f4946378/thumbnails/aa7ab03b21d5433a874e8fe3cd77f37b/8d6744a44ecf4d9fa0c740309c807966.jpeg"
+      },
+      {
+        "uid": "9562ef4365e0484ea38c05c4ffa8ad1c",
+        "width": 720,
+        "height": 405,
+        "size": 55783,
+        "url": "https://media.sketchfab.com/models/763e8c052b224b8784270e38f4946378/thumbnails/aa7ab03b21d5433a874e8fe3cd77f37b/e3dff0891778459c88bb8d5014717894.jpeg"
+      },
+      {
+        "uid": "61438d9f4dfa4c0dbe0e3750e9b6ec9c",
+        "width": 1024,
+        "height": 576,
+        "size": 111879,
+        "url": "https://media.sketchfab.com/models/763e8c052b224b8784270e38f4946378/thumbnails/aa7ab03b21d5433a874e8fe3cd77f37b/f0b43d744d9246b5956a107aadf4ac21.jpeg"
+      },
+      {
+        "uid": "36621b27f42b42eb9cfb95aac166a5d2",
+        "width": 1920,
+        "height": 1080,
+        "size": 443197,
+        "url": "https://media.sketchfab.com/models/763e8c052b224b8784270e38f4946378/thumbnails/aa7ab03b21d5433a874e8fe3cd77f37b/ea661bc2d0aa4c648125000ea1d41693.jpeg"
+      }
+    ]
+  },
+  "uid": "763e8c052b224b8784270e38f4946378",
+  "uri": "https://api.sketchfab.com/v3/models/763e8c052b224b8784270e38f4946378",
+  "user": {
+    "uid": "31356005ae604b7594b7f7d6ffb620d4",
+    "username": "spogna",
+    "displayName": "Andrea Spognetta (Spogna)",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/spogna",
+    "avatar": {
+      "uid": "4878eb622af9437196e0db819da1d522",
+      "uri": "https://api.sketchfab.com/v3/avatars/4878eb622af9437196e0db819da1d522",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3791,
+          "url": "https://media.sketchfab.com/avatars/4878eb622af9437196e0db819da1d522/65d0b988b7b54567860d6cdd10c1c623.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3235,
+          "url": "https://media.sketchfab.com/avatars/4878eb622af9437196e0db819da1d522/0559ec81fdbb468aa8b644b6c44d6ac9.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1259,
+          "url": "https://media.sketchfab.com/avatars/4878eb622af9437196e0db819da1d522/e27db1126a374dbc8e29944332fb42a3.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 781,
+          "url": "https://media.sketchfab.com/avatars/4878eb622af9437196e0db819da1d522/e983bf9b8a514bb9ae7a338d42ed70eb.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/31356005ae604b7594b7f7d6ffb620d4"
+  },
+  "vertexCount": 249538,
+  "viewCount": 2840,
+  "viewerUrl": "https://sketchfab.com/3d-models/ruined-staircase-rawscan-763e8c052b224b8784270e38f4946378",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Ruined Staircase  .::RAWscan::.\n\nTest with mobile phone - 12mpx camera\n\n3Dscan by Photogrammetry",
+  "price": null,
+  "downloadCount": 854,
+  "editorUrl": "https://sketchfab.com/models/763e8c052b224b8784270e38f4946378/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-11T00:07:22.390960",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

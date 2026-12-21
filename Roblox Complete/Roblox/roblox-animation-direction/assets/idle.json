@@ -1,0 +1,14 @@
+{
+  "name": "Listening idle",
+  "fps": 30,
+  "frames": 60,
+  "loop": true,
+  "notes": "Original two-second idle. Low point at F8, high point at F38. Arms trail the rise by four frames. The closing sample is a check only. Translation in studs and local rotations in degrees.",
+  "channels": {
+    "waistY": [[0,-0.014],[4,-0.023,"ease"],[8,-0.026,"ease"],[38,0.025,"ease"],[56,-0.005],[60,-0.014]],
+    "waistRollDeg": [[0,-0.6],[4,-0.9,"ease"],[8,-1,"ease"],[38,1,"ease"],[56,-0.3],[60,-0.6]],
+    "neckPitchDeg": [[0,0.45],[6,1.05,"ease"],[11,1.3,"ease"],[41,-1.1,"ease"],[54,-0.15],[60,0.45]],
+    "rightRollDeg": [[0,-5.6],[8,-4.4,"ease"],[12,-4,"ease"],[42,-7.3,"ease"],[52,-6.8],[60,-5.6]],
+    "leftPitchDeg": [[0,2.1],[8,2.9,"ease"],[12,3.1,"ease"],[42,0.9,"ease"],[52,1.3],[60,2.1]]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "compared": {
+    "vertices": true,
+    "faces": true,
+    "positions": true,
+    "normals": true,
+    "loop_indices": true,
+    "face_slots": true,
+    "uv_layers": true,
+    "textures": true,
+    "transform": true
+  },
+  "verified_data": {
+    "vertices": 66347,
+    "faces": 132117,
+    "positions": "3416946d43ca78a3685bfdcfb895d20b187562e7c3e2542b1da26fd0c2e9d971",
+    "normals": "fff11b70b3ee2d02ac86126f0a2f0abdd9db1ed9e25d33bf72b8e121c0b1faa1",
+    "loop_indices": "4ff0994e30a71417b7072ed3dff24ca863ec9b99a9b3919ca5c3de8ec526d265",
+    "face_slots": "97166853c3516c1637433f646f1b036b1354b6dc474e206eb1c1c39bbe0eb03a",
+    "uv_layers": {
+      "UVMap": "7da076b77f7fc86890653012f55ca7ff1393d40ed45bd3a31bec577d5d564912"
+    },
+    "textures": {
+      "MtR.001.AO_Out.png": "93c1dcf8bc603416a8991957b5ce3e575668e67b6e04fd57ac66385f47af1c2f",
+      "MtR.001.BaseCol_Out.png": "42313a4698f5247c477510993978e5c0efd0535f8e2f5d464815d1f84c61617c",
+      "MtR.001.Metallic_Out.png": "a1138fed75fe57956e750a7b7e87bec9d4f8b5321e4d5d15163f95c97ebcecf3",
+      "MtR.001.Normal_Normals.png": "07de0f44f8d529e1124f08b37c3811c806bc28d3fe455f2f76791ed4a6052a2f",
+      "MtR.001.Roughness_Out.png": "4468c07872572670fd3f0482dea16e3a12c5c685eb32081340f18cdc68ab0eee",
+      "MtR.001.Specular_Out.png": "a35f24709d1946da49ecd6b62fd6d94df2f739fa092a978b7072c122fd03b7d7"
+    },
+    "transform": "<Matrix 4x4 (1.0000, 0.0000, 0.0000, 0.0000)\n            (0.0000, 1.0000, 0.0000, 0.0000)\n            (0.0000, 0.0000, 1.0000, 0.0000)\n            (0.0000, 0.0000, 0.0000, 1.0000)>"
+  },
+  "file": "T02 - Violet Lake.blend",
+  "blender": "5.3.0"
+}

@@ -1,0 +1,190 @@
+{
+  "provider": "The Models Resource",
+  "game": "Genshin Impact",
+  "platform": "PC / Computer",
+  "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+  "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "checked": "2026-12-14",
+  "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+  "listings": [
+    {
+      "name": "Cat",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/606769/",
+      "section": "Animals",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 18,
+      "aliases": [
+        "kitten"
+      ]
+    },
+    {
+      "name": "All-Devouring Narwhal",
+      "parts": ["Consecrated Fanged Beast", "Dark Shadow", "Devourer", "Geovishap", "Hat Jellyfish"],
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/588322/",
+      "section": "Bosses",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 100,
+      "aliases": [
+        "whale",
+        "sea monster"
+      ]
+    },
+    {
+      "name": "Azhdaha",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/519628/",
+      "section": "Bosses",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 32,
+      "aliases": [
+        "dahaka",
+        "monster dahaka",
+        "geo dragon",
+        "dragon"
+      ]
+    },
+    {
+      "name": "Stormterror Dvalin",
+      "parts": ["Abyssal Stormterror", "Dvalin", "Stormterror"],
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/328740/",
+      "section": "Bosses",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 65,
+      "aliases": [
+        "wind dragon",
+        "dragon"
+      ]
+    },
+    {
+      "name": "Bamboo Outdoor Tea Table",
+      "parts": ["Stool", "Teapot and cups", "Tea service"],
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/612947/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 19,
+      "aliases": [
+        "tea table"
+      ]
+    },
+    {
+      "name": "Birch Main Courtyard Gate",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614341/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 8,
+      "aliases": [
+        "wooden gate"
+      ]
+    },
+    {
+      "name": "Bountiful Harvest Fruit Cart",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/611671/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 15,
+      "aliases": [
+        "market cart"
+      ]
+    },
+    {
+      "name": "Four Corners Lantern: Amity From Afar",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615914/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 9,
+      "aliases": [
+        "lantern"
+      ]
+    },
+    {
+      "name": "Hardened Glazed Vase",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/611749/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 15,
+      "aliases": [
+        "vase"
+      ]
+    },
+    {
+      "name": "Qingce Heronleaf Bamboo",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 11,
+      "aliases": [
+        "bamboo plant"
+      ]
+    },
+    {
+      "name": "Stone Lantern: Fudoumyou's Light",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615915/",
+      "section": "Furniture",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 8,
+      "aliases": [
+        "stone lamp"
+      ]
+    },
+    {
+      "name": "Alcor",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609610/",
+      "section": "Points of Interest",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 93,
+      "aliases": [
+        "boat",
+        "ship",
+        "sailing ship"
+      ]
+    },
+    {
+      "name": "Angel's Share (Exterior)",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615080/",
+      "section": "Points of Interest",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 41,
+      "aliases": [
+        "tavern",
+        "pub"
+      ]
+    },
+    {
+      "name": "Dawn Winery Manor (Exterior)",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+      "section": "Points of Interest",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 74,
+      "aliases": [
+        "mansion",
+        "winery"
+      ]
+    },
+    {
+      "name": "Favonius Cathedral (Exterior)",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615256/",
+      "section": "Points of Interest",
+      "submitter": "Adverse56",
+      "formats": "dae, fbx, png",
+      "file_count": 50,
+      "aliases": [
+        "church",
+        "cathedral"
+      ]
+    }
+  ]
+}

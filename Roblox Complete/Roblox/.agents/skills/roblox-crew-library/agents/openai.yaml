@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Crew Library"
+  short_description: "Find saved decisions, skills and tools by role"
+  default_prompt: "Use $roblox-crew-library to find applicable past work, verify the current guidance, and identify usable tools."

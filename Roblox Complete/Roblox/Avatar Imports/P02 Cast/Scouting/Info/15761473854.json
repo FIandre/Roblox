@@ -1,0 +1,76 @@
+{
+  "asset": {
+    "id": 15761473854,
+    "name": "yuta",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 1,
+    "createdUtc": "2023-12-26T18:16:53.34Z",
+    "updatedUtc": "2023-12-26T18:16:53.343Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 10953,
+        "vertices": 14260
+      },
+      "instanceCounts": {
+        "script": 1,
+        "meshPart": 0,
+        "animation": 1,
+        "decal": 2,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 33051938,
+    "name": "Wonder Development Team",
+    "type": 2,
+    "isVerifiedCreator": true,
+    "latestGroupUpdaterUserId": 2717307491,
+    "latestGroupUpdaterUserName": "iamcave_man"
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 75
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "map": "The Glass Hero · Palace",
+  "reviewer": "asset-manager",
+  "items": [
+    {
+      "review_key": "bf3fa396aa2dc27c304b",
+      "decision": "REUSE",
+      "reason": "GH02. Castle elevations and the rightmost charcoal forked chair fit the crowned King in f72. Eagles Castle 8071270382.json has 6914 Model parts and 30 DarkThrone parts. DarkThrone Seat top is (-171,81.1,87) facing +X. Preserve part transforms, omit the other chairs and check elbow and crown clearance in the new hall. FileMesh spire files are absent. Use the existing fort.js treatment or omit spire tips."
+    },
+    {
+      "review_key": "458c03e0e7043feb73d9",
+      "decision": "REUSE",
+      "reason": "GH03. The projected eagle has a pale head, dark spread wings and its own foot. Reuse all 808 Eagle parts in 8071270382.json with both SummoningCircle.glb meshes visible in openingB f0. Recenter independently, support the lowest point and place the statue 71.43 studs from the throne at the chosen 0.28 m/stud scale. Preserve space for the summoned figure. The position and ritual use are new staging."
+    },
+    {
+      "review_key": "5e392bbf0a97e45ebd20",
+      "decision": "REUSE",
+      "reason": "GH04. Eclipse-257 and f1760 establish layered violet peaks and the training stone. Reuse plate.json Baseplate2, its three listed maps, stage.js, ridges.js and town.js terrace rock. Use the flat reflective plane far below the training surface, with the terrace top elevated. Verify landing contact, boulder clearance and a visible drop in the new camera."
+    },
+    {
+      "review_key": "bf430ae320ea789c6917",
+      "decision": "REUSE",
+      "reason": "GH05. f1178 and duelFinal f455 show timber gables, warm lancets, lanterns and slate tiles matching town.js. Reuse house, roof, tower, terraces, pine and lantern with Baseplate2 and the listed textures. Keep first four roof ridges at x 32,50,68,86 and z 18 with heights 13,17,14,16. Expand neighborhoods off that route. Exclude the prior floating eye. The new aerial shot and crowd require render checks."
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "first_new_frame": 1800,
+  "end_exclusive": 5400,
+  "minute_a_finish_passes_added": 0,
+  "soft_lines_passes_on_raw_frames": 1,
+  "carry_caption_exclusive": [
+    1776,
+    1812
+  ],
+  "end_card_exclusive": [
+    5250,
+    5400
+  ],
+  "sources": {
+    "Three Earths/Redo/Minute/Integration/A/Clean.mp4": "5693fb438cb9fead4b8c1e0ba096e8e98f7c6afae0f52769433eaf57183a9a47",
+    "Three Earths/Redo/Minute/Integration/A/Captioned.mp4": "994d3eb99c33d2c18832a6e23c0ab04fca03dbb199187e69447b2689a60efdd0",
+    "Three Earths/Redo/Minute/Integration/A/Effects.wav": "d4618968396296148e7483d09e1b59124b17ee92ec0e7f52dad00f2dfff54756",
+    "Three Earths/Full 01/type/film.ass": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+    "roblox-animation-direction/assets/soft-lines.ffgraph": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+    "Three Earths/Redo/Episode/Sound/Effects.wav": "9095d2cf84ee9f2d45fa846b634ca8e7ca938790651c8bbcce416887696ead00",
+    "Three Earths/Redo/Episode/Integration/assemble.py": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+    "Three Earths/Redo/Episode/Counter/Counter.mp4": "20b131239bf54280214f6ed8761d82723d81ac4e246003ab3f8b3986e1e12418",
+    "Three Earths/Redo/Episode/Orbit/Orbit.mp4": "ad8fa14c28fbbdf20406c556034b565a1d46c3bfbc30d9a0ab7a52278132d504",
+    "Three Earths/Redo/Episode/Strike/Strike.mp4": "1b444a20160f3c0e353b1795adfaf78833e2b13efcda09147d1bffc38a0fb655",
+    "Three Earths/Redo/Episode/Escape/Escape.mp4": "58f03dfc1694938501a3a2c76799d6b2f9b7611b21acf6330b3a26a5589db632",
+    "Three Earths/Redo/Episode/Tide/Tide.mp4": "cdc9119fad8ced575ffc63363b2df2b4e90731fc82875376118fd593c21f2bba",
+    "Three Earths/Redo/Episode/Triptych/Triptych.mp4": "651a2ea705b86ab8ef806257455b2f8b4440c650557c52d443a5dce0324a2249",
+    "Three Earths/Redo/Episode/Signal/Repair.mp4": "02574462bc3eb74be8ee1a78f1ad137d2d820554d8379b8fb05f0c97932c9ce6",
+    "Three Earths/Redo/Episode/Signal/Volley.mp4": "07575810e1e5856ea412577e4a2fe63b4bd97cca7626268dd572a58a4b41416d",
+    "Three Earths/Redo/Episode/Escape/Fire.mp4": "ce228eaade6406b0912859bbd46e167c311e0eac3d44f36148a2081c0e913731",
+    "Three Earths/Redo/Episode/Tide/Fire.mp4": "cb45f865425dbe352fd62811da5f7f3f7786b1a3c098270d1dd84d39f7f815f7",
+    "Three Earths/Redo/Episode/Signal/Fire.mp4": "ddc089a7dcb09f54200881a7de2ba7e8895378949432acb74f7f5c9443fd5903",
+    "Three Earths/Redo/Episode/Space/Release.mp4": "6b6d7de1685b7f93d8ba1d62ce4af1e9bf90d9cba246d8b56812223e5dec3da7",
+    "Three Earths/Redo/Episode/Reveal/Fallen.mp4": "97bb2ab50e3b4e9110f56f1af08c1dc9503c860f7c209316cee5f747d84abd17",
+    "Three Earths/Redo/Episode/Tide/Rest.mp4": "a16ce7334d5c24c5b5273b0af1595b5b7d459d01e760e67bcd1408d81d845ff2",
+    "Three Earths/Redo/Episode/Escape/Rest.mp4": "78da4dc48d7fe1e9abead9bea36b1efb3856a6a5ec7b5efd8127a1029bd12bac",
+    "Three Earths/Redo/Episode/Reveal/Reveal.mp4": "0f76c941e8bcb22ab06a364558b25eac553d6955ba3592be1aaa58a525b32c52",
+    "Three Earths/Redo/Episode/Space/Reverse.mp4": "2ba045d77ad8933180992e2a2aee92ca71963fe07abda4afa761832c5e88e541",
+    "Three Earths/Redo/Episode/Reveal/Army.mp4": "ec7eedb8514971eed27ddb89d02e61186bcade2041eac890aa8b65e7b045b7ca"
+  },
+  "clips": [
+    {
+      "source": "Counter/Counter.mp4",
+      "prepared": "1800-2400-5c599968c3560625cf4bd313",
+      "spec": {
+        "start": 1800,
+        "end_exclusive": 2400,
+        "source_sha256": "20b131239bf54280214f6ed8761d82723d81ac4e246003ab3f8b3986e1e12418",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "5f797f9bc2c1f18dfcd60cabad2839058972b422c6c5ffd6045d4f4111f8e62f",
+        "Captioned": "71a8dc99d8b3b07c405e24e1846048a646b1a2c06786868c6139948684eae41b"
+      }
+    },
+    {
+      "source": "Orbit/Orbit.mp4",
+      "prepared": "2400-2760-142c7be21d342310fe2e18d3",
+      "spec": {
+        "start": 2400,
+        "end_exclusive": 2760,
+        "source_sha256": "ad8fa14c28fbbdf20406c556034b565a1d46c3bfbc30d9a0ab7a52278132d504",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "f31956f965fce4434f30aaa2d255f6c626e65a0af7876e20dacf2bbad87aa586",
+        "Captioned": "f31956f965fce4434f30aaa2d255f6c626e65a0af7876e20dacf2bbad87aa586"
+      }
+    },
+    {
+      "source": "Strike/Strike.mp4",
+      "prepared": "2760-3360-c10fe3ba56eaa269d60d4fe0",
+      "spec": {
+        "start": 2760,
+        "end_exclusive": 3360,
+        "source_sha256": "1b444a20160f3c0e353b1795adfaf78833e2b13efcda09147d1bffc38a0fb655",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "e5c61b655c6df46befc09ddcd42fc8cd882401c17e4c72a5c85fcbaccb4baa5e",
+        "Captioned": "e5c61b655c6df46befc09ddcd42fc8cd882401c17e4c72a5c85fcbaccb4baa5e"
+      }
+    },
+    {
+      "source": "Escape/Escape.mp4",
+      "prepared": "3360-3540-8383390bfb2c719f88b64820",
+      "spec": {
+        "start": 3360,
+        "end_exclusive": 3540,
+        "source_sha256": "58f03dfc1694938501a3a2c76799d6b2f9b7611b21acf6330b3a26a5589db632",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "ee77d9376e5793a5c4564c198a7cb785669dd527593bc33add56bf97d9c53df9",
+        "Captioned": "c699b9ae69ef7c8b9f384e34a49fa8f9fd84b1fab8e0ca062b0543019e6673ef"
+      }
+    },
+    {
+      "source": "Tide/Tide.mp4",
+      "prepared": "3540-3750-33008e26bf86369f10788bf2",
+      "spec": {
+        "start": 3540,
+        "end_exclusive": 3750,
+        "source_sha256": "cdc9119fad8ced575ffc63363b2df2b4e90731fc82875376118fd593c21f2bba",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "592b924bbed7d783641844978b427bd8971862dbae8420b1a9f68d1300f230ea",
+        "Captioned": "4935274567d30fa5590a4a6a78d6093cd66975b7759e1ac084f47c7d3019c2d0"
+      }
+    },
+    {
+      "source": "Triptych/Triptych.mp4",
+      "prepared": "3750-3900-323c8ba25c4160120cd6a2c0",
+      "spec": {
+        "start": 3750,
+        "end_exclusive": 3900,
+        "source_sha256": "651a2ea705b86ab8ef806257455b2f8b4440c650557c52d443a5dce0324a2249",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "777adee571e087342261449d0f89fb0bca1c3f5280f93ebc810d2600fa2b0a76",
+        "Captioned": "abb8c5a703eb4cf3b7546ab6d7c1435faaa93e54c1a20121a3d3bf2ef0851624"
+      }
+    },
+    {
+      "source": "Signal/Repair.mp4",
+      "prepared": "3900-4108-478bed080969cac59018cd56",
+      "spec": {
+        "start": 3900,
+        "end_exclusive": 4108,
+        "source_sha256": "02574462bc3eb74be8ee1a78f1ad137d2d820554d8379b8fb05f0c97932c9ce6",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "615205a63a26329749657115e495bdf9c7e0f33376bdd620f829676795900c33",
+        "Captioned": "cc30018ff20c84e3b90e90ec3b24a11ec865faa745f20e5fd55e2c3122558cc6"
+      }
+    },
+    {
+      "source": "Signal/Volley.mp4",
+      "prepared": "4108-4308-e0fc82e4c05c1a5100e8eb82",
+      "spec": {
+        "start": 4108,
+        "end_exclusive": 4308,
+        "source_sha256": "07575810e1e5856ea412577e4a2fe63b4bd97cca7626268dd572a58a4b41416d",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "a0803add570c3b68349bbcc02a201c74680ee95fff6a728a857c12885eba33bb",
+        "Captioned": "08f7b82b897829afcfd3f0d6ad12b01276eff9785677c84442a79407a6fc9d0b"
+      }
+    },
+    {
+      "source": "Escape/Fire.mp4",
+      "prepared": "4308-4332-efd17eb7ad598281e5f47866",
+      "spec": {
+        "start": 4308,
+        "end_exclusive": 4332,
+        "source_sha256": "ce228eaade6406b0912859bbd46e167c311e0eac3d44f36148a2081c0e913731",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "7922245f08fb34d497b0aba9c3e5d2e28908eef5ad5e564acda05216a8fd74e6",
+        "Captioned": "9c4ab2172a561d847ed58dba8d057cebe53f484be21075a7f60e81ec429e21cc"
+      }
+    },
+    {
+      "source": "Tide/Fire.mp4",
+      "prepared": "4332-4356-3efe4a4dbb01cccfd375c1e9",
+      "spec": {
+        "start": 4332,
+        "end_exclusive": 4356,
+        "source_sha256": "cb45f865425dbe352fd62811da5f7f3f7786b1a3c098270d1dd84d39f7f815f7",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "717bdff5e010887eecdb0b4ee57bacd78f96f36dd059a4181384a17b30c379ee",
+        "Captioned": "717bdff5e010887eecdb0b4ee57bacd78f96f36dd059a4181384a17b30c379ee"
+      }
+    },
+    {
+      "source": "Signal/Fire.mp4",
+      "prepared": "4356-4366-77f553425c1f0c346740f058",
+      "spec": {
+        "start": 4356,
+        "end_exclusive": 4366,
+        "source_sha256": "ddc089a7dcb09f54200881a7de2ba7e8895378949432acb74f7f5c9443fd5903",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "172dad0dc1cf4458f3e56ba0f4221cedc24f65c193a6549d8d86880917666b58",
+        "Captioned": "172dad0dc1cf4458f3e56ba0f4221cedc24f65c193a6549d8d86880917666b58"
+      }
+    },
+    {
+      "source": "Space/Release.mp4",
+      "prepared": "4366-4410-9505ac3a0f860d2bbd0ab583",
+      "spec": {
+        "start": 4366,
+        "end_exclusive": 4410,
+        "source_sha256": "6b6d7de1685b7f93d8ba1d62ce4af1e9bf90d9cba246d8b56812223e5dec3da7",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "d6dad632d4167f3b1ea180db99f0e22b353c2cfabf5fac4d5b121943d061d7dc",
+        "Captioned": "d6dad632d4167f3b1ea180db99f0e22b353c2cfabf5fac4d5b121943d061d7dc"
+      }
+    },
+    {
+      "source": "Reveal/Fallen.mp4",
+      "prepared": "4410-4540-ed406fcd402702d6281b5eb8",
+      "spec": {
+        "start": 4410,
+        "end_exclusive": 4540,
+        "source_sha256": "97bb2ab50e3b4e9110f56f1af08c1dc9503c860f7c209316cee5f747d84abd17",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "e8f3f04dce1620da14a643fab2b0200dea765f98b5e6e17df898b02373d10ff3",
+        "Captioned": "6233fb31e25657c71fce187b6521f8342674a056571d0fc1e8ccfeb4f8b63dfb"
+      }
+    },
+    {
+      "source": "Tide/Rest.mp4",
+      "prepared": "4540-4558-e1f58a8d9a872a261a63eb2a",
+      "spec": {
+        "start": 4540,
+        "end_exclusive": 4558,
+        "source_sha256": "a16ce7334d5c24c5b5273b0af1595b5b7d459d01e760e67bcd1408d81d845ff2",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "ee9f05337f063fea15374bed97723f42605b17f53be3c5853802addc01580d7d",
+        "Captioned": "61dc86df7149a41620eb578b0857e41a967e0145e5a89f5b298e7afa7449f5bf"
+      }
+    },
+    {
+      "source": "Escape/Rest.mp4",
+      "prepared": "4558-4576-ab75fef725f10fb31b1e7297",
+      "spec": {
+        "start": 4558,
+        "end_exclusive": 4576,
+        "source_sha256": "78da4dc48d7fe1e9abead9bea36b1efb3856a6a5ec7b5efd8127a1029bd12bac",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "de9a2d21481f50c35b90290edf1c478a7900adde42cd13ccc7d24082caf933b7",
+        "Captioned": "de9a2d21481f50c35b90290edf1c478a7900adde42cd13ccc7d24082caf933b7"
+      }
+    },
+    {
+      "source": "Reveal/Reveal.mp4",
+      "prepared": "4576-5100-b0638b08a27ea8989fd6690f",
+      "spec": {
+        "start": 4576,
+        "end_exclusive": 5100,
+        "source_sha256": "0f76c941e8bcb22ab06a364558b25eac553d6955ba3592be1aaa58a525b32c52",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "c30c48d8efecbe6b775a660ae5cf75435e2c47e22b0aecf17ded83500c0fcd45",
+        "Captioned": "31991355617715c342e3112a15d35df1dde82ee31bc4e935c1c3e905c336ccb2"
+      }
+    },
+    {
+      "source": "Space/Reverse.mp4",
+      "prepared": "5100-5160-c3d255115b8f353aab71db29",
+      "spec": {
+        "start": 5100,
+        "end_exclusive": 5160,
+        "source_sha256": "2ba045d77ad8933180992e2a2aee92ca71963fe07abda4afa761832c5e88e541",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "7349d52c16130fd39277ac1238b42f7f8a5dccbbcc0f9b2653e9b998db9d5a10",
+        "Captioned": "7349d52c16130fd39277ac1238b42f7f8a5dccbbcc0f9b2653e9b998db9d5a10"
+      }
+    },
+    {
+      "source": "Reveal/Army.mp4",
+      "prepared": "5160-5250-0e285ff5d551db2cad2d7c0d",
+      "spec": {
+        "start": 5160,
+        "end_exclusive": 5250,
+        "source_sha256": "ec7eedb8514971eed27ddb89d02e61186bcade2041eac890aa8b65e7b045b7ca",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "72a0d22717ea6e005e294edfe6bf706c4ef9677df1c5d9b0650cd8f2c50e3a60",
+        "Captioned": "72a0d22717ea6e005e294edfe6bf706c4ef9677df1c5d9b0650cd8f2c50e3a60"
+      }
+    },
+    {
+      "source": "black",
+      "prepared": "5250-5400-563c6b0ec39914cbc68fabb6",
+      "spec": {
+        "start": 5250,
+        "end_exclusive": 5400,
+        "source_sha256": "black",
+        "finish": "fe2d55c574f18b9e07deec3fc559fb8d1c6034bdb40ab71b5d1783b5998526ee",
+        "subtitles": "4070478a61da6c4ae8cf76d9bb1602839d4ad3a093a1819221893a1a4645600b",
+        "script": "9d53d8a152fe5990033c913f8b2a9873db4f680445858a8f950f0d40d733b1e3",
+        "ffmpeg": "ffmpeg-win-x86_64-v9.0.2.exe"
+      },
+      "files": {
+        "Clean": "6b0e3ec46dc79b9e1bec3cef44cdc48ede3626b9759ee8b1d75b00889f214d56",
+        "Captioned": "95ea6495357c196e510fd1a1a9387ee2d93d26a4eb1d594072ad4653953f7fa6"
+      }
+    }
+  ],
+  "outputs": {
+    "Clean": {
+      "file": "Clean.mp4",
+      "sha256": "7a4a6c4d5b24ee74c832fa3acc9dd9130ab50b9398c7c8dd0ac39dc82e019e44",
+      "frames": 5400,
+      "duration_seconds": 180.0,
+      "minute_a_packets_exact": true,
+      "new_packets_verified": true,
+      "aac_packets_and_timing_exact": true
+    },
+    "Captioned": {
+      "file": "Captioned.mp4",
+      "sha256": "139e5c4c1037624cda1991d48e31d295b56509fe3d7169c0ed2358fad5c96c3e",
+      "frames": 5400,
+      "duration_seconds": 180.0,
+      "minute_a_packets_exact": true,
+      "new_packets_verified": true,
+      "aac_packets_and_timing_exact": true
+    },
+    "Effects.wav": "02f96c21b56931df1a7795daa64c44086bd9db2e60a8066f68641d6bb07e8076"
+  },
+  "pcm": {
+    "first_pcm_sha256": "53ce2b6c191d33147b77b34cbbe7823e08d95ba0810103c11ee3d17ea7ef91fd",
+    "last_pcm_sha256": "b22e588cfde90bdad669ab362bb3cebeda85cac6d3409fbf639faf2e1f100aee",
+    "joined_pcm_sha256": "8fe378d3948aa0310b90bb295dce64c5c64533840f428a2459bf8b9666c0eee0",
+    "join_sample": 2880000,
+    "samples_per_channel": 8640000,
+    "channels": 2,
+    "sample_rate": 48000,
+    "pcm_bits": 24
+  }
+}

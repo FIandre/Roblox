@@ -1,0 +1,20 @@
+{
+  "i": 12,
+  "profile": "campus",
+  "name": "Clock",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/f06_clock.glb",
+  "status": "in-use",
+  "source_sha256": "d1b04e1bc7150fdfa3c5bf7ca771e1fe2908a15149f15be80521365e307119b9",
+  "preview_sha256": "cf8160d10f84b53928abd557111f5204584f337651c8c679f8bf38475ada08d5",
+  "meshes": 22,
+  "triangles": 2580,
+  "materials": 5,
+  "images": [],
+  "hidden": [],
+  "view": [
+    9,
+    4
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

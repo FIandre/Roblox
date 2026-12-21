@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 17890062476,
+    "name": "Realistic Background City",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2024-06-17T01:51:06.107Z",
+    "updatedUtc": "2024-06-17T01:51:14.187Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 198703,
+        "vertices": 484462
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 164,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "visual-effects",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "City",
+      "Building"
+    ]
+  },
+  "creator": {
+    "id": 1152343371,
+    "name": "skelewizz",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 88
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

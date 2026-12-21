@@ -1,0 +1,60 @@
+00:01.828  blend            | Read blend: "C:\Users\janss\Downloads\Roblox\World Builder\Huanglong Terrain\Colour study\Source\T02 - Bipro Fx.blend"
+Blender (5, 3, 0) input (4, 5, 91) upload world None engine BLENDER_EEVEE render 1920 1080 camera None units 1.0
+Collections ['Mountain Valley Terrain'] Libraries [] Scripts []
+Mountain Valley Terrain MESH xyz [0.0, 0.0, 0.0] size [2999.27001953125, 2999.27001953125, 512.9937133789062] rot [0.0, 0.0, 0.0] mods [] mats ['Mountain Valley Terrain', 'Lake']
+min [-1500.   -1499.27     0.  ] max [1499.27   1500.      512.9937] mean [-56.843056 233.3488   295.78378 ] Z [ 68.81773117 144.01029816 181.18965759 256.2116333  318.53999023
+ 385.26818848 433.34320068 474.9916803 ]
+North up / 24 x 24, top Z minus min Z
+ 67  84  79  80  84 118 122 113 103 107 121 142 166 158 152 177 279 341 337 361 340 310 387 408
+119 116 105 101 102 116 122 118 108 115 127 145 155 152 176 217 299 360 358 417 395 362 363 390
+157 149 139 116 119 158 175 145 115 125 163 195 183 161 187 261 298 297 361 393 367 354 330 331
+193 164 154 157 162 166 200 191 143 134 163 194 195 189 180 226 217 236 265 295 309 325 320 300
+186 198 191 179 194 216 241 251 198 181 183 220 248 224 190 212 252 334 332 271 257 287 291 281
+224 211 213 208 216 260 344 353 267 235 224 273 296 228 199 233 270 396 396 324 306 312 267 245
+246 231 235 253 267 286 380 379 312 305 285 334 325 245 215 232 306 405 398 337 385 406 335 303
+250 249 268 309 372 393 420 376 380 384 437 405 373 305 247 274 289 372 343 344 396 432 430 365
+296 285 323 420 406 402 370 407 408 421 491 512 490 407 377 387 319 323 288 302 324 394 380 365
+354 342 369 435 405 391 354 346 372 404 458 449 483 503 395 375 333 321 267 228 279 290 283 296
+418 459 479 457 404 354 347 313 326 331 347 344 364 458 342 327 337 316 317 204 218 271 285 291
+414 468 493 489 437 371 333 302 294 287 282 242 342 368 261 242 241 233 224 192 184 216 197 193
+382 446 475 474 441 386 315 284 258 248 230 217 259 235 170 172 184 172 150 136 160 123 134 133
+328 354 374 420 436 414 313 262 246 223 190 180 189 174 122 120 121 115 102 101 100  72  55  62
+305 324 346 410 397 394 301 270 287 237 221 194 139 127 104  93  79  74  69  75  62  44  30  23
+289 333 370 377 378 328 281 282 285 238 200 161 127 108  94  65   0  50  45  52  48  32  21  20
+275 318 372 368 295 226 226 227 227 176 156 137 109  92  82  66  54  42  39  40  32   0  24  21
+268 313 343 340 275 257 213 208 196 155 141 120 101  86  75  64  52  45  36  33  26   0  21  18
+256 283 364 375 311 241 220 168 155 140 120 105  93  82  66  60  53  42   0   0   0   0  18  18
+247 264 363 368 359 278 208 183 159 134 104  99   0  71  68  64  46  44  31  29   0   0  19  18
+273 249 313 359 357 279 244 179 175 142 113  90   0  65  60  57  44  44  34  29  24   0  19  17
+322 261 233 245 267 257 242 189 161 150 133  93  76  64  60  56  46  39  35  26   0  22  20  25
+301 260 248 223 219 215 216 186 147 156 142  93  79  63  63  56  46  42  38  31  24  30  27  25
+254 254 258 222 213 211 191 153 130 133 126  86  79  69  68  60  43  31  32  29  22  28  30  42
+image MtR.001.AO_Out.png D:\Bipro(work)\Gaea Project Files\Terrains for Blenderkit\Exports.Mt.Range_Pack\MtR.001.AO_Out.png True [4096, 4096] Non-Color
+image MtR.001.BaseCol_Out.png D:\Bipro(work)\Gaea Project Files\Terrains for Blenderkit\Exports.Mt.Range_Pack\MtR.001.BaseCol_Out.png True [4096, 4096] sRGB
+image MtR.001.Metallic_Out.png D:\Bipro(work)\Gaea Project Files\Terrains for Blenderkit\Exports.Mt.Range_Pack\MtR.001.Metallic_Out.png True [4096, 4096] Non-Color
+image MtR.001.Normal_Normals.png D:\Bipro(work)\Gaea Project Files\Terrains for Blenderkit\Exports.Mt.Range_Pack\MtR.001.Normal_Normals.png True [4096, 4096] Non-Color
+image MtR.001.Roughness_Out.png D:\Bipro(work)\Gaea Project Files\Terrains for Blenderkit\Exports.Mt.Range_Pack\MtR.001.Roughness_Out.png True [4096, 4096] Non-Color
+image MtR.001.Specular_Out.png D:\Bipro(work)\Gaea Project Files\Terrains for Blenderkit\Exports.Mt.Range_Pack\MtR.001.Specular_Out.png True [4096, 4096] Non-Color
+Material/World Lake 3
+  Principled BSDF BSDF_PRINCIPLED IMG  [] Shader 
+  Material Output OUTPUT_MATERIAL IMG  [('Surface', 'Principled BSDF'), ('Volume', 'Volume Absorption')] Shader 
+  Volume Absorption VOLUME_ABSORPTION IMG  [] Shader 
+Material/World Mountain Valley Terrain 14
+  Principled BSDF BSDF_PRINCIPLED IMG  [('Base Color', 'Mix'), ('Metallic', 'Image Texture.001'), ('Roughness', 'Image Texture.003'), ('Normal', 'Normal Map'), ('Specular IOR Level', 'Image Texture.002')] Shader 
+  Material Output OUTPUT_MATERIAL IMG  [('Surface', 'Principled BSDF')] Shader 
+  Image Texture TEX_IMAGE IMG MtR.001.BaseCol_Out.png [('Vector', 'Reroute')] Shader 
+  Image Texture.001 TEX_IMAGE IMG MtR.001.Metallic_Out.png [('Vector', 'Reroute')] Shader 
+  Image Texture.002 TEX_IMAGE IMG MtR.001.Specular_Out.png [('Vector', 'Reroute')] Shader 
+  Image Texture.003 TEX_IMAGE IMG MtR.001.Roughness_Out.png [('Vector', 'Reroute')] Shader 
+  Image Texture.004 TEX_IMAGE IMG MtR.001.Normal_Normals.png [('Vector', 'Reroute')] Shader 
+  Normal Map NORMAL_MAP IMG  [('Color', 'Image Texture.004')] Shader 
+  Image Texture.005 TEX_IMAGE IMG MtR.001.AO_Out.png [('Vector', 'Reroute')] Shader 
+  Reroute REROUTE IMG  [('Input', 'Texture Coordinate')] Shader 
+  Texture Coordinate TEX_COORD IMG  [] Shader 
+  Frame FRAME IMG  [] Shader 
+  Frame.001 FRAME IMG  [] Shader 
+  Mix MIX IMG  [('A', 'Image Texture.005'), ('B', 'Image Texture')] Shader 
+groups []
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

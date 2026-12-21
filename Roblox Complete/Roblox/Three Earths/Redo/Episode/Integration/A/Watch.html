@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three Earths · The Incursion</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 "Segoe UI",system-ui,sans-serif;background:#090e16;color:#f1f5fb}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center}
+main{display:grid;grid-template-columns:auto minmax(276px,345px);gap:clamp(28px,5vw,86px);align-items:center;padding:24px}
+video{height:min(calc(100svh - 48px),960px);width:auto;aspect-ratio:9/16;background:#02050a;max-width:100%;display:block}
+aside{display:grid;gap:14px;min-width:270px}
+h1{margin:0;font-weight:620;font-size:clamp(32px,4vw,51px);letter-spacing:-.045em;line-height:1.05}
+small{color:#8fdde8;text-transform:uppercase;letter-spacing:.13em;font-weight:600;font-size:11px}
+p{color:#abbacd;margin:0;font-size:14px}
+button{cursor:pointer;background:none;padding:10px 12px;color:inherit;border:1px solid #344358;border-radius:6px;font:inherit;font-size:14px}
+nav button.selected{color:#abf6fc;background:linear-gradient(90deg,#123b4860,transparent)}nav button.selected time{color:#abf6fc}button:hover,button:focus-visible{color:#a8f2ff;background:#15293b}
+nav{display:grid;gap:0;overflow:auto;max-height:min(570px,max(230px,100svh - 372px));border-top:1px solid #263747}
+nav button{gap:13px;display:flex;justify-content:space-between;align-items:center;border:none;border-bottom:1px solid #263747;border-radius:0;padding:8px 0}
+time,output{font:14px/1.2 Consolas,monospace;color:#a4d6e5;font-variant-numeric:tabular-nums}
+div{display:flex;gap:8px;align-items:center}output{flex:1;text-align:center}strong{font-weight:600}
+#track{width:100%;accent-color:#93dfef;margin:0}#source,#play{flex:1}
+@media(max-width:760px){main{grid-template-columns:1fr;padding:12px;gap:20px}video{height:min(71svh,163vw);margin:auto}aside{gap:12px;max-width:94vw}nav{order:5;max-height:none}}
+</style></head>
+<body><main><video id="v" preload="auto" playsinline src="Captioned.mp4" controls aria-label="Three Earths, Full episode"></video>
+<aside>
+<small>The Incursion &nbsp; / &nbsp; Full episode</small>
+<h1>Three Earths</h1>
+<p>00:00–03:00 &nbsp; · &nbsp; 30 fps &nbsp; · &nbsp; Effects only</p>
+<div><button id="play">Play</button><button id="source">Hide captions</button></div>
+<input id="track" aria-label="Frame" type="range" min="0" max="5399" value="0" step="1">
+<div><button id="prev" aria-label="Previous frame">−1</button><output id="frame">00:00:00 · f0</output><button id="next" aria-label="Next frame">+1</button></div>
+<nav aria-label="Jump to a frame">
+<button data-f="0">Three Earths <time>00:00</time></button>
+<button data-f="630">Inside the cannon <time>00:21</time></button>
+<button data-f="990">Talokan <time>00:33</time></button>
+<button data-f="1290">Doom arrives <time>00:43</time></button>
+<button data-f="1800">The counterattack <time>01:00</time></button>
+<button data-f="2400">The ambush <time>01:20</time></button>
+<button data-f="2760">Hammer and axe <time>01:32</time></button>
+<button data-f="3360">Scott’s escape <time>01:52</time></button>
+<button data-f="3750">Synchronization <time>02:05</time></button>
+<button data-f="4020">The final attack <time>02:14</time></button>
+<button data-f="4410">Aftermath <time>02:27</time></button>
+<button data-f="4710">Latveria <time>02:37</time></button>
+<button data-f="5010">Override <time>02:47</time></button>
+<button data-f="5250">End card <time>02:55</time></button></nav>
+<p><a style="color:#8fdde8" href="Captioned.mp4" download>Captioned MP4</a> &nbsp; · &nbsp; <a style="color:#8fdde8" href="Clean.mp4" download>Clean MP4</a> &nbsp; · &nbsp; <a style="color:#8fdde8" href="Effects.wav" download>Effects</a></p>
+</aside></main>
+<script>
+const by=id=>document.getElementById(id),v=by('v'),track=by('track'),btn=by('play'),sw=by('source')
+let current=0,clean=false
+function show(n){
+ current=Math.min(5399,Math.max(0,n));const cues=document.querySelectorAll('button[data-f]');for(let i=0;i<cues.length;i++){cues[i].classList.toggle('selected',current>=Number(cues[i].dataset.f)&&(!cues[i+1]||current<Number(cues[i+1].dataset.f)))}track.value=current
+ const str=t=>String(t).padStart(2,'0')
+ by('frame').value=str(Math.floor(current/1800))+':'+str(Math.floor(current/30)%60)+':'+str(current%30)+' · f'+current
+}
+function seek(n){v.pause();show(n);v.currentTime=(current+.25)/30}
+show(0)
+const sample=(t,m)=>{if(!v.paused)show(Math.round(m.mediaTime*30));v.requestVideoFrameCallback(sample)}
+if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(sample)
+else v.ontimeupdate=()=>{if(!v.paused)show(Math.floor(v.currentTime*30))}
+v.onseeked=()=>show(Math.floor(v.currentTime*30+.001))
+v.onplay=()=>btn.textContent='Pause'
+v.onpause=()=>btn.textContent=v.ended?'Replay':'Play'
+v.onended=()=>{show(5399);btn.textContent='Replay'}
+btn.onclick=()=>v.paused?v.play():v.pause()
+by('prev').onclick=()=>seek(current-1)
+by('next').onclick=()=>seek(current+1)
+track.oninput=()=>seek(Number(track.value))
+for(const b of document.querySelectorAll('[data-f]'))b.onclick=()=>seek(Number(b.dataset.f))
+sw.onclick=()=>{const n=current,running=!v.paused;v.pause();clean=!clean
+ sw.textContent=clean?'Show captions':'Hide captions'
+ v.onloadedmetadata=()=>{seek(n);if(running)v.play()}
+ v.src=clean?'Clean.mp4':'Captioned.mp4'}
+document.addEventListener('keydown',e=>{if(e.target===track||e.target===v)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(current+(e.key==='ArrowLeft'?-1:1))}
+ if(e.key===' '&&e.target===document.body){e.preventDefault();btn.click()}})
+</script></body></html>

@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 79534689764524,
+    "name": "Pope",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Pope",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 4,
+    "createdUtc": "2024-11-05T05:57:02.837Z",
+    "updatedUtc": "2024-11-05T05:57:02.843Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 73031,
+        "vertices": 117728
+      },
+      "instanceCounts": {
+        "script": 4,
+        "meshPart": 19,
+        "animation": 53,
+        "decal": 28,
+        "audio": 1,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 1882556306,
+    "name": "Valid_Key3x",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

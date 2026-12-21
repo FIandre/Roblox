@@ -1,0 +1,18 @@
+{
+  "bank": "10 Impact/Shield Blocks",
+  "creator": "StarNinjas",
+  "source": "https://opengameart.org/content/10-impactshield-blocks",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Credit is appreciated, thanks! (Just put a link to my OGA profile)",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/impact_-_starninjas.zip",
+      "name": "impact_-_starninjas.zip",
+      "file": "01.zip",
+      "bytes": 128502,
+      "sha256": "4592764795344ae010561b0191b059a0e7ed8c2d2e6c0e96171debaa346cf311"
+    }
+  ],
+  "page_sha256": "7616423af00962386ec77f4d72c28723c90ef100dee03f35cacd3ad4237e728d"
+}

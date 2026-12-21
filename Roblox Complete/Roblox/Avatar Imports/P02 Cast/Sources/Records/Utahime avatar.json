@@ -1,0 +1,23 @@
+{
+  "name": "Utahime",
+  "asset": "7626035478",
+  "url": "https://www.roblox.com/users/7626035478/profile",
+  "rig": "R15",
+  "shirt": 16080626852,
+  "pants": 14094294298,
+  "face": 0,
+  "accessories": [
+    {
+      "id": 14977167106,
+      "type": "Face",
+      "layered": false
+    },
+    {
+      "id": 97679325491377,
+      "type": "Hair",
+      "layered": false
+    }
+  ],
+  "account": "UtahimeIoriOfficial",
+  "record": "Studio HumanoidDescription retrieved using the public profile ID"
+}

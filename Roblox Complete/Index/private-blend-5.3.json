@@ -1,0 +1,365 @@
+{
+  "blender": "5.3.0",
+  "structural_status": "checked",
+  "issues": [],
+  "source_compared": true,
+  "armatures": {},
+  "finding": "No armature in scope, inspect object hierarchy",
+  "roots": [
+    "Avatar | hutao"
+  ],
+  "mesh_count": 20,
+  "totals": {
+    "vertices": 15646,
+    "faces": 16853,
+    "triangles": 16853,
+    "corners": 50559,
+    "active_uv_corners": 50559
+  },
+  "textures": {
+    "Handle1_diff.png": {
+      "size": [
+        512,
+        512
+      ],
+      "packed_sha256": "9fb40ef146f2408a36b1158aad6834a7ed760538ac9701bc54a2f7140a44f9f9"
+    },
+    "Handle2_diff.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "packed_sha256": "accbad2d435b868fcbc63be945093c17a06367364bc2a925528eb68b0f5b72e0"
+    },
+    "Handle3_diff.png": {
+      "size": [
+        1024,
+        1024
+      ],
+      "packed_sha256": "9ca91e4ca482f75d15af649d2f7b7b7079ee78d898b0fb0765a27315c3c201ab"
+    },
+    "Handle4_diff.png": {
+      "size": [
+        512,
+        512
+      ],
+      "packed_sha256": "560c158fd4975eebf3448e0c85097944d8326b2ccaefcb967d0a5967e547e9d2"
+    },
+    "Handle5_diff.png": {
+      "size": [
+        256,
+        256
+      ],
+      "packed_sha256": "aa7e10bc5772d9504a67efafff07ae324ac0088dacc569023e07ef5b031fd83d"
+    },
+    "Hutao31427182231_diff.png": {
+      "size": [
+        916,
+        568
+      ],
+      "packed_sha256": "89255c8708a4a1fe3777b968e433e59cac787cb31d1f74402d79cd1476ab7e02"
+    }
+  },
+  "meshes": {
+    "Walnut Hair": {
+      "parent": "Head",
+      "armature": null,
+      "triangles": 3262,
+      "vertices": 3232,
+      "faces": 3262,
+      "corners": 9786,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 9786,
+      "materials": [
+        "Walnut Hair"
+      ]
+    },
+    "Hutao Hat": {
+      "parent": "Head",
+      "armature": null,
+      "triangles": 3792,
+      "vertices": 3436,
+      "faces": 3792,
+      "corners": 11376,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 11376,
+      "materials": [
+        "Hutao Hat"
+      ]
+    },
+    "Red Ghost": {
+      "parent": "UpperTorso",
+      "armature": null,
+      "triangles": 3583,
+      "vertices": 2278,
+      "faces": 3583,
+      "corners": 10749,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 10749,
+      "materials": [
+        "Red Ghost"
+      ]
+    },
+    "Funeral Director Coat Tail": {
+      "parent": "LowerTorso",
+      "armature": null,
+      "triangles": 1124,
+      "vertices": 1013,
+      "faces": 1124,
+      "corners": 3372,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 3372,
+      "materials": [
+        "Funeral Director Coat Tail"
+      ]
+    },
+    "Plum Blossom Eyes": {
+      "parent": "Head",
+      "armature": null,
+      "triangles": 846,
+      "vertices": 573,
+      "faces": 846,
+      "corners": 2538,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 2538,
+      "materials": [
+        "Plum Blossom Eyes"
+      ]
+    },
+    "LeftHand": {
+      "parent": "LeftLowerArm",
+      "armature": null,
+      "triangles": 254,
+      "vertices": 450,
+      "faces": 254,
+      "corners": 762,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 762,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "RightUpperLeg": {
+      "parent": "LowerTorso",
+      "armature": null,
+      "triangles": 344,
+      "vertices": 374,
+      "faces": 344,
+      "corners": 1032,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 1032,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "RightLowerLeg": {
+      "parent": "RightUpperLeg",
+      "armature": null,
+      "triangles": 332,
+      "vertices": 503,
+      "faces": 332,
+      "corners": 996,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 996,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "RightFoot": {
+      "parent": "RightLowerLeg",
+      "armature": null,
+      "triangles": 112,
+      "vertices": 169,
+      "faces": 112,
+      "corners": 336,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 336,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "LeftUpperLeg": {
+      "parent": "LowerTorso",
+      "armature": null,
+      "triangles": 344,
+      "vertices": 371,
+      "faces": 344,
+      "corners": 1032,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 1032,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "LeftLowerLeg": {
+      "parent": "LeftUpperLeg",
+      "armature": null,
+      "triangles": 332,
+      "vertices": 501,
+      "faces": 332,
+      "corners": 996,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 996,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "LeftFoot": {
+      "parent": "LeftLowerLeg",
+      "armature": null,
+      "triangles": 112,
+      "vertices": 174,
+      "faces": 112,
+      "corners": 336,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 336,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "LeftLowerArm": {
+      "parent": "LeftUpperArm",
+      "armature": null,
+      "triangles": 148,
+      "vertices": 271,
+      "faces": 148,
+      "corners": 444,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 444,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "LeftUpperArm": {
+      "parent": "UpperTorso",
+      "armature": null,
+      "triangles": 148,
+      "vertices": 270,
+      "faces": 148,
+      "corners": 444,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 444,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "Head": {
+      "parent": "UpperTorso",
+      "armature": null,
+      "triangles": 720,
+      "vertices": 454,
+      "faces": 720,
+      "corners": 2160,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 2160,
+      "materials": [
+        "Head | skin 125"
+      ]
+    },
+    "RightHand": {
+      "parent": "RightLowerArm",
+      "armature": null,
+      "triangles": 254,
+      "vertices": 450,
+      "faces": 254,
+      "corners": 762,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 762,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "RightLowerArm": {
+      "parent": "RightUpperArm",
+      "armature": null,
+      "triangles": 148,
+      "vertices": 272,
+      "faces": 148,
+      "corners": 444,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 444,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "RightUpperArm": {
+      "parent": "UpperTorso",
+      "armature": null,
+      "triangles": 148,
+      "vertices": 271,
+      "faces": 148,
+      "corners": 444,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 444,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "LowerTorso": {
+      "parent": "Avatar | hutao",
+      "armature": null,
+      "triangles": 252,
+      "vertices": 182,
+      "faces": 252,
+      "corners": 756,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 756,
+      "materials": [
+        "Outfit and skin"
+      ]
+    },
+    "UpperTorso": {
+      "parent": "LowerTorso",
+      "armature": null,
+      "triangles": 598,
+      "vertices": 402,
+      "faces": 598,
+      "corners": 1794,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "active_uv_corners": 1794,
+      "materials": [
+        "Outfit and skin"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1278 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R6 Animation · Director’s guide</title>
+<style>
+:root{--ink:#162a34;--pine:#086456;--rule:#d8dfd9;--paper:#f6f6f0;--muted:#516368}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}html{scroll-padding-top:22px}a{color:var(--pine);text-underline-offset:3px}a:hover{color:#a64420}main{display:grid;grid-template-columns:230px minmax(0,1fr);max-width:1290px;gap:52px;margin:auto;padding:36px clamp(16px,4vw,54px)}nav{position:sticky;top:26px;align-self:start;max-height:92vh;overflow:auto;padding-bottom:30px}nav a{display:block;color:#284449;text-decoration:none;padding:5px 8px;font-size:14px;line-height:1.5;border-radius:6px}nav a:hover{background:#e4ebe4}nav span,.overline{font:600 12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.13em}nav span{display:block;color:var(--muted);margin:22px 8px 5px}nav .brand{font-weight:800;font-size:21px;letter-spacing:-.04em;color:var(--ink)}.brand b{background:#154f4a;color:#fff8e7;font:700 19px/1 Consolas;padding:6px;border-radius:4px;margin-right:5px}.hero{position:relative;isolation:isolate;background:#101e29;color:white;overflow:hidden;border-radius:18px;display:flex;align-items:center;min-height:295px;padding:clamp(23px,4vw,48px)}.hero>div{max-width:65%}.hero img{width:39%;height:100%;object-fit:cover;object-position:50% 46%;position:absolute;right:0;top:0;z-index:-2}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101e29 0%,#101e29 60%,transparent 84%);z-index:-1}.hero .overline{color:#95e9d7}h1,h2,h3{letter-spacing:-.03em;line-height:1.2;text-wrap:balance}h1{font-size:clamp(28px,3vw,41px);margin:8px 0 22px}.hero h1{font-size:clamp(37px,4vw,54px);line-height:1.05;margin:13px 0 18px}.hero p{color:#d9e4e8;margin:0;font-size:16px;max-width:35ch}.jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:15px 0 22px}.jump a{display:block;font-weight:650;text-decoration:none;padding:16px;background:white;border-radius:11px;border:1px solid var(--rule)}.jump small{display:block;color:var(--muted);font-size:13px;font-weight:400;line-height:1.45;margin-top:5px}.jump a:hover{border-color:var(--pine)}.intro{color:var(--muted)}section{margin:42px 0;padding-top:33px;border-top:1px solid #b7c5c1}section .overline{color:var(--pine)}h2{font-size:23px;margin:30px 0 10px}h3{font-size:20px;margin:29px 0 10px}article{min-width:0;overflow-wrap:anywhere}li{margin-bottom:10px}p,li{max-width:84ch}ol,ul{padding-left:24px}table{width:100%;border-collapse:collapse;text-align:left;background:#fff;font-size:14px;line-height:1.53}th,td{padding:12px 14px;border:1px solid var(--rule);vertical-align:top}th{background:#e3ece6}td:first-child{width:23%;font-weight:550}tr:nth-child(even){background:#f8faf7}code{font:14px/1.55 Consolas,monospace;background:#e5ebe6;border-radius:4px;padding:1px 4px}pre{background:#142831;color:#e3f7f4;overflow:auto;padding:18px;border-radius:10px;max-width:100%}pre code{color:inherit;background:transparent;padding:0}.up{display:inline-block;margin-top:15px;font-size:14px}a:focus-visible{outline:2px solid var(--pine)}@media(max-width:900px){main{grid-template-columns:1fr;padding-top:14px;gap:16px}nav{position:static;display:flex;align-items:center;gap:5px;overflow:auto;max-width:100%;padding-bottom:6px}nav span{display:none}nav a{white-space:nowrap;border:1px solid var(--rule)}.hero>div{max-width:72%}.hero:after{background:linear-gradient(90deg,#101e29 56%,transparent)}.hero p{font-size:14px}}@media(max-width:600px){.jump{grid-template-columns:1fr}.jump a{padding:12px}.hero>div{max-width:80%}.hero h1{font-size:35px}.hero img{width:46%}.hero:after{background:linear-gradient(90deg,#101e29 42%,#101e29ba 68%,transparent)}.hero p{max-width:21ch}td,th{padding:8px}table{font-size:13px}td:first-child{width:25%}}@media print{nav,.up{display:none}main{display:block}section{break-before:page}tr{break-inside:avoid}pre{white-space:pre-wrap}}
+</style></head><body id="start"><main><nav><a class="brand" href="#start"><b>R6</b> Direction</a><span>Learn</span><a href="#animation">Nisky &#183; R6 performance</a><a href="#action">Two actors &amp; fight direction</a><a href="#motion-tools">Timing &amp; contact checks</a><a href="#rendering">Ten visual lessons</a><span>Project memory</span><a href="#director">Director decisions</a><a href="#studio">Saved assets</a><a href="#battle-camera">Earlier duel</a><a href="#storyboard">Harbour storyboard</a><span>Practice</span><a href="#motion-study">Motion comparison</a><a href="#tools">Pose &amp; render tools</a><a href="#production">Effects &amp; delivery</a><span>References</span><a href="#sources">Viewing record</a><a href="#goodgood3d">Finishing studies</a><a href="#goodgood3d-log">Earlier viewing log</a></nav><article><div class="hero"><div><div class="overline">Roblox · 14 Dec 2026</div><h1>Animation<br>&amp; direction</h1><p>Build a clear pose, connect two performances and keep the camera on the decision that matters.</p></div><img src="roblox-animation-direction/assets/Wings.jpg" alt="Butterfly wing study from the harbour project"></div>
+<div class="jump"><a href="roblox-animation-direction/assets/The%20Gate.html">Open the timing tool ↗<small>Find missed cues and save a pose track.</small></a><a href="roblox-animation-direction/assets/R6%20Motion%20Study.html">Compare motion ↗<small>Step through a glance on ones and twos.</small></a><a href="#sources">Check all 19 sources ↓<small>See caption coverage and visual samples.</small></a></div>
+<p class="intro">For a new Codex chat in this workspace, use <code>$roblox-animation-direction</code>. The <a href="#director">director decisions</a> keep approvals and corrections separate from exercise timings. The <a href="#action">action lessons</a> cover all six playlist entries and both directing videos.</p>
+<p class="intro">Keep the extracted folder together for offline use. External video links require a connection. The kit contains local tools and studies. Production rigs and film masters stay in their original project folders.</p><section id="animation"><div class="overline">01 &nbsp; / &nbsp; Nisky &#183; R6 performance</div><h1 id="r6-performance-and-handoff">R6 performance and handoff</h1>
+<p>The <a href="https://www.youtube.com/@NiskyRoblox/videos">Nisky Videos tab</a> listed eleven regular uploads in the December 2026 review. The displayed beginner URL is one of those eleven. This guide draws on selected playback, English captions and chapter markers. It does not cover the separate Shorts or Live tabs. The examples below adapt the demonstrations to original work.</p>
+<h2 id="priority-lesson-niskys-r6-blender-workflow">Priority lesson · Nisky’s R6 Blender workflow</h2>
+<p>Use the <a href="https://youtu.be/eg6COxaPCyo">beginner guide</a> for the first pass. Keep the approved Studio model intact. The coloured teaching rig in the lesson is a demonstration aid. Follow the motion decisions on an equivalent set of controls.</p>
+<ol>
+<li><strong>Protect the source.</strong> At <a href="https://youtu.be/eg6COxaPCyo?t=7">00:07–00:46</a> Nisky opens an extracted R6 IK file. Lazy Viewport assists navigation. The animation exporter has a separate transfer role. Use a named working copy before posing, following the <a href="https://youtu.be/eg6COxaPCyo?t=351">05:51 save advice</a>. Check the rig's existing constraints and auto-key state.</li>
+<li><strong>Identify what a control owns.</strong> At <a href="https://youtu.be/eg6COxaPCyo?t=51">00:51–01:42</a> the torso carries the body. In Pose Mode, make one small move and watch which control gains a Dope Sheet key. Undo that probe. Confirm the actual frame rate and inclusive range. For 120 displayed frames, 60 fps gives 2 seconds, 30 gives 4 and 24 gives 5. An end field of 120 with a start of 0 includes 121 frames.</li>
+<li><strong>Diagnose the curve.</strong> At <a href="https://youtu.be/eg6COxaPCyo?t=141">02:21–03:12</a> Nisky separates flat from active channels and tries automatic handles. Compare the pose before and after. A flat channel contributes no variation in that interval. A quaternion component is not an independent hinge angle. Verify the evaluated orientation in the viewport.</li>
+<li><strong>Steer the intermediate pose.</strong> At <a href="https://youtu.be/eg6COxaPCyo?t=198">03:18–04:08</a> the arm moves outward, introducing variation on a previously flat channel. In a reach toward a book, draw the path of the flat arm end. If it crosses the chest, choose a new shoulder angle at the crossing. Scrub the entire arc in profile and in the delivery camera. A change in easing alone leaves a wrong route unresolved.</li>
+<li><strong>Tune the stop.</strong> At <a href="https://youtu.be/eg6COxaPCyo?t=274">04:34–05:22</a> Nisky shows an exaggerated extension and return. Reduce it until the intent reads once. A free arm can settle past its target. When the arm is on the book, fix that endpoint and let the opposite shoulder or torso finish. At <a href="https://youtu.be/eg6COxaPCyo?t=324">05:24–05:49</a>, Cycles repeats the motion and Noise adds variation. Avoid noise on a locked contact.</li>
+<li><strong>Check the transfer.</strong> <a href="https://youtu.be/eg6COxaPCyo?t=374">06:14–06:59</a> shows an exporter and the Studio plugin's clipboard path. <a href="https://youtu.be/eg6COxaPCyo?t=429">07:09–07:32</a> shows the optional Moon Animator follow-up and an overly long clip. Compare the last intentional action or hold to the playback range. Keep designed stillness. Check duration, root travel, one contact and the last pose on the destination rig. The demonstrated software and upload steps are optional for a locally rendered film.</li>
+</ol>
+<p><strong>Quick diagnosis.</strong> Trace one face corner and one arm end with <a href="#motion-tools">the motion tools</a>. A bad arc needs a different pose. A good arc with a lurch needs spacing work. A settled pose followed by unused playback needs a range check. A still foot in world space can travel across the screen with the camera.</p>
+<p>In the <a href="https://youtu.be/KawVMkCLL44?t=368">longer Blender lesson at 06:08</a>, reset the controls and watch for unintended automatic keys. <a href="https://youtu.be/KawVMkCLL44?t=735">Around 12:15</a>, Nisky exaggerates the curve to show the return. Try the extreme to find the right channel, then reduce it until the landing reads once. Check the rig in motion, especially when multiple quaternion components contribute to one turn.</p>
+<h2 id="build-reusable-motion">Build reusable motion</h2>
+<ul>
+<li><strong>Cycle.</strong> <a href="https://youtu.be/EM9u4gIHoRg?t=564">Advanced Blender guide, 09:24</a> covers saved pose assets. Start with two compatible poses. Key A → B → A and give the curves cyclic extrapolation. Save the pose on the intended controls. Keep shot-specific placement out of a reusable body pose.</li>
+<li><strong>Overlap.</strong> <a href="https://youtu.be/EM9u4gIHoRg?t=762">12:42–13:22</a> shows repeating the motion and offsetting the head and arms by two or three frames. At 24 fps that is about 83–125 ms. At 30 fps use roughly three or four frames as a starting experiment. For a discovery, a leading glance may be more expressive. Wrap offsets across the seam and inspect two consecutive cycles.</li>
+<li><strong>Stepping.</strong> <a href="https://youtu.be/EM9u4gIHoRg?t=1099">18:19–18:50</a> shows Stepped Interpolation in Blender's Graph Editor. Try a two-frame step on a duplicate action, including controls that must stay together. At 30 fps this produces 15 poses per second. Leave the camera and audio on the master clock unless a deliberate style test says otherwise. Check whether a one-frame contact vanished. Align it to a sampled frame or switch to ones for that interval.</li>
+<li><strong>Two actors.</strong> In <a href="https://youtu.be/EM9u4gIHoRg?t=1242">20:42–21:11</a>, Nisky includes the hair and duplicates the character collection. Check hidden helpers and constraint targets after duplication. Confirm the second actor can be moved without dragging the first. Check for <a href="https://youtu.be/KawVMkCLL44?t=956">inherited motion</a> and <a href="https://youtu.be/KawVMkCLL44?t=1224">shared materials</a>. Make an independent copy of data that must diverge.</li>
+<li><strong>Placement.</strong> At <a href="https://youtu.be/EM9u4gIHoRg?t=1356">22:36</a> the guide distinguishes setting the rig in the scene from animating its root. Decide whether displacement belongs to the clip or a parent following a path. Applying both to the same travel creates sliding.</li>
+</ul>
+<h2 id="choose-the-editor-for-the-shot">Choose the editor for the shot</h2>
+<p><strong>Moon Animator.</strong> The <a href="https://youtu.be/267aFypaeWU?t=176">02:56 onion skin demonstration</a> helps compare a jump's height and spacing. <a href="https://youtu.be/267aFypaeWU?t=277">04:37</a> shows why preparation matters. For an R6 hop, tip and lower the torso before takeoff, then let the arms trail. Check the first frame off the floor and the landing against neighboring poses. <a href="https://youtu.be/267aFypaeWU?t=393">06:33</a> covers camera keys. Keep a position change distinct from a field-of-view change. A field of view in degrees cannot be copied directly to a focal length in millimeters. Check the actual framing at the delivery aspect ratio, especially across <a href="https://threejs.org/docs/pages/PerspectiveCamera.html">Three.js</a> and <a href="https://create.roblox.com/docs/reference/engine/classes/Camera#FieldOfView">Studio</a>.</p>
+<p><strong>Eclipse Animator.</strong> <a href="https://youtu.be/3pL2B30uU4c?t=585">09:45–10:36</a> demonstrates leg IK while the torso moves. Try IK for a planted contact and FK for a free swing. <a href="https://youtu.be/3pL2B30uU4c?t=809">13:29</a> shows that a change of parent has its own key. For a mug placed on a desk, match the final hand-driven world transform on the first desk-driven frame. Step backward and forward through the switch and check both directions for a pop. <a href="https://youtu.be/3pL2B30uU4c?t=886">14:46</a> introduces the pose library.</p>
+<p><strong>Effects.</strong> The <a href="https://youtu.be/lwigO9FDZkA">second Moon Animator demonstration</a> shows separate property tracks alongside the body tracks. For an original camera flash, give the light a short independent pulse and verify that the viewer can still read the reaction.</p>
+<h2 id="budget-the-work">Budget the work</h2>
+<table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>Practical decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://youtu.be/c_TRZ7nP__Y?t=87">One minute, one hour, one day · 01:27</a> and <a href="https://youtu.be/c_TRZ7nP__Y?t=256">04:16</a></td>
+<td>The one-hour attempt runs out of time for camera setup. The final showcase includes a seated reader against a station wall. Stage the intended camera before polishing action that might be hidden. Test exposure and set visibility with an early render.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/whe_EvJ2Too?t=5">Viewer ideas · 00:05</a></td>
+<td>An original prop changes scale on import. Fit a stand-in to the actor before animating its contact or finalizing its textures.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/0j2-htU8Hu8?t=161">Studio Lite mobile challenge · 02:41</a></td>
+<td>The small timeline makes editing groups of keys difficult in this attempt. Test moving a short group and replaying the result before committing a long take.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Oa4I1pX2rlc?t=10">Seven-day upload experiment · 00:10</a> and <a href="https://youtu.be/Oa4I1pX2rlc?t=274">04:34</a></td>
+<td>A continuous sequence grows with each new performer. Time one representative two-second exchange, then budget by interaction complexity.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/P84AerhBQDk?t=42">Learning in one week · 00:42</a> and <a href="https://youtu.be/P84AerhBQDk?t=268">04:28</a></td>
+<td>Start with a simple walk, return to locomotion after other exercises, and compare foot plants and follow-through on the same rig.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="transfer-and-troubleshoot">Transfer and troubleshoot</h2>
+<ol>
+<li><a href="https://youtu.be/eg6COxaPCyo?t=351">Save a versioned copy</a> before authoring a new performance. If a rig is magenta, <a href="https://youtu.be/EM9u4gIHoRg?t=1506">check the image's expected location</a> and extracted folder structure. Relink the correct image before changing the shader.</li>
+<li><a href="https://youtu.be/eg6COxaPCyo?t=377">The demonstrated export</a> uses a Blender animation add-on and a matching Studio importer. Trim the export range in Blender. When using that workflow, select the intended rig, keep the baked animation payload intact through the clipboard transfer, and preview the imported clip locally. A film that renders in Blender or Three.js can skip Studio transfer.</li>
+<li>Compare frame count, duration, root travel, one keyed contact, final settle and any loop seam. A successful import alone leaves these unchecked. Confirm third-party plugin compatibility and availability in the target environment. The demonstrations do not establish what is installed locally.</li>
+</ol>
+<a class="up" href="#start">Back to start ↑</a></section><section id="action"><div class="overline">02 &nbsp; / &nbsp; Two actors &amp; fight direction</div><h1 id="from-a-pose-to-a-readable-exchange">From a pose to a readable exchange</h1>
+<p>Use this when the action feels slow, weightless or hard to follow. Links mark lesson time. Frame numbers in the demonstrations are local to those files. The R6 instructions and the closing exercise are applications.</p>
+<h2 id="block-both-performances">Block both performances</h2>
+<p>Work with a fixed view and a rough delivery camera. Start with a shared ground plane, a screen landmark and the change in control that ends the exchange. Mark the cue, point of closest approach, visible reaction and the next choice on one timeline. Keep effects off while judging the two silhouettes.</p>
+<table>
+<thead>
+<tr>
+<th><a href="https://www.youtube.com/playlist?list=PLwgtr5nTUWNU4mogOUwsc8kUWprt1Luhz">Round Table Animation · Blender series</a></th>
+<th>Demonstration</th>
+<th>R6 decision and check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://youtu.be/K0N4bBfyzoQ?t=926">1 · 15:26–16:46</a> and <a href="https://youtu.be/K0N4bBfyzoQ?t=1044">17:24–20:43</a></td>
+<td>A filtered Dope Sheet can copy only the selected control. The example changes a simultaneous return by delaying one foot and extending its hold while retaining the centre motion.</td>
+<td>Verify the correct actor and every intended channel after a copy. Preserve the weight path. Offset a free arm or travelling leg. Keep a loaded foot fixed against a paving seam.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/wq4tabhM0J4?t=45">2 · 00:45–01:36</a>, <a href="https://youtu.be/wq4tabhM0J4?t=939">15:39–17:53</a> and <a href="https://youtu.be/wq4tabhM0J4?t=1461">24:21–25:37</a></td>
+<td>The instructor removes a return to neutral, steers a low interpolated path with a high breakdown at frame 17 and gives it another frame. A later control change requires matching the old pose first.</td>
+<td>Carry momentum into the next intention. Redirect a rigid arm from the shoulder. Inspect the other view before easing. If a parent or IK switch pops, match placement and orientation on the switch and check for unintended partial blending.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/oGL8FHzo-eE?t=38">3 · 00:38–01:39</a>, <a href="https://youtu.be/oGL8FHzo-eE?t=429">07:09–08:33</a> and <a href="https://youtu.be/oGL8FHzo-eE?t=1072">17:52–18:18</a></td>
+<td>The second performance changes the spacing required by the first. The head starts reacting early, so a key preserves its previous state through frame 14.</td>
+<td>Let an informed glance anticipate. Keep an involuntary consequence behind its cause. Scrub backward until the response first appears. If the cue is still invisible, adjust spacing, the departure key or the camera.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/lKykNWzcTn4?t=422">4 · 07:02–09:42</a>, <a href="https://youtu.be/lKykNWzcTn4?t=747">12:27–13:06</a> and <a href="https://youtu.be/lKykNWzcTn4?t=869">14:29–19:57</a></td>
+<td>A short travel and longer arrival read clearly. The endpoint stays put as the torso settles. An awkward leg pop persists until body travel and control timing agree.</td>
+<td>Measure the support corner in world space. Correct the root first, then hip rotation and contact keys. Check both sides of the change. A planted corner can stay fixed while the other end pivots. Never stretch the block to reach the floor.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/32_7MWoWMEw?t=65">5 · 01:05–04:42</a>, <a href="https://youtu.be/32_7MWoWMEw?t=602">10:02</a>, <a href="https://youtu.be/32_7MWoWMEw?t=971">16:11–20:50</a> and <a href="https://youtu.be/32_7MWoWMEw?t=1774">29:34</a></td>
+<td>The finale corrects the example contact to frame 5. It catches a floating foot, delays the far arm, revises the other performer, then tries a modest camera push in the set.</td>
+<td>Hide the camera overlay and check the whole body even in close-up. After changing either actor, replay both. Use a later shoulder settle to show weight. Reintroduce the set and verify that the new angle preserves the response.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/KF4xjq_i6l4">6 · Edited compilation</a></td>
+<td><a href="https://youtu.be/KF4xjq_i6l4?t=623">10:23</a> pose selection · <a href="https://youtu.be/KF4xjq_i6l4?t=1649">27:29</a> breakdown · <a href="https://youtu.be/KF4xjq_i6l4?t=2988">49:48</a> head timing · <a href="https://youtu.be/KF4xjq_i6l4?t=4076">1:07:56</a> floor pop · <a href="https://youtu.be/KF4xjq_i6l4?t=4990">1:23:10</a> plant · <a href="https://youtu.be/KF4xjq_i6l4?t=5734">1:35:34</a> push</td>
+<td>Revisit the relevant pass here when reviewing an existing take. Its edit has a separate clock. The closing camera example is brief. Use the directing lessons below for framing and cuts.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="direct-the-camera">Direct the camera</h2>
+<p><strong>Howard Wimshurst · <a href="https://youtu.be/uHvc-ETRR0o">Part 1</a></strong></p>
+<ul>
+<li><a href="https://youtu.be/uHvc-ETRR0o?t=93">01:33–02:41</a> and <a href="https://youtu.be/uHvc-ETRR0o?t=944">15:44–16:54</a> · Try a profile view on the same keys. It exposes the silhouette and converts depth travel into visible distance across the frame. If speed returns, correct the camera before shortening the performance.</li>
+<li><a href="https://youtu.be/uHvc-ETRR0o?t=271">04:31–06:56</a> · Moving near one character increases involvement but risks overlap. Test an offset, a height change and a restrained tilt separately. Keep a clean patch of background behind the face that matters. A level horizon supports calm.</li>
+<li><a href="https://youtu.be/uHvc-ETRR0o?t=471">07:51–10:20</a> · Cut closer for a change of thought. Keep opposing eyelines intelligible. A slightly higher angle can uncover the space between the feet. Re-establish the geography when changing sides.</li>
+<li><a href="https://youtu.be/uHvc-ETRR0o?t=1016">16:56–19:29</a> · Choose the background for the emotional turn. Filling the view with ground and onlookers can suggest confinement. Revealing sky can open the frame when hope returns.</li>
+</ul>
+<p><strong>Howard Wimshurst · <a href="https://youtu.be/ADGJdnltJkY">Part 2</a></strong></p>
+<ul>
+<li><a href="https://youtu.be/ADGJdnltJkY?t=45">00:45–03:43</a> · Make the wide shot explain the terrain, witnesses and stakes. Aim sight lines at the figures. <a href="https://youtu.be/ADGJdnltJkY?t=517">08:37–13:25</a> · Let a distant silhouette break the horizon. Position the focal head first. A smaller figure placed high in the frame can dominate a larger one.</li>
+<li><a href="https://youtu.be/ADGJdnltJkY?t=1007">16:47–18:11</a> · A brief close detail promises a payoff. Leave empty space around it. Keep it only if a later event depends on the audience seeing it.</li>
+<li><a href="https://youtu.be/ADGJdnltJkY?t=1164">19:24–23:08</a> · Decide how near to stand and how long to stay separately. A still wide shot can relax the eye. Holding on an unresolved choice can raise tension. <a href="https://youtu.be/ADGJdnltJkY?t=1392">23:12–24:19</a> · Shorten the intervals leading up to the release and let the payoff breathe. For this director, accelerate the events inside a continuous take when another cut repeats the same information.</li>
+<li><a href="https://youtu.be/ADGJdnltJkY?t=1495">24:55–26:22</a> · Try a detail, a decision and a wide consequence. Time the rough panels before refining motion. Delete a panel and replay. If nothing is lost, leave it out.</li>
+</ul>
+<h2 id="original-blocking-exercise-the-gate">Original blocking exercise · The gate</h2>
+<p>At 24 fps, plan 72 displayed frames numbered 0–71. These timings are adjustable. A runner is about to pass under a closing gate. A teammate sees it first.</p>
+<table>
+<thead>
+<tr>
+<th>Frames</th>
+<th>Attention and action</th>
+<th>Camera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–15</td>
+<td>Establish the runner on the left, the teammate on the right and the lit threshold between them. The gate starts to drop at 11.</td>
+<td>Hold a three-quarter wide that includes the threshold and a fixed post.</td>
+</tr>
+<tr>
+<td>16–30</td>
+<td>The teammate looks up, then signals. The runner sees the gesture at 23, plants at 27 and compresses through 30.</td>
+<td>Let the gesture cross empty space. Ease toward profile in the same take.</td>
+</tr>
+<tr>
+<td>31–48</td>
+<td>The runner changes direction. Keep the contact corner stable until release. Let the far arm finish after the turn.</td>
+<td>Track with the runner. Brake as the gate reaches the threshold.</td>
+</tr>
+<tr>
+<td>49–71</td>
+<td>Both figures register the new barrier. Show the alternate route in the background.</td>
+<td>Widen only enough to reveal that exit. A cut becomes useful if the next decision cannot read here.</td>
+</tr>
+</tbody>
+</table>
+<p>Check the odd-numbered cue frames on twos with the <a href="#motion-tools">exposure tool</a>. Trace the gate edge and support corner separately. Remove effects, mute the animatic and ask who noticed first, why the runner stopped and where the pair can go. Resolve any ambiguous answer in staging before adding shake or light.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="motion-tools"><div class="overline">03 &nbsp; / &nbsp; Timing &amp; contact checks</div><h1 id="check-pose-timing-and-contact">Check pose timing and contact</h1>
+<h2 id="choose-which-poses-survive">Choose which poses survive</h2>
+<p>Open <a href="roblox-animation-direction/assets/The%20Gate.html">The gate · interactive exposure sheet</a> in a desktop browser. This original 24 fps exercise is a timing chart for five local rotations. The <a href="#original-blocking-exercise-the-gate">scene plan</a> gives the intended action. It is separate from the 30 fps <a href="roblox-animation-direction/assets/R6%20Motion%20Study.html">visual motion comparison</a>.</p>
+<ul>
+<li>Select <strong>runnerNeckYawDeg</strong>, turn off <strong>Keep cue frames</strong> and click <strong>F23</strong>. At a frame step of 2, frame 23 repeats 22. Pin frame 23 or restore the checkbox. The runner's glance is now sampled at the cue. Compare the two curves and the readout.</li>
+<li>Inspect the gate's close at 47 and the change of attention at 55. A mark on the chart flags the time to inspect. The actual gate geometry, world travel, contacts, camera and audio belong to the scene. A cue can be worth protecting even when the displayed channel holds still.</li>
+<li><strong>Save pose track</strong> produces a new JSON track with hold keys. Play that track at step 1. Stepping the output again can discard the same contact. The end after frame 62 is an intentional nine-frame hold. A long hold warrants review before trimming.</li>
+</ul>
+<h3 id="run-the-tool-on-another-clip">Run the tool on another clip</h3>
+<p>Run from the skill folder with Node 22.18 or later. Use a fresh name for each generated HTML sheet. The browser output is self-contained.</p>
+<pre><code class="language-powershell">node scripts/exposure_sheet.mjs assets/gate.json --step 2 --raw
+node scripts/exposure_sheet.mjs assets/gate.json --step 2 --keep 26-31,39
+node scripts/exposure_sheet.mjs assets/turn.json --step 3 --html turn-review.html
+node scripts/exposure_sheet.mjs assets/gate.json --step 2 --track
+</code></pre>
+<p>Use the <a href="#tools">pose track schema</a> with optional <code>&quot;cues&quot;: {&quot;23&quot;:&quot;Runner notices&quot;}</code>. Frame 0 is always sampled. The step grid starts at 0. Extra frames and cue protection add samples without shifting the grid. Use <code>--raw</code> to disable automatic cue protection and <code>--keep</code> to select extra frames, including inclusive ranges. For hand-picked exposures start with a step equal to the clip length, then pin the desired poses.</p>
+<p>The default JSON report gives selected frames, the actual source pose per display frame, missed cues, and frames after the last authored key. With <code>--track</code> it prints a compatible held-pose track instead. <code>--html</code> writes a new interactive review page. Use a separate track for body channels if the camera or world travel needs continuous motion. Do not infer foot contact from a single local curve. This tool samples scalar curves, with no knowledge of constraints or the full rig.</p>
+<h2 id="trace-an-evaluated-point-in-blender">Trace an evaluated point in Blender</h2>
+<p>Run <a href="roblox-animation-direction/scripts/trace_motion.py">trace_motion.py</a> in a separate background process. It samples the active scene, follows camera changes and prints a JSON line. It does not save the scene. Start with a short range around a specific problem. This smoke test uses the default cube.</p>
+<pre><code class="language-powershell">$blender = 'C:/Program Files/Blender Foundation/Blender 4.2/blender.exe'
+$report = &amp; $blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/trace_motion.py -- --object Cube --point 1 0 0 --range 1 5 --plant 2 5 --tolerance 0.001
+if ($LASTEXITCODE -ne 0) { throw 'Trace failed' }
+$trace = $report | Where-Object { $_.StartsWith('{') } | ConvertFrom-Json
+$trace.plant
+$trace.samples | Select-Object frame, camera, world, screen_px, step_world, step_px, drift, clip
+</code></pre>
+<p>For a film, insert the quoted path to the working .blend file immediately before <code>--python-exit-code</code>. Replace the arguments after <code>--</code> with actual names, local coordinates and inclusive Blender frames. For instance, <code>--object Rig --bone &quot;Left Leg&quot; --point 0 1 0 --range 30 48 --plant 32 42 --tolerance 0.002</code> samples a point one unit along local bone Y from its head. With no bone, coordinates start at the object origin. Verify the local point on the actual model. The example offset and tolerance are illustrative. Use <code>--camera &quot;Camera&quot;</code> for a fixed named comparison view.</p>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>High <code>plant.max_drift</code></td>
+<td>Go to <code>max_drift_frame</code>. Compare root, hip and support corner with the start of the plant. Tolerance uses Blender world units. For a moving platform compare relative motion instead. Separate the heel and toe intervals if the pivot changes.</td>
+</tr>
+<tr>
+<td>World point stays put, screen point jumps</td>
+<td>Compare <code>cuts</code>, camera keys and projection. The per-frame pixel distance is omitted across camera changes or clipped samples. An edit within the same camera needs a manual split.</td>
+</tr>
+<tr>
+<td>A good local curve but a flat or jagged projected arc</td>
+<td>Trace an outer glasses corner or the end of a rigid arm. Check the chosen point and control stack. Try a directional breakdown or a different view before retiming the entire beat.</td>
+</tr>
+<tr>
+<td><code>outside_frames</code> or <code>clipped_frames</code></td>
+<td>Check full-frame composition and near/far planes. The tracer uses top-left pixel coordinates for perspective or orthographic cameras. It cannot detect occluders, deformed vertices, subsequent crops, motion blur or subtitle overlap.</td>
+</tr>
+</tbody>
+</table>
+<p>The scene may rely on external drivers or scripts disabled in a clean session. Compare a known pose before trusting the trace. The <a href="#tools">scene check and PNG validator</a> and <a href="#production">decoded review</a> cover different failures.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="rendering"><div class="overline">04 &nbsp; / &nbsp; Ten visual lessons</div><h1 id="directing-and-rendering-a-vertical-r6-shot">Directing and rendering a vertical R6 shot</h1>
+<p>The review sampled each video and used the published chapters, captions and linked written sources. Chapter links mark topic starts. The exercises below apply those ideas to 1080 × 1920 at 30 fps. These are practice timings. The Butterfly Effect uses 24 fps. Preserve seconds when converting the exercises.</p>
+<h2 id="what-to-look-for-in-the-footage">What to look for in the footage</h2>
+<p>These stills come from the earlier workspace study. See <a href="#sources">the new coverage record</a> for the follow-up. The checks below the table translate the techniques to R6.</p>
+<table>
+<thead>
+<tr>
+<th>Sample</th>
+<th>Visible detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://youtu.be/v71G6TCw_0M?t=466">Sampson 07:46</a></td>
+<td>The two hands have distinct silhouettes, with rig controls and the animation curve beside the pose.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/W07u4S8xJXs?t=742">CG Boost 12:22</a> and <a href="https://youtu.be/W07u4S8xJXs?t=1299">21:39</a></td>
+<td>A red figure takes the near left and two blue figures occupy the far right. A bright window later separates the distant figures.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/0OVEJVbklV0?t=611">Kaizen 10:11</a></td>
+<td>Handwritten notes around the model connect setting and weather to shadow and color decisions.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/E422ZDnk7oo?t=392">Hidari Mimi 06:32</a> and <a href="https://youtu.be/E422ZDnk7oo?t=588">09:48</a></td>
+<td>Compare the flat color shapes with the later sky and shaded face.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Yt9dpgFBPbI?t=384">Pau 06:24</a></td>
+<td>In a film reference, three faces overlap in a tight composition. Look at the warm edge on the hair and the differing shadow levels.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/C8YtdC8mxTU?t=503">Branch Education 08:23</a></td>
+<td>Two intersecting triangles trade which surface is nearer across a pixel grid.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/a_IE40R4xsw?t=546">On Mars 3D 09:06</a></td>
+<td>A gray car on a dark ground makes the wheel contact and form shadows easy to inspect.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/vtdczoXVyvQ?t=1030">Robin Squares 17:10</a></td>
+<td>The dust shot is shown above the compositing nodes. Look at what disappears behind the cloud.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/xZWxEoa-Dwk?t=22157">Noggi 06:09:17</a></td>
+<td>A strongly leaning pose uses contrasting limb extensions with guide lines over the viewport. For R6, translate this contrast into torso tilt and shoulder angles.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Qls5oAS6TWM?t=131">Batista 02:11</a> and <a href="https://youtu.be/Qls5oAS6TWM?t=210">03:30</a></td>
+<td>The car scene in the 3D viewport gives way to an image sequence in the video editor.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="block-the-performance">Block the performance</h2>
+<h3 id="chester-sampson-the-ultimate-animation-workflow-for-beginners">9 · Chester Sampson — The Ultimate Animation Workflow for Beginners</h3>
+<p><a href="https://youtu.be/v71G6TCw_0M?t=63">Story poses 01:03</a> · <a href="https://youtu.be/v71G6TCw_0M?t=153">First breakdown 02:33</a> · <a href="https://youtu.be/v71G6TCw_0M?t=345">Second breakdown 05:45</a> · <a href="https://youtu.be/v71G6TCw_0M?t=476">Spacing 07:56</a> · <a href="https://youtu.be/v71G6TCw_0M?t=625">Moving hold 10:25</a> · <a href="https://videodb.org/the-ultimate-animation-workflow-for-beginners/v71G6TCw_0M">Captions</a></p>
+<p><strong>A turn feels mechanical.</strong> Key both story poses. Put a departure close to A with the head leading, and an arrival close to B with a different part trailing. Build the <a href="https://youtu.be/v71G6TCw_0M?t=414">fastest midpoint</a> between those breakdowns. <a href="https://youtu.be/v71G6TCw_0M?t=278">Trace a point on the mesh</a> such as the outer glasses corner. A pivot can stand still while the edge turns. Shape its path and widen spacing into the fast middle, then reduce it. Keep the near-arrival key and move the exact end farther out to let the last motion linger. Hold the gaze steady as the chest catches up.</p>
+<h3 id="cg-boost-and-martin-klekner-10-tips-to-make-your-3d-render-more-cinematic">6 · CG Boost and Martin Klekner — 10 Tips to Make Your 3D Render More Cinematic</h3>
+<p><a href="https://youtu.be/W07u4S8xJXs?t=172">Viewpoint 02:52</a> · <a href="https://youtu.be/W07u4S8xJXs?t=580">Composition 09:40</a> · <a href="https://youtu.be/W07u4S8xJXs?t=900">Flip test 15:00</a></p>
+<p><strong>The reveal falls outside the vertical frame.</strong> Place the listener low in the foreground and the doorway higher in depth. Scrub the entire head turn. If the listener obscures the doorway, change camera height or lateral position first. Mirror a still to spot awkward overlaps, then restore screen direction for the cut.</p>
+<h2 id="find-the-lighting-problem">Find the lighting problem</h2>
+<p>For a <a href="https://youtu.be/W07u4S8xJXs?t=352">camera comparison at 05:52</a>, save low and high Workbench views in different render slots. Choose the angle that keeps both the cue and its consequence readable. For a dark interior, test a <a href="https://youtu.be/W07u4S8xJXs?t=1170">rectangle matching the window</a> and keep the character light off the wall. Try <a href="https://youtu.be/W07u4S8xJXs?t=1341">narrow backlight</a> before lifting every shadow.</p>
+<h3 id="kaizen-the-key-to-realism-in-blender-or-3d">2 · Kaizen — The Key to Realism in Blender (or 3D)</h3>
+<p><a href="https://youtu.be/0OVEJVbklV0?t=107">Subject 01:47</a> · <a href="https://youtu.be/0OVEJVbklV0?t=544">Lighting 09:04</a> · <a href="https://youtu.be/0OVEJVbklV0?t=722">Camera 12:02</a></p>
+<p><strong>The character feels weightless.</strong> Inspect the planted foot against the floor in profile. Correct sliding first, then check the contact shadow and finally the camera angle. Keep the block proportions and plastic finish consistent while testing one variable at a time.</p>
+<p>At <a href="https://youtu.be/0OVEJVbklV0?t=631">10:31–11:38</a>, consider light coming from outside the shot. Block in weak environment colour, a motivated area light and a bounce card or flag for a plausible off-camera surface. Match a <a href="https://youtu.be/0OVEJVbklV0?t=727">lens reference</a> before introducing distortion or defocus.</p>
+<h3 id="hidari-mimi-art-sketch-to-render-in-procreate">4 · Hidari Mimi Art — Sketch to render in Procreate</h3>
+<p><a href="https://youtu.be/E422ZDnk7oo?t=103">Layer setup 01:43</a> · <a href="https://youtu.be/E422ZDnk7oo?t=343">Base color 05:43</a> · <a href="https://youtu.be/E422ZDnk7oo?t=402">Lighting 06:42</a></p>
+<p><strong>The background competes with the face.</strong> Paint over one key pose on separate layers for flat colors, shadow and light. Shrink to phone size. If the wall reads first, lower its contrast before adding highlights. Use the approved still as a lighting target.</p>
+<p>At <a href="https://youtu.be/E422ZDnk7oo?t=350">05:50–08:06</a>, compare high side light and backlight using two values per part. <a href="https://youtu.be/E422ZDnk7oo?t=584">09:44–11:04</a> suggests a second test after adding the sky. Separate the sky colour in shadow from reflected light on downward planes. Keep this paint study separate from the character textures.</p>
+<h3 id="pau-the-hueman-lighting-an-animated-shot-in-blender">7 · Pau the Hueman — Lighting an animated shot in Blender</h3>
+<p><a href="https://youtu.be/Yt9dpgFBPbI?t=670">Revisit references 11:10</a> · <a href="https://youtu.be/Yt9dpgFBPbI?t=726">Character lights 12:06</a> · <a href="https://blenderartists.org/t/im-a-star-animation-lighting-made-with-cycles-animation/1392290">Creator’s production notes</a></p>
+<p><strong>The face disappears halfway through the turn.</strong> Compare the first pose, profile and landing under one exposure. Toggle each light separately. Adjust the fill if the expression disappears in shadow, or narrow the rim if it washes across the face decal. Check the neighboring shot for a brightness jump.</p>
+<p>Compare <a href="https://youtu.be/Yt9dpgFBPbI?t=862">separate light treatments at 14:22</a> with <a href="https://youtu.be/Yt9dpgFBPbI?t=1098">the moving contrast at 18:18</a>. Keep cast shadows when softening the character light. Watch where a dark head on a light background becomes a bright edge on a dark wall. Scrub the crossover for a lost hairline or glasses. Soften a distracting window pattern locally before raising the fill.</p>
+<h2 id="diagnose-the-render">Diagnose the render</h2>
+<h3 id="branch-education-how-do-video-game-graphics-work">3 · Branch Education — How Do Video Game Graphics Work?</h3>
+<p><a href="https://youtu.be/C8YtdC8mxTU?t=71">Projection 01:11</a> · <a href="https://youtu.be/C8YtdC8mxTU?t=411">Depth 06:51</a> · <a href="https://youtu.be/C8YtdC8mxTU?t=971">Shading 16:11</a> · <a href="https://pickscribe.com/pt/v/C8YtdC8mxTU">Transcript</a></p>
+<p><strong>A face flickers in the preview.</strong> Freeze the bad frame. Check for overlapping face surfaces at almost the same depth. If only the highlight changes, inspect normals across the block edges. If the entire head vanishes near the lens, inspect camera clipping.</p>
+<p>Follow the <a href="https://youtu.be/C8YtdC8mxTU?t=166">coordinate transforms at 02:46</a>. Compare one local point in world space and then in camera pixels with <a href="#motion-tools">the tracer</a>. If the contact holds but an edge crawls, compare the same frames at higher sampling. <a href="https://youtu.be/C8YtdC8mxTU?t=492">08:12–09:26</a> distinguishes surface visibility and partial pixel coverage.</p>
+<h3 id="on-mars-3d-blender-4.0-portfolio-rendering">1 · On Mars 3D — Blender 4.0 portfolio rendering</h3>
+<p><a href="https://youtu.be/a_IE40R4xsw?t=22">Camera 00:22</a> · <a href="https://youtu.be/a_IE40R4xsw?t=312">Ambient occlusion 05:12</a> · <a href="https://youtu.be/a_IE40R4xsw?t=400">Wireframe 06:40</a></p>
+<p><strong>A block arm seems to pass through a prop.</strong> Compare the shaded frame with a wireframe from the same camera. Check contact in a side view. Use ambient occlusion to locate tight gaps. Fix the pose before darkening the contact area. For a flat material, <a href="https://youtu.be/a_IE40R4xsw?t=160">02:40–04:26</a> suggests a chrome, grey and coated black reference set. Move the key off the lens axis. Compare reflection strength independently of the diffuse fill.</p>
+<h3 id="robin-squares-render-like-a-professional-in-blender">5 · Robin Squares — Render Like a Professional in Blender</h3>
+<p><a href="https://youtu.be/vtdczoXVyvQ?t=369">Pass comparison 06:09</a> · <a href="https://youtu.be/vtdczoXVyvQ?t=995">Holdouts 16:35</a> · <a href="https://youtu.be/vtdczoXVyvQ?t=1137">Color management 18:57</a> · <a href="https://lilys.ai/ko/notes/651658">Transcript</a></p>
+<p><strong>Fog covers an actor who should stand in front of it.</strong> Use a holdout mask on the fog layer where the actor blocks it. Compare the recombined layers against a full render before grading. Composite in scene-linear color and apply the intended display transform once. Rerender only affected layers when their dependencies allow it.</p>
+<p>For the <a href="https://youtu.be/vtdczoXVyvQ?t=983">dust example at 16:23</a>, include the actor and ground as holdouts in the dust view layer. Verify near dust survives, rear dust vanishes behind the actor and nothing leaks up through the floor. Preserve indirect contributors when they affect shadows. <a href="https://youtu.be/vtdczoXVyvQ?t=1297">21:37</a> separates the necessary EXR passes by layer. <a href="https://youtu.be/vtdczoXVyvQ?t=1765">29:25</a> is a useful check for an extra viewer LUT once colour management is active.</p>
+<h2 id="finish-and-deliver">Finish and deliver</h2>
+<h3 id="noggi-creating-3d-anime-in-blender-and-davinci-resolve">10 · Noggi — Creating 3D Anime in Blender and DaVinci Resolve</h3>
+<p><a href="https://youtu.be/xZWxEoa-Dwk?t=22904">Animation method 06:21:44</a> · <a href="https://youtu.be/xZWxEoa-Dwk?t=34091">Line art 09:28:11</a> · <a href="https://youtu.be/xZWxEoa-Dwk?t=50038">Compositing 13:53:58</a> · <a href="https://noggi3d.notion.site/3d-anime-guide">Course notes</a></p>
+<p><strong>A stylized effect distracts from acting.</strong> Try one accent on a short loop. Compare it with the plain plastic render while the head turns. Remove outlines that flicker over facial features or flatten the separation between hair and face.</p>
+<ul>
+<li><a href="https://youtu.be/xZWxEoa-Dwk?t=23878">06:37:58–06:38:51</a> demonstrates jitter when the camera advances every frame but the subject moves on twos. For R6, compare a fixed camera and the travelling shot. Keep grounded root motion and contacts in world space. Try full-rate travel with held local poses, then full-rate contact frames. Avoid parenting a planted actor to the camera.</li>
+<li><a href="https://youtu.be/xZWxEoa-Dwk?t=24771">06:52:51–06:54:01</a> and <a href="https://youtu.be/xZWxEoa-Dwk?t=26365">07:19:25–07:19:55</a> suggest correcting interpolated collisions and selecting the most readable poses by hand. Use a uniform step for comparison, then <a href="#motion-tools">choose individual exposures</a>. For distant characters, favor silhouette and simplify distracting internal lines.</li>
+<li><a href="https://youtu.be/xZWxEoa-Dwk?t=32882">09:08:02</a> separates line work from fills. <a href="https://youtu.be/xZWxEoa-Dwk?t=38276">10:37:56</a> shows why thin geometry can flicker. <a href="https://youtu.be/xZWxEoa-Dwk?t=46987">13:03:07</a> treats an effect as an animated parameter. Test one reveal mask over time, keep glow off outlines, and preserve <a href="https://youtu.be/xZWxEoa-Dwk?t=49512">depth, alpha and isolation passes</a> for local fixes.</li>
+</ul>
+<h3 id="kylsonn-batista-blender-5.1-mp4-export">8 · Kylsonn Batista — Blender 5.1 MP4 export</h3>
+<p><a href="https://youtu.be/Qls5oAS6TWM?t=0">Video from start, no published chapters</a> · <a href="https://artisticasset.com/2026/06/how-to-export-your-blender-animation-as-mp4-render-to-video/">Creator’s export guide</a></p>
+<p><strong>A long render stops midway.</strong> Render costly shots to numbered PNG frames, or EXR when grading needs the extra range. <a href="https://youtu.be/Qls5oAS6TWM?t=136">Inspect early frames at 02:16</a> for missing textures. Check for gaps and replace missing frames. In a <a href="https://youtu.be/Qls5oAS6TWM?t=161">fresh sequencer at 02:41</a>, set the actual resolution, range and rate again. Assemble in numeric order, then encode an H.264 MP4 review copy. Ten seconds at 30 fps needs 300 frames, or 240 at 24 fps. Check the opening, closing and sound sync on a phone.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="director"><div class="overline">05 &nbsp; / &nbsp; Director decisions</div><h1 id="nixons-director-brief">Nixon’s director brief</h1>
+<p>Use this as a record of the director’s feedback through 14 December 2026. New instructions for a scene take priority.</p>
+<h2 id="what-carries-to-the-next-roblox-film">What carries to the next Roblox film</h2>
+<p><strong>Start in Roblox Studio.</strong> Look for the director’s saved model first. A screenshot, catalog thumbnail or flattened character render cannot replace a rig. If a model is missing, say so, find existing free Roblox Creator Store or avatar items first, and show the actual options with creators, IDs and availability. Check the chosen model in Studio before calling it a match. Do not fabricate a replacement, describe an approximation as the chosen model or buy an asset without authorization.</p>
+<p><strong>Keep the Roblox identity.</strong> Use real Roblox R6 bodies, faces, hair, classic clothing and accessories. Six visible rigid body parts, with solid arm ends. Never add fingers, articulated hands, bending elbows or knees to this style. Change expressions by switching complete Roblox face images. No mouth animation or lip-sync. Use gaze direction, a held head turn, shoulder position and posture to do the acting. Compare against a saved Studio pose after any Blender changes.</p>
+<p><strong>Build the setting from existing places.</strong> Prefer established public houses, towns and castles. Make them feel connected by repeating landmarks where the camera changes direction. Use Blender for refinements after the Studio asset is verified. Keep background trees sparse wherever they obscure the people, streets or buildings.</p>
+<p><strong>Direct a short film.</strong> Clear anticipation, fast bursts, distinct impacts and enough recovery to understand what changed. Avoid frequent switches on the same action. Let perspective, foreground movement, a low angle, a moving camera and a well-timed stop supply tension. Check the run, jump and landing for weight, planted feet and smooth transitions. Keep the original body shape throughout.</p>
+<p><strong>Treat effects as storytelling.</strong> Every Nixon spear skill carries butterflies. Introduce the motif before the big transformation. A defeated person turns into a burst of fine dust in that character’s power colour. Show the character dissolving in place. Give the dust and light time to fade. Where appropriate, fireflies add quiet secondary movement. Moon, fire and character powers should cast visibly different light. Keep the faces readable and the shadows deep.</p>
+<p><strong>Compose for the phone.</strong> Use 9:16 portrait, normally 1080 × 1920. The earlier 6:19 message was corrected. Check the 3D camera at phone size. Include legible subtitles. Verify audio offsets against the actual project and mix dialogue above the score. A full video and a short comparison serve different purposes. Label tests clearly and supply the full file when requested.</p>
+<h2 id="how-the-director-wants-decisions-handled">How the director wants decisions handled</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A character is already approved</td>
+<td>Reuse that exact version. Nixon was approved for this film and the director explicitly said to proceed.</td>
+</tr>
+<tr>
+<td>New cast, a different monster or a material redesign needs approval</td>
+<td>Show the real model, complete R6 body, actual face and clothing, and source. Wait on that decision where requested. Continue independent setup work.</td>
+</tr>
+<tr>
+<td>A requested asset cannot be verified</td>
+<td>Explain what is missing. Show available alternatives and their limitations before substituting.</td>
+</tr>
+<tr>
+<td>A previous cut looks better</td>
+<td>Preserve it. Compare matched frames, camera paths and lighting. Identify the visible cause and make the smallest meaningful change.</td>
+</tr>
+<tr>
+<td>A long render is underway</td>
+<td>Report completed frames and an estimate based on observed throughput. Distinguish rendering, encoding and verification. Do not claim that a file is ready before checking it.</td>
+</tr>
+<tr>
+<td>A chat changes or is compacted</td>
+<td>Reopen the working files, latest explicit feedback and approvals. Use the handoff to restore continuity. Do not restart casting or infer a change in visual direction.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-butterfly-effect">The Butterfly Effect</h2>
+<p>The approved Nixon wears glasses and a blue lanyard. Preserve the Studio R6 version. The film uses the three-headed <strong>M6 Sea Dweller</strong> as Vorath. Keep the same base model and make the threat feel vast against towers, homes and ships. Leave sky between the heads. Move the camera after changing the monster’s scale so a jaw does not hide the event.</p>
+<p>Show the town the characters protect. Open across the harbour toward the castle. Separate the street from the sea with a stone quay, wooden piers, lanterns, watchtowers and boats. During the tide withdrawal let the waterline fall against the fixed posts. The red sky signals danger. The battle takes place at night under a full moon. Show the same town beneath the monster.</p>
+<p>Use the six narration takes in story order, English captions and the supplied TEMPOREX <em>Numbers</em> instrumental intro loop. The recorded conclusion occurs once before the epilogue despite a duplicate paragraph in the pasted script. The delivered cut runs 178 seconds at 24 fps, or 4,272 displayed frames. James dissolves in amber, Reinhart in yellow and the eagle warrior in icy silver-blue. These colours and the exact staging belong to this cut.</p>
+<p><strong>Mix version.</strong> The harbour cut's <code>Film/finish2.cjs</code> and <code>Film/Film notes.md</code> use <code>Film/audio/dust_mix.wav</code>. The older <code>Film/audio/Sound and subtitles.md</code> mentions <code>sound.wav</code>. Follow the active cut's build file when reproducing that version. Recheck for a newer revision before editing.</p>
+<h2 id="earlier-40-second-duel">Earlier 40-second duel</h2>
+<p>The Ruin Grader, supplied Raiden track starting at 00:25 and ability cue at film time 00:31 belong to that earlier duel. Do not transfer them to the harbour story. The director mentioned a roughly 1.6-second reference, then corrected the criticism to <strong>too short</strong>. Let the face, butterfly, transformation and payoff register. There is no fixed universal duration.</p>
+<h2 id="visual-checks">Visual checks</h2>
+<p><a href="roblox-animation-direction/assets/Before-and-after.jpg">Earlier and revised framing</a> shows how fog and trees hid the town on the left. The right column is an intermediate harbour pass. <a href="roblox-animation-direction/assets/Harbour.jpg">Final harbour lighting</a> shows the opening and reveal. Check <a href="roblox-animation-direction/assets/Dust.jpg">the coloured dust</a> and <a href="roblox-animation-direction/assets/Wings.jpg">the wing silhouette</a> at phone size.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="studio"><div class="overline">06 &nbsp; / &nbsp; Saved assets</div><h1 id="studio-asset-workflow">Studio asset workflow</h1>
+<ol>
+<li>Check for the approved Studio model or saved export first. Read the instance hierarchy and confirm which version has the expected face, clothing, hair and proportions. A render can help compare designs but cannot supply the body rig.</li>
+<li>For a new asset, record the original listing, creator, model or catalog ID, price at the time of lookup and approval status in the <a href="roblox-animation-direction/assets/worksheets/asset-register.csv">asset sheet</a>. Prefer free public Creator Store assets. Confirm permissions before distribution.</li>
+<li>Inspect the selected model in an isolated Studio edit session. Check scripts before play, root parts, attachments, texture loading, joints and scale. Compare the imported object to the listing. Preserve an unchanged copy. Inspect its actual body, clothing and face in neutral light. Include the profile and back if important details sit there.</li>
+<li>For R6, verify Head, Torso, Left Arm, Right Arm, Left Leg and Right Leg. Preserve the rigid limbs and the attachment transforms. Verify the HumanoidRootPart and joints when animating in Studio. Whole face decals change at the expression cue. Check that the eye and glasses layers do not intersect.</li>
+<li>In Blender compare the same pose and lens against Studio. An OBJ transfers static geometry and materials. Keep the original rig separately. Check pivots and the face atlas before animating. Recheck imported frame rate, scale and axis orientation.</li>
+<li>Anchor the harbour with a gate visible from the main street. Repeat original buildings and adjust colour, scale and placement to support the shot. Check that docks meet land, vessels follow the waterline and the camera clears posts, roofs and jaws.</li>
+</ol>
+<h2 id="sources-actually-used-in-the-harbour-cut">Sources actually used in the harbour cut</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/1650955591">Small Japanese town · @0xsie</a></td>
+<td>Houses, fences, sidewalks, road and windows</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/9082007180">Japanese Town · @lynitaaaaaaaaa100</a></td>
+<td>Paving section</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/11435084405">Town map · @Bruno_B44</a></td>
+<td>Background town, waterfront land and remaining trees</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/8071270382">Eagles Castle (Classic) · @cgi_man</a></td>
+<td>Gates, walls, crest and turret sections reused along the harbour</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/3023220773">Dock · @Sxphies</a></td>
+<td>Wooden planks and posts</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/14569360395">Classic Lantern · @iamcoolboyviking</a></td>
+<td>Amber lighting on the piers</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/13796916301">Catamaran · @JelloMello_YTT</a></td>
+<td>Harbour boats</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/173004177">Truck (PROP) · @urtotallyright</a></td>
+<td>James’s strength demonstration</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/388890327">Sea Dweller · @kaizerguy</a></td>
+<td>M6 base used for Vorath, with two linked heads added in Blender</td>
+</tr>
+</tbody>
+</table>
+<p>The film used part geometry from Studio. Some unions and mesh details were omitted during transfer. Spire tips used simplified shapes. Water, lighting and effects were created for the film. These links document source identity. Availability and price may change.</p>
+<h2 id="locating-the-approved-project-on-the-original-workstation">Locating the approved project on the original workstation</h2>
+<p>Relative to the existing Roblox workspace, look under <code>Campus Animation/Roblox Asset Review/</code>. The kit contains references and utilities. The following are project files on the original workstation.</p>
+<ul>
+<li><code>Studio Cast/Nixon - UGC R6.rbxm</code> holds the saved Nixon model.</li>
+<li><code>Film/cast/Studio.obj</code> and the matching materials and textures hold the cast export.</li>
+<li><code>M6 motion/three_heads/Vorath - Full Moon.blend</code> holds the serpent rig.</li>
+<li><code>Film/The Butterfly Effect - Leviathan.mp4</code> is the harbour cut. <code>Film/Film notes.md</code> documents the build and previous version.</li>
+<li><code>Film/audio/English.srt</code> and <code>Film/audio/dust_mix.wav</code> hold the timed captions and mix.</li>
+<li><code>Film/Roblox locations.html</code> opens the matching shots and source listings when the complete project is present.</li>
+</ul>
+<a class="up" href="#start">Back to start ↑</a></section><section id="battle-camera"><div class="overline">07 &nbsp; / &nbsp; Earlier duel</div><h1 id="directing-a-fast-roblox-fantasy-duel">Directing a fast Roblox fantasy duel</h1>
+<p>For Nixon’s arena series, make the action feel fast while the viewer can still follow the two characters. The user found that cutting frequently to the same exchange broke its momentum. These notes come from that feedback, the supplied <em>In This Town</em> beat sheet and the staged animation tests.</p>
+<h2 id="start-with-geography">Start with geography</h2>
+<p>For a specific storyboard or a two-character animation pass, compare the <a href="#action">Round Table and Wimshurst demonstrations</a>. The examples on this page are production choices for the earlier duel.</p>
+<p>Choose a landmark both characters can reach. Keep the starting silhouettes on opposite sides of it. At portrait size, put the taller figure farther from the camera and check its hands, feet and eye in silhouette. Let the smaller figure cross a bright patch of ground so the audience can see weight shifts. Reuse a setup at the end to reveal who now holds the space.</p>
+<h2 id="shape-a-continuous-take">Shape a continuous take</h2>
+<ul>
+<li><strong>Prepare.</strong> Pick a camera height that shows what the character notices. A low track along a loose tile can reveal a change in footing. Let a tilt reveal how far the character must look up.</li>
+<li><strong>Accelerate.</strong> Move the character first. Follow a few frames late after a setback, or let the camera lead a reversal by looking toward the empty destination. A fast foreground edge and slower mountains make a small push feel substantial.</li>
+<li><strong>Change direction.</strong> Ease into a shallow orbit on the same side of the line of action. Let the actor change height against an uncluttered background. Check the gap to the other character throughout the curve, especially halfway through the turn.</li>
+<li><strong>Brake.</strong> Stop near the instant the characters meet. Keep shake short and tied to the response. Let the action hold long enough for the eye to register the pose. Let dust, cloth and armor finish after the body.</li>
+<li><strong>Cut on new information.</strong> Good reasons include a change of control, a discovery and a genuinely new spatial relationship. A new close-up of a movement already readable in the wide view can interrupt it. Keep recovery time when it makes the next burst feel quicker.</li>
+</ul>
+<p>In the <em>In This Town</em> test, the counterattack from 13 to 19 seconds occupies a single take. Start near hip height, pull away with the first jump, arc into a lower angle as the Grader presses in, dip with the near miss and retreat with the reversal. The rail break carries the same screen direction into the following shot.</p>
+<h2 id="nixons-power">Nixon’s power</h2>
+<p>Keep each emotion on a complete palette image. Use the head angle, shoulders, pose and light for subtle acting. Keep glowing particles clear of the eyes. Repeat the butterfly silhouette at smaller scale before the ultimate. The director cited roughly 1.6 seconds, then clarified that the example felt too short. Use the figure as a comparison, with space to register the transformation. At 60 fps it equals 96 displayed frames. In the earlier test, one camera pulls from a butterfly beside the glasses to the opening wings, then follows the crouch into the next scene. Time the payoff with the music. Leave room before the biggest hit for one short pause.</p>
+<h2 id="check-the-result">Check the result</h2>
+<ul>
+<li>Inspect a silent phone-size pass, then listen with the music and effects. Find each character before the next event happens. If you lose one, adjust framing, ease, light or occlusion before adding another cut.</li>
+<li>Check the near clipping plane at the lowest camera height. On the tile shot, a raised clip plane cut a dark strip across the floor. A lateral camera adjustment kept the floor and tile in view. Test where the lens passes the prop and any torches along the path.</li>
+<li>Convert zero-based frame numbers to Blender by adding one. Keep exclusive end points exclusive. Recheck both fps and fps_base after importing the rigs, before adding audio. In this project an import changed the scene to 25 fps. Verify the final audio strip length against the delivery frame count.</li>
+<li>Keep timecoded observations from reference footage separate from original staging proposals. Record only passages that played successfully.</li>
+</ul>
+<a class="up" href="#start">Back to start ↑</a></section><section id="storyboard"><div class="overline">08 &nbsp; / &nbsp; Harbour storyboard</div><h1 id="the-butterfly-effect-directing-the-harbor-fight">The Butterfly Effect · Directing the harbor fight</h1>
+<p><strong>Archive of proposed shots · 9:16 · 24 fps</strong></p>
+<p>This is the earlier storyboard. Actual shot timings and staging changed in production. See the <a href="#director">current brief</a> and <a href="#sources">source record</a>.</p>
+<p>The battle takes place at night under a full moon. Keep the red sky for the earlier warning, then let the last red light settle at the horizon before the team reaches the harbor. Use the <a href="roblox-animation-direction/assets/Harbour.jpg">harbour lighting example</a> as the lighting reference. Stage the silver reflection on the left side of the water and leave an opening between the moon and Vorath’s nearest head. Keep the blue ID lanyard, the yellow raincoat and the characters’ Roblox faces readable against the cold backlight.</p>
+<h2 id="what-i-could-verify">What I could verify</h2>
+<p>The original board used Howard Wimshurst’s descriptions and written checklist. A later review recovered both videos' captions and inspected selected frames. Read the <a href="#direct-the-camera">timed directing examples</a> separately from the harbour proposal below.</p>
+<p>Wimshurst’s <em>Animator’s Checklist</em> calls for comparing character heights and expressions and mapping the scene before production on <a href="https://www.animatorguild.com/uploads/2/2/5/8/22587590/the_animators_checklist_-_by_howard_wimshurst.pdf#page=4">page 4</a>. <a href="https://www.animatorguild.com/uploads/2/2/5/8/22587590/the_animators_checklist_-_by_howard_wimshurst.pdf#page=8">Page 8</a> recommends consistent screen direction and testing whether each cut delivers information the audience needs.</p>
+<h2 id="proposed-shots-for-nixon-and-the-three-headed-m6-serpent">Proposed shots for Nixon and the three-headed M6 serpent</h2>
+<p>The times below follow the narration edit in minutes and decimal seconds. They belong to this film. For example, the returning energy lands at 02:30.04 in the voice edit, almost nine seconds before shot 36 in the shooting script.</p>
+<p><strong>Hold the geography.</strong> The shelter stays low on the left. The sea stays high on the right. Stage the center head above the side heads in a shallow triangle, with sky between all three jaws. Give the nearest head the foreground only when it becomes the immediate threat. Keep the subtitle area clear.</p>
+<table>
+<thead>
+<tr>
+<th>Narration cue</th>
+<th>Camera and performance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01:05.47 · Warriors</td>
+<td>Start beside Nixon. Track right as James steps past him. Reinhart drops onto the same street. Let their shoulders meet for a beat, then lower the camera as they drive forward. Both names fit one moving shot.</td>
+</tr>
+<tr>
+<td>01:13.31 · Together</td>
+<td>Retreat at street level, then slide into profile before James leaps. Use a passing column to reveal Reinhart already racing up the wall. The near head follows her reflection. Keep the horizon level as she clears the jaw so the audience feels the height.</td>
+</tr>
+<tr>
+<td>01:20.75 · Something was wrong</td>
+<td>Stay with the landing. A loose triangular piece of window glass spins through the light. Let it hang, then drift toward the serpent against the falling dust. Its turn is the audience’s first clue.</td>
+</tr>
+<tr>
+<td>01:23.82–01:30.86 · Feeding</td>
+<td>Let the flyers’ white wakes, James’s amber glow and Reinhart’s yellow trail drain into the existing lights on M6’s shared trunk. Follow the glow upward. The side heads rise in sequence. Return to a two-shot when the pair realize what they have done.</td>
+</tr>
+<tr>
+<td>01:31.91–01:35.48 · Collapse and cry</td>
+<td>Frame the team and the shelter together as the wave crosses right to left. Delay the camera jolt until debris reaches the lens. Let the girl’s cry turn Nixon toward the rubble before revealing her yellow coat.</td>
+</tr>
+<tr>
+<td>01:44.63–01:55.03 · Rescue and recognition</td>
+<td>Trace one stream of butterflies around the two figures, keeping the blue ID lanyard visible. Match a single wing at the shelter to the same wing in front of the center head. Hold for its flinch. The two outer heads retreat a beat later.</td>
+</tr>
+<tr>
+<td>02:00.42–02:08.13 · No escape</td>
+<td>One continuous roof-level chase. The two outer necks close across Nixon’s path. The swarm threads their narrowing gap. Carry the camera past him as he reforms, overshoots his footing and rolls. Brake while he struggles to get up.</td>
+</tr>
+<tr>
+<td>02:14.03–02:23.69 · Possible futures</td>
+<td>Lock the roof perspective. Add several thin blue paths over the same scene. Fade all but the path through the loose glass. Push toward Nixon only when he finds it. Use a complete Roblox face swap for recognition.</td>
+</tr>
+<tr>
+<td>02:23.92–02:30.04 · The Butterfly Effect</td>
+<td>Settle on a butterfly resting on Nixon’s solid R6 arm. Hold its wing closure for six frames. Follow the disturbed air to the glass and repeat the earlier glint. Pull wide enough to see the direction reverse and the light race back down the three necks.</td>
+</tr>
+<tr>
+<td>02:30.04–02:31.56 · Return</td>
+<td>Let the central glow buckle inward before the heads fold. Keep the roofline in view as the camera rises. Resolve the luminous butterfly overhead, then give the next line room to breathe.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Review at phone size with sound off.</strong> Can a viewer point to the shelter, see whose energy Vorath absorbed, recognize the same piece of glass twice and explain why a single wing changed the outcome? If a beat is unclear, simplify the frame or extend the reaction before adding a cut.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="motion-study"><div class="overline">09 &nbsp; / &nbsp; Motion comparison</div><h1 id="r6-acting-and-rendering-study">R6 acting and rendering study</h1>
+<p><a href="#animation">R6 notes</a> · <a href="#tools">Tools</a></p>
+<p><strong>13 December 2026</strong> · <a href="roblox-animation-direction/assets/R6%20Motion%20Study.mp4">Watch the eight-second comparison</a> · <a href="roblox-animation-direction/assets/R6%20Motion%20Study.html">Open the interactive study in a browser</a></p>
+<p>An original character hears a floorboard creak. The eyes find the source before the shoulders finish moving. The two views share the same camera, pose keys and 30 fps clock. The left updates every frame. The right holds each pose for two frames. The MP4 is silent and shows normal speed followed by quarter speed. In the interactive version, step between frames 10 and 12 and turn on <strong>Hand path</strong> to inspect the lag.</p>
+<table>
+<thead>
+<tr>
+<th>Frame at 30 fps</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–4</td>
+<td>The cue arrives at 4. Neither foot slides.</td>
+</tr>
+<tr>
+<td>6–8</td>
+<td>A small compression leads into the glance. At 8 the waist still turns slightly away.</td>
+</tr>
+<tr>
+<td>10–12</td>
+<td>At 11 the left version continues rotating. The right still displays 10. Both reach the same target at 12.</td>
+</tr>
+<tr>
+<td>16–18</td>
+<td>The waist goes a little past its resting angle. The right arm finishes later.</td>
+</tr>
+<tr>
+<td>22–47</td>
+<td>The neck compensates as the waist settles, keeping the gaze near the target.</td>
+</tr>
+</tbody>
+</table>
+<p>These timings belong to the exercise. The lead references are <a href="https://youtu.be/eg6COxaPCyo?t=198">Nisky's arm and curve demonstration</a>, <a href="https://youtu.be/EM9u4gIHoRg?t=786">his offset idle</a>, <a href="https://youtu.be/EM9u4gIHoRg?t=1099">his stepped interpolation example</a> and <a href="https://youtu.be/v71G6TCw_0M?t=625">Chester Sampson's moving hold</a>.</p>
+<h2 id="use-this-in-a-scene">Use this in a scene</h2>
+<p>For a group discovery, pick a single person who can see the cue. Set that actor's gaze first. The next actor may see the glance, hear the cue later, or deliberately keep watching something else. Hold the camera until the viewer can identify who noticed. Reframe toward the destination only if the action gives a reason. Check the result in the vertical delivery frame.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="tools"><div class="overline">10 &nbsp; / &nbsp; Pose &amp; render tools</div><h1 id="using-the-animation-tools">Using the animation tools</h1>
+<p>Run these examples from the skill folder, or use absolute script and input paths when working elsewhere. Node 22.18+ runs the JavaScript command line tools without npm packages. The Blender scripts use Blender's own Python. For a selected exposure sheet, planted-point test or projected arc, use <a href="#motion-tools">the motion tools</a>.</p>
+<h2 id="compare-poses-or-inspect-a-loop">Compare poses or inspect a loop</h2>
+<pre><code class="language-powershell">node scripts/pose_track.mjs assets/turn.json --step 2 --csv
+node scripts/pose_track.mjs assets/idle.json
+</code></pre>
+<p>The <a href="roblox-animation-direction/assets/turn.json">turn</a> lasts 48 frames. Frame 4 is an imagined sound cue. On frame 8 the head has begun to turn while the waist is still counterrotating. At frame 12 the gaze catches the target. The waist peaks at 16 and the arm swings through at 18. The neck compensates as the chest settles. Compare frames 10–12 on ones and twos. On twos, output frames 10 and 11 display the same pose. The clip duration stays at 1.6 seconds. Open the <a href="roblox-animation-direction/assets/R6%20Motion%20Study.html">interactive study</a> to see the two versions together.</p>
+<p>The <a href="roblox-animation-direction/assets/idle.json">listening idle</a> lasts 60 frames. The extra key at 60 matches frame 0. The sampler emits 0–59, so a repeat does not double the resting frame. Compare <code>seam.incoming</code> and <code>seam.outgoing</code> for speed or direction changes. Matching values at a seam alone do not guarantee smooth travel.</p>
+<p><strong>Input.</strong> Write an object with <code>fps</code>, <code>frames</code>, optional <code>loop</code>, and <code>channels</code>. Each channel holds increasing <code>[frame, value, outgoingMode]</code> keys from zero. Modes are <code>linear</code> (default), <code>ease</code> (smoothstep) or <code>hold</code>. Supply unwrapped local angles in degrees for names ending in <code>Deg</code>. A rotation from 350° to 370° passes through 360°. Use studs for the sample translations. The sampler handles scalar keys. Blender Bézier handles, constraints, quaternion interpolation and IK need their own evaluation or baking.</p>
+<p><strong>Usage in a shot runner.</strong> Load the track once. Sample against the absolute shot clock so scrubbing and selective rendering give the same pose. Reset the rig once before applying base poses and offsets. For an integer render frame, use the frame number directly to avoid rounding at exposure boundaries.</p>
+<pre><code class="language-js">import { compilePoseTrack } from './scripts/pose_track.mjs'
+const clip = compilePoseTrack(track, { step: 2 })
+function addTurn(rig, localFrame) {
+  const p = clip.sample(localFrame)
+  const radians = Math.PI / 180
+  rig.waist.position.y += p.waistY
+  rig.waist.rotation.y += p.waistYawDeg * radians
+  rig.waist.rotation.z += p.waistRollDeg * radians
+  rig.neck.rotation.y += p.neckYawDeg * radians
+  rig.neck.rotation.x += p.neckPitchDeg * radians
+  rig.shoulder.right.rotation.x += p.rightPitchDeg * radians
+  rig.shoulder.right.rotation.z += p.rightRollDeg * radians
+  rig.shoulder.left.rotation.x += p.leftPitchDeg * radians
+}
+</code></pre>
+<p>This example uses the turn's channel names. Check the target rig's hierarchy, signs, rest rotations and joint limits before applying it. Keep the feet fixed in world space. If the character already has a gesture timed to this cue, choose which layer owns each channel. Check for duplicate accents.</p>
+<h2 id="check-a-blender-scene">Check a Blender scene</h2>
+<pre><code class="language-powershell">$blender = 'C:/Program Files/Blender Foundation/Blender 4.2/blender.exe'
+$report = &amp; $blender -b --factory-startup --disable-autoexec 'scene.blend' --python-exit-code 1 -P scripts/check_scene.py
+if ($LASTEXITCODE -ne 0) { throw 'Scene check failed' }
+$report | Where-Object { $_.StartsWith('{') } | ConvertFrom-Json
+</code></pre>
+<p>Replace the executable and scene paths as needed. The <a href="roblox-animation-direction/scripts/check_scene.py">checker</a> uses the active scene for camera markers, rigs, action users and output settings. It reads image paths throughout the file. Multiple users may be intentional. Verify the affected objects or action slots before changing anything. Animated objects can exist without armatures. A missing image may be unused. An image sequence is checked only at its stored path.</p>
+<p>For one-based inclusive Blender frames, duration is <code>(end - start + 1) / (fps / fps_base)</code>. A local zero-based pose index is <code>frame - shotStart</code> when rates match. For example, frames 47–80 contain 34 samples and local frame 0 is Blender frame 47. A timing in seconds uses <code>seconds * clip.fps</code>. Preserve the project clock when adding a stepped character performance.</p>
+<h2 id="verify-a-png-render-before-mp4-assembly">Verify a PNG render before MP4 assembly</h2>
+<pre><code class="language-powershell">node scripts/check_frames.mjs &quot;frames/shot_####.png&quot; 1 300 30
+</code></pre>
+<p>Use the actual filename pattern, first and last expected frame (inclusive), and fps. The number of hashes is the minimum digit count. The <a href="roblox-animation-direction/scripts/check_frames.mjs">sequence checker</a> groups missing, truncated or checksum-damaged frames into inclusive ranges. It groups valid frames by size, bit depth and PNG color type. Exit 0 means consistent files, 1 means invalid arguments and 2 means inspect the reported frames or format changes. The tool checks chunk structure and checksums. It does not decode pixels, verify audio or guarantee good exposure. Review a decoded export with sound after assembly.</p>
+<h2 id="optional-tools-shown-in-the-lessons">Optional tools shown in the lessons</h2>
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>When it helps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://docs.blender.org/manual/en/4.1/editors/graph_editor/fcurves/modifiers.html">Blender F-Curve modifiers</a></td>
+<td>Use Cycles or Stepped Interpolation on selected channels.</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/16708835782/Blender-Animations-ultimate-edition">Blender Animations Ultimate Edition</a></td>
+<td>Studio side of the clip transfer shown by Nisky. Check that the Blender exporter and Studio importer match.</td>
+</tr>
+<tr>
+<td><a href="https://create.roblox.com/store/asset/4725618216/Moon-Animator-2">Moon Animator 2</a> and <a href="https://create.roblox.com/store/asset/86116556258301/Eclipse-Animator">Eclipse Animator</a></td>
+<td>Optional Studio editors. Check the publisher and existing licenses before deciding to use either.</td>
+</tr>
+<tr>
+<td><a href="https://nisky.gumroad.com/l/ultimater6ikposepack">Nisky's R6IK poses</a></td>
+<td>Optional rig-specific asset pack. A compatible rig can also use individually authored pose assets.</td>
+</tr>
+<tr>
+<td><a href="https://noggi3d.notion.site/3d-anime-guide">Noggi's guide</a></td>
+<td>Reference for stylized lines, shading, compositing and Resolve.</td>
+</tr>
+</tbody>
+</table>
+<p>The local tools run independently of those third-party packs and plugins.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="production"><div class="overline">11 &nbsp; / &nbsp; Effects &amp; delivery</div><h1 id="practical-production-tools">Practical production tools</h1>
+<p>These are local utilities and examples developed for the production. The tools shown by creators are linked separately in <a href="#tools">the software notes</a>. No add-on, paid course, original YouTube upload or application installer is bundled.</p>
+<h2 id="first-test">First test</h2>
+<p>Use a terminal in the <code>roblox-animation-direction</code> folder with Node.js 22.18 or newer. The examples below read local files.</p>
+<pre><code class="language-powershell">node scripts/pose_track.mjs assets/turn.json --step 2 --csv
+node scripts/pose_track.mjs assets/idle.json
+node scripts/review.mjs &quot;assets/R6 Motion Study.mp4&quot; study.jpg &quot;0.2,0.34,0.37,0.4,1.2,3,4,6&quot;
+</code></pre>
+<p>The last command needs FFmpeg on PATH or its executable path in the FFMPEG environment variable. It decodes the movie, prints stream details and flags dark or held sections for review. It writes a new JPEG contact sheet. Use increasing seconds from zero, up to 24 marks, on a constant-frame-rate review file. It rounds to the nearest frame. Choose a new output name for each run. The silent exercise should report no audio. A flagged hold may be deliberate. Check the frame and audio yourself.</p>
+<p>For a 24 fps film, 00:31 is index 744 when the first frame is zero. A Blender timeline starting at 1 places that same sample on frame 745. Always use the actual project rate. For 178 seconds at 24 fps, indices run 0–4271. See <a href="#tools">the original tools guide</a> for the Blender preflight, numbered PNG validation and optional Studio editors.</p>
+<h2 id="r6-movement-test">R6 movement test</h2>
+<ol>
+<li><strong>Run.</strong> Mark the point of contact on the end of a rigid leg. Track it against a paving seam in a locked profile camera. While the foot bears weight, adjust body travel and the hip arc until that contact point stays on the seam. Let the opposite shoulder lead the return. Recheck in the moving camera.</li>
+<li><strong>Jump.</strong> Show the gaze selecting a destination. Lower the root, load the supporting side and extend through takeoff. Keep the airborne path continuous, with horizontal momentum across the apex. Offset the head and arm recovery. Check for floating at the highest point.</li>
+<li><strong>Land.</strong> Mark the frame of contact. Let the body travel down briefly after it, then recover with the face still tracking the target. The rigid leg swings at the hip. Preserve the contact while the torso settles. Add dust and sound at contact. Avoid a second accidental bounce.</li>
+<li><strong>Test the edit.</strong> Watch the complete exchange with the sound off. Can the viewer find the destination, contact and next threat? If a jaw or particle cloud blocks the key pose, move the camera or change timing before cutting away.</li>
+</ol>
+<h2 id="three.js-production-modules">Three.js production modules</h2>
+<p>The six files under <code>scripts/three/</code> are reusable modules from the harbour production. They take Three.js as an argument. Use your own scene, camera, assets and renderer. The project used Three.js r170. These are code examples for integration, with no bundled Three.js runtime or full scene.</p>
+<table>
+<thead>
+<tr>
+<th>Module</th>
+<th>How to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wings.js</td>
+<td>Call makeWings(T, scene) once. Its returned function receives seconds and rows of [x, y, z, size, yaw, pitch, roll, phase, optionalFold]. Angles use radians. Up to 400 butterflies share four draws.</td>
+</tr>
+<tr>
+<td>dust.js</td>
+<td>Call makeDust(T, scene) once. Start each frame with clearDust(heightInPixels). Call dust(actorRoot, colour, secondsSinceDefeat) after updating the pose. Use a non-empty hierarchy of non-indexed triangle meshes. Freeze the pose at contact. The function hides that root from age zero. Reset visibility when scrubbing backwards or reassembling.</td>
+</tr>
+<tr>
+<td>effects.js</td>
+<td>Call makeEffects(T, scene) once. Wrap glow, ring, trail and burst calls between start(seconds) and finish(). Coordinates are world-space arrays.</td>
+</tr>
+<tr>
+<td>lens.js</td>
+<td>Call makeLens(T, renderer, width, height) once. Invoke the returned function with scene, camera, time, focal distance and options. It renders a depth pass, highlight glow and colour grade. Dispose the function’s resources when done.</td>
+</tr>
+<tr>
+<td>surge.js</td>
+<td>Call makeSurge(T, scene) for spray and foam. The returned function accepts time, x, y, z, scale, rise, rage, jaw, flinch and collapse. The named ocean and monster lookups match the project. Replace them to follow a different rig.</td>
+</tr>
+<tr>
+<td>tools.js</td>
+<td>Provides easing, interpolation, bursts, camera aim and wing paths. The tools(t, F) function expects the film context. Supply the functions you use, including mix, smooth, cam, wing, trail and glow.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="a-small-effect-pass">A small effect pass</h3>
+<pre><code class="language-js">import {makeWings} from './scripts/three/wings.js'
+import {makeEffects} from './scripts/three/effects.js'
+
+export function butterflyCue(T, scene) {
+  const wings = makeWings(T, scene)
+  const fx = makeEffects(T, scene)
+  return (seconds, x, y, z) =&gt; {
+    const lift = 0.09 * Math.sin(seconds * 4)
+    fx.start(seconds)
+    wings(seconds, [[x, y + lift, z, 0.8, 0.15, 0, 0.07, 0]])
+    fx.glow([x, y + lift, z], 0x39dfff, 1.6, 0.55)
+    fx.finish()
+  }
+}
+</code></pre>
+<p>Call the returned function before drawing each frame. Position the cue above the flat end of the R6 arm. Test its silhouette against the cheek and subtitle area before adding a swarm.</p>
+<h2 id="finishing-check">Finishing check</h2>
+<p>Compare the old and new shot at the same timestamp. Inspect the cut at real speed, once without sound and once with sound. Check speech against captions, the exact music in-point, impact timing, shadow direction and power colours. Keep the source master and distinguish a test from a completed film. Record the revision and remaining limitations in the handoff.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="sources"><div class="overline">12 &nbsp; / &nbsp; Viewing record</div><h1 id="video-study-14-december-2026">Video study · 14 December 2026</h1>
+<p>The request includes 13 individual links and <a href="https://www.youtube.com/playlist?list=PLwgtr5nTUWNU4mogOUwsc8kUWprt1Luhz">six playlist entries</a>. All 19 IDs are distinct. The playlist includes an edited compilation of earlier material. Its timings differ.</p>
+<p><strong>How to read the record.</strong> The time range is the first to last caption <strong>start</strong> time. It does not measure continuous viewing. For 18 videos the review covered each exported English caption track from first cue to last, with selective visual checks. Automatic captions can misstate control names and numbers. For Noggi, the in-player panel loaded 7,083 timed rows across 42 segments. The study used selected passages, especially the animation chapters. No continuous end-to-end audiovisual review or independent listening pass is claimed. No video copies or transcripts are bundled.</p>
+<h2 id="priority-and-action">Priority and action</h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>English captions</th>
+<th>Visual sample from this review</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://youtu.be/eg6COxaPCyo">Nisky · Full Beginner Guide</a></td>
+<td>Auto 0:00–7:44</td>
+<td>1:23 Dope Sheet, 3:36 arm from above, 4:51 raised arms and a curve above its endpoint, 6:39 Studio importer, 7:22 import window</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/K0N4bBfyzoQ">Round Table · 1</a></td>
+<td>Auto 0:00–24:37</td>
+<td>0:02 pair in gym, 11:15 red rig pose, 20:31 foot control and keys</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/wq4tabhM0J4">Round Table · 2</a></td>
+<td>Auto 0:00–31:32</td>
+<td>Red actor seen from behind with visible foot spacing. Player timing lagged during the seek, so the breakdown times in the lesson notes come from captions.</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/oGL8FHzo-eE">Round Table · 3</a></td>
+<td>Auto 0:00–31:37</td>
+<td>17:52 both actors and the blue head control at Blender frame 14</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/lKykNWzcTn4">Round Table · 4</a></td>
+<td>Auto 0:00–25:58</td>
+<td>Around 7:34 the two torsos overlap in projection during the cleanup pass</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/32_7MWoWMEw">Round Table · Finale</a></td>
+<td>Auto 0:00–30:48</td>
+<td>25:49 two posed figures and separated arm silhouettes</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/KF4xjq_i6l4">Round Table · Full Series</a></td>
+<td>Auto 0:00–1:36:16</td>
+<td>1:16:59 close view on the blue figure with the red figure cropped at left</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/uHvc-ETRR0o">Wimshurst · Part 1</a></td>
+<td>Auto 0:08–19:57</td>
+<td>5:49 tilted selection around a two-character sketch, 16:56 angled figures on a sloped baseline</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/ADGJdnltJkY">Wimshurst · Part 2</a></td>
+<td>Auto 0:14–27:34</td>
+<td>10:31 large right foreground figure against a distant left figure and thirds grid, 23:05 two small figures framed by the landscape</td>
+</tr>
+</tbody>
+</table>
+<p>Start with <a href="#animation">Nisky's workflow</a> and <a href="#action">the two-actor and camera lessons</a>. The earlier claim that the playlist and both directing lessons were inaccessible describes a previous attempt. The <a href="#storyboard">archived storyboard</a> is a production proposal.</p>
+<h2 id="ten-technique-references">Ten technique references</h2>
+<p><a href="#rendering">The ten lessons</a> include the earlier sampled stills, separately from this review. The table below lists caption coverage and the basis of the additional checks. “Unspecified” means the export did not confirm whether the captions were written by hand.</p>
+<table>
+<thead>
+<tr>
+<th>Source in request order</th>
+<th>English captions</th>
+<th>New check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://youtu.be/a_IE40R4xsw">On Mars 3D</a></td>
+<td>Auto 0:00–10:05</td>
+<td>7:55 grey car with three small reference spheres and a separate viewport at left</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/0OVEJVbklV0">Kaizen</a></td>
+<td>Auto 0:00–14:29</td>
+<td>10:29 leaf shadows over a grey form and pots</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/C8YtdC8mxTU">Branch Education</a></td>
+<td>Unspecified 0:00–20:51</td>
+<td>Around 9:01 triangle over a pixel grid</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/E422ZDnk7oo">Hidari Mimi Art</a></td>
+<td>Unspecified 0:04–16:17</td>
+<td>Around 10:22 the painted sphere separates a bright primary source from a circled area on the shadow side</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/vtdczoXVyvQ">Robin Squares</a></td>
+<td>Auto 0:00–34:13</td>
+<td>27:51 side-by-side Fusion views and node graph</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/W07u4S8xJXs">CG Boost</a></td>
+<td>Unspecified 0:00–30:53</td>
+<td>17:21 rough layout with a near red figure and distant blue pair, 22:52 lit comparison with warm window and cool shadows</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Yt9dpgFBPbI">Pau the Hueman</a></td>
+<td>Auto 0:00–21:14</td>
+<td>16:45–16:47 character edge against a dark room with a bright window on the left</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/Qls5oAS6TWM">Kylsonn Batista</a></td>
+<td>Auto 0:00–4:01</td>
+<td>2:50 new Blender workspace, sequence settings from captions</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/v71G6TCw_0M">Chester Sampson</a></td>
+<td>Auto 0:00–12:55</td>
+<td>7:34 midpoint with labeled head and arm lead and opposite arm drag, 10:43 control picker and graph during moving hold</td>
+</tr>
+<tr>
+<td><a href="https://youtu.be/xZWxEoa-Dwk">Noggi</a></td>
+<td>Panel 0:00–15:23:11, selected passages</td>
+<td>5:23:57 rigging title and block comparison around 6:38. Focus on 6:37:58–6:38:51, 6:52:51–6:54:01, 7:18:48–7:20:04, plus sampled shading, environment, outlines, VFX and compositing sections.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="earlier-studies-outside-this-request">Earlier studies outside this request</h2>
+<ul>
+<li><a href="https://www.youtube.com/@NiskyRoblox/videos">Nisky Roblox</a> · The archived study used selected playback, chapter markers and English captions from the eleven regular uploads visible then, including the <a href="https://youtu.be/eg6COxaPCyo">beginner lesson</a>. Shorts and live streams were outside this review. <a href="#animation">R6 notes and examples</a>.</li>
+<li><a href="https://www.youtube.com/@GoodGood3D/videos">GoodGood3D</a> · Five tutorials and 51 Shorts sampled on 14 December 2026. The five tutorials had complete English auto-caption coverage in the review. The Shorts had visual samples. <a href="#goodgood3d-log">All 56 entries</a> and <a href="#goodgood3d">Blender application notes</a>.</li>
+</ul>
+<p>The earlier <a href="https://youtu.be/ozRytG6faQU">duel A</a> and <a href="https://youtu.be/ZngyYA8xXm0">duel B</a> still lack reliable timecoded records. Do not attribute the <a href="#battle-camera">production camera feedback</a> to those videos. Add new evidence in the <a href="roblox-animation-direction/assets/worksheets/video-study.csv">viewing worksheet</a>.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="goodgood3d"><div class="overline">13 &nbsp; / &nbsp; Finishing studies</div><h1 id="blender-finishing-for-the-butterfly-effect">Blender finishing for The Butterfly Effect</h1>
+<p>Use the approved Roblox Studio scene and exported R6 rigs as the source. Preserve the scale, joints, proportions, block arms, studs, textures and face palette. Keep a locked comparison copy of the Studio export. Work on a separate Blender copy. Compare the same pose from the same camera before accepting an effect.</p>
+<h2 id="apply-the-current-brief">Apply the current brief</h2>
+<p>Use the <a href="#director">director’s decisions</a> for the active approval status and format. Nixon is approved for this film. The <a href="#studio">source sheet</a> records the existing Roblox town, castle, docks and M6 base. These exercises describe possible Blender passes. The delivered harbour cut used Studio assets, a Blender serpent rig and Three.js for the final images.</p>
+<h2 id="goodgood3ds-blender-lessons">GoodGood3D’s Blender lessons</h2>
+<p>The <a href="#goodgood3d-log">viewing log</a> records the sampled footage from 56 uploads and the caption coverage of the five long tutorials. The tests below use built-in Blender features. They do not require the creator’s paid project files. These are proposals for the approved Studio export. Treat each as a proposed experiment unless its result was separately verified.</p>
+<h3 id="when-nixon-turns-into-butterflies">When Nixon turns into butterflies</h3>
+<ol>
+<li><strong>Set direction before adding variation.</strong> In <a href="https://www.youtube.com/watch?v=F92IerT4GtA&amp;t=780s">Geometry Nodes, 13:00–22:06</a>, a collection supplies variations along a curve. Align the forward axes and origins of the approved butterfly variants. In Collection Info, separate the children and reset their transforms. In Instance on Points, turn on Pick Instance, then select indices from zero through the number of variants minus one. Use a fixed seed for each butterfly so it keeps its identity throughout the shot.</li>
+<li><strong>Control the speed of the burst.</strong> In <a href="https://www.youtube.com/watch?v=F92IerT4GtA&amp;t=1650s">the timing section, 27:30–39:28</a>, time drives travel and scale through different curves. For a repeating effect, offset the frame per instance, take the remainder over a positive loop length, then divide by the same length. At 24 fps a 24-frame loop lasts one second. Use a steep initial rise for distance, ease it off and taper scale before the reset. For a single rescue, clamp progress at the end instead of looping the swarm back to the rubble.</li>
+<li><strong>Keep the hero butterfly distinct.</strong> The <a href="https://www.youtube.com/shorts/FMcLok_jHVI">swarm demonstration and public description</a> show how to aim varied instances along their own paths. Give the close-up butterfly its own controls. Let the smaller ones cross in front and behind, with the sharpest outline where Nixon was looking. Check the pose against a plain background before adding glow.</li>
+<li><strong>Keep control changes local.</strong> The <a href="https://www.youtube.com/watch?v=AVKG7uFFI3s&amp;t=425s">wing rig lesson, 7:05–12:21</a> tests hierarchy and deformation before linking local rotations. For a rigid Roblox butterfly, test the open and shut positions around the existing wing roots. Link their mirrored motion to a single flap control if needed. The tutorial’s simulated dragon membrane would alter a rigid wing. Skip it and keep all wing controls separate from the actors.</li>
+</ol>
+<h3 id="when-the-sea-recedes">When the sea recedes</h3>
+<ul>
+<li><strong>Waterline.</strong> <a href="https://www.youtube.com/watch?v=41GFNy8KgvA&amp;t=1008s">Terrain, 16:48–21:24</a> separates the extent of a depression from the material that reads as water. On a copy of the approved shoreline, use one broad mask for the basin and a narrower one for the wet edge. Leave stilts, stairs and contact surfaces in place. Check the dry and wet extremes with the same camera. If a wet patch crawls up a steep bank, inspect the <a href="https://www.youtube.com/watch?v=41GFNy8KgvA&amp;t=1497s">slope mask, 24:57</a>.</li>
+<li><strong>Damage.</strong> In the <a href="https://www.youtube.com/shorts/OR0gBaASMAA">destruction Short</a>, moving the affected region preserves the building around it. Mark only the existing roof or wall parts within the impact area. Freeze the rest. Keep an unobstructed gap where the audience first sees the girl.</li>
+<li><strong>Wear and signage.</strong> <a href="https://www.youtube.com/watch?v=6uoH5i4Rfos&amp;t=41s">Texturing, 0:41–5:23</a> checks UVs and material ownership first. In <a href="https://www.youtube.com/watch?v=6uoH5i4Rfos&amp;t=856s">the edge-wear section, 14:16</a>, separate paint layers preserve the underlying color. Keep optional salt stains off faces, clothes and signs. Save the overlay separately and compare it on and off at phone size.</li>
+</ul>
+<h3 id="when-the-chosen-future-lights-up">When the chosen future lights up</h3>
+<p>The <a href="https://www.youtube.com/watch?v=9nJyk1-8g9s&amp;t=256s">projection lesson, 4:16</a> uses a resampled curve and Raycast to find the visible contact line on uneven geometry. Test a glow crossing the steps. Limit the target collection to the approved scenery, exclude the actors and hide missed hits. Keep the source on the butterfly. The <a href="https://www.youtube.com/watch?v=9nJyk1-8g9s&amp;t=1286s">emission pass, 21:26–24:22</a> separates the narrow bright contact from the broader light. The contact should remain readable with bloom disabled. Restore only enough bloom to separate the thread from the surroundings.</p>
+<h3 id="performance-and-the-portrait-camera">Performance and the portrait camera</h3>
+<p>Compare the <a href="https://www.youtube.com/shorts/SWTTQBO6-BU">held walking pose</a> and <a href="https://www.youtube.com/shorts/SxMyKzJiScY">skater poses</a> at the same phone size. The useful information is the gap between limbs, head direction and prop position. For Nixon, turn the head first, shift the torso to support the next step, then change the rigid arm angle. Choose a complete face image at the change of thought. Check that the near arm does not cover the face. Match the gait against a fixed side camera first. Add the portrait camera move after foot contact reads cleanly.</p>
+<h2 id="companion-reading-and-production-checks">Companion reading and production checks</h2>
+<h3 id="butterflies">Butterflies</h3>
+<p><a href="https://www.reddit.com/r/blenderTutorials/comments/1uthedn/swarm_animation_with_geo_nodes/">Swarm post</a>. Vary the phase and travel speed of stable points. Animate noise using scene time. Compare a point’s current location to its location one or two frames earlier to find the direction of travel. Align the insect’s forward axis with that vector. Choose between several NLA flap loops so the insects do not beat in unison.</p>
+<p>For the rescue, give the swarm one clear arc from the collapsed shelter to the steps. Reduce offsets as the cloud crosses the opening. At a pause, keep the previous orientation if the vector approaches zero. Key the single butterfly in the close-up separately and time its wingbeat to the approved narration and sound cue.</p>
+<h3 id="planted-strides">Planted strides</h3>
+<p><a href="https://www.reddit.com/r/blenderTutorials/comments/1u943hb/feet_slipping_mocap_correction/">Foot slip post</a>. The source and target hip positions and effective limb lengths determine whether motion retargeting keeps the feet planted. Check this before adjusting the rest pose.</p>
+<p>For R6, adapt the reference motion to the fixed Roblox rig. During each planted interval, track the contact corner of the rigid foot in world space. Correct root travel and hip rotation. Check the result at normal speed in a locked side view before adding camera movement.</p>
+<h3 id="light-and-trails">Light and trails</h3>
+<p><a href="https://www.reddit.com/r/blender/comments/1wkvbzm/stylized_effects_in_geo_nodes_and_shader_editor/">Stylized effects</a>. Layer small, distinct materials. A moving Mapping offset can move a Noise or Voronoi pattern across the surface. Test silhouette, core light and edge breakup separately. Keep the face decal, dark glasses and sleeve edges readable.</p>
+<p><a href="https://www.reddit.com/r/blender/comments/1rnab40/simple_curve_flow_with_geo_nodes/">Curve flow</a>. A wrapped parameter on Sample Curve can move points along a path. Vary the point offsets, then taper the visible density near the end so the return to zero cannot be seen. Use one strong path for the chosen future and put weaker branches behind Nixon.</p>
+<p><a href="https://www.reddit.com/r/blenderTutorials/comments/1qyey5k/realtime_smoke_trail/">Smoke trail</a>. Animate the visible curve length, vary its offset along the spline and aim smoke cards at the camera. Use on distant impacts. Check that none of the cards crosses a foreground face or flattens the entire town into fog.</p>
+<h3 id="harbor-buildings">Harbor buildings</h3>
+<p><a href="https://blenderartists.org/t/shanty-building/1641164">Shanty building notes</a>. GoodGood describes a modular environment with low-poly dressing and shared textures. Here the approved Roblox buildings supply the architecture. Reuse their existing textures, signs and props. Keep details readable at portrait size. For damage, move existing Studio parts in groups and preserve the source model as an intact reference.</p>
+<a class="up" href="#start">Back to start ↑</a></section><section id="goodgood3d-log"><div class="overline">14 &nbsp; / &nbsp; Earlier viewing log</div><h1 id="goodgood3d-viewing-log">GoodGood3D viewing log</h1>
+<p><a href="https://www.youtube.com/@GoodGood3D/videos">Videos</a> · <a href="https://www.youtube.com/@GoodGood3D/shorts">Shorts</a></p>
+<p>The channel displayed 56 public uploads on 14 December 2026. I sampled the picture in all five tutorials and all 51 Shorts. The review also covered the complete English auto-captions available for the five tutorials. The Shorts had no equivalent transcript option in the player I used. I did not watch every second. Topic names are shortened for readability.</p>
+<p>The first five rows show approximate player times. The remaining rows show rounded positions on the Shorts progress bar. A link in the last column points to separate material from the creator. See the <a href="#goodgood3d">Blender notes for The Butterfly Effect</a> for the proposed film tests.</p>
+<table>
+<thead>
+<tr>
+<th>No.</th>
+<th>Topic</th>
+<th>Format</th>
+<th>Footage reviewed</th>
+<th>Related reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://www.youtube.com/watch?v=9nJyk1-8g9s">Sci-fi beam effect with Geometry Nodes</a></td>
+<td>25:42</td>
+<td>2:00, 2:05, 2:11, 2:13, 12:51, 17:59, 23:08, 24:22 · Curve endpoints to a projected mesh, named attributes, bloom and time-varying emission. Full caption review through 25:35.</td>
+<td></td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://www.youtube.com/watch?v=41GFNy8KgvA">Terrain with Geometry Nodes</a></td>
+<td>33:36</td>
+<td>3:22, 10:05, 16:48, 23:31, 30:14 · Painted vertex groups, displacement, slope vectors and a ramp separating banks and water. Full caption review through 33:34.</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://www.youtube.com/watch?v=6uoH5i4Rfos">Texturing in Blender</a></td>
+<td>20:48</td>
+<td>2:05, 6:15, 10:24, 14:34, 18:44 · UV layout, alpha mixing, projected stencil wear and fine decals on a panel. Full caption review through 20:47.</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://www.youtube.com/watch?v=AVKG7uFFI3s">Wing rig</a></td>
+<td>13:53</td>
+<td>1:24, 2:47, 5:33, 6:57, 8:20, 11:06, 12:29 · Membrane grid, support ribs, rig hierarchy, local rotation constraints and control shapes. Full caption review through 13:46.</td>
+<td></td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://www.youtube.com/watch?v=F92IerT4GtA">Getting started with Geometry Nodes</a></td>
+<td>46:39</td>
+<td>4:40, 9:20, 14:00, 18:40, 23:20, 27:59, 32:39, 37:19, 41:59 · Shape variants, palette ramp, instancing, tangent alignment, frame time, easing and variable offsets. Full caption review through 46:33.</td>
+<td></td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://www.youtube.com/shorts/81UC5vppsM0">Stylized effects in Geometry Nodes and the Shader Editor</a></td>
+<td>Short</td>
+<td>29%, 37%, 67%, 80% · Hemisphere emission changes to a broken pattern, then a spiral mask wraps across the shape.</td>
+<td><a href="https://www.reddit.com/r/blender/comments/1wkvbzm/stylized_effects_in_geo_nodes_and_shader_editor/">Creator post</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://www.youtube.com/shorts/-pBewuSMVkY">Motion capture correction add-on</a></td>
+<td>Short</td>
+<td>16%, 45%, 59%, 84% · Correction range and bake controls, a cart contact and an arc around the moving figure.</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://www.youtube.com/shorts/FMcLok_jHVI">Swarm motion</a></td>
+<td>Short</td>
+<td>8%, 14%, 36%, 52%, 72%, 79%, 90%, 96% · One point becomes a field. Six source butterflies feed Instance on Points. Direction comes from a vector difference. Foreground wings fall out of focus in the sky shot. Also read the full public description.</td>
+<td><a href="https://www.reddit.com/r/blenderTutorials/comments/1uthedn/swarm_animation_with_geo_nodes/">Creator post</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://www.youtube.com/shorts/jefITUAN3Vw">Live retargeting and mocap</a></td>
+<td>Short</td>
+<td>12%, 28%, 53%, 79% · Rest position and paired joints shown in profile before returning to the character.</td>
+<td><a href="https://www.reddit.com/r/blenderTutorials/comments/1u943hb/feet_slipping_mocap_correction/">Creator post</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://www.youtube.com/shorts/922FpGunDNQ">Texture atlases</a></td>
+<td>Short</td>
+<td>10%, 48%, 91% · Shanty, draped fabric over a grid and worn bars on a gate.</td>
+<td><a href="https://blenderartists.org/t/shanty-building/1641164">Creator post</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://www.youtube.com/shorts/hkxMfgwD40o">Efficient procedural textures</a></td>
+<td>Short</td>
+<td>10%, 48%, 91% · Chains, texture mapping and a randomization control on an assembly of cubes.</td>
+<td></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://www.youtube.com/shorts/NStTBJrDu4A">Curve flow</a></td>
+<td>Short</td>
+<td>10%, 48%, 91% · Loose leaves, a point path and a time-driven vector rotation.</td>
+<td><a href="https://www.reddit.com/r/blender/comments/1rnab40/simple_curve_flow_with_geo_nodes/">Creator post</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://www.youtube.com/shorts/Ahq13-q7rc8">Billboard smoke trails</a></td>
+<td>Short</td>
+<td>10%, 48%, 91% · A curve with an uneven path becomes a smoky, glowing trail.</td>
+<td><a href="https://www.reddit.com/r/blenderTutorials/comments/1qyey5k/realtime_smoke_trail/">Creator post</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://www.youtube.com/shorts/ZHgP1tlBZ00">Vertex groups and texture painting</a></td>
+<td>Short</td>
+<td>10%, 48%, 86% · A weight mask, slope controls and the finished rocky patch.</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="https://www.youtube.com/shorts/Tdprgno9CK8">Surface scattering</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · The same curve follows the ground through Geometry Proximity. The debris collection changes to a narrow grass strip.</td>
+<td></td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="https://www.youtube.com/shorts/FlifWg2N8Oo">Sci-fi prop scans</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Modular road patch and separate piles of rubble shown at different distances.</td>
+<td></td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="https://www.youtube.com/shorts/iXCdu9oaHm4">Screen animation tutorial</a></td>
+<td>Short</td>
+<td>10%, 41%, 89% · Offset lines build a glowing ridged display beside the smaller status graphics.</td>
+<td></td>
+</tr>
+<tr>
+<td>18</td>
+<td><a href="https://www.youtube.com/shorts/maUQ9qDfJIw">Quick wing rig</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Linked pivot controls fold the membrane. Keep the wing controls independent of the actor.</td>
+<td></td>
+</tr>
+<tr>
+<td>19</td>
+<td><a href="https://www.youtube.com/shorts/Xb2JHxnBMwA">Decals and texturing preview</a></td>
+<td>Short</td>
+<td>10%, 52%, 91% · Close-up of rough edge wear and a surface marking on a rigid robot panel.</td>
+<td></td>
+</tr>
+<tr>
+<td>20</td>
+<td><a href="https://www.youtube.com/shorts/ze3wM-4Iwx0">Sci-fi light effect</a></td>
+<td>Short</td>
+<td>1%, 51%, 88% · Glowing orb composition followed by an angular curve and a Ping-Pong node.</td>
+<td></td>
+</tr>
+<tr>
+<td>21</td>
+<td><a href="https://www.youtube.com/shorts/UJe7K9YsOmg">Screen animation</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · A four-frame Snap interval steps the luminous icon display.</td>
+<td></td>
+</tr>
+<tr>
+<td>22</td>
+<td><a href="https://www.youtube.com/shorts/umxHQ-8w5Yk">Rigify retargeting</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Dense joint rig and facial controls. Exclude these from the R6 actors.</td>
+<td></td>
+</tr>
+<tr>
+<td>23</td>
+<td><a href="https://www.youtube.com/shorts/6SyXB_lEd7Q">RealityScan assets</a></td>
+<td>Short</td>
+<td>1%, 41%, 88% · A small outdoor assembly, reconstruction overlay and separate scanned props in a library.</td>
+<td></td>
+</tr>
+<tr>
+<td>24</td>
+<td><a href="https://www.youtube.com/shorts/tabH0NBccVY">Procedural organic growth</a></td>
+<td>Short</td>
+<td>10%, 41%, 78% · Surface-drawn input, one-sided growth and a geometry attribute selector.</td>
+<td></td>
+</tr>
+<tr>
+<td>25</td>
+<td><a href="https://www.youtube.com/shorts/Sw0T5963DYo">Brick wall</a></td>
+<td>Short</td>
+<td>10%, 41%, 88% · Vertex and face points give staggered rows. Noise breaks the uniformity of the wall.</td>
+<td></td>
+</tr>
+<tr>
+<td>26</td>
+<td><a href="https://www.youtube.com/shorts/eJbbRmFAA14">MetaHuman workflow</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Face controls and surface shader details shown on a realistic character. Excluded from R6.</td>
+<td></td>
+</tr>
+<tr>
+<td>27</td>
+<td><a href="https://www.youtube.com/shorts/FuOGgVSlh4M">Footprints</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Raycast and stored attributes inside a simulation leave a contact history on the ground.</td>
+<td></td>
+</tr>
+<tr>
+<td>28</td>
+<td><a href="https://www.youtube.com/shorts/OR0gBaASMAA">Building destruction</a></td>
+<td>Short</td>
+<td>10%, 51%, 90% · A spherical control removes a localized region while neighboring floors remain readable.</td>
+<td></td>
+</tr>
+<tr>
+<td>29</td>
+<td><a href="https://www.youtube.com/shorts/KNF303j9hek">Photo scans</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · The same stairs appear textured, as a dense wireframe, and beside the material library.</td>
+<td></td>
+</tr>
+<tr>
+<td>30</td>
+<td><a href="https://www.youtube.com/shorts/8LEJIDv-4QM">Vines</a></td>
+<td>Short</td>
+<td>10%, 51%, 78% · A branching path becomes a mesh and carries leaf instances with a profile curve.</td>
+<td></td>
+</tr>
+<tr>
+<td>31</td>
+<td><a href="https://www.youtube.com/shorts/M-NJLtwAINg">Terrain painting and material blending</a></td>
+<td>Short</td>
+<td>10%, 41%, 88% · The ground mix uses a named attribute and layered materials.</td>
+<td></td>
+</tr>
+<tr>
+<td>32</td>
+<td><a href="https://www.youtube.com/shorts/w3Gq3CeJUhs">Particle effects</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Icosphere to noise-shaped point cloud. Attributes continue into the material.</td>
+<td></td>
+</tr>
+<tr>
+<td>33</td>
+<td><a href="https://www.youtube.com/shorts/fBMNokV_bhk">Decal placement</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · UV setup, color mix and painted surface wear.</td>
+<td></td>
+</tr>
+<tr>
+<td>34</td>
+<td><a href="https://www.youtube.com/shorts/krPBH2v-uK0">Looping animation</a></td>
+<td>Short</td>
+<td>10%, 51%, 78% · Scene Time runs through Truncated Modulo, Map Range and a Float Curve to loop ball motion.</td>
+<td></td>
+</tr>
+<tr>
+<td>35</td>
+<td><a href="https://www.youtube.com/shorts/iReHSwkdvQo">Cable motion</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · Cables with a cloth modifier hang between anchors. Guides control the spread of the bundle.</td>
+<td></td>
+</tr>
+<tr>
+<td>36</td>
+<td><a href="https://www.youtube.com/shorts/HcVhY0SC6Bw">Floating dust</a></td>
+<td>Short</td>
+<td>10%, 41%, 88% · Points in a volume respond to noise driven by Scene Time. Density and size are exposed.</td>
+<td></td>
+</tr>
+<tr>
+<td>37</td>
+<td><a href="https://www.youtube.com/shorts/iKa3QZWOJF8">Background characters</a></td>
+<td>Short</td>
+<td>10%, 41%, 88% · An image-to-3D panel exports GLB for a background figure. Exclude this workflow and use Studio actors.</td>
+<td></td>
+</tr>
+<tr>
+<td>38</td>
+<td><a href="https://www.youtube.com/shorts/mx8rhFmmv7Y">Grass</a></td>
+<td>Short</td>
+<td>1%, 51%, 88% · Mask, length and randomization controls appear alongside a lit patch.</td>
+<td></td>
+</tr>
+<tr>
+<td>39</td>
+<td><a href="https://www.youtube.com/shorts/zLoYe_MDdEE">Rain</a></td>
+<td>Short</td>
+<td>1%, 51%, 88% · Falling particles, impact spots on wet tiles and contrasting side lights.</td>
+<td></td>
+</tr>
+<tr>
+<td>40</td>
+<td><a href="https://www.youtube.com/shorts/ovI1RRn5_Qk">Wing rigging technique</a></td>
+<td>Short</td>
+<td>10%, 51%, 78% · Automatic weights attach the membrane to an armature. A rib moves with the control.</td>
+<td></td>
+</tr>
+<tr>
+<td>41</td>
+<td><a href="https://www.youtube.com/shorts/jC5jDxNyXb0">Texture brushes</a></td>
+<td>Short</td>
+<td>1%, 52%, 78% · An orthographic camera above sculpted geometry and its grayscale depth pattern.</td>
+<td></td>
+</tr>
+<tr>
+<td>42</td>
+<td><a href="https://www.youtube.com/shorts/P5mlAHsZarY">Gizmos and custom controls</a></td>
+<td>Short</td>
+<td>10%, 41%, 88% · A linear gizmo controls extrusion. On-screen dials expose spread, flare, animation, density and seed.</td>
+<td></td>
+</tr>
+<tr>
+<td>43</td>
+<td><a href="https://www.youtube.com/shorts/tEURjQq0j6c">CRT television</a></td>
+<td>Short</td>
+<td>13%, 53%, 90% · The glowing shapes converge on the TV as the view changes from its side to a distant front view.</td>
+<td></td>
+</tr>
+<tr>
+<td>44</td>
+<td><a href="https://www.youtube.com/shorts/SxMyKzJiScY">Cinematic shorts</a></td>
+<td>Short</td>
+<td>3%, 52%, 89% · The skater looks down and then up. A shift in the prop angle changes the silhouette.</td>
+<td></td>
+</tr>
+<tr>
+<td>45</td>
+<td><a href="https://www.youtube.com/shorts/GkYbPXPCPX8">Simple animation</a></td>
+<td>Short</td>
+<td>1%, 51%, 88% · Colorful rays around a TV, with Glare feeding Lens Distortion in the compositor.</td>
+<td></td>
+</tr>
+<tr>
+<td>46</td>
+<td><a href="https://www.youtube.com/shorts/_iEW2sH4DnI">Rokoko workflow</a></td>
+<td>Short</td>
+<td>14%, 53%, 90% · The pose shifts from a lowered arm to a thinking gesture. The prop stays on the other side.</td>
+<td></td>
+</tr>
+<tr>
+<td>47</td>
+<td><a href="https://www.youtube.com/shorts/W-H9HIUP4bw">Skate park scan</a></td>
+<td>Short</td>
+<td>12%, 53%, 91% · A low-angle light reveals the ramps in gray before the textured version appears.</td>
+<td></td>
+</tr>
+<tr>
+<td>48</td>
+<td><a href="https://www.youtube.com/shorts/bPo67qfb0Ow">Skate park in 3D</a></td>
+<td>Short</td>
+<td>1%, 50%, 88% · The overhead footprint resolves into a close look at the central divider and painted ramps.</td>
+<td></td>
+</tr>
+<tr>
+<td>49</td>
+<td><a href="https://www.youtube.com/shorts/wBmhRYyCYEQ">Full skate park scan</a></td>
+<td>Short</td>
+<td>4%, 53%, 90% · Drone at ground level and a view following the concrete divider.</td>
+<td></td>
+</tr>
+<tr>
+<td>50</td>
+<td><a href="https://www.youtube.com/shorts/a5Hsq-u0crU">Speaker modeling</a></td>
+<td>Short</td>
+<td>10%, 51%, 88% · A rounded opening in a quad grid, then worn side panels, labels and a finished speaker.</td>
+<td></td>
+</tr>
+<tr>
+<td>51</td>
+<td><a href="https://www.youtube.com/shorts/SWTTQBO6-BU">Walking pose</a></td>
+<td>Short</td>
+<td>16%, 54%, 91% · A held stride in profile, three-quarter and gray views. The cup and bag stay apart in silhouette.</td>
+<td></td>
+</tr>
+<tr>
+<td>52</td>
+<td><a href="https://www.youtube.com/shorts/Sc8Q_B5bAdI">Plastic cup modeling</a></td>
+<td>Short</td>
+<td>10%, 41%, 88% · Mapping and the UV strip for the label, followed by supporting loops around a bend.</td>
+<td></td>
+</tr>
+<tr>
+<td>53</td>
+<td><a href="https://www.youtube.com/shorts/YvM-pEk_9tE">Plastic cup study</a></td>
+<td>Short</td>
+<td>14%, 53%, 90% · Wireframe, solid color with droplets, then the finished cup with lettering.</td>
+<td></td>
+</tr>
+<tr>
+<td>54</td>
+<td><a href="https://www.youtube.com/shorts/Hf42kfu2R8c">Return to Blender</a></td>
+<td>Short</td>
+<td>3%, 54%, 91% · Bright wedges between a TV and seated player draw the eye toward the shared action.</td>
+<td></td>
+</tr>
+<tr>
+<td>55</td>
+<td><a href="https://www.youtube.com/shorts/fQDgChItZ00">Wardrobe before modeling</a></td>
+<td>Short</td>
+<td>10%, 41%, 78% · Several clothing options shown on the same character against a constant background.</td>
+<td></td>
+</tr>
+<tr>
+<td>56</td>
+<td><a href="https://www.youtube.com/shorts/WutJ7hjjXoQ">Character reveal</a></td>
+<td>Short</td>
+<td>12%, 54%, 91% · Frontal head study with warm glowing eyes, a cyan rim and a two-color backdrop.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<a class="up" href="#start">Back to start ↑</a></section></article></main></body></html>

@@ -1,0 +1,172 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2024-07-18T23:53:56.257293",
+  "embedUrl": "https://sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/embed",
+  "faceCount": 4678,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 10,
+  "name": "Water Column",
+  "publishedAt": "2024-07-19T00:11:55.490517",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "soviet",
+      "slug": "soviet",
+      "uri": "https://api.sketchfab.com/v3/tags/soviet"
+    },
+    {
+      "name": "column",
+      "slug": "column",
+      "uri": "https://api.sketchfab.com/v3/tags/column"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "gameasset",
+      "slug": "gameasset",
+      "uri": "https://api.sketchfab.com/v3/tags/gameasset"
+    },
+    {
+      "name": "gameready",
+      "slug": "gameready",
+      "uri": "https://api.sketchfab.com/v3/tags/gameready"
+    },
+    {
+      "name": "watercolumn",
+      "slug": "watercolumn",
+      "uri": "https://api.sketchfab.com/v3/tags/watercolumn"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "95467d7aaf2f4fb7a2d1c374d9ea564d",
+        "width": 64,
+        "height": 36,
+        "size": 876,
+        "url": "https://media.sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/thumbnails/18d9b3cee7da48109e7fa1f71b76f45a/49c7fcace5ae4bbe98d5d570feb153c9.jpeg"
+      },
+      {
+        "uid": "f783946666bc4fa8a35e0826e666b8d5",
+        "width": 256,
+        "height": 144,
+        "size": 2582,
+        "url": "https://media.sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/thumbnails/18d9b3cee7da48109e7fa1f71b76f45a/0487aa6a170d48538dc90adb35073f18.jpeg"
+      },
+      {
+        "uid": "7522d8d133394d699cb4e76004477bae",
+        "width": 720,
+        "height": 405,
+        "size": 10901,
+        "url": "https://media.sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/thumbnails/18d9b3cee7da48109e7fa1f71b76f45a/09b2e082b1fe4121998b89aa50e3bff8.jpeg"
+      },
+      {
+        "uid": "9813c3a660ec40bc938ef7a3d6a41044",
+        "width": 1024,
+        "height": 576,
+        "size": 19394,
+        "url": "https://media.sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/thumbnails/18d9b3cee7da48109e7fa1f71b76f45a/2e7f25b636034e6798c3b233e0bd2402.jpeg"
+      },
+      {
+        "uid": "7655553054ec42e491d20495720896a2",
+        "width": 1920,
+        "height": 1080,
+        "size": 65171,
+        "url": "https://media.sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/thumbnails/18d9b3cee7da48109e7fa1f71b76f45a/ff62fb99f4f444f3bce422f805a91f34.jpeg"
+      }
+    ]
+  },
+  "uid": "d3633632519c47e48aae1f2d2a70be3c",
+  "uri": "https://api.sketchfab.com/v3/models/d3633632519c47e48aae1f2d2a70be3c",
+  "user": {
+    "uid": "eb688594975d47e2b2aaa78c84efe3be",
+    "username": "ingibitorfgb",
+    "displayName": "ingibitorfgb",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/ingibitorfgb",
+    "avatar": {
+      "uid": "33f4e3cc219d4248b49f1ae5abb41781",
+      "uri": "https://api.sketchfab.com/v3/avatars/33f4e3cc219d4248b49f1ae5abb41781",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2603,
+          "url": "https://media.sketchfab.com/avatars/33f4e3cc219d4248b49f1ae5abb41781/2bfe94fcdb32469fb6ab6e78bd948384.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2348,
+          "url": "https://media.sketchfab.com/avatars/33f4e3cc219d4248b49f1ae5abb41781/566a52b0afdd4ce68cdb7311cc22a505.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1273,
+          "url": "https://media.sketchfab.com/avatars/33f4e3cc219d4248b49f1ae5abb41781/94f183fb77e844c388c3925c83b0e99d.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 958,
+          "url": "https://media.sketchfab.com/avatars/33f4e3cc219d4248b49f1ae5abb41781/8205495db9364306942a279f73ba5a3f.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/eb688594975d47e2b2aaa78c84efe3be"
+  },
+  "vertexCount": 2546,
+  "viewCount": 482,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-column-d3633632519c47e48aae1f2d2a70be3c",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "An old Soviet-era water column, I took one colorless photo each.",
+  "price": null,
+  "downloadCount": 119,
+  "editorUrl": "https://sketchfab.com/models/d3633632519c47e48aae1f2d2a70be3c/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-07-19T00:17:36.005584",
+  "pbrType": "metalness",
+  "textureCount": 5,
+  "materialCount": 1
+}

@@ -1,0 +1,3609 @@
+{
+  "profiles": {
+    "harbour": {
+      "aliases": [
+        "harbor",
+        "Butterfly Effect",
+        "The Butterfly Effect",
+        "Leviathan",
+        "Vorath",
+        "Sea Dweller",
+        "Eagles Castle",
+        "Studio Cast",
+        "harbour cut",
+        "M6",
+        "Butterfly Sample",
+        "Azhdaha",
+        "Dahaka"
+      ],
+      "style": "Use verified Studio R6 cast and transferred Roblox scenery. Match the approved glasses and blue lanyard on Nixon. Keep six rigid parts, solid arm ends, full decal swaps and still mouths. Preserve the skyline. Verify the cut before selecting Vorath. The Full Moon M6 rig has three heads. Butterfly Sample uses the single-headed Azhdaha.",
+      "references": [
+        "Campus Animation/Roblox Asset Review/Film/Film notes.md",
+        "roblox-animation-direction/references/director.md",
+        "roblox-animation-direction/references/studio.md",
+        "Campus Animation/Roblox Asset Review/Studio Cast/Nixon.png",
+        "roblox-animation-direction/assets/Harbour.jpg",
+        "Campus Animation/Roblox Asset Review/Film/Leviathan - Story frames.jpg"
+      ]
+    },
+    "campus": {
+      "aliases": [
+        "Pagoda",
+        "The Pagoda Rule",
+        "Pagoda After 1 AM",
+        "JR Studio",
+        "Global Comms",
+        "JemBlox",
+        "Nathan",
+        "Engineering Major",
+        "Locked In",
+        "John",
+        "Finals Week",
+        "RC4",
+        "RC-4",
+        "ZIBS",
+        "Club OM"
+      ],
+      "style": "Use existing campus sets and cast. Match retro Roblox plastic BrickColors, studs, R6 bodies, catalog hair, classic whole-face expressions and default sky. Keep mouths still. Preserve approved tiles and anchors. Never invent a likeness or substitute procedural hair.",
+      "references": [
+        "Campus Animation/Systems/Canon - Look Rules.md",
+        "Campus Animation/Asset Index.md",
+        "Campus Animation/Assets/Characters/Cast Roster.md",
+        "Campus Animation/Assets/Backgrounds/Backgrounds Index.md",
+        "Campus Animation/Systems/Background Texture Pipeline.md",
+        "Campus Animation/Assets/Characters/Face Kits.md",
+        "Campus Animation/_Work/texture_bg/previews/overview_a.jpg",
+        "Campus Animation/Preview - Style Test T1.md"
+      ]
+    },
+    "red-tide": {
+      "aliases": [
+        "Red Tide",
+        "Butterfly Redo",
+        "Butterfly Red Tide"
+      ],
+      "style": "Use the separate Red Tide source folder. Keep Studio R6 silhouettes and whole face swaps. Preserve Nixon’s teal jacket and blue ID, the girl’s yellow coat, the red sky and the single-headed Azhdaha. Reuse the Studio blue butterfly and hold substitutions for the owner.",
+      "references": [
+        "asset-manager/Butterfly Redo/README.md",
+        "asset-manager/Butterfly Redo/reference/leads.png",
+        "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg",
+        "asset-manager/Butterfly Redo/reference/red-tide-0500.jpg"
+      ]
+    }
+  },
+  "assets": [
+    {
+      "profile": "harbour",
+      "name": "Nixon",
+      "aliases": [
+        "approved Nixon",
+        "Nixon UGC R6",
+        "adult Nixon",
+        "Nixon glasses"
+      ],
+      "kind": "character",
+      "status": "approved",
+      "path": "Campus Animation/Roblox Asset Review/Studio Cast/Nixon - UGC R6.rbxm",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/Film notes.md",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/Nixon.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle20_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js",
+        "Campus Animation/Roblox Asset Review/Studio Cast/faces.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle16_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle13_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle10_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle7_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle4_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle1_diff.png"
+      ],
+      "note": "Use actor(1) in rig.js, Nixon at cast/studio.json[0]. Match the approved UGC views with black glasses, teal jacket and blue school ID lanyard. Keep the full face swaps. Young Nixon and campus Nixon have different rigs."
+    },
+    {
+      "profile": "harbour",
+      "name": "James",
+      "aliases": [
+        "James R6",
+        "James hero"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle26_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select James in cast/studio.json, roster 2. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Reinhart",
+      "aliases": [
+        "Reinhardt"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle30_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Reinhart in cast/studio.json, roster 3. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Eagle student",
+      "aliases": [
+        "eagle warrior",
+        "eagle hero"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle27_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Eagle student in cast/studio.json, roster 4. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Girl",
+      "aliases": [
+        "girl R6"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle25_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Girl in cast/studio.json, roster 5. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Mother",
+      "aliases": [
+        "mom",
+        "mum"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle23_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Mother in cast/studio.json, roster 6. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Young Nixon",
+      "aliases": [
+        "child Nixon",
+        "Nixon kid",
+        "Nixon young"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Studio Cast/Young Nixon - UGC R6.rbxm",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle19_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Young Nixon in cast/studio.json, roster 7. Separate child role, scale 0.69. Never stand in for the adult."
+    },
+    {
+      "profile": "harbour",
+      "name": "Hooded hero",
+      "aliases": [
+        "hooded warrior"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle35_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Hooded hero in cast/studio.json, roster 8. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Historian",
+      "aliases": [
+        "history scholar"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle29_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Historian in cast/studio.json, roster 9. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Instructor",
+      "aliases": [
+        "teacher"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle37_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Instructor in cast/studio.json, roster 10. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Driver",
+      "aliases": [
+        "truck driver"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle36_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Driver in cast/studio.json, roster 11. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Vendor",
+      "aliases": [
+        "merchant"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle34_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Vendor in cast/studio.json, roster 12. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Harbor worker",
+      "aliases": [
+        "harbour worker",
+        "dock worker"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle32_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Harbor worker in cast/studio.json, roster 13. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Child",
+      "aliases": [
+        "child R6",
+        "kid"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle31_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/rig.js"
+      ],
+      "note": "Select Child in cast/studio.json, roster 14. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+    },
+    {
+      "profile": "harbour",
+      "name": "Harbour Studio cast",
+      "aliases": [
+        "cast",
+        "roster",
+        "Studio export",
+        "R6 cast",
+        "all characters",
+        "14 actors"
+      ],
+      "kind": "rig",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/Film notes.md",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+        "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+        "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+        "Campus Animation/Roblox Asset Review/Film/rig.js",
+        "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json"
+      ],
+      "note": "Fourteen actors and six additional Nixon face entries. Use studio.bin and matching textures from the cast folder with rig.js."
+    },
+    {
+      "profile": "harbour",
+      "name": "Nixon face decals",
+      "aliases": [
+        "Nixon expressions",
+        "reaction faces",
+        "face atlas"
+      ],
+      "kind": "face",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/rig.js",
+      "preview": "Campus Animation/Roblox Asset Review/Studio Cast/faces.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle16_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle13_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle10_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle7_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle4_diff.png",
+        "Campus Animation/Roblox Asset Review/Film/cast/Handle1_diff.png"
+      ],
+      "note": "The last six entries link the face textures. Swap the full face image. Keep mouths still."
+    },
+    {
+      "profile": "harbour",
+      "name": "Vorath · M6 Full Moon",
+      "aliases": [
+        "M6",
+        "Sea Dweller",
+        "Leviathan",
+        "three headed serpent",
+        "3 headed monster",
+        "sea monster",
+        "harbour monster",
+        "sea dragon",
+        "388890327",
+        "Vorath",
+        "Original Vorath",
+        "M6 Vorath",
+        "Vorath M6",
+        "three headed Vorath",
+        "Full Moon Vorath"
+      ],
+      "kind": "rig",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/M6 motion/three_heads/Vorath - Full Moon.blend",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/vorath/Transfer.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/vorath/pose.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/vorath/m6.json",
+        "Campus Animation/Roblox Asset Review/Film/vorath/m6.bin",
+        "Campus Animation/Roblox Asset Review/Film/vorath.js",
+        "Campus Animation/Roblox Asset Review/Film/vorath/export_rig.py",
+        "Campus Animation/Roblox Asset Review/Film/M6 full moon check.jpg"
+      ],
+      "note": "Sea Dweller by @kaizerguy, three heads and 27 controls. Use the Full Moon rig for the harbour cut and preserve the spacing between heads."
+    },
+    {
+      "profile": "harbour",
+      "name": "Vorath · Butterfly Sample",
+      "aliases": [
+        "Vorath",
+        "Butterfly Sample Vorath",
+        "sample Vorath",
+        "Vorath sample",
+        "Azhdaha",
+        "Dahaka",
+        "Monster Dahaka",
+        "Azhdaha dragon",
+        "one headed Vorath",
+        "single headed Vorath",
+        "sample dragon"
+      ],
+      "kind": "rig",
+      "status": "in-use",
+      "path": "Butterfly Sample/dragon/az.glb",
+      "evidence": "Butterfly Sample/dragon/README.md",
+      "preview": "Butterfly Sample/dragon/front.png",
+      "companions": [
+        "Butterfly Sample/dragon/actor.js",
+        "Butterfly Sample/scene.js",
+        "Butterfly Sample/dragon/profile.png",
+        "Butterfly Sample/dragon/Azhdaha/Azhdaha.dae",
+        "Butterfly Sample/dragon/Azhdaha/Azhdaha.fbx",
+        "Butterfly Sample/dragon/Azhdaha/Eff_Noise_08_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Eff_Noise_08_B.png",
+        "Butterfly Sample/dragon/Azhdaha/Eff_Noise_08_G.png",
+        "Butterfly Sample/dragon/Azhdaha/Eff_Noise_08_R.png",
+        "Butterfly Sample/dragon/Azhdaha/Eff_Normal_Fluid_01_Normal.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_B.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_G.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_R.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_B.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_G.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_R.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_B.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_G.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_R.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_A.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_B.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_G.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_R.png",
+        "Butterfly Sample/dragon/Azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png"
+      ],
+      "note": "Butterfly Sample only. Use dragon/actor.js with az.glb. One head, gold horns, red eyes, 125 joints. Keep the original FBX, DAE and 30 maps. The earlier M6 rig has three heads."
+    },
+    {
+      "profile": "harbour",
+      "name": "Eagles Castle",
+      "aliases": [
+        "castle",
+        "fort",
+        "palace",
+        "castle gates",
+        "turrets",
+        "castle spires",
+        "8071270382"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/fort/source.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.png",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/fort.js",
+        "Campus Animation/Roblox Asset Review/Film/fort/8071270382.b64"
+      ],
+      "note": "Studio parts transfer. @cgi_man. Reuse the crest, gates and turret sections. Keep the film adaptation aligned to the main street."
+    },
+    {
+      "profile": "harbour",
+      "name": "Small Japanese town",
+      "aliases": [
+        "houses",
+        "street",
+        "harbour street",
+        "harbor street",
+        "windows",
+        "road",
+        "fences",
+        "sidewalks",
+        "1650955591"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/town.js",
+        "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+      ],
+      "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+    },
+    {
+      "profile": "harbour",
+      "name": "Japanese Town paving",
+      "aliases": [
+        "Japanese Town",
+        "walkway",
+        "paving",
+        "stone quay",
+        "quay paving",
+        "pavement",
+        "9082007180"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/town.js",
+        "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+      ],
+      "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+    },
+    {
+      "profile": "harbour",
+      "name": "Town map",
+      "aliases": [
+        "harbour town",
+        "port town",
+        "harbor town",
+        "town",
+        "waterfront",
+        "OakB2",
+        "oak tree",
+        "11435084405"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/town.js",
+        "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+      ],
+      "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+    },
+    {
+      "profile": "harbour",
+      "name": "Delivery truck",
+      "aliases": [
+        "truck",
+        "James truck",
+        "van",
+        "173004177"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/town/173004177.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/town.js",
+        "Campus Animation/Roblox Asset Review/Film/town/173004177.b64"
+      ],
+      "note": "Studio parts transfer. @urtotallyright. Truck from the opening strength demonstration."
+    },
+    {
+      "profile": "harbour",
+      "name": "Dock",
+      "aliases": [
+        "pier",
+        "jetty",
+        "wooden planks",
+        "harbour dock",
+        "posts",
+        "3023220773"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/pier.js",
+        "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64",
+        "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+        "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64"
+      ],
+      "note": "Dock by @Sxphies. makePier in pier.js loads both transfers and places six Classic Lanterns on the wooden posts."
+    },
+    {
+      "profile": "harbour",
+      "name": "Classic Lantern",
+      "aliases": [
+        "lantern",
+        "lamp",
+        "pier light",
+        "amber lamp",
+        "14569360395"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/pier/14569360395.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/pier.js",
+        "Campus Animation/Roblox Asset Review/Film/pier/14569360395.b64",
+        "Campus Animation/Roblox Asset Review/Film/pier/3023220773.json",
+        "Campus Animation/Roblox Asset Review/Film/pier/3023220773.b64"
+      ],
+      "note": "Classic Lantern by @iamcoolboyviking. makePier in pier.js loads the Dock and places six lanterns with amber glass on its posts."
+    },
+    {
+      "profile": "harbour",
+      "name": "Catamaran",
+      "aliases": [
+        "boat",
+        "ship",
+        "sailboat",
+        "harbour boat",
+        "harbor boat",
+        "13796916301"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/pier/13796916301.json",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/pier/source.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+      "companions": [
+        "Campus Animation/Roblox Asset Review/Film/pier.js",
+        "Campus Animation/Roblox Asset Review/Film/pier/13796916301.b64"
+      ],
+      "note": "Studio parts transfer. @JelloMello_YTT. Adapted canvas and hull aligned to the waterline."
+    },
+    {
+      "profile": "harbour",
+      "name": "Full moon",
+      "aliases": [
+        "moon",
+        "moon texture",
+        "night sky moon"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/Roblox Asset Review/Film/vorath/moon.jpg",
+      "evidence": "Campus Animation/Roblox Asset Review/Film/Film notes.md",
+      "preview": "Campus Animation/Roblox Asset Review/Film/vorath/moon.jpg",
+      "note": "Sky texture from the harbour film. Keep the full moon visible in the battle."
+    },
+    {
+      "profile": "campus",
+      "name": "James",
+      "aliases": [
+        "James narrator",
+        "lead james"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/james.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/james/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/james/neutral.png",
+        "Campus Animation/_Packages/jr_studio/characters/lead_james/char.json",
+        "Campus Animation/_Packages/jr_studio/characters/lead_james/body/lead_james.blend"
+      ],
+      "note": "The template note warns against the old demo outfit. Check the current series shot."
+    },
+    {
+      "profile": "campus",
+      "name": "Nixon",
+      "aliases": [
+        "campus Nixon",
+        "Nixon finals",
+        "Nixon narrator",
+        "stu nixon"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/nixon.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0074.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/nixon/neutral.png",
+        "Campus Animation/_Packages/jr_studio/characters/stu_nixon/char.json",
+        "Campus Animation/_Work/nixon_finals/blender/Asset sources.md"
+      ],
+      "note": "Centre of PGS_REAL_CAMPUS frame 74. Keep the spiky hair, glasses, navy shirt and blue transit card lanyard. The series narrator and Finals Week actor are distinct from the approved harbour rig."
+    },
+    {
+      "profile": "campus",
+      "name": "Gwen",
+      "aliases": [
+        "stu gwen"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/gwen.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0074.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/gwen/neutral.png",
+        "Campus Animation/_Packages/jr_studio/characters/stu_gwen/char.json",
+        "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0000.png"
+      ],
+      "note": "Right of Nixon in PGS_REAL_CAMPUS. Preserve the pink puffer, glasses, pink clogs, caramel curtain bangs, left braid and pink tie. Hair fit remains under review."
+    },
+    {
+      "profile": "campus",
+      "name": "Christabel",
+      "aliases": [
+        "Bel",
+        "Christabelle",
+        "stu christabel"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/christabel.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0074.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/christabel/neutral.png",
+        "Campus Animation/_Packages/jr_studio/characters/stu_christabel/char.json",
+        "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0000.png"
+      ],
+      "note": "Bel is Christabel on the left of PGS_REAL_CAMPUS, in black with long dark hair, a brown ID lanyard and grey shoes. Frame 0 shows her full silhouette. Use christabel.glb instead of the old bel.glb."
+    },
+    {
+      "profile": "campus",
+      "name": "Kanaya",
+      "aliases": [],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/kanaya.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0000.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/kanaya/neutral.png"
+      ],
+      "note": "Right of Gwen in PGS_REAL_CAMPUS frame 0. Keep round glasses, striped top, jeans and tan shoes. The early people registry predates casting."
+    },
+    {
+      "profile": "campus",
+      "name": "Amel",
+      "aliases": [],
+      "kind": "character",
+      "status": "unknown",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/amel.glb",
+      "evidence": "Campus Animation/Assets/Characters/Amel.md",
+      "note": "Engine file exists. The character note still lists work outstanding.",
+      "preview": "Asset Library/Previews/v01/01.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Mika",
+      "aliases": [
+        "Mikaela",
+        "Mika v1"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/mika.glb",
+      "evidence": "Campus Animation/Assets/Characters/Mika.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/chars/mika_preview.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/mika/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_mika.blend"
+      ],
+      "note": "Taupe coat, dark straight hair and Glee face. The blonde placeholder was replaced."
+    },
+    {
+      "profile": "campus",
+      "name": "Janssen",
+      "aliases": [],
+      "kind": "character",
+      "status": "placeholder",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/janssen.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/janssen/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/janssen/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_janssen.blend"
+      ],
+      "note": "Series placeholder. Preserve as such and never infer a real likeness."
+    },
+    {
+      "profile": "campus",
+      "name": "Armen",
+      "aliases": [],
+      "kind": "character",
+      "status": "placeholder",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/armen.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/armen/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/armen/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_armen.blend"
+      ],
+      "note": "Series placeholder. Preserve as such and never infer a real likeness."
+    },
+    {
+      "profile": "campus",
+      "name": "Aram",
+      "aliases": [],
+      "kind": "character",
+      "status": "placeholder",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/aram.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/aram/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/aram/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_aram.blend"
+      ],
+      "note": "Series placeholder. Preserve as such and never infer a real likeness."
+    },
+    {
+      "profile": "campus",
+      "name": "Mher",
+      "aliases": [],
+      "kind": "character",
+      "status": "placeholder",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/mher.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/mher/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/mher/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_mher.blend"
+      ],
+      "note": "Series placeholder. Preserve as such and never infer a real likeness."
+    },
+    {
+      "profile": "campus",
+      "name": "Dad",
+      "aliases": [
+        "demo dad"
+      ],
+      "kind": "character",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/dad.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/npc_dad/char.json",
+        "Campus Animation/_Packages/jr_studio/characters/npc_dad/body/npc_dad.blend"
+      ],
+      "note": "Demo story NPC only. Do not cast as a student or harbour actor.",
+      "preview": "Asset Library/Previews/v01/02.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Mom",
+      "aliases": [
+        "demo mom"
+      ],
+      "kind": "character",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/mom.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/npc_mom/char.json",
+        "Campus Animation/_Packages/jr_studio/characters/npc_mom/body/npc_mom.blend"
+      ],
+      "note": "Demo story NPC only. Do not cast as a student or harbour actor.",
+      "preview": "Asset Library/Previews/v01/03.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Girl",
+      "aliases": [
+        "demo girl"
+      ],
+      "kind": "character",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/girl.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/npc_girl/char.json",
+        "Campus Animation/_Packages/jr_studio/characters/npc_girl/body/npc_girl.blend"
+      ],
+      "note": "Demo story NPC only. Do not cast as a student or harbour actor.",
+      "preview": "Asset Library/Previews/v01/04.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Kid",
+      "aliases": [
+        "demo kid"
+      ],
+      "kind": "character",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/kid.glb",
+      "evidence": "Campus Animation/Assets/Characters/Cast Roster.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/npc_kid/char.json",
+        "Campus Animation/_Packages/jr_studio/characters/npc_kid/body/npc_kid.blend"
+      ],
+      "note": "Demo story NPC only. Do not cast as a student or harbour actor.",
+      "preview": "Asset Library/Previews/v01/05.png"
+    },
+    {
+      "profile": "campus",
+      "name": "John",
+      "aliases": [
+        "Locked In John"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/john.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/john/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/john/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_john.blend"
+      ],
+      "note": "Locked In production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "John CEO",
+      "aliases": [
+        "john_ceo",
+        "CEO John"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/john_ceo.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/john_ceo/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/john_ceo/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_john_ceo.blend"
+      ],
+      "note": "Locked In production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Locked In narrator",
+      "aliases": [
+        "me",
+        "navy hoodie narrator",
+        "Finals Week narrator"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/me.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/me/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/me/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_me.blend",
+        "Campus Animation/_Work/nixon_finals/blender/Asset sources.md"
+      ],
+      "note": "Locked In production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Doctor narrator",
+      "aliases": [
+        "me_doc",
+        "me doc"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/me_doc.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/me_doc/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/me_doc/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_me_doc.blend"
+      ],
+      "note": "Locked In production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Old Steve",
+      "aliases": [
+        "steve_old",
+        "Steve"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/steve_old.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/steve_old/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/steve_old/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_steve_old.blend"
+      ],
+      "note": "Locked In production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Nathan",
+      "aliases": [
+        "Engineering Major"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/nathan.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/nathan/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/nathan/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_nathan.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Nathan graduation",
+      "aliases": [
+        "nathan_grad",
+        "Nathan graduate"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/nathan_grad.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/nathan_grad/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/nathan_grad/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_nathan_grad.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Business narrator",
+      "aliases": [
+        "biz_me",
+        "biz me"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/biz_me.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_me/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_me/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_biz_me.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Business narrator graduation",
+      "aliases": [
+        "biz_me_grad",
+        "biz me grad"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/biz_me_grad.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_me_grad/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_me_grad/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_biz_me_grad.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Business extra A",
+      "aliases": [
+        "biz_a"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/biz_a.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_a/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_a/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_biz_a.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Business extra B",
+      "aliases": [
+        "biz_b"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/biz_b.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_b/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_b/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_biz_b.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Business extra C",
+      "aliases": [
+        "biz_c"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/biz_c.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_c/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/biz_c/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_biz_c.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Casual extra A",
+      "aliases": [
+        "cas_a"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/cas_a.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_a/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_a/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_cas_a.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Casual extra B",
+      "aliases": [
+        "cas_b"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/cas_b.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_b/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_b/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_cas_b.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Casual extra C",
+      "aliases": [
+        "cas_c"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/cas_c.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_c/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_c/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_cas_c.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Casual extra D",
+      "aliases": [
+        "cas_d"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/cas_d.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_d/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_d/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_cas_d.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Casual extra E",
+      "aliases": [
+        "cas_e"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/cas_e.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_e/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_e/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_cas_e.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Casual extra F",
+      "aliases": [
+        "cas_f"
+      ],
+      "kind": "character",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/cas_f.glb",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_f/neutral.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/faces/kits/cas_f/neutral.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/chars/char_cas_f.blend"
+      ],
+      "note": "Nathan production model. The asset index records review status."
+    },
+    {
+      "profile": "campus",
+      "name": "Mika placeholder",
+      "aliases": [
+        "Mika old",
+        "Mikaela placeholder",
+        "blonde Mika",
+        "mustard sweater Mika"
+      ],
+      "kind": "character",
+      "status": "superseded",
+      "path": "Campus Animation/_Work/pagoda_after_1am/out/chars/archive_mika_placeholder/mika_engine.glb",
+      "evidence": "Campus Animation/Assets/Characters/Mika.md",
+      "note": "Retired blonde placeholder. The current model is chars/mika.glb.",
+      "preview": "Asset Library/Previews/v01/06.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Gwen outfit V1",
+      "aliases": [
+        "Gwen jacket",
+        "Gwen glasses",
+        "Gwen lanyard",
+        "Gwen outfit"
+      ],
+      "kind": "clothing",
+      "status": "unknown",
+      "path": "Campus Animation/_Packages/gwen_outfit_package/models/gwen_outfit.blend",
+      "evidence": "Campus Animation/Assets/Characters/Gwen.md",
+      "preview": "Campus Animation/_Packages/gwen_outfit_package/renders/outfit_preview_sheet.jpg",
+      "companions": [
+        "Campus Animation/_Packages/gwen_outfit_package/models/gwen_outfit.glb",
+        "Campus Animation/_Packages/gwen_outfit_package/gwen_outfit_spec.json"
+      ],
+      "note": "Outfit only, authored in Blender 5.3. Use the current dressed cast GLB to stage the actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Gwen hair",
+      "aliases": [
+        "Gwen accessory",
+        "Gwen braid",
+        "5628174555"
+      ],
+      "kind": "hair",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/characters/stu_gwen/hair/hair_gwenA.blend",
+      "evidence": "Campus Animation/Systems/Hair Method.md",
+      "preview": "Campus Animation/_Packages/roblox_hair_package/output/previews/gwenA_front34.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/stu_gwen/hair/hair_gwenA.fbx",
+        "Campus Animation/_Packages/jr_studio/characters/stu_gwen/hair/hair_gwenA_tex.png",
+        "Campus Animation/_Packages/jr_studio/characters/stu_gwen/hair/hair_gwenA_turntable.mp4",
+        "Campus Animation/Assets/Characters/Gwen.md"
+      ],
+      "note": "Creator Store base 5628174555. Use the fitted mesh and verify R6 clearance. Avoid procedural strands."
+    },
+    {
+      "profile": "campus",
+      "name": "Christabel hair",
+      "aliases": [
+        "Christabel accessory",
+        "Bel hair",
+        "9087299954"
+      ],
+      "kind": "hair",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/characters/stu_christabel/hair/hair_christabel.blend",
+      "evidence": "Campus Animation/Systems/Hair Method.md",
+      "preview": "Campus Animation/_Packages/roblox_hair_package/output/previews/christabel_front34.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/stu_christabel/hair/hair_christabel.fbx",
+        "Campus Animation/_Packages/jr_studio/characters/stu_christabel/hair/hair_christabel_tex.png",
+        "Campus Animation/_Packages/jr_studio/characters/stu_christabel/hair/hair_christabel_turntable.mp4",
+        "Campus Animation/Assets/Characters/Christabel.md"
+      ],
+      "note": "Creator Store base 9087299954. Use the fitted mesh and verify R6 clearance. Avoid procedural strands."
+    },
+    {
+      "profile": "campus",
+      "name": "Mika hair",
+      "aliases": [
+        "Mikaela hair",
+        "straight black hair",
+        "black straight",
+        "376526888"
+      ],
+      "kind": "hair",
+      "status": "review",
+      "path": "Campus Animation/_Work/pagoda_after_1am/out/catalog/roblox_catalog/hair_straight_black/part0.obj",
+      "evidence": "Campus Animation/Assets/Characters/Mika.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/chars/mika_preview.png",
+      "companions": [
+        "Campus Animation/_Work/pagoda_after_1am/out/catalog/roblox_catalog/hair_straight_black/part0.png",
+        "Campus Animation/_Work/pagoda_after_1am/out/catalog/roblox_catalog/hair_straight_black/meta.json"
+      ],
+      "note": "Recolored straight catalog hair. Retain the approved hair length and Glee face."
+    },
+    {
+      "profile": "campus",
+      "name": "Auditorium",
+      "aliases": [
+        "auditorium exterior"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/auditorium.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Auditorium.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/auditorium/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/auditorium.meta.json",
+        "Campus Animation/_Work/texture_bg/out/auditorium/auditorium_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/auditorium/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/auditorium/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/auditorium/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/auditorium/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Campus Lake View",
+      "aliases": [
+        "campus_lake_view",
+        "lake",
+        "lake view",
+        "campus lake"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Campus Lake View.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/campus_lake_view/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/campus_lake_view.meta.json",
+        "Campus Animation/_Work/texture_bg/out/campus_lake_view/campus_lake_view_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/campus_lake_view/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/campus_lake_view/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Chaoshi Exterior",
+      "aliases": [
+        "chaoshi_exterior",
+        "shop exterior",
+        "supermarket exterior"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Exterior.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_exterior/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.meta.json",
+        "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Chaoshi Interior",
+      "aliases": [
+        "chaoshi_interior",
+        "cafeteria",
+        "shop interior",
+        "supermarket interior"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Interior.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_interior/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_interior.meta.json",
+        "Campus Animation/_Work/texture_bg/out/chaoshi_interior/chaoshi_interior_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/chaoshi_interior/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_interior/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Club OM",
+      "aliases": [
+        "club_om",
+        "night club",
+        "nightclub",
+        "VIP ROOM",
+        "HAI NING",
+        "Gesila Club",
+        "club interior",
+        "club lobby"
+      ],
+      "kind": "set",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/club_om.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Club OM.md",
+      "preview": "Campus Animation/_Packages/jr_studio/backgrounds/club_om/preview.jpg",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/club_om.meta.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/club_om/club_om.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/club_om/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/club_om/preview.jpg"
+      ],
+      "note": "Existing VIP ROOM and HAI NING lobby and main hall with DJ stage."
+    },
+    {
+      "profile": "campus",
+      "name": "Diandong Scooter",
+      "aliases": [
+        "diandong_scooter",
+        "electric scooter",
+        "e-bike",
+        "scooter"
+      ],
+      "kind": "prop",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/diandong_scooter.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Diandong Scooter.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/diandong_scooter/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/diandong_scooter.meta.json",
+        "Campus Animation/_Work/texture_bg/out/diandong_scooter/diandong_scooter_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/diandong_scooter/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/diandong_scooter/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/diandong_scooter/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/diandong_scooter/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Family Mart",
+      "aliases": [
+        "family_mart",
+        "FamilyMart",
+        "convenience store"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/family_mart.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Family Mart.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/family_mart/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/family_mart.meta.json",
+        "Campus Animation/_Work/texture_bg/out/family_mart/family_mart_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/family_mart/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Janssens Room",
+      "aliases": [
+        "janssens_room",
+        "Janssen's room",
+        "Janssen bedroom"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/janssens_room.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Janssens Room.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/janssens_room/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/janssens_room.meta.json",
+        "Campus Animation/_Work/texture_bg/out/janssens_room/janssens_room_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/janssens_room/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Lakeside Lawn",
+      "aliases": [
+        "lakeside_lawn",
+        "clock tower",
+        "lawn",
+        "lakeside path"
+      ],
+      "kind": "set",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/lakeside_lawn.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Lakeside Lawn.md",
+      "preview": "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/preview.jpg",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/lakeside_lawn.meta.json",
+        "Campus Animation/_Work/texture_bg/out/lakeside_lawn/lakeside_lawn_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/spec.json",
+        "Campus Animation/_Work/texture_bg/out/lakeside_lawn/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/lakeside_lawn/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Library",
+      "aliases": [
+        "campus library",
+        "library interior"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/library.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Library.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/library/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/library.meta.json",
+        "Campus Animation/_Work/texture_bg/out/library/library_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/library/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/library/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/library/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/library/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Luckin Plaza",
+      "aliases": [
+        "luckin_plaza",
+        "Luckin Coffee",
+        "coffee plaza"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/luckin_plaza.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Luckin Plaza.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/luckin_plaza/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/luckin_plaza.meta.json",
+        "Campus Animation/_Work/texture_bg/out/luckin_plaza/luckin_plaza_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/luckin_plaza/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/preview.jpg",
+        "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0000.png"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured. PGS_REAL_CAMPUS shows the brick storefront, blue umbrellas and paved forecourt."
+    },
+    {
+      "profile": "campus",
+      "name": "Main Gate",
+      "aliases": [
+        "main_gate",
+        "campus entrance",
+        "university gate"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Main Gate.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/main_gate/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/main_gate.meta.json",
+        "Campus Animation/_Work/texture_bg/out/main_gate/main_gate_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/main_gate/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/main_gate/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Meeting Room",
+      "aliases": [
+        "meeting_room",
+        "meeting",
+        "study room",
+        "conference room"
+      ],
+      "kind": "set",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/meeting_room.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Meeting Room.md",
+      "preview": "Campus Animation/_Packages/jr_studio/backgrounds/meeting_room/preview.jpg",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/meeting_room.meta.json",
+        "Campus Animation/_Work/texture_bg/out/meeting_room/meeting_room_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/meeting_room/spec.json",
+        "Campus Animation/_Work/texture_bg/out/meeting_room/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/meeting_room/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Pagoda",
+      "aliases": [
+        "lakeside pagoda",
+        "hexagonal pavilion",
+        "lakeside pavilion",
+        "F04"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/pagoda/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda.meta.json",
+        "Campus Animation/_Work/texture_bg/out/pagoda/pagoda_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/pagoda/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/pagoda/preview.jpg"
+      ],
+      "note": "Original open lakeside pavilion. For the After 1 AM series hall use pagoda_hall."
+    },
+    {
+      "profile": "campus",
+      "name": "Pagoda Hall Night",
+      "aliases": [
+        "pagoda_hall_night",
+        "night hall exterior",
+        "night pagoda facade"
+      ],
+      "kind": "set",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall_night.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+      "preview": "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/preview.jpg",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall_night.meta.json",
+        "Campus Animation/_Work/texture_bg/out/pagoda_hall_night/pagoda_hall_night_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/spec.json",
+        "Campus Animation/_Work/texture_bg/out/pagoda_hall_night/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/pagoda_hall_night/preview.jpg"
+      ],
+      "note": "Photo-based exterior only. Use pagoda_hall for the series with an interior."
+    },
+    {
+      "profile": "campus",
+      "name": "RC4 Hallway",
+      "aliases": [
+        "rc4_hallway",
+        "RC-4 corridor",
+        "dorm corridor",
+        "dorm hallway"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_hallway.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG RC4 Hallway.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/rc4_hallway/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_hallway.meta.json",
+        "Campus Animation/_Work/texture_bg/out/rc4_hallway/rc4_hallway_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/rc4_hallway/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "RC4 Inside Lobby",
+      "aliases": [
+        "rc4_inside_lobby",
+        "RC-4 lobby",
+        "dorm lobby",
+        "RC4 lobby"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_inside_lobby.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG RC4 Inside Lobby.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/rc4_inside_lobby/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_inside_lobby.meta.json",
+        "Campus Animation/_Work/texture_bg/out/rc4_inside_lobby/rc4_inside_lobby_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_inside_lobby/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_inside_lobby/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/rc4_inside_lobby/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_inside_lobby/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "RC4 Outside",
+      "aliases": [
+        "rc4_outside",
+        "RC-4 exterior",
+        "residence exterior",
+        "dorm exterior",
+        "RC4 exterior"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_outside.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG RC4 Outside.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/rc4_outside/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_outside.meta.json",
+        "Campus Animation/_Work/texture_bg/out/rc4_outside/rc4_outside_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_outside/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_outside/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/rc4_outside/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/rc4_outside/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "Table Chair Atrium",
+      "aliases": [
+        "table_chair_atrium",
+        "atrium",
+        "table and chair"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Table Chair Atrium.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/table_chair_atrium/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.meta.json",
+        "Campus Animation/_Work/texture_bg/out/table_chair_atrium/table_chair_atrium_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/table_chair_atrium/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "ZIBS Building",
+      "aliases": [
+        "zibs_building",
+        "ZIBS plaza",
+        "campus plaza",
+        "ZIBS exterior"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_building.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG ZIBS Building.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/zibs_building/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_building.meta.json",
+        "Campus Animation/_Work/texture_bg/out/zibs_building/zibs_building_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/zibs_building/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/zibs_building/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/zibs_building/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/zibs_building/preview.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+    },
+    {
+      "profile": "campus",
+      "name": "ZIBS Classroom",
+      "aliases": [
+        "zibs_classroom",
+        "classroom",
+        "lecture room",
+        "lecture hall"
+      ],
+      "kind": "set",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_classroom.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG ZIBS Classroom.md",
+      "preview": "Campus Animation/_Work/texture_bg/renders/zibs_classroom/after/wide.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/zibs_classroom.meta.json",
+        "Campus Animation/_Work/texture_bg/out/zibs_classroom/zibs_classroom_tex.blend",
+        "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/spec.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/anchors.json",
+        "Campus Animation/_Work/texture_bg/out/zibs_classroom/assign.json",
+        "Campus Animation/_Packages/jr_studio/backgrounds/zibs_classroom/preview.jpg",
+        "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_LECTURE/final_series_master/contact_sheet.jpg"
+      ],
+      "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured. PGS_LECTURE shows the tiered desks, tall windows and ceiling lights."
+    },
+    {
+      "profile": "campus",
+      "name": "Pagoda Hall",
+      "aliases": [
+        "Pagoda",
+        "series pagoda",
+        "after 1 AM pagoda",
+        "pagoda interior",
+        "pagoda entrance",
+        "pagoda doors",
+        "pagoda altar",
+        "vase pedestal",
+        "pagoda court",
+        "pagoda_hall"
+      ],
+      "kind": "set",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ABANDONED_HALL/final_series_master/contact_sheet.jpg",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.meta.json",
+        "Campus Animation/_Work/pagoda_after_1am/out/pagoda_hall.blend",
+        "Campus Animation/_Work/pagoda_after_1am/build_pagoda_hall.py",
+        "Campus Animation/Asset Index.md",
+        "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+        "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ESCAPE_GOOD/final_series_master/contact_sheet.jpg"
+      ],
+      "note": "Chosen five-bay series hall with an invented interior. Keep DoorHinge_L/R, the red runner, nine lanterns and vase pedestal. PGS_REAL_CONTACT shows the lattice windows. The exterior-only pagoda_hall_night and old pavilion are different sets."
+    },
+    {
+      "profile": "campus",
+      "name": "Old Pagoda Interior",
+      "aliases": [
+        "octagonal hall",
+        "pagoda_interior",
+        "invented octagonal interior"
+      ],
+      "kind": "set",
+      "status": "superseded",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.glb",
+      "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Interior.md",
+      "companions": [
+        "Campus Animation/_Work/pagoda_after_1am/out/pagoda_interior.blend",
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.meta.json"
+      ],
+      "note": "The series switched to pagoda_hall on 2 December 2026.",
+      "preview": "Asset Library/Previews/v01/07.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Pagoda vase",
+      "aliases": [
+        "vase",
+        "pagoda_vase",
+        "blue and white vase",
+        "vase shards",
+        "shattered vase",
+        "breakable vase",
+        "antique vase"
+      ],
+      "kind": "prop",
+      "status": "review",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/pagoda_vase.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+      "companions": [
+        "Campus Animation/_Work/pagoda_after_1am/out/pagoda_vase.blend",
+        "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_fx.js",
+        "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_series.js"
+      ],
+      "note": "PGS_REAL_CONTACT uses pagoda_series.js and pagoda_fx.js. Preserve the blue bands, Vase and Shards/Shard_00 through Shard_21."
+    },
+    {
+      "profile": "campus",
+      "name": "Campus windows",
+      "aliases": [
+        "drone_campus_windows",
+        "drone windows"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_campus_windows.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/08.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Pagoda shore",
+      "aliases": [
+        "drone_pagoda_shore",
+        "drone shoreline"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_pagoda_shore.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/09.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Plaza lamps",
+      "aliases": [
+        "drone_plaza_lamps",
+        "lamp posts"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_plaza_lamps.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/10.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Poster",
+      "aliases": [
+        "f05_poster",
+        "F05 poster"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/f05_poster.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/props/f05_poster_tex.png"
+      ],
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/11.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Clock",
+      "aliases": [
+        "f06_clock",
+        "F06 clock"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/f06_clock.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/12.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Full bowl",
+      "aliases": [
+        "st01_bowl_full",
+        "bowl full"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_bowl_full.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/13.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Half bowl",
+      "aliases": [
+        "st01_bowl_half",
+        "bowl half"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_bowl_half.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/14.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Milk tea",
+      "aliases": [
+        "st01_milktea",
+        "bubble tea",
+        "milktea",
+        "boba"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_milktea.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/15.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Flashlight",
+      "aliases": [
+        "st02_flashlight",
+        "torch"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st02_flashlight.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Existing engine prop. Check that the scene uses this variant.",
+      "preview": "Asset Library/Previews/v01/16.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Exam Hall A",
+      "aliases": [
+        "exam_hall",
+        "exam room",
+        "examination hall",
+        "exam desks"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/exam_hall.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "companions": [
+        "Campus Animation/_Work/nixon_finals/blender/Exam Hall A.blend"
+      ],
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/17.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Scientific calculator",
+      "aliases": [
+        "calculator",
+        "exam calculator"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/calculator.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/18.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Energy can",
+      "aliases": [
+        "energy_can",
+        "Monster Energy",
+        "drink can"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/energy_can.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/19.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Smirnoff No. 21",
+      "aliases": [
+        "smirnoff",
+        "Smirnoff",
+        "vodka bottle"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/smirnoff.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "companions": [
+        "Campus Animation/_Work/nixon_finals/blender/Smirnoff No.21.blend"
+      ],
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/20.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Earlier vodka prop",
+      "aliases": [
+        "vodka"
+      ],
+      "kind": "prop",
+      "status": "superseded",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/vodka.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "note": "The revision uses the Smirnoff No. 21 model.",
+      "preview": "Asset Library/Previews/v01/21.png"
+    },
+    {
+      "profile": "campus",
+      "name": "RC4 drone shell",
+      "aliases": [
+        "rc4_drone_shell",
+        "RC4 shell",
+        "RC-4 aerial"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/rc4_drone_shell.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/build_drone_shell.py",
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/22.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Nixon result bag",
+      "aliases": [
+        "result_bag_nixon",
+        "Nixon backpack"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/result_bag_nixon.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/build_result_bags.py",
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/23.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Narrator result bag",
+      "aliases": [
+        "result_bag_narrator",
+        "narrator backpack"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/result_bag_narrator.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/build_result_bags.py",
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/24.png"
+    },
+    {
+      "profile": "campus",
+      "name": "ZIBS door landing",
+      "aliases": [
+        "zibs_door_landing",
+        "ZIBS entrance"
+      ],
+      "kind": "prop",
+      "status": "unknown",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/zibs_door_landing.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "note": "Finals Week project asset. Check the shot revision before placement.",
+      "preview": "Asset Library/Previews/v01/25.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Finals dorm nixon v4",
+      "aliases": [
+        "finals_dorm_nixon_v4",
+        "Nixon window room"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon_v4.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/build_room_v4_asset.py",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon_v4.meta.json",
+        "Campus Animation/_Work/nixon_finals/blender/Nixon RC4 window room v4.blend"
+      ],
+      "note": "Use the Finals Week variant and its anchor file.",
+      "preview": "Asset Library/Previews/v01/26.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Finals dorm nixon",
+      "aliases": [
+        "finals_dorm_nixon",
+        "Finals Week nixon apartment"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon.meta.json"
+      ],
+      "note": "Original apartment variant. Check the v4 window room for revised shots.",
+      "preview": "Asset Library/Previews/v01/27.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Finals dorm narrator",
+      "aliases": [
+        "finals_dorm_narrator",
+        "Finals Week narrator apartment"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_narrator.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_narrator.meta.json"
+      ],
+      "note": "Use the Finals Week variant and its anchor file.",
+      "preview": "Asset Library/Previews/v01/28.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Finals dorm student",
+      "aliases": [
+        "finals_dorm_student",
+        "Finals Week student apartment"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_student.glb",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_student.meta.json"
+      ],
+      "note": "Use the Finals Week variant and its anchor file.",
+      "preview": "Asset Library/Previews/v01/29.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Finals Week v5 stage",
+      "aliases": [
+        "Finals Week Nixon",
+        "RC4 stage",
+        "Finals Week scene"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/nixon_finals/blender/Finals Week - Nixon v5.blend",
+      "evidence": "Campus Animation/_Work/nixon_finals/blender/build_stage_v5.py",
+      "companions": [
+        "Campus Animation/_Work/nixon_finals/blender/Asset sources.md",
+        "Campus Animation/_Work/nixon_finals/blender/verify_stage_v5.py"
+      ],
+      "note": "Blender stage for the v5 evening descent. Check production revision before use.",
+      "preview": "Asset Library/Previews/v01/30.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Maple Street",
+      "aliases": [
+        "demo town",
+        "Maple Street town"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/town.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "note": "Demo town only. Never substitute for a campus or harbour location.",
+      "preview": "Asset Library/Previews/v01/31.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Burger bite stages",
+      "aliases": [
+        "Cheezburger stages",
+        "eating burger",
+        "burger bites"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/props.glb",
+      "evidence": "Campus Animation/Assets/Props.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/props_cheezburger.blend"
+      ],
+      "note": "Demo burger with three bite stages. Use visible bite changes.",
+      "preview": "Asset Library/Previews/v01/32.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Blinky face",
+      "aliases": [
+        "face_blinky",
+        "7506135",
+        "Blinky"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_blinky/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_blinky/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_blinky/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7506135. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Check It face",
+      "aliases": [
+        "face_check_it",
+        "7074786",
+        "Check It"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_check_it/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_check_it/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_check_it/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7074786. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Chill face",
+      "aliases": [
+        "face_chill",
+        "7074764",
+        "Chill"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_chill/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_chill/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_chill/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7074764. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Chubs face",
+      "aliases": [
+        "face_chubs",
+        "7076110",
+        "Chubs"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_chubs/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_chubs/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_chubs/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7076110. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Classic Goof face",
+      "aliases": [
+        "face_classic_goof",
+        "7074661",
+        "Classic Goof"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_classic_goof/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_classic_goof/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_classic_goof/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7074661. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Drool face",
+      "aliases": [
+        "face_drool",
+        "7074893",
+        "Drool"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_drool/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_drool/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_drool/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7074893. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Glee face",
+      "aliases": [
+        "face_glee",
+        "7074729",
+        "Glee"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_glee/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_glee/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_glee/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7074729. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Good Intentioned face",
+      "aliases": [
+        "face_good_intentioned",
+        "7317793",
+        "Good Intentioned"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_good_intentioned/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_good_intentioned/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_good_intentioned/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7317793. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Hmmm... face",
+      "aliases": [
+        "face_hmmm",
+        "7076076",
+        "Hmmm..."
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_hmmm/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_hmmm/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_hmmm/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7076076. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Oh face",
+      "aliases": [
+        "face_oh",
+        "7317773",
+        "Oh"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_oh/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_oh/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_oh/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7317773. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Silly Fun face",
+      "aliases": [
+        "face_silly_fun",
+        "7699174",
+        "Silly Fun"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_silly_fun/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_silly_fun/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_silly_fun/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7699174. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Smile face",
+      "aliases": [
+        "face_smile",
+        "144075659",
+        "Smile"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_smile/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_smile/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_smile/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 144075659. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Toothy Grin face",
+      "aliases": [
+        "face_toothy_grin",
+        "7075434",
+        "Toothy Grin"
+      ],
+      "kind": "face",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_toothy_grin/face.png",
+      "evidence": "Campus Animation/Asset Index.md",
+      "preview": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_toothy_grin/face.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/face_toothy_grin/meta.json",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 7075434. Whole-face decal. Match the established actor."
+    },
+    {
+      "profile": "campus",
+      "name": "Bloxy Cola",
+      "aliases": [
+        "gear_bloxy_cola",
+        "10472779"
+      ],
+      "kind": "prop",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_bloxy_cola/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_bloxy_cola/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_bloxy_cola/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 10472779. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/33.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Cheezburger",
+      "aliases": [
+        "gear_cheezburger",
+        "16726030",
+        "cheeseburger"
+      ],
+      "kind": "prop",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_cheezburger/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_cheezburger/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_cheezburger/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 16726030. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/34.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Double Cheezburger",
+      "aliases": [
+        "gear_double_cheezburger",
+        "24686580",
+        "double cheeseburger"
+      ],
+      "kind": "prop",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_double_cheezburger/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_double_cheezburger/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_double_cheezburger/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 24686580. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/35.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Brooding Black Hair",
+      "aliases": [
+        "hair_brooding_black",
+        "13655562"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_brooding_black/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_brooding_black/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_brooding_black/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 13655562. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/36.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Charming Brown-haired Fellow",
+      "aliases": [
+        "hair_charming_brown",
+        "83013207",
+        "charming brown hair"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_charming_brown/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_charming_brown/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_charming_brown/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 83013207. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/37.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Crimson Bed Head Hair",
+      "aliases": [
+        "hair_crimson_bed_head",
+        "259423003"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_crimson_bed_head/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_crimson_bed_head/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_crimson_bed_head/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 259423003. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/38.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Normal Boy Hair",
+      "aliases": [
+        "hair_normal_boy",
+        "13477818"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_normal_boy/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_normal_boy/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_normal_boy/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 13477818. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/39.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Pal Hair",
+      "aliases": [
+        "hair_pal",
+        "63690008"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_pal/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_pal/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_pal/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 63690008. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/40.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Straight Auburn Hair",
+      "aliases": [
+        "hair_straight_auburn",
+        "3814481268"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_auburn/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_auburn/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_auburn/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 3814481268. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/41.png"
+    },
+    {
+      "profile": "campus",
+      "name": "Straight Blonde Hair",
+      "aliases": [
+        "hair_straight_blonde",
+        "376526888"
+      ],
+      "kind": "hair",
+      "status": "approved",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_blonde/part0.obj",
+      "evidence": "Campus Animation/Asset Index.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_blonde/meta.json",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_straight_blonde/part0.png",
+        "Campus Animation/Assets/Roblox Catalog and Faces.md"
+      ],
+      "note": "Roblox catalog item 376526888. Retain the matching texture and check attachment or scale.",
+      "preview": "Asset Library/Previews/v01/42.png"
+    },
+    {
+      "profile": "campus",
+      "name": "buildings brick",
+      "aliases": [
+        "brick tile",
+        "red brick wall",
+        "buildings/brick"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings ceramic",
+      "aliases": [
+        "ceramic tile",
+        "buildings/ceramic"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/ceramic/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings glass",
+      "aliases": [
+        "glass tile",
+        "buildings/glass"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/glass/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/glass/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/glass/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/glass/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/glass/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/glass/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/glass/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings metal",
+      "aliases": [
+        "metal tile",
+        "buildings/metal"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/metal/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/metal/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/metal/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/metal/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/metal/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/metal/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/metal/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings planks",
+      "aliases": [
+        "planks tile",
+        "wood boards",
+        "buildings/planks"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/planks/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/planks/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/planks/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/planks/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/planks/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/planks/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/planks/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings render",
+      "aliases": [
+        "render tile",
+        "plaster",
+        "buildings/render"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/render/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/render/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/render/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/render/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/render/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/render/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/render/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings slabs",
+      "aliases": [
+        "slabs tile",
+        "buildings/slabs"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/slabs/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/slabs/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/slabs/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slabs/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slabs/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slabs/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slabs/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings slate",
+      "aliases": [
+        "slate tile",
+        "buildings/slate"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/slate/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/slate/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/slate/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slate/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slate/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slate/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/slate/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings stone blocks",
+      "aliases": [
+        "stone_blocks tile",
+        "stone wall",
+        "buildings/stone_blocks"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "buildings wood",
+      "aliases": [
+        "wood tile",
+        "buildings/wood"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/buildings/wood/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/buildings/wood/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/buildings/wood/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/wood/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/wood/height.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/wood/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/buildings/wood/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi brick buff",
+      "aliases": [
+        "brick_buff tile",
+        "chaoshi/brick_buff"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_buff/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi brick red",
+      "aliases": [
+        "brick_red tile",
+        "chaoshi/brick_red"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/brick_red/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi cobble",
+      "aliases": [
+        "cobble tile",
+        "chaoshi/cobble"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/cobble/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi deck",
+      "aliases": [
+        "deck tile",
+        "chaoshi/deck"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/deck/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi floor tile",
+      "aliases": [
+        "floor_tile tile",
+        "chaoshi/floor_tile"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/floor_tile/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi metal",
+      "aliases": [
+        "metal tile",
+        "chaoshi/metal"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/metal/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi render",
+      "aliases": [
+        "render tile",
+        "plaster",
+        "chaoshi/render"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/render/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/render/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/render/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/render/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/render/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/render/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/render/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi roof",
+      "aliases": [
+        "roof tile",
+        "chaoshi/roof"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/roof/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "chaoshi wood",
+      "aliases": [
+        "wood tile",
+        "chaoshi/wood"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/height.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/chaoshi/wood/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "grass lawn",
+      "aliases": [
+        "lawn tile",
+        "painted grass",
+        "grass/lawn"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/grass/lawn/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/grass/lawn/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/grass/lawn/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/grass/lawn/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/grass/lawn/height.png",
+        "Campus Animation/_Work/texture_bg/textures/grass/lawn/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/grass/lawn/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "trees bark",
+      "aliases": [
+        "bark tile",
+        "tree trunk",
+        "trees/bark"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/trees/bark/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/trees/bark/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/bark/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/bark/height.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/bark/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/bark/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "trees leaf",
+      "aliases": [
+        "leaf tile",
+        "broadleaf tree foliage",
+        "trees/leaf"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/trees/leaf/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/trees/leaf/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/leaf/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/leaf/height.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/leaf/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/leaf/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "trees pine",
+      "aliases": [
+        "pine tile",
+        "pine tree needles",
+        "trees/pine"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+      "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+      "preview": "Campus Animation/_Work/texture_bg/textures/trees/pine/color.png",
+      "companions": [
+        "Campus Animation/_Work/texture_bg/textures/trees/pine/normal.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/pine/rough.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/pine/height.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/pine/gloss.png",
+        "Campus Animation/_Work/texture_bg/textures/trees/pine/meta.json"
+      ],
+      "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+    },
+    {
+      "profile": "campus",
+      "name": "Roblox default sky",
+      "aliases": [
+        "skybox",
+        "classic sky",
+        "default sky"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Campus Animation/_Packages/jr_studio/engine/assets/sky/ft.png",
+      "evidence": "Campus Animation/Systems/Canon - Look Rules.md",
+      "preview": "Campus Animation/_Packages/jr_studio/engine/assets/sky/ft.png",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/sky/lf.png",
+        "Campus Animation/_Packages/jr_studio/engine/assets/sky/rt.png",
+        "Campus Animation/_Packages/jr_studio/engine/assets/sky/bk.png",
+        "Campus Animation/_Packages/jr_studio/engine/assets/sky/dn.png",
+        "Campus Animation/_Packages/jr_studio/engine/assets/sky/up.png"
+      ],
+      "note": "Six-face sky set. Preserve the orientation of the companion images."
+    },
+    {
+      "profile": "campus",
+      "name": "Blocky Character base",
+      "aliases": [
+        "base rig",
+        "character template",
+        "BlockyCharacter"
+      ],
+      "kind": "rig",
+      "status": "unknown",
+      "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox/BlockyCharacter.fbx",
+      "evidence": "Campus Animation/Assets/Roblox Catalog and Faces.md",
+      "companions": [
+        "Campus Animation/_Packages/jr_studio/characters/_shared/roblox/Block-Avatar-Dressed.jpg"
+      ],
+      "note": "Reference template. Check rig compatibility, never replace a named actor with a template.",
+      "preview": "Asset Library/Previews/v01/43.png"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Nixon",
+      "aliases": [
+        "Red Tide Nixon"
+      ],
+      "kind": "character",
+      "status": "approved",
+      "path": "Butterfly - Red Tide/source/cast/studio.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "studio.json[0] · Teal field jacket, black glasses and blue school ID. Workspace.Butterfly_Cast_Review.Nixon",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0500.jpg",
+      "companions": [
+        "Butterfly - Red Tide/source/cast/studio.bin",
+        "Butterfly - Red Tide/source/cast/Handle20_diff.png",
+        "asset-manager/Butterfly Redo/studio/Nixon - UGC R6.rbxm",
+        "Butterfly - Red Tide/source/cast/Handle16_diff.png",
+        "Butterfly - Red Tide/source/cast/Handle13_diff.png",
+        "Butterfly - Red Tide/source/cast/Handle10_diff.png",
+        "Butterfly - Red Tide/source/cast/Handle7_diff.png",
+        "Butterfly - Red Tide/source/cast/Handle4_diff.png",
+        "Butterfly - Red Tide/source/cast/Handle1_diff.png"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "name": "James",
+      "aliases": [
+        "Red Tide James"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/cast/studio.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "studio.json[1] · Red hair, red plaid and black vest. Workspace.Butterfly_Cast_Review.James",
+      "preview": "asset-manager/Butterfly Redo/reference/leads.png",
+      "companions": [
+        "Butterfly - Red Tide/source/cast/studio.bin",
+        "Butterfly - Red Tide/source/cast/Handle26_diff.png"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "name": "Reinhart",
+      "aliases": [
+        "Red Tide Reinhart"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/cast/studio.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "studio.json[2] · Pale bob and yellow hoodie. Workspace.Butterfly_Cast_Review.Reinhart",
+      "preview": "asset-manager/Butterfly Redo/reference/leads.png",
+      "companions": [
+        "Butterfly - Red Tide/source/cast/studio.bin",
+        "Butterfly - Red Tide/source/cast/Handle30_diff.png"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "name": "Girl",
+      "aliases": [
+        "Red Tide Girl",
+        "little girl",
+        "yellow coat"
+      ],
+      "kind": "character",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/cast/studio.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "studio.json[4] · Black pigtails and yellow raincoat. Keep her distinct from the child in green. Workspace.Butterfly_Cast_Review.Girl",
+      "preview": "asset-manager/Butterfly Redo/reference/reviewA-0344.jpg",
+      "companions": [
+        "Butterfly - Red Tide/source/cast/studio.bin",
+        "Butterfly - Red Tide/source/cast/Handle25_diff.png"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "name": "Vorath",
+      "aliases": [
+        "Azhdaha",
+        "Azhada",
+        "Dahaka",
+        "Red Tide Vorath",
+        "monster"
+      ],
+      "kind": "rig",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/models/az.glb",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Single-headed Azhdaha. Keep the existing rig and horns. The six-eye script design is unconfirmed.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg",
+      "companions": [
+        "asset-manager/Butterfly Redo/models/azhdaha/Azhdaha.fbx",
+        "asset-manager/Butterfly Redo/review/azhdaha.json"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "name": "Jade",
+      "aliases": [
+        "Primordial Jade",
+        "Nixon accessory"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/models/jade.glb",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "User-supplied accessory for Nixon.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0500.jpg",
+      "companions": [
+        "asset-manager/Butterfly Redo/models/jade/PrimordialJadeWingedSpear.fbx",
+        "asset-manager/Butterfly Redo/review/jade.json"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "name": "Homa",
+      "aliases": [
+        "Staff of Homa",
+        "James accessory"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/models/homa.glb",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "The Red Tide stage assigns this supplied prop to James.",
+      "companions": [
+        "asset-manager/Butterfly Redo/models/homa/StaffOfHoma.fbx",
+        "asset-manager/Butterfly Redo/review/homa.json"
+      ],
+      "preview": "Asset Library/Previews/v01/44.png"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Small Japanese town",
+      "aliases": [
+        "houses",
+        "street",
+        "harbour street",
+        "harbor street",
+        "windows",
+        "road",
+        "fences",
+        "sidewalks",
+        "1650955591"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/places/1650955591.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Creator Store @0xsie · 1000 source part records. Use the source data for the new composition.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Japanese Town paving",
+      "aliases": [
+        "Japanese Town",
+        "walkway",
+        "paving",
+        "stone quay",
+        "quay paving",
+        "pavement",
+        "9082007180"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/places/9082007180.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Creator Store @lynitaaaaaaaaa100 · 596 source part records. Use the source data for the new composition.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Eagles Castle",
+      "aliases": [
+        "castle",
+        "fort",
+        "palace",
+        "castle gates",
+        "turrets",
+        "castle spires",
+        "8071270382"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/places/8071270382.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Creator Store @cgi_man · 7817 source part records. Use the source data for the new composition.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Dock",
+      "aliases": [
+        "pier",
+        "jetty",
+        "wooden planks",
+        "harbour dock",
+        "posts",
+        "3023220773"
+      ],
+      "kind": "set",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/places/3023220773.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Creator Store @Sxphies · 62 source part records. Available in source. Current stage uses the town for the timber and rubble.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Classic Lantern",
+      "aliases": [
+        "lantern",
+        "lamp",
+        "pier light",
+        "amber lamp",
+        "14569360395"
+      ],
+      "kind": "prop",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/places/14569360395.json",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Creator Store @iamcoolboyviking · 8 source part records. Use the source data for the new composition.",
+      "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Moon",
+      "aliases": [
+        "full moon"
+      ],
+      "kind": "material",
+      "status": "in-use",
+      "path": "Butterfly - Red Tide/source/models/moon.jpg",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Existing moon texture in the active source folder.",
+      "preview": "Butterfly - Red Tide/source/models/moon.jpg"
+    },
+    {
+      "profile": "red-tide",
+      "name": "Little Morpho",
+      "aliases": [
+        "butterfly",
+        "little morpho",
+        "morpho",
+        "local butterfly"
+      ],
+      "kind": "creature",
+      "status": "review",
+      "path": "asset-manager/Butterfly Redo/review/morpho/Morpho.glb",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Local mesh option from the old Blender library. Five isolated parts, no animation. Gold eye spots differ from the prior effect. No recast approval.",
+      "preview": "asset-manager/Butterfly Redo/review/morpho/Morpho.png",
+      "companions": [
+        "asset-manager/Butterfly Redo/review/morpho/Morpho.blend"
+      ]
+    },
+    {
+      "profile": "red-tide",
+      "kind": "creature",
+      "name": "Studio Blue Butterfly",
+      "aliases": [
+        "blue butterfly",
+        "butterfly",
+        "Butterfly__0",
+        "126365103493284"
+      ],
+      "status": "review",
+      "path": "Butterfly - Red Tide/source/butterfly/Studio source.json",
+      "preview": "Butterfly - Red Tide/source/butterfly/Blue_Butterfly.jpg",
+      "evidence": "asset-manager/Butterfly Redo/README.md",
+      "note": "Creator Store 126365103493284 by Starlightlambda64. Source record and Studio reference only. Keep separate from the five-part Morpho GLB. Verify which rendering is wanted before substituting."
+    }
+  ]
+}

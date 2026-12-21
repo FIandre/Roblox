@@ -1,0 +1,306 @@
+{
+  "Agto": [],
+  "Aggito": [],
+  "Agitto": [],
+  "Agitoo": [],
+  "Ag1to": [],
+  "Mahoraga Agito": [
+    {
+      "asset": {
+        "id": 11544665206,
+        "name": "Bonita foto de jamal para tu habitacion ",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "sientete como jamal con la nueva foto de jamal!",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2022-11-12T21:13:49.32Z",
+        "updatedUtc": "2022-11-12T21:13:49.327Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 14,
+            "vertices": 28
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "visual-effects__materials-and-textures",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Portrait",
+          "Image"
+        ]
+      },
+      "creator": {
+        "id": 2530080959,
+        "name": "H02120",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    }
+  ],
+  "Nue Merged Beast": [],
+  "Chimera beast Agito": [],
+  "Nue JJK": [
+    {
+      "asset": {
+        "id": 17835046700,
+        "name": "Sukuna True Form [R6]",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Bring your creations to life with our stunning anime character models! Each model is meticulously designed with intricate details, capturing the essence of beloved anime aesthetics. Whether you're crafting a new game, an animation, or any other creative project, these models provide the perfect foundation. \n\nOur collection offers a diverse range of characters to suit any storyline. Download for free and elevate your project with the magic of anime!\n\nCreator Tag: Created by enzoking1e. Follow me for more amazing models and updates!",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-06-12T21:06:11.747Z",
+        "updatedUtc": "2024-06-12T22:08:22.073Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 13123,
+            "vertices": 17638
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 1262879791,
+        "name": "enzoking1e",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 132720070102868,
+        "name": "Sukuna",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 6,
+        "createdUtc": "2024-08-24T13:59:20.153Z",
+        "updatedUtc": "2024-08-24T13:59:20.157Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 18510,
+            "vertices": 16088
+          },
+          "instanceCounts": {
+            "script": 6,
+            "meshPart": 0,
+            "animation": 9,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 2982740853,
+        "name": "Arcenio1400",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 50
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 16764418320,
+        "name": "boss_sukuna",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-03-16T15:13:52.913Z",
+        "updatedUtc": "2024-03-18T08:52:30.573Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 10701,
+            "vertices": 17970
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 15,
+            "animation": 0,
+            "decal": 1,
+            "audio": 8,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 358424298,
+        "name": "MichaelBeneventi",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    }
+  ]
+}

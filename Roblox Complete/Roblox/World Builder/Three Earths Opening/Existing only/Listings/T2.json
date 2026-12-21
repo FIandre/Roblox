@@ -1,0 +1,121 @@
+{
+  "animationCount": 0,
+  "categories": [],
+  "commentCount": 0,
+  "createdAt": "2021-04-07T14:30:23.065532",
+  "embedUrl": "https://sketchfab.com/models/9f6efe43c702492c80931b0f10671880/embed",
+  "faceCount": 68,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 9,
+  "name": "Waal Deco Art City",
+  "publishedAt": "2021-04-07T14:47:54.637056",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "0195c49876634d47be1d7007df0fef51",
+        "width": 64,
+        "height": 36,
+        "size": 984,
+        "url": "https://media.sketchfab.com/models/9f6efe43c702492c80931b0f10671880/thumbnails/f1afbca3ef8a45759b0856d45dcb51f7/8d35e927e7c1458898790f82dbf3e58b.jpeg"
+      },
+      {
+        "uid": "532f5baf17244bec92dc5ed2055511b9",
+        "width": 256,
+        "height": 144,
+        "size": 3524,
+        "url": "https://media.sketchfab.com/models/9f6efe43c702492c80931b0f10671880/thumbnails/f1afbca3ef8a45759b0856d45dcb51f7/c696e984c7634bbbae3f85bfa5615bdf.jpeg"
+      },
+      {
+        "uid": "6a041e9628e74e0994435a496ec16d2c",
+        "width": 720,
+        "height": 405,
+        "size": 14736,
+        "url": "https://media.sketchfab.com/models/9f6efe43c702492c80931b0f10671880/thumbnails/f1afbca3ef8a45759b0856d45dcb51f7/b9afec06e20842c18dde5361201242f9.jpeg"
+      },
+      {
+        "uid": "71f451dafc5946c885e53a275624b04b",
+        "width": 1024,
+        "height": 576,
+        "size": 24722,
+        "url": "https://media.sketchfab.com/models/9f6efe43c702492c80931b0f10671880/thumbnails/f1afbca3ef8a45759b0856d45dcb51f7/2967d04d66fe45658a76ca371ff61413.jpeg"
+      },
+      {
+        "uid": "609b56a50c3b4ee7a2505e742c684d2a",
+        "width": 1920,
+        "height": 1080,
+        "size": 68624,
+        "url": "https://media.sketchfab.com/models/9f6efe43c702492c80931b0f10671880/thumbnails/f1afbca3ef8a45759b0856d45dcb51f7/96a1ed49f27f417ca5912b7ba9ce4682.jpeg"
+      }
+    ]
+  },
+  "uid": "9f6efe43c702492c80931b0f10671880",
+  "uri": "https://api.sketchfab.com/v3/models/9f6efe43c702492c80931b0f10671880",
+  "user": {
+    "uid": "931641c9395f4cbfa401f82e2a4f20e6",
+    "username": "eeelabvisual",
+    "displayName": "eeelabvisual",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/eeelabvisual",
+    "avatar": {
+      "uid": "78fa317e46024a5283765aa34df5e508",
+      "uri": "https://api.sketchfab.com/v3/avatars/78fa317e46024a5283765aa34df5e508",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 6421,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/aec92fe9a74e499c98d759362cd7f02f.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2518,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/17fa177ffaa344a2b2fc8e78efd40fbb.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 5653,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/02162695bdc840faa3bcb2d418309c5e.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1350,
+          "url": "https://media.sketchfab.com/avatars/78fa317e46024a5283765aa34df5e508/6fde876cbded4cd48d36a76029e3aa02.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/931641c9395f4cbfa401f82e2a4f20e6"
+  },
+  "vertexCount": 36,
+  "viewCount": 168,
+  "viewerUrl": "https://sketchfab.com/3d-models/waal-deco-art-city-9f6efe43c702492c80931b0f10671880",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "",
+  "price": null,
+  "downloadCount": 67,
+  "editorUrl": "https://sketchfab.com/models/9f6efe43c702492c80931b0f10671880/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-17T10:01:56.743095",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

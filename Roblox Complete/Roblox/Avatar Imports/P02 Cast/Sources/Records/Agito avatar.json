@@ -1,0 +1,53 @@
+{
+  "name": "Agito",
+  "asset": "5805264543",
+  "url": "https://www.roblox.com/users/5805264543/profile",
+  "rig": "R15",
+  "shirt": 123546453203197,
+  "pants": 6504016707,
+  "face": 0,
+  "accessories": [
+    {
+      "id": 6099591272,
+      "type": "Shoulder",
+      "layered": false
+    },
+    {
+      "id": 6099606318,
+      "type": "Shoulder",
+      "layered": false
+    },
+    {
+      "id": 15747487802,
+      "type": "Hair",
+      "layered": false
+    },
+    {
+      "id": 15885813524,
+      "type": "Hat",
+      "layered": false
+    },
+    {
+      "id": 17759730571,
+      "type": "Waist",
+      "layered": false
+    },
+    {
+      "id": 18544680439,
+      "type": "Face",
+      "layered": false
+    },
+    {
+      "id": 93264179798107,
+      "type": "Neck",
+      "layered": false
+    },
+    {
+      "id": 136055536118119,
+      "type": "Face",
+      "layered": false
+    }
+  ],
+  "account": "MergedBeast",
+  "record": "Studio HumanoidDescription retrieved using the public profile ID"
+}

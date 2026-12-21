@@ -1,0 +1,137 @@
+{
+  "bank": "Machete vs. Spatula",
+  "creator": "CYBERDEViL",
+  "source": "https://opengameart.org/content/machete-vs-spatula",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_1.wav",
+      "name": "machete_vs_spatula_1.wav",
+      "file": "01.wav",
+      "bytes": 143684,
+      "sha256": "cbb868477c4da521b33b3065dc42a691d4ff5f15719f265192ab0049ea5e3a57"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_2.wav",
+      "name": "machete_vs_spatula_2.wav",
+      "file": "02.wav",
+      "bytes": 69672,
+      "sha256": "38d5f9c39a737ebda41a444af3e60b946a36173955af706b7abeb0dd9f03053c"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_3.wav",
+      "name": "machete_vs_spatula_3.wav",
+      "file": "03.wav",
+      "bytes": 175404,
+      "sha256": "ccf00a6a620434766bcbdf48451216f375cc6fd356c23b4f92a4204c29d90226"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_4.wav",
+      "name": "machete_vs_spatula_4.wav",
+      "file": "04.wav",
+      "bytes": 130092,
+      "sha256": "c9c7c0faa46ac03a235816c3a67998e8968f02fdcd18c947565e85a09c5c38d0"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_5.wav",
+      "name": "machete_vs_spatula_5.wav",
+      "file": "05.wav",
+      "bytes": 132268,
+      "sha256": "43b87b136e9666953cabb6d1643f99e3f00438107a1b88aee31a5019e89d684c"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_6.wav",
+      "name": "machete_vs_spatula_6.wav",
+      "file": "06.wav",
+      "bytes": 182316,
+      "sha256": "a6c8aa7fe9737bd4ca14c96324f192de47422ba36c62dff07758af9585cef8a0"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_7.wav",
+      "name": "machete_vs_spatula_7.wav",
+      "file": "07.wav",
+      "bytes": 131372,
+      "sha256": "5133246eee9e07993280bf249759282d977cd29f898abc92e80e97f40497a204"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_8.wav",
+      "name": "machete_vs_spatula_8.wav",
+      "file": "08.wav",
+      "bytes": 130800,
+      "sha256": "42620394dec68645e5eb02d796053086464e8609884f65d085849caf47feee39"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_9.wav",
+      "name": "machete_vs_spatula_9.wav",
+      "file": "09.wav",
+      "bytes": 123628,
+      "sha256": "cf3a423aaa47e03484db668e69f476115e448916dd652f6f8885b69ad90b6ce7"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_10.wav",
+      "name": "machete_vs_spatula_10.wav",
+      "file": "10.wav",
+      "bytes": 105804,
+      "sha256": "fbcb654477d3e510343828842cbb132c9ee9b2b63e6bfc44f7efaf04d004b451"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_11.wav",
+      "name": "machete_vs_spatula_11.wav",
+      "file": "11.wav",
+      "bytes": 71724,
+      "sha256": "5ad79751799bb9d786dd45ca1bbef702a54e528920133822b7c484c57258e8a0"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_12.wav",
+      "name": "machete_vs_spatula_12.wav",
+      "file": "12.wav",
+      "bytes": 85952,
+      "sha256": "8aaf9920090005be56ac80ce4428bd57aefef2f7c68c2d1d30b0800367119ce2"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_13.wav",
+      "name": "machete_vs_spatula_13.wav",
+      "file": "13.wav",
+      "bytes": 79956,
+      "sha256": "51ad72276f88273b054e2144be7d8c5ab4c68618880712e2f233584d8dd4a351"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_14.wav",
+      "name": "machete_vs_spatula_14.wav",
+      "file": "14.wav",
+      "bytes": 94824,
+      "sha256": "03a13079a6d90cf659f334c4e3a1d9c1da3b0a25ede4f03a9a2590621ff9f302"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_15.wav",
+      "name": "machete_vs_spatula_15.wav",
+      "file": "15.wav",
+      "bytes": 70700,
+      "sha256": "eb850564ed7a134c4f77c91d3886b6a031f0c30ab0f4b61b3d4d8655b70e614c"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_16.wav",
+      "name": "machete_vs_spatula_16.wav",
+      "file": "16.wav",
+      "bytes": 88620,
+      "sha256": "43acf2372f5c660ddc4758ec4bf727236044eee001c65e7095dbd46fe409cdb8"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_17.wav",
+      "name": "machete_vs_spatula_17.wav",
+      "file": "17.wav",
+      "bytes": 155692,
+      "sha256": "2e91adb87de97ca3d183946667c1fce3dab03f43d96ddc3877c9d26729033c5c"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_18.wav",
+      "name": "machete_vs_spatula_18.wav",
+      "file": "18.wav",
+      "bytes": 65724,
+      "sha256": "8ad960b209a7b291bc5f9e714978e3e0ba51717d1019ad290c28045203bed88e"
+    }
+  ],
+  "page_sha256": "ef329296b6845de3ed7b57b4a7eec0aeea99d48ffb75a73d74dad8dfc6c717a1"
+}

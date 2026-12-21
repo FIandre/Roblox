@@ -1,0 +1,22 @@
+{
+  "i": 38,
+  "profile": "campus",
+  "name": "Crimson Bed Head Hair",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_crimson_bed_head/part0.obj",
+  "status": "approved",
+  "source_sha256": "0d2ff304d5d79dd6c7ce2e2fabee31358dc9f1e98b2161d7d50ca10433393004",
+  "preview_sha256": "10f9c230784d1a64f7311df5fe048cebbea295be54d9d79a4d887d24e1b79659",
+  "meshes": 1,
+  "triangles": 434,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

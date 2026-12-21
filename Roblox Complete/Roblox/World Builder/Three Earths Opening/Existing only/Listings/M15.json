@@ -1,0 +1,236 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "86f23935367b4a1f9647c8a20e03d716",
+      "name": "Cultural Heritage & History",
+      "slug": "cultural-heritage-history",
+      "uri": "https://api.sketchfab.com/v3/categories/86f23935367b4a1f9647c8a20e03d716",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/bb22d75450272105e64c47756c323f1f-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-12-19T01:09:41.091246",
+  "embedUrl": "https://sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/embed",
+  "faceCount": 6572474,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 6,
+  "name": "Hillwood Estate | Mansion, Gardens & Sculpture",
+  "publishedAt": "2026-12-19T01:46:04.194785",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "landscape",
+      "slug": "landscape",
+      "uri": "https://api.sketchfab.com/v3/tags/landscape"
+    },
+    {
+      "name": "greenhouse",
+      "slug": "greenhouse",
+      "uri": "https://api.sketchfab.com/v3/tags/greenhouse"
+    },
+    {
+      "name": "museum",
+      "slug": "museum",
+      "uri": "https://api.sketchfab.com/v3/tags/museum"
+    },
+    {
+      "name": "estate",
+      "slug": "estate",
+      "uri": "https://api.sketchfab.com/v3/tags/estate"
+    },
+    {
+      "name": "mansion",
+      "slug": "mansion",
+      "uri": "https://api.sketchfab.com/v3/tags/mansion"
+    },
+    {
+      "name": "Gardens",
+      "slug": "gardens",
+      "uri": "https://api.sketchfab.com/v3/tags/gardens"
+    },
+    {
+      "name": "historic-house",
+      "slug": "historic-house",
+      "uri": "https://api.sketchfab.com/v3/tags/historic-house"
+    },
+    {
+      "name": "japanese-garden",
+      "slug": "japanese-garden",
+      "uri": "https://api.sketchfab.com/v3/tags/japanese-garden"
+    },
+    {
+      "name": "washington-dc",
+      "slug": "washington-dc",
+      "uri": "https://api.sketchfab.com/v3/tags/washington-dc"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "blender",
+      "slug": "blender",
+      "uri": "https://api.sketchfab.com/v3/tags/blender"
+    },
+    {
+      "name": "sculpture",
+      "slug": "sculpture",
+      "uri": "https://api.sketchfab.com/v3/tags/sculpture"
+    },
+    {
+      "name": "interior",
+      "slug": "interior",
+      "uri": "https://api.sketchfab.com/v3/tags/interior"
+    },
+    {
+      "name": "decorative-arts",
+      "slug": "decorative-arts",
+      "uri": "https://api.sketchfab.com/v3/tags/decorative-arts"
+    },
+    {
+      "name": "hillwood",
+      "slug": "hillwood",
+      "uri": "https://api.sketchfab.com/v3/tags/hillwood"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "bbb38f76dd0a4faeb86ab49e80195df5",
+        "width": 64,
+        "height": 36,
+        "size": 1691,
+        "url": "https://media.sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/thumbnails/1b7719efd74e47d68ca7450ba2a95bcf/ad0d64e3349f461691de6ea81eb0d602.jpeg"
+      },
+      {
+        "uid": "14e2b90a9f6e4addb07616a962e3e569",
+        "width": 256,
+        "height": 144,
+        "size": 13110,
+        "url": "https://media.sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/thumbnails/1b7719efd74e47d68ca7450ba2a95bcf/69b91ae94b7d4ec2a82f96a71e8572db.jpeg"
+      },
+      {
+        "uid": "a7d3d016c52d466380067a3a3b3d1b65",
+        "width": 720,
+        "height": 405,
+        "size": 73332,
+        "url": "https://media.sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/thumbnails/1b7719efd74e47d68ca7450ba2a95bcf/072055805ca84a0b8c0d8a762053107f.jpeg"
+      },
+      {
+        "uid": "09faf788f07f49939679968fdba5d42f",
+        "width": 1024,
+        "height": 576,
+        "size": 130887,
+        "url": "https://media.sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/thumbnails/1b7719efd74e47d68ca7450ba2a95bcf/a199cf8bf01e4222b47812a06f9860da.jpeg"
+      },
+      {
+        "uid": "a84af0b195ad47659b3b26f20ae54ebc",
+        "width": 1920,
+        "height": 1080,
+        "size": 448118,
+        "url": "https://media.sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/thumbnails/1b7719efd74e47d68ca7450ba2a95bcf/73b420a1f4af4f72b366274d0c53c9b0.jpeg"
+      }
+    ]
+  },
+  "uid": "942de12baba24be7bb4bdac897cc6799",
+  "uri": "https://api.sketchfab.com/v3/models/942de12baba24be7bb4bdac897cc6799",
+  "user": {
+    "uid": "3c5eee6107c84475b5b360928f10cc82",
+    "username": "SeedOfLilith",
+    "displayName": "Cody Churchwell",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/SeedOfLilith",
+    "avatar": {
+      "uid": "3ef1bd11d3eb4b57a0b353e8f2e5fc3e",
+      "uri": "https://api.sketchfab.com/v3/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "size": 680,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/116042a0854e40538adab302b593683d.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1253,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/efea16be51d04eb7a00cb9ea0b43b87f.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2797,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/ac9b469ccec74caf923a81fb2f0be3ed.jpeg"
+        },
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3215,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/a075e1d43d2f446c949b5967b470c757.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/3c5eee6107c84475b5b360928f10cc82"
+  },
+  "vertexCount": 7343107,
+  "viewCount": 83,
+  "viewerUrl": "https://sketchfab.com/3d-models/hillwood-estate-mansion-gardens-sculpture-942de12baba24be7bb4bdac897cc6799",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Explore Hillwood Estate in Washington, D.C. Follow the carriage court to the grand staircase, step into the porcelain rooms, then look for Diana in the French parterre and the Four Seasons at the end of Friendship Walk.\n\nThis independent interpretation includes two furnished mansion floors, greenhouses, the Dacha, the Adirondack Building and garden sculptures modeled from catalogue photographs. Room dimensions, object placement and planting are estimates. Some paintings and fabrics are substitutes. This study has no museum endorsement.\n\nAI-assisted procedural modeling with Three.js and Blender. References from [Hillwood](https://hillwoodmuseum.org/), CC0 assets from [Poly Haven](https://polyhaven.com/) and [Mint](https://mint.gg/free-3d-models), and public-domain art via Wikimedia Commons and The Met Open Access.",
+  "price": null,
+  "downloadCount": 27,
+  "editorUrl": "https://sketchfab.com/models/942de12baba24be7bb4bdac897cc6799/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-12-19T04:41:32.338102",
+  "pbrType": null,
+  "textureCount": 76,
+  "materialCount": 83
+}

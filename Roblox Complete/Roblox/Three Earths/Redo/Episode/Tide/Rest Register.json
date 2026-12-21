@@ -1,0 +1,213 @@
+{
+  "scope": "Rest, silent raw f4540-4557",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "routes": {
+    "main.js": "Three Earths/Redo/Episode/Tide/take.js",
+    "basin.js": "Three Earths/Redo/Section 02/Basin/basin.js",
+    "light.js": "Three Earths/Redo/Section 02/Basin light/light.js",
+    "water.js": "Three Earths/Redo/Section 02/Sea/water.js",
+    "water-source.js": "Three Earths/Full 01/water.js",
+    "basin-light.js": "Three Earths/Redo/Section 02/Basin light/basin-light.js",
+    "library.js": "Three Earths/Redo/Section 02/Basin/Pilot/library.js",
+    "portraits.js": "Three Earths/Redo/Section 02/Basin/portraits.js"
+  },
+  "inputs": [
+    {
+      "file": "Three Earths/Full 01/energy.js",
+      "sha256": "8c512ba83ffef8b08b856452c2ca3b7a181fe80101db9fc3ca33d65368c7e704"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/bridge.js",
+      "sha256": "001c9b10a877c927efda68e58c43333c4b3982507fac6f24db7b0947bf42cb6f"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/render.py",
+      "sha256": "f5be0bf93f4243509c32405bc64d9c68356f4f87286c95b133fe7e83be88436f"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/three/build/three.module.js",
+      "sha256": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/three/examples/jsm/libs/meshopt_decoder.module.js",
+      "sha256": "01f48524f4bac6141eaba07e94cc36e7ee56f311796fa6117c159842941b0468"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/three/examples/jsm/loaders/DRACOLoader.js",
+      "sha256": "8a90b39b6c0d7faa70410cdd19348029a83a9f2d5f71e11b665a5f48330a4c72"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/three/examples/jsm/loaders/GLTFLoader.js",
+      "sha256": "45139faddd5aaf48ed2d62203d976e5cbd703db1a592de40527f9f6cf58abd44"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/three/examples/jsm/utils/BufferGeometryUtils.js",
+      "sha256": "c25b7930e570e9ec56173cd3b866ec8d2e10016630db3937efb439daf1cedbf6"
+    },
+    {
+      "file": "Three Earths/Full 01/engine/three/examples/jsm/utils/SkeletonUtils.js",
+      "sha256": "ee412be1aa05f3051c2bda8ea89612c1ba70c5c87de62b56040282120d5eb991"
+    },
+    {
+      "file": "Three Earths/Full 01/finish.js",
+      "sha256": "baf06e992203091432f101297d18ed2e0533d94aa7a2dc289c4babcc6251a8b8"
+    },
+    {
+      "file": "Three Earths/Full 01/fittings.js",
+      "sha256": "dbdc2550081ab8f6c0c2a58532efc156a9790eb94cf215c8b13df06643e54661"
+    },
+    {
+      "file": "Three Earths/Full 01/Props/platform_beach.glb",
+      "sha256": "4fa4a12535983be876098841c2114bfd755a590b0db84251f44a96cbd224bfe5"
+    },
+    {
+      "file": "Three Earths/Full 01/Sets/Jets/J3.glb",
+      "sha256": "58e3adddac9d5b63d11c91b9fa9973494a9e34c178ae9bace6cbb28fd2525916"
+    },
+    {
+      "file": "Three Earths/Full 01/Sets/Water/CUPIC_OCEAN.glb",
+      "sha256": "3a884fd1d0f7d0dbee97ed395ac1753cec02049d4da11f8c78af0e1010f4b5b1"
+    },
+    {
+      "file": "Three Earths/Full 01/Sets/Water/S19.glb",
+      "sha256": "5bfddaeacf59731bbe72872b37398870b056e04b48082a4604c2b4821729b052"
+    },
+    {
+      "file": "Three Earths/Full 01/Sets/Water/S6.glb",
+      "sha256": "fa681a74370a6bd170c09f4cfc749a79d7f44905c4eb5963b5840403f3b002bd"
+    },
+    {
+      "file": "Three Earths/Full 01/Sets/Water/W3.glb",
+      "sha256": "3ed85d7840c39d07ebfd074d8a1d6ce10bd8e32448151fb8e5f98572ee4b1d39"
+    },
+    {
+      "file": "Three Earths/Full 01/water.js",
+      "sha256": "4e531b7b3f4513a41b71895a121e65631e2f8e3c4bf68a332ec97971487d615c"
+    },
+    {
+      "file": "Three Earths/Redo/Episode/Tide/run.py",
+      "sha256": "98fdaf4a534e635bca11d238ae4902d42282551aea371149f9fd8384b5876937"
+    },
+    {
+      "file": "Three Earths/Redo/Episode/Tide/take.js",
+      "sha256": "2468af88c964bacff5e7322f940558484f1c29eba31ec5b9a4692c1e3834e68c"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin/basin.js",
+      "sha256": "f5743146b4aab2afb36d7de037cd9a40e545ec478ad1a50b28d8d3f817830e54"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin/Pilot/library.js",
+      "sha256": "6371250dbef590a106e7e02034f04a84bd1bdad70d7a040c7a6902b7e81e309b"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin/portraits.js",
+      "sha256": "cd84e157bc2b66cc7d54fb97bc5284a94aa0be6f25e83ea3aec2740244570d81"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin/Review/Register.json",
+      "sha256": "64f756e5c76d2b5f47a7b5cd7fcd48f55c40ebee9c4a0c3a76bcff0a7592c1bf"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin light/basin-light.js",
+      "sha256": "f9cdec8b9964ef51301467306741d139ef0a183574485ae3854ebed82935a6bd"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin light/light.js",
+      "sha256": "783c75b6bd53bd25b9dfe3a928babcd86d92cc281c50727a7c47e346a080f0be"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Basin light/RestD/Evidence.json",
+      "sha256": "5963e5ed8dfdb7e2e7743c167dad1e1064d7a89dd70e640d58c91cd17d3aa803"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/MCU comparison/Beast live.json",
+      "sha256": "8b10ec9fb2d9847b8f2ed4c575eeb26474747c426933684b005654966f6da9fa"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/MCU comparison/Inspection.bin",
+      "sha256": "77fb3c754a1e2499948f2275243c239ffd04d14b44ff036817e360b0f7722601"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/MCU comparison/Inspection.json",
+      "sha256": "98fec128b137a07ece2f97ed2aa5df67ed18bf9cfe68a8299037e8bd49ad29c5"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/New cast rest/Bind.json",
+      "sha256": "1b515fcf90f51801dedaf7ba115b46e93402e969750ff37690e0f89a049d6492"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/New cast rest/load.mjs",
+      "sha256": "ba9ef2ea459fec4d11ad0be1cd254b9701dbdf1c65430543d93170c2fa337f50"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Rigs/bind.mjs",
+      "sha256": "f0ff6125708972b7b1c7da5e7213cbf541f092c1c8329b9350899996e19b96b3"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Sea/water.js",
+      "sha256": "69abc9aa8ec6f112dc5dfb43c21152ef219744e15623ed93cb60de70b1c81dbb"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Source MCU new/Handle7_diff.png",
+      "sha256": "a2059001ba9e6280a270b796c4a7b906247618c93324e469fae12acc6c8d5202"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Source MCU new/Middle1_diff.png",
+      "sha256": "a4fc6b399a94f84ad6beca494d4f410b08f1caa66432bb48c112594fef309e18"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Source MCU new/Middle1_nmap.png",
+      "sha256": "673c622f4b0cb697c81eedf54874454b29e2dcbfac1414d82b5dc7fc64e41a04"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Source MCU new/Middle2_diff.png",
+      "sha256": "e3cfaabc15049160ee8ebd1f00d44dff69f7800f4670bf44faf0449bf7432b5f"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Source MCU new/Middle3_diff.png",
+      "sha256": "88316e2afbe28e8bc755f9086bdb8db811949c508dda521bb27aec0e98a53cc3"
+    },
+    {
+      "file": "Three Earths/Redo/Section 02/Source MCU new/Suit1_diff.png",
+      "sha256": "4643818022946a0512ad8c79a37cc20908b395829502d17ad76c42eaf1bdb05f"
+    },
+    {
+      "file": "Three Earths/Source review/Asset Manager/Owner downloads 01/plasma_cannon/scene.bin",
+      "sha256": "62c553b5ee6f258ea212b0f56bd579f8be601492ca9384c33be5a163d51e384f"
+    },
+    {
+      "file": "Three Earths/Source review/Asset Manager/Owner downloads 01/plasma_cannon/scene.gltf",
+      "sha256": "c4af6bfaeaab95f751b3c15af3da40d963d133a04c8944eced7f6959fc0d1a90"
+    },
+    {
+      "file": "Three Earths/Source review/Asset Manager/Owner downloads 01/plasma_cannon/textures/CGP0_0000_Plasma_M_baseColor.png",
+      "sha256": "4d50f0c0788d0188feb698ba256d940fce6124de545bc0c47b7b7e2e434fbec8"
+    },
+    {
+      "file": "Three Earths/Source review/Asset Manager/Owner downloads 01/plasma_cannon/textures/CGP0_0000_Plasma_M_normal.png",
+      "sha256": "754da99e6a33ce0da274b884720f8960cdee7eedbf078457140db60d7651b21c"
+    },
+    {
+      "file": "Three Earths/Source review/Asset Manager/Owner downloads 01/plasma_cannon/textures/weapon_light_baseColor.png",
+      "sha256": "e6f9316138e023f987b9e72f0bbdb3bfc4fe0e107f43fe30221c99298c1e6e79"
+    },
+    {
+      "file": "Three Earths/Source review/Asset Manager/Owner downloads 01/plasma_cannon/textures/weapon_light_emissive.png",
+      "sha256": "407c25a26ce4e6995cf3e8cae9b9e2e93c9bca6bf94fdab7c46e333e9b7d9b06"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "Three Earths/Redo/Episode/Tide/Rest.mp4",
+      "sha256": "a16ce7334d5c24c5b5273b0af1595b5b7d459d01e760e67bcd1408d81d845ff2"
+    },
+    {
+      "file": "Three Earths/Redo/Episode/Tide/Rest Checks.json",
+      "sha256": "d3556a9d76ddc70e735be1fd63f6d7ac6b1d118ac9ff1dd450ed3ec786a756de"
+    }
+  ]
+}

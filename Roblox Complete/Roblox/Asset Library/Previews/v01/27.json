@@ -1,0 +1,29 @@
+{
+  "i": 27,
+  "profile": "campus",
+  "name": "Finals dorm nixon",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_nixon.glb",
+  "status": "in-use",
+  "source_sha256": "c63c567734107750cf71a254aad31f3d4496e352729c37c2d5942c936d3d3efe",
+  "preview_sha256": "c645e80d14e51c38afef4f77c25f01a2d61751c5054c63f3b4543d16e6aa9b97",
+  "meshes": 52,
+  "triangles": 5616,
+  "materials": 14,
+  "images": [],
+  "hidden": [],
+  "view": [
+    [
+      1.5,
+      3.4,
+      5.9
+    ],
+    [
+      1.5,
+      12.5,
+      2.4
+    ],
+    18
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

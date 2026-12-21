@@ -1,0 +1,187 @@
+{
+  "id": "519628",
+  "name": "Azhdaha",
+  "blend": "Blender/Bosses/519628 Azhdaha.blend",
+  "collections": [
+    "Azhdaha"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Bosses",
+  "catalog_id": "10ac6e59-e042-43ee-86a2-314688998bec",
+  "warnings": [
+    "Coincident alternate UV meshes retained with viewport and render visibility off. See hidden_uv_copies."
+  ],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/519628/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Bosses",
+    "519628",
+    "The Models Resource",
+    "dahaka",
+    "monster dahaka",
+    "geo dragon",
+    "dragon"
+  ],
+  "inputs": {
+    "Sources/Bosses/519628/Azhdaha/Azhdaha.dae": "382437f2c979e49cf3bd2af37baa07ee41fa699335a90102527ce8e23b184769",
+    "Sources/Bosses/519628/Azhdaha/Azhdaha.fbx": "b85dde7d0fbe5fedd938d6c814758511421eac7689ee0346835e5acead3de61c",
+    "Sources/Bosses/519628/Azhdaha/Eff_Noise_08_A.png": "10abefbecaebcca6e8a2d12041271e926bd7c5e8786298b864c85526b17a8be6",
+    "Sources/Bosses/519628/Azhdaha/Eff_Noise_08_B.png": "ed0cf57530d8e3665567eccf3c875b986acef6b74cbb066d0d455dc64acff3ae",
+    "Sources/Bosses/519628/Azhdaha/Eff_Noise_08_G.png": "65d7c13872745fe615e2e02513143cb19813dfba0296451f967fa33ed4aad164",
+    "Sources/Bosses/519628/Azhdaha/Eff_Noise_08_R.png": "061c77a3e210b02535712f35424edfa1ad47d6950666a1fe29f544c749afebab",
+    "Sources/Bosses/519628/Azhdaha/Eff_Normal_Fluid_01_Normal.png": "8a3f78d822ef01313b7dd366fdf4f6e5eaa4d6d3c828e8f6cd627232875aeca9",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png": "1c7c45deeb224792355b6d1080abcd3047e325459dc79bdb0e2b026b142c4c81",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse_A.png": "d54d132a9283b8354cf7fa4eb430a3886cf5ff0986126c4dd31cfa36bfc0a1d3",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_A.png": "5b7c7ec16d10f6bda1b114ff3981556db376afed1020008fe6618e1b4e8aa88f",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_B.png": "1f35e3faab5c1a6699d223a6714220246955e9a216481b60c5994a919e533e37",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_G.png": "734b5c4610bdacf8b322fa54726f68c3211efaafff9ecf86d014310e6c0df593",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_R.png": "d4c1fb8f9e619feaeaefa9c9ed86bed8dd8b304ac6ecacd70c8d66d9d3f642fc",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png": "6ae0d25f330fcfe54d85c2c90ffb0ce7e200a3eb9f6d08e70b7aea0e737ca3c2",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse_A.png": "2b9cb48edc3c0a5597b3aad22d705543086517e6e00159d24806c1917e6bab11",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_A.png": "892b5f6b8e5820b9a1e437a6596ef722f2ed6a8b012119bf83acb6eb95dca3bc",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_B.png": "1ba063692bc1b70b3834e03827b799e1ce7b2a4d57230b5fdac3c94888e6216f",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_G.png": "e5018ce855577ebb38c2a243156604278e1622e52880f0c591b39b34b1447c73",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_R.png": "cc305072c485b3478d2713e85d5b7f3d2b2964bb26a091b336f7f8b23f422e00",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png": "88fad843807d6fdbbdda2752cd12cbd8cb4238ce535b53e94502a0d0307322e7",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse_A.png": "e81b46bee11ff8194857aca43e94e261bc85248ac0da1b969f864ed7269e4a6d",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_A.png": "8e774fbdbd5d7f9e5241471b3e6034c381a292adeffb37e0811c4be08a777398",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_B.png": "0c6cd63c3bb392d5d54f82b3bc2e9b8b78d21a6ca0c67e2fe075cdaba9857be3",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_G.png": "869b0651e9495d394d06824a2daa4c9803987fbb090634fe6bfa2c170e8853ca",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_R.png": "a5919f797eadb1afbc91c045c89c5bb0c825cc16a57476efea7f104ffbc90cb5",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png": "3bf557d6da87d11308c5b114fc4359e04904fdc383982a37df7d1a1cf2593288",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse_A.png": "17e42854db1836a92c338137a429987fe8a9f19f8e4599baf71edb8fda66ec07",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_A.png": "6d90a3977b22c01f088eb5dea265f9111792c027e2179745ddb8cd7d866aa589",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_B.png": "9d444bbdba25ac30d2122c39304b4e17151b82660feafbe4a85d38a227b7a5fd",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_G.png": "3c52d8d57feeee3c7db309a17bf97473a31316d0cf035d8b7a1e968326a88a80",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_R.png": "0c1d3cc2f158c567ebdd104049ac4f9e9d5e9719145a2f8b62f18e7980b633bd",
+    "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png": "78abd4b2951b4c8757796f1ffbcf62ea5712980220deb441b6ac31cb924f0c20",
+    "Previews/519628.png": "2db96db7290e5e17b714111adae457ee36c31c97f0eb522e1cdd64cefaf6fe2a"
+  },
+  "models": {
+    "Azhdaha": "Sources/Bosses/519628/Azhdaha/Azhdaha.fbx"
+  },
+  "previews": {
+    "Azhdaha": "Previews/519628.png"
+  },
+  "image_sources": {
+    "Monster_Dahaka_Back_Tex_Diffuse.png": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png",
+    "Monster_Dahaka_Back_Tex_Diffuse.png.002": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png",
+    "Monster_Dahaka_Belly_Tex_Diffuse.png": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png",
+    "Monster_Dahaka_Belly_Tex_Diffuse.png.002": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png",
+    "Monster_Dahaka_Body_Tex_Diffuse.png": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png",
+    "Monster_Dahaka_Body_Tex_Diffuse.png.002": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png",
+    "Monster_Dahaka_Head_Tex_Diffuse.png": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png",
+    "Monster_Dahaka_Head_Tex_Diffuse.png.002": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png",
+    "Monster_Dahaka_Leaves_Tex_Diffuse.png": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png",
+    "Monster_Dahaka_Leaves_Tex_Diffuse.png.002": "Sources/Bosses/519628/Azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png"
+  },
+  "stats": {
+    "Azhdaha": {
+      "objects": 5,
+      "meshes": 4,
+      "bones": 125,
+      "skinned": 4,
+      "parent_links": 4,
+      "geometry": {
+        "Body": {
+          "geometry": "1f9851f3d75a81fd5668e9717827748baa2a433b6bb126c521c23d303aa89e21",
+          "vertices": 44021,
+          "triangles": 41878,
+          "uv": {
+            "UV0": "6ad0daa2a5f8ae304bc3c49db6d86b78120b3ac7e39cfcada228057c04307135"
+          },
+          "materials": [
+            "Monster_Dahaka_Back_Mat",
+            "Monster_Dahaka_Head_Mat",
+            "Monster_Dahaka_Belly_Mat",
+            "Monster_Dahaka_Leaves_Mat"
+          ],
+          "vertex_groups": 81,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Body_UV1": {
+          "geometry": "1f9851f3d75a81fd5668e9717827748baa2a433b6bb126c521c23d303aa89e21",
+          "vertices": 44021,
+          "triangles": 41878,
+          "uv": {
+            "UV1": "bc30c4366a97dad6fbb97c2695f786f2dfcbbff9057d69fdc5dd37d820ecdddc"
+          },
+          "materials": [
+            "Monster_Dahaka_Back_Mat",
+            "Monster_Dahaka_Head_Mat",
+            "Monster_Dahaka_Belly_Mat",
+            "Monster_Dahaka_Leaves_Mat"
+          ],
+          "vertex_groups": 81,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Foot": {
+          "geometry": "483ee38f877950b8c5720b83e3c462c125daf510c746e5ccc2e36c7ea1cd62fb",
+          "vertices": 12266,
+          "triangles": 13296,
+          "uv": {
+            "UV0": "3301c5ac06c75cd783c03478a99533799e6c3ee4844bf0cc0b5429d61abb8d12"
+          },
+          "materials": [
+            "Monster_Dahaka_Body_Mat"
+          ],
+          "vertex_groups": 72,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Foot_UV1": {
+          "geometry": "483ee38f877950b8c5720b83e3c462c125daf510c746e5ccc2e36c7ea1cd62fb",
+          "vertices": 12266,
+          "triangles": 13296,
+          "uv": {
+            "UV1": "8905eb0a53545589f4463172c22df1a58262a8a5b26489ea71672211846dc8a3"
+          },
+          "materials": [
+            "Monster_Dahaka_Body_Mat"
+          ],
+          "vertex_groups": 72,
+          "shape_keys": 0,
+          "hidden": true
+        }
+      },
+      "triangles": 110348,
+      "visible_triangles": 55174
+    }
+  },
+  "hidden_uv_copies": [
+    "Body_UV1",
+    "Foot_UV1"
+  ],
+  "hidden_proxies": [],
+  "rig_checks": [
+    {
+      "armature": "Monster_Dahaka",
+      "moved": true,
+      "bone": "Bone_Tail_05",
+      "mesh": "Body",
+      "vertex": 0,
+      "restored": true
+    }
+  ],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 5,
+  "bounds": {
+    "min": [
+      -5.164843559265137,
+      -8.25841999053955,
+      -0.1184290200471878
+    ],
+    "max": [
+      5.16483211517334,
+      26.58303451538086,
+      10.419384002685547
+    ]
+  },
+  "packed_images": 10,
+  "blend_sha256": "9a87d681ff38dfa3333db6c2358c5927190d1cfa48696218d32a3e1efe36171c"
+}

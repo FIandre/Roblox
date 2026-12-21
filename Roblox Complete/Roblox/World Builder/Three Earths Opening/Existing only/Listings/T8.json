@@ -1,0 +1,157 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2023-09-03T09:06:15.321835",
+  "embedUrl": "https://sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/embed",
+  "faceCount": 27788,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 27,
+  "name": "40 Wall Street - The Trump Building",
+  "publishedAt": "2023-09-03T09:18:36.515972",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "nyc",
+      "slug": "nyc",
+      "uri": "https://api.sketchfab.com/v3/tags/nyc"
+    },
+    {
+      "name": "newyorkcity",
+      "slug": "newyorkcity",
+      "uri": "https://api.sketchfab.com/v3/tags/newyorkcity"
+    },
+    {
+      "name": "usa",
+      "slug": "usa",
+      "uri": "https://api.sketchfab.com/v3/tags/usa"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "75f8aed33bc44f99bbe5f7fdfdc856bf",
+        "width": 64,
+        "height": 36,
+        "size": 840,
+        "url": "https://media.sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/thumbnails/cdea442430e84bc6809ffa0f072d829f/10d190faa5a84c67a2d921f00c5ea143.jpeg"
+      },
+      {
+        "uid": "6900f28d2d0c46a3830a6570e706ca03",
+        "width": 256,
+        "height": 144,
+        "size": 2831,
+        "url": "https://media.sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/thumbnails/cdea442430e84bc6809ffa0f072d829f/0610f39b631548b0a24191092e847fd6.jpeg"
+      },
+      {
+        "uid": "1dc9ffbce0ce4e4a85a662de709c28d9",
+        "width": 720,
+        "height": 405,
+        "size": 15216,
+        "url": "https://media.sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/thumbnails/cdea442430e84bc6809ffa0f072d829f/07d07cc4c4bd4f49aa49b4fd72438b6f.jpeg"
+      },
+      {
+        "uid": "b884136b44444bf2b701c55bbb7f61e8",
+        "width": 1024,
+        "height": 576,
+        "size": 27495,
+        "url": "https://media.sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/thumbnails/cdea442430e84bc6809ffa0f072d829f/ee63bccdee794ce9a0937b2624fa9a6c.jpeg"
+      },
+      {
+        "uid": "e6e09afcae65413189026a3a8d2b57f0",
+        "width": 1920,
+        "height": 1080,
+        "size": 86442,
+        "url": "https://media.sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/thumbnails/cdea442430e84bc6809ffa0f072d829f/f8393f8fb16241aa83dc99757e61b9e0.jpeg"
+      }
+    ]
+  },
+  "uid": "274ead6f79ae47999251a2d4145c0bfc",
+  "uri": "https://api.sketchfab.com/v3/models/274ead6f79ae47999251a2d4145c0bfc",
+  "user": {
+    "uid": "a848855c346446649788574b48d4cde7",
+    "username": "augustgamer1808",
+    "displayName": "Polskaball",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/augustgamer1808",
+    "avatar": {
+      "uid": "71f952f8b51242e69162eb6398d5cf0e",
+      "uri": "https://api.sketchfab.com/v3/avatars/71f952f8b51242e69162eb6398d5cf0e",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 14150,
+          "url": "https://media.sketchfab.com/avatars/71f952f8b51242e69162eb6398d5cf0e/ecf37dad4dd44eb9b12e1bf04cd99992.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 11944,
+          "url": "https://media.sketchfab.com/avatars/71f952f8b51242e69162eb6398d5cf0e/0c2a516a18a64bbfb6ae96be433d0a7c.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 4313,
+          "url": "https://media.sketchfab.com/avatars/71f952f8b51242e69162eb6398d5cf0e/a2e18bcdc56442898aea379c7f1ecc78.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2230,
+          "url": "https://media.sketchfab.com/avatars/71f952f8b51242e69162eb6398d5cf0e/6c230c6bac2c4e53a30d25ee14e162b4.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/a848855c346446649788574b48d4cde7"
+  },
+  "vertexCount": 21537,
+  "viewCount": 3097,
+  "viewerUrl": "https://sketchfab.com/3d-models/40-wall-street-the-trump-building-274ead6f79ae47999251a2d4145c0bfc",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "40 Wall Street is a historic skyscraper located in the Financial District of Manhattan, New York City. It was completed in 1930 and was briefly the tallest building in the world before the completion of the Chrysler Building and the Empire State Building. Today, it's known as the Trump Building and serves as office space.",
+  "price": null,
+  "downloadCount": 706,
+  "editorUrl": "https://sketchfab.com/models/274ead6f79ae47999251a2d4145c0bfc/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2023-09-03T12:34:27.832504",
+  "pbrType": null,
+  "textureCount": 100,
+  "materialCount": 100
+}

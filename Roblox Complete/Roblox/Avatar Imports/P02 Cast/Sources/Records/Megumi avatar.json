@@ -1,0 +1,28 @@
+{
+  "name": "Megumi",
+  "asset": "10578914773",
+  "url": "https://www.roblox.com/users/10578914773/profile",
+  "rig": "R15",
+  "shirt": 107702184533174,
+  "pants": 139650644291466,
+  "face": 0,
+  "accessories": [
+    {
+      "id": 15547863271,
+      "type": "Neck",
+      "layered": false
+    },
+    {
+      "id": 17559662734,
+      "type": "Hair",
+      "layered": false
+    },
+    {
+      "id": 137629769024813,
+      "type": "Face",
+      "layered": false
+    }
+  ],
+  "account": "MegumiFushiguroJJS1",
+  "record": "Studio HumanoidDescription retrieved using the public profile ID"
+}

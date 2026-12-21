@@ -1,0 +1,75 @@
+{
+  "asset": {
+    "id": 103734287870981,
+    "name": "Sky Box: Kpop Demon Hunters",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "For those who want pictures of Huntrix in the sky.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-09-04T07:24:40.243Z",
+    "updatedUtc": "2025-09-04T07:24:40.247Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [
+        72491873408260
+      ],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "visual-effects__materials-and-textures",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 2666295096,
+    "name": "YouTube_YeetMaster",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 5,
+    "downVotes": 5,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 58
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 2990000000,
+        "exponent": -9
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": false
+  }
+}

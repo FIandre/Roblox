@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 17552761525,
+    "name": "sukuna face",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "soy nuevo en esto XD un regalito \nlo quito gratis en 2 dias \n",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2024-05-19T23:59:47.35Z",
+    "updatedUtc": "2024-05-19T23:59:47.353Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 17552761511,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 4617126653,
+    "name": "josegomer_1000",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

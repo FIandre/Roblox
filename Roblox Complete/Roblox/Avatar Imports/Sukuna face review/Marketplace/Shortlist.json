@@ -1,0 +1,139 @@
+{
+  "reviewed": "2026-12-18T20:40:23+07:00",
+  "purpose": "Identify existing close alternatives to the blue-eyed smirk of P02 Meguna. All listings are comparison leads only. No purchase, model import or change to the cast.",
+  "limits": "The official 700 x 700 images are rendered thumbnails. No original texture size is reported in the product data. The public 3D thumbnail request returned HTTP 403. No face is confirmed as a higher resolution texture or tested on the original mesh here.",
+  "sources": "catalog.json and families.json hold Roblox Marketplace results. thumbnails700.json records original preview links. details-<id>.json contains selected public asset records. Prices can change.",
+  "P02": {
+    "model": 17831030739,
+    "mesh": 15543958530,
+    "texture": 15543957823,
+    "textureName": "Images/Sukuna_3-1",
+    "textureUploader": "Gothicify",
+    "source": "Avatar Imports/P02 Cast/Sources/Studio.json",
+    "preview": "Avatar Imports/P02 Cast/Blender/Meguna.png"
+  },
+  "closestVisualMatch": {
+    "assetId": 15544047060,
+    "title": "Sukuna",
+    "creator": "Anime Infinite",
+    "listedRobux": 90,
+    "assetType": 42,
+    "url": "https://www.roblox.com/catalog/15544047060",
+    "preview": "15544047060_700.png",
+    "appearance": "Blue eyes, closed smirk. The forehead diamond, nose line, cheek and chin marks most closely match P02. Direct association to the P02 mesh and texture IDs is unverified."
+  },
+  "differentFaces": [
+    {
+      "assetId": 15626346427,
+      "title": "Sukuna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15626346427",
+      "preview": "15626346427_700.png",
+      "appearance": "Same group as the likely match. Blue eyes with relaxed brows and a small closed smile. Wider nose mark and open forehead emblem."
+    },
+    {
+      "assetId": 15568590404,
+      "title": "Megumi Sukuna 2D Face Mask",
+      "creator": "アニメ詩 UGC's",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15568590404",
+      "preview": "15568590404_700.png",
+      "appearance": "Dark blue eyes, faint closed smile. Denser forehead emblem, faint mouth, narrower nose stripe and different chin marks."
+    },
+    {
+      "assetId": 121283938320923,
+      "title": "Meguna",
+      "creator": "Anime Visage",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/121283938320923",
+      "preview": "121283938320923_700.png",
+      "appearance": "Gray irises, crisp fine lines, divided smile and paler skin. The creator lists F0CFBD."
+    },
+    {
+      "assetId": 15868323478,
+      "title": "Blue Sukuna Ryomen Face Alt",
+      "creator": "Underscore Z",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15868323478",
+      "preview": "15868323478_700.png",
+      "appearance": "Blue eyes and similar diamond-shaped forehead mark, but a broad asymmetric grin showing teeth."
+    },
+    {
+      "assetId": 18584514438,
+      "title": "Sukuna Meguna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/18584514438",
+      "preview": "18584514438_700.png",
+      "appearance": "Same group as the likely match. Red eyes and softer cheek and nose marks. Explicitly named Sukuna Meguna."
+    }
+  ],
+  "sameDayFamily": [
+    {
+      "assetId": 15544049038,
+      "title": "Sukuna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15544049038",
+      "preview": "15544049038_700.png",
+      "appearance": "Blue eyes, small smile showing teeth."
+    },
+    {
+      "assetId": 15544051031,
+      "title": "Sukuna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15544051031",
+      "preview": "15544051031_700.png",
+      "appearance": "Blue eyes, closed neutral mouth."
+    },
+    {
+      "assetId": 15544040318,
+      "title": "Sukuna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15544040318",
+      "preview": "15544040318_700.png",
+      "appearance": "Red eyes, closed smirk."
+    },
+    {
+      "assetId": 15544042269,
+      "title": "Sukuna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15544042269",
+      "preview": "15544042269_700.png",
+      "appearance": "Red eyes, small smile showing teeth."
+    },
+    {
+      "assetId": 15544044628,
+      "title": "Sukuna",
+      "creator": "Anime Infinite",
+      "listedRobux": 90,
+      "assetType": 42,
+      "url": "https://www.roblox.com/catalog/15544044628",
+      "preview": "15544044628_700.png",
+      "appearance": "Red eyes, closed neutral mouth."
+    }
+  ],
+  "companionOnly": {
+    "assetId": 15620655826,
+    "title": "Black Sukuna Ryomen Hair",
+    "creator": "Underscore Z",
+    "listedRobux": 65,
+    "assetType": 41,
+    "url": "https://www.roblox.com/catalog/15620655826",
+    "preview": "15620655826_700.png",
+    "appearance": "Black hair listed by Underscore Z for 15868323478. Swept back and compact compared with the spiky P02 hair."
+  }
+}

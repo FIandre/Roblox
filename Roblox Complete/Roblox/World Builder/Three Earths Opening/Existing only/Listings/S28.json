@@ -1,0 +1,236 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "b3631aefd82b4eeba37aa5fc0b73b05a",
+      "name": "Food & Drink",
+      "slug": "food-drink",
+      "uri": "https://api.sketchfab.com/v3/categories/b3631aefd82b4eeba37aa5fc0b73b05a",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/dac08ea5b8779b2cef7a4c81327df721-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 2,
+  "createdAt": "2020-02-17T07:20:05.836114",
+  "embedUrl": "https://sketchfab.com/models/6624b028fa1e4ace900feab112532f11/embed",
+  "faceCount": 664180,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 511,
+  "name": "Liquid Splash 2",
+  "publishedAt": "2020-02-17T07:26:11.745634",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "paint",
+      "slug": "paint",
+      "uri": "https://api.sketchfab.com/v3/tags/paint"
+    },
+    {
+      "name": "fluid",
+      "slug": "fluid",
+      "uri": "https://api.sketchfab.com/v3/tags/fluid"
+    },
+    {
+      "name": "dynamic",
+      "slug": "dynamic",
+      "uri": "https://api.sketchfab.com/v3/tags/dynamic"
+    },
+    {
+      "name": "splash",
+      "slug": "splash",
+      "uri": "https://api.sketchfab.com/v3/tags/splash"
+    },
+    {
+      "name": "milk",
+      "slug": "milk",
+      "uri": "https://api.sketchfab.com/v3/tags/milk"
+    },
+    {
+      "name": "helix",
+      "slug": "helix",
+      "uri": "https://api.sketchfab.com/v3/tags/helix"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "drop",
+      "slug": "drop",
+      "uri": "https://api.sketchfab.com/v3/tags/drop"
+    },
+    {
+      "name": "juice",
+      "slug": "juice",
+      "uri": "https://api.sketchfab.com/v3/tags/juice"
+    },
+    {
+      "name": "spiral",
+      "slug": "spiral",
+      "uri": "https://api.sketchfab.com/v3/tags/spiral"
+    },
+    {
+      "name": "liquid",
+      "slug": "liquid",
+      "uri": "https://api.sketchfab.com/v3/tags/liquid"
+    },
+    {
+      "name": "swirl",
+      "slug": "swirl",
+      "uri": "https://api.sketchfab.com/v3/tags/swirl"
+    },
+    {
+      "name": "spill",
+      "slug": "spill",
+      "uri": "https://api.sketchfab.com/v3/tags/spill"
+    },
+    {
+      "name": "splat",
+      "slug": "splat",
+      "uri": "https://api.sketchfab.com/v3/tags/splat"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "3cc786f26d3246d38dc8d910611a330a",
+        "width": 64,
+        "height": 36,
+        "size": 405,
+        "url": "https://media.sketchfab.com/models/6624b028fa1e4ace900feab112532f11/thumbnails/c73c9d69ce7e4948bbb67001ef410cdb/d2d1273a17b64db4b176be8eae2e9583.jpeg"
+      },
+      {
+        "uid": "07c58d8714a3469fb902f01106efb3d2",
+        "width": 256,
+        "height": 144,
+        "size": 1499,
+        "url": "https://media.sketchfab.com/models/6624b028fa1e4ace900feab112532f11/thumbnails/c73c9d69ce7e4948bbb67001ef410cdb/c21737cf13c64cf88166124beaf7cbd7.jpeg"
+      },
+      {
+        "uid": "6b14b2cff80342b9a6416939fe4bd4f7",
+        "width": 720,
+        "height": 405,
+        "size": 11885,
+        "url": "https://media.sketchfab.com/models/6624b028fa1e4ace900feab112532f11/thumbnails/c73c9d69ce7e4948bbb67001ef410cdb/eed06c3ac64740e98769b195604a00ed.jpeg"
+      },
+      {
+        "uid": "5726d1586dc34992bc737b41e8eb4c47",
+        "width": 1024,
+        "height": 576,
+        "size": 32100,
+        "url": "https://media.sketchfab.com/models/6624b028fa1e4ace900feab112532f11/thumbnails/c73c9d69ce7e4948bbb67001ef410cdb/5a6ec78f01794131a0941e10623acf15.jpeg"
+      },
+      {
+        "uid": "b7e87a2ef5d24eba8979339714a1b3ab",
+        "width": 1920,
+        "height": 1080,
+        "size": 305856,
+        "url": "https://media.sketchfab.com/models/6624b028fa1e4ace900feab112532f11/thumbnails/c73c9d69ce7e4948bbb67001ef410cdb/62cef131867a4d2fb7c6e4e6acb991a6.jpeg"
+      }
+    ]
+  },
+  "uid": "6624b028fa1e4ace900feab112532f11",
+  "uri": "https://api.sketchfab.com/v3/models/6624b028fa1e4ace900feab112532f11",
+  "user": {
+    "uid": "5412fdcb386140748e98a073e8d0278f",
+    "username": "mamasneakers",
+    "displayName": "MAMA's Sneaker Stop",
+    "account": "pro",
+    "profileUrl": "https://sketchfab.com/mamasneakers",
+    "avatar": {
+      "uid": "c37297a48ebf4cc1976019e4016f9a28",
+      "uri": "https://api.sketchfab.com/v3/avatars/c37297a48ebf4cc1976019e4016f9a28",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 10732,
+          "url": "https://media.sketchfab.com/avatars/c37297a48ebf4cc1976019e4016f9a28/6dda7e1e216d42f58326e1695026a9f6.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 9580,
+          "url": "https://media.sketchfab.com/avatars/c37297a48ebf4cc1976019e4016f9a28/cb38ed4f10a5452eb32b533eca9cb84d.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 4645,
+          "url": "https://media.sketchfab.com/avatars/c37297a48ebf4cc1976019e4016f9a28/1ac36d6be1ed414cafff3e17ead733d7.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2720,
+          "url": "https://media.sketchfab.com/avatars/c37297a48ebf4cc1976019e4016f9a28/cccd8e2b7aa74122a67d3c32829ac9b6.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/5412fdcb386140748e98a073e8d0278f"
+  },
+  "vertexCount": 332154,
+  "viewCount": 34162,
+  "viewerUrl": "https://sketchfab.com/3d-models/liquid-splash-2-6624b028fa1e4ace900feab112532f11",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Free high-poly liquid splash mesh.\nHad a recent project where I had to learn using X-Particles. these are the results of days of watching tutorials, simulations, & trial and error.\nEnjoy.",
+  "price": null,
+  "downloadCount": 15443,
+  "editorUrl": "https://sketchfab.com/models/6624b028fa1e4ace900feab112532f11/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-20T22:21:27.735237",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

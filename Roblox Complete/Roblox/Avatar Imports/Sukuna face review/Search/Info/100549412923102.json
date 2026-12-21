@@ -1,0 +1,82 @@
+{
+  "asset": {
+    "id": 100549412923102,
+    "name": "Sukuna World Cutting Slash Dismantle / Cleave JJK",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Highly Customizable World Cutting Slash Tool made to copy the power of Sukuna, with all the following features and more:\n- Never need to enter the Script, can modify everything via Attributes in a Configuration\n- Everything is bundled into 1 Tool, neatly divided with Folders\n- Can easily change the Speed and Rotation Offsets using Attributes in the Configuration\n- Added functionality of going towards the Mouse's Position\n- Has VFX included, easily changeable\n- Has Sounds for both the Cast and the Slash itself included\n- Works in both R6/R15\n- Does not use any Deprecated Instances\n- Fully written in --!strict mode with easily modifiable functions\n- Readable and easily editable code\n\nReport bugs, give suggestions, and see version updates in the community server found in the Social Links.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 4,
+    "createdUtc": "2026-05-02T09:17:28.061Z",
+    "updatedUtc": "2026-05-02T22:20:19.935Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 4,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 1,
+        "audio": 2,
+        "tool": 1
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [
+        81605447878848,
+        137794041509466,
+        77069388970670,
+        127381261862800,
+        116273656923899
+      ],
+      "videoPreviewAssets": [
+        97653778576912
+      ]
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 149639411,
+    "name": "Nogora22",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 75
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 3990000000,
+        "exponent": -9
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": false
+  }
+}

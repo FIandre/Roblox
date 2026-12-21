@@ -1,0 +1,25 @@
+{
+  "i": 5,
+  "profile": "campus",
+  "name": "Kid",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/chars/kid.glb",
+  "status": "approved",
+  "source_sha256": "7a5a03099c0fba49cc7b4874f926228172e2c08b79c9537dc366988886d37337",
+  "preview_sha256": "853461ebf55fef52e5cbf5d2eafd7d1ea74dde9f3be0e1f94c1ff1ac3beed28d",
+  "meshes": 8,
+  "triangles": 1560,
+  "materials": 5,
+  "images": [
+    "kid_pants",
+    "kid_shirt",
+    "part0",
+    "rbx_smile"
+  ],
+  "hidden": [],
+  "view": [
+    18,
+    10
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

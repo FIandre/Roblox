@@ -1,0 +1,2289 @@
+{
+  "url": "https://apis.roblox.com/toolbox-service/v1/marketplace/10?keyword=Ijichi+JJK",
+  "totalResults": 111,
+  "filteredKeyword": "Ijichi JJK",
+  "spellCheckerResult": {
+    "correctionState": 0
+  },
+  "queryFacets": {
+    "appliedFacets": [],
+    "availableFacets": []
+  },
+  "nextPageCursor": "MV8xXzFfMzA=_101f191a8527ed9bda9a3cc0819274e3",
+  "data": [
+    {
+      "id": 126755181620086,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 100803098953269,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17831026203,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 123154300490901,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 132177682976945,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 92552491323065,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 84739004259917,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 15602714851,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17832986385,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 15589723124,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 16617271894,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 16617732616,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 18656066815,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 105731185095915,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 125139268615987,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17126033849,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8793950239,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10608170688,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 119209709403365,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 18502139729,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13700949370,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9172261887,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 16764418320,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 5118860946,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17126119640,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14555956983,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11405353276,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 137222672310795,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 101412677179858,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 16143454366,
+      "searchResultSource": "LexicalWithSort"
+    }
+  ],
+  "details": {
+    "url": "https://apis.roblox.com/toolbox-service/v1/items/details?assetIds=126755181620086,100803098953269,17831026203,123154300490901,132177682976945,92552491323065,84739004259917,15602714851,17832986385,15589723124,16617271894,16617732616,18656066815,105731185095915,125139268615987,17126033849,8793950239,10608170688,119209709403365,18502139729,13700949370,9172261887,16764418320,5118860946,17126119640,14555956983,11405353276,137222672310795,101412677179858,16143454366",
+    "data": [
+      {
+        "asset": {
+          "id": 126755181620086,
+          "name": "Sukuna's Domain Expansion",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "domain expansion. malevolent shrine.",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 3,
+          "createdUtc": "2026-05-31T03:27:41.616Z",
+          "updatedUtc": "2026-06-01T04:55:45.565Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14,
+              "vertices": 28
+            },
+            "instanceCounts": {
+              "script": 3,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 13,
+              "tool": 1
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 81536685,
+          "name": "calimar28",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 10,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 10,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 100803098953269,
+          "name": "OFF THE INTERNET!!!!",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "OFF THE INTERNET!!!!",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-10T08:45:02.45Z",
+          "updatedUtc": "2026-01-10T08:45:02.5Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 15331,
+              "vertices": 33205
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 5,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2862585781,
+          "name": "mevthegreat",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17831026203,
+          "name": "Yuji [R6]",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Bring your creations to life with our stunning anime character models! Each model is meticulously designed with intricate details, capturing the essence of beloved anime aesthetics. Whether you're crafting a new game, an animation, or any other creative project, these models provide the perfect foundation. \n\nOur collection offers a diverse range of characters to suit any storyline. Download for free and elevate your project with the magic of anime!\n\nCreator Tag: Created by enzoking1e. Follow me for more amazing models and updates!",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-06-12T14:32:28.563Z",
+          "updatedUtc": "2024-06-12T22:24:55.067Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9776,
+              "vertices": 19616
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1262879791,
+          "name": "enzoking1e",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 123154300490901,
+          "name": "Yuji Itadori_locked in yuji_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Yuji Itadori_locked in yuji_Verified",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-22T04:15:28.939Z",
+          "updatedUtc": "2026-01-22T04:15:29.028Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9635,
+              "vertices": 23064
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4921746014,
+          "name": "ryuhne",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 132177682976945,
+          "name": "Yuji Itadori_lockedinyuji_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "yuji better",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-22T04:16:49.789Z",
+          "updatedUtc": "2026-01-22T04:16:49.877Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9635,
+              "vertices": 23064
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4921746014,
+          "name": "ryuhne",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 92552491323065,
+          "name": "Yuji Itadori_culling yuji_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "yUJI NE FIXD A AA A AA A A A",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-22T04:30:20.067Z",
+          "updatedUtc": "2026-01-22T04:46:56.608Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9635,
+              "vertices": 23064
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4921746014,
+          "name": "ryuhne",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 84739004259917,
+          "name": "Yuji Itadori_culling yuji_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "helllloooooo aba",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-22T04:18:52.727Z",
+          "updatedUtc": "2026-01-22T04:18:52.813Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9635,
+              "vertices": 23064
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4921746014,
+          "name": "ryuhne",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 15602714851,
+          "name": "Itadori3",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-12-10T21:18:27.597Z",
+          "updatedUtc": "2023-12-10T21:18:27.603Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5776,
+              "vertices": 11967
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1099270109,
+          "name": "Noahs_allt",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 75
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17832986385,
+          "name": "Dabi White [R6]",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Bring your creations to life with our stunning anime character models! Each model is meticulously designed with intricate details, capturing the essence of beloved anime aesthetics. Whether you're crafting a new game, an animation, or any other creative project, these models provide the perfect foundation. \n\nOur collection offers a diverse range of characters to suit any storyline. Download for free and elevate your project with the magic of anime!\n\nCreator Tag: Created by enzoking1e. Follow me for more amazing models and updates!",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-06-12T17:47:16.06Z",
+          "updatedUtc": "2024-06-12T22:13:48.597Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5373,
+              "vertices": 12097
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1262879791,
+          "name": "enzoking1e",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 15589723124,
+          "name": "Itadori2",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-12-09T19:01:35.71Z",
+          "updatedUtc": "2023-12-09T21:40:12.937Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5776,
+              "vertices": 11967
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1099270109,
+          "name": "Noahs_allt",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 50
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 16617271894,
+          "name": "Yuji Iradori(Base Skin)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Base model for my upcoming game\nthanks to the people who made the clothing :3",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2024-03-03T21:40:20.02Z",
+          "updatedUtc": "2024-03-03T21:40:20.023Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16844,
+              "vertices": 22685
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 9,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 3298858478,
+          "name": "NoDont30",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 75
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 16617732616,
+          "name": "sukuna(base)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "YOU JUJUTSU SORCCERERS\nbtw could someone teach me how to unblur models pws\nsukuna model fr",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2024-03-03T22:17:45.633Z",
+          "updatedUtc": "2024-03-03T22:17:45.637Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9670,
+              "vertices": 14317
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 9,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3298858478,
+          "name": "NoDont30",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 6,
+          "downVotes": 4,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 10,
+          "upVotePercent": 69
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 18656066815,
+          "name": "Yuji Itadori",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "BLACK FLASH!!!!!!\n",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2024-07-25T23:24:58.417Z",
+          "updatedUtc": "2024-07-26T18:59:13.127Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9060,
+              "vertices": 18652
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 9,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 3367902317,
+          "name": "saku_katsa",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 105731185095915,
+          "name": "Yuji Itadori_locked in yuji_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Yuji Itadori_locked in yuji_Verified",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-21T21:48:36.377Z",
+          "updatedUtc": "2026-01-21T21:48:36.46Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9635,
+              "vertices": 23064
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 4921746014,
+          "name": "ryuhne",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 125139268615987,
+          "name": "sukuna heian era ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "sukuna heian era ",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-02-08T08:00:19.071Z",
+          "updatedUtc": "2026-02-08T08:00:19.16Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14,
+              "vertices": 28
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1192633835,
+          "name": "HK_Laxx",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17126033849,
+          "name": "Yuji Itadori",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-04-13T09:53:32.583Z",
+          "updatedUtc": "2024-04-13T09:53:32.623Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9730,
+              "vertices": 13480
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 4096712702,
+          "name": "Sou1EaterEvans",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8793950239,
+          "name": "Akaza",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-02-11T18:17:15.767Z",
+          "updatedUtc": "2022-02-11T18:17:15.813Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5119,
+              "vertices": 6731
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 1,
+              "animation": 1,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 1918930052,
+          "name": "XRBRTX",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10608170688,
+          "name": "itadori",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-08-15T23:04:29.01Z",
+          "updatedUtc": "2022-08-15T23:04:29.03Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 15167,
+              "vertices": 40754
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 5,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 1167376054,
+          "name": "pweshdany",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 119209709403365,
+          "name": "Sukuna Model With Fingers (Rigged)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Sukuna Model With Fingers (Rigged)",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-01-26T03:32:26.205Z",
+          "updatedUtc": "2026-01-26T03:32:26.291Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5154,
+              "vertices": 10429
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 813422178,
+          "name": "kavontez",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 18502139729,
+          "name": "Yuji",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-07-15T12:42:23.177Z",
+          "updatedUtc": "2024-07-19T06:56:41.05Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {},
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 3102291392,
+          "name": "Danterroma",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13700949370,
+          "name": "Dough Pirate-V2",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-06-09T17:41:25.077Z",
+          "updatedUtc": "2023-06-09T17:41:25.08Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10262,
+              "vertices": 18818
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 1554954037,
+          "name": "Pizza159a",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9172261887,
+          "name": "Akaza",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "new killer",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 5,
+          "createdUtc": "2022-03-22T22:44:17.02Z",
+          "updatedUtc": "2024-04-30T16:52:51.64Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 6078,
+              "vertices": 3811
+            },
+            "instanceCounts": {
+              "script": 5,
+              "meshPart": 0,
+              "animation": 10,
+              "decal": 2,
+              "audio": 2,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3225276758,
+          "name": "judsjif",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 16764418320,
+          "name": "boss_sukuna",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-03-16T15:13:52.913Z",
+          "updatedUtc": "2024-03-18T08:52:30.573Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10701,
+              "vertices": 17970
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 15,
+              "animation": 0,
+              "decal": 1,
+              "audio": 8,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 358424298,
+          "name": "MichaelBeneventi",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 5118860946,
+          "name": "Akaza",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2020-05-31T23:20:03.22Z",
+          "updatedUtc": "2020-05-31T23:20:03.623Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7774,
+              "vertices": 6409
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 14,
+              "animation": 1,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 54775425,
+          "name": "Croxoq",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 86
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17126119640,
+          "name": "Yuji Itadori",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-04-13T10:01:30.513Z",
+          "updatedUtc": "2024-04-13T10:01:30.557Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 9730,
+              "vertices": 13480
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 4096712702,
+          "name": "Sou1EaterEvans",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 67
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14555956983,
+          "name": "Upper moon 3",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "AKAZA!",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-08-24T19:43:56.983Z",
+          "updatedUtc": "2023-08-24T19:43:56.997Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 6078,
+              "vertices": 3811
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 3,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 1885165023,
+          "name": "Power012343",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11405353276,
+          "name": "Akaza Upper Moon 3",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Akaza one of the Twelve Kizuki\nNote: Shirt, Pants, Hair are not mine but everything else was made by me",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-10-29T03:04:37.823Z",
+          "updatedUtc": "2022-10-29T03:04:37.833Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 84855,
+              "vertices": 82307
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 10,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 3501552669,
+          "name": "KagzMoon_VA",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 137222672310795,
+          "name": "Shidou",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Shidou",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-02-06T13:37:10.647Z",
+          "updatedUtc": "2025-02-06T13:37:10.653Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7502,
+              "vertices": 13862
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 4,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3364544087,
+          "name": "Dragxxnnn",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 101412677179858,
+          "name": "BLOODCHAIN COMBAT SYSTEM [V1.1]",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "BLOODCHAIN COMBAT SYSTEM [V1.1]\n\nUnleash deadly crimson chains to dominate the battlefield! This free, easy-to-use combat kit lets players summon segmented red chains with a single keybind to fight enemies—perfect for anime, fantasy, and action-packed Roblox games.\n\n✨ FEATURES:\n• Instant Keybind Activation: Press a key to summon your Bloodchains.\n• Smooth Combat Mechanics: Ready-to-use attacks and damage system.\n• Custom Segmented Models: Detailed red chains with sharp blade tips included.\n• Beginner Friendly: Well-organized folders with a clear README guide inside.\n\n🛠️ HOW TO SETUP:\n1. Insert the model into Roblox Studio.\n2. Open the included README script for step-by-step instructions.\n3. Ungroup the folders into their indicated services (ReplicatedStorage, ServerScriptService, etc.).\n4. Hit Play and enjoy!\n\n🔄 CHANGELOG [V1.1]:\n• Improved chain responsiveness and combat feel.\n• General bug fixes and code optimization.\n\n👤 CREDITS:\nCreated by Leo60r_6",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 6,
+          "createdUtc": "2026-12-16T21:02:34.129Z",
+          "updatedUtc": "2026-12-17T18:23:18.44Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 84855,
+              "vertices": 82307
+            },
+            "instanceCounts": {
+              "script": 6,
+              "meshPart": 10,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 4705170227,
+          "name": "Leo60r_6",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 16143454366,
+          "name": "Gojo",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 2,
+          "createdUtc": "2024-01-28T01:09:09.693Z",
+          "updatedUtc": "2024-01-28T01:09:09.7Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16600,
+              "vertices": 30584
+            },
+            "instanceCounts": {
+              "script": 2,
+              "meshPart": 0,
+              "animation": 18,
+              "decal": 4,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3538637471,
+          "name": "Lucascbackup",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      }
+    ]
+  }
+}

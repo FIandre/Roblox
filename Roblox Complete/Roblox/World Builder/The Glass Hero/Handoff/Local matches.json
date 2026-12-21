@@ -1,0 +1,154 @@
+{
+  "map": "The Glass Hero",
+  "items": [
+    {
+      "item": "GH01",
+      "candidate": "Red Eclipse · source3 terrain",
+      "queries": [
+        "Reflective summoning court and layered mountains",
+        "arena",
+        "baseplate"
+      ]
+    }
+  ],
+  "results": {
+    "Reflective summoning court and layered mountains": {
+      "asset": "Reflective summoning court and layered mountains",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "Table Chair Atrium",
+          "aliases": [
+            "table_chair_atrium",
+            "atrium",
+            "table and chair"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Table Chair Atrium.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/table_chair_atrium/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.meta.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/table_chair_atrium_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda Hall",
+          "aliases": [
+            "Pagoda",
+            "series pagoda",
+            "after 1 AM pagoda",
+            "pagoda interior",
+            "pagoda entrance",
+            "pagoda doors",
+            "pagoda altar",
+            "vase pedestal",
+            "pagoda court",
+            "pagoda_hall"
+          ],
+          "kind": "set",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Pagoda Hall Night.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ABANDONED_HALL/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_hall.meta.json",
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_hall.blend",
+            "Campus Animation/_Work/pagoda_after_1am/build_pagoda_hall.py",
+            "Campus Animation/Asset Index.md",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+            "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_ESCAPE_GOOD/final_series_master/contact_sheet.jpg"
+          ],
+          "note": "Chosen five-bay series hall with an invented interior. Keep DoorHinge_L/R, the red runner, nine lanterns and vase pedestal. PGS_REAL_CONTACT shows the lattice windows. The exterior-only pagoda_hall_night and old pavilion are different sets."
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda vase",
+          "aliases": [
+            "vase",
+            "pagoda_vase",
+            "blue and white vase",
+            "vase shards",
+            "shattered vase",
+            "breakable vase",
+            "antique vase"
+          ],
+          "kind": "prop",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/pagoda_vase.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_vase.blend",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_fx.js",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_series.js"
+          ],
+          "note": "PGS_REAL_CONTACT uses pagoda_series.js and pagoda_fx.js. Preserve the blue bands, Vase and Shards/Shard_00 through Shard_21."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "arena": {
+      "asset": "arena",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "baseplate": {
+      "asset": "baseplate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    }
+  }
+}

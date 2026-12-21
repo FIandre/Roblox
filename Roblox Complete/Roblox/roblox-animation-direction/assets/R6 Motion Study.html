@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A sound offscreen · R6 Motion Study</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192321;--muted:#5f6865;--accent:#eb532a;--paper:#f6f5ef;--white:#fffefa;--border:#dbded6;color-scheme:light}
+body{margin:0;font:15px/1.45 "Segoe UI Variable Text","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper)}
+main{width:min(1120px,94vw,calc(115vh + 180px));margin:clamp(18px,4vh,46px) auto 24px}
+h1,p{margin:0}
+h1{font-size:clamp(30px,3.45vw,48px);letter-spacing:-.045em;line-height:1.04;font-weight:690}
+header,.bar,.tools,.cluster,.tag,.cue,.row,button,footer{display:flex;align-items:center}
+header,.bar,.cue,footer{justify-content:space-between;gap:16px}
+header{margin-bottom:clamp(16px,2.7vh,28px);align-items:flex-end}
+header p{font-size:15px;margin-top:9px;color:var(--muted)}
+.tag{font-size:11px;letter-spacing:.14em;font-weight:750;gap:9px;text-transform:uppercase;margin-bottom:11px}
+.tag svg{color:var(--accent);width:23px;height:23px}
+.tools,.cluster{gap:8px}
+.tools{flex-shrink:0;align-self:flex-end}
+button,select{font:inherit;font-weight:600;cursor:pointer;color:inherit;border:1px solid var(--border);background:var(--white);border-radius:10px;line-height:1.2;min-height:40px}
+button{justify-content:center;gap:8px;padding:0 13px;white-space:nowrap}
+button svg{width:18px;height:18px;flex-shrink:0}
+button:hover,select:hover{border-color:#879692;background:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #358a84;outline-offset:3px}
+button:disabled{opacity:.35;cursor:default}
+button[aria-pressed=true]{background:#e0efea;border-color:#8bb7a9;color:#165444}
+.tools button,select{font-size:13px}
+select{padding:0 8px}
+.stage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+figure{position:relative;margin:0;isolation:isolate;border-radius:18px;overflow:hidden;background:#c4d7d3;box-shadow:0 1px 1px #19232112}
+canvas{display:block;width:100%;height:auto}
+figcaption,.counter{position:absolute;top:14px;line-height:1.1}
+figcaption{left:14px;background:#fcfcf6ef;border:1px solid #ffffff7a;padding:10px 13px;border-radius:10px}
+figcaption strong{font-size:17px;letter-spacing:-.025em;display:block}
+figcaption span{font-size:12px;color:#52615c;display:block;margin-top:4px}
+.counter,.frame,.clock,.cue b,.ticks{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-variant-numeric:tabular-nums}
+.counter{right:14px;background:#1d312de8;color:#fff;padding:8px 10px;font-size:13px;border-radius:8px}
+.deck{margin-top:14px;background:var(--white);border:1px solid var(--border);border-radius:18px;overflow:hidden}
+.cue{background:#162724;color:#fdfef9;padding:14px 20px;min-height:66px}
+.cue .row{gap:14px}
+.cue b{font-size:13px;letter-spacing:.03em;padding:6px 9px;border-radius:6px;background:#32433e;color:#ffc099;flex-shrink:0}
+.cue strong{font-size:16px;color:#fff;font-weight:650;letter-spacing:-.01em}
+.cue p{font-size:14px;color:#c9d4cf}
+.cue button{color:#f3f6f2;background:#ffffff08;border-color:#ffffff38;min-height:32px;padding:0 8px}
+.cue button:hover{background:#ffffff25}
+.transport{padding:16px 20px}
+.time{position:relative;margin:0 7px 10px}
+input[type=range]{display:block;position:relative;z-index:2;appearance:none;margin:0 -7px;width:calc(100% + 14px);height:24px;cursor:pointer;background:transparent}
+input::-webkit-slider-thumb{appearance:none;height:14px;width:14px;border-radius:100%;background:var(--accent);box-shadow:0 0 0 3px var(--white),0 0 0 4px #e0d8ca}
+input::-moz-range-thumb{height:14px;width:14px;border:none;border-radius:100%;background:var(--accent)}
+.track{position:absolute;left:0;right:0;top:10px;background:#d5dcd7;height:4px;border-radius:4px}
+.track div{height:100%;background:var(--accent);border-radius:4px}
+.ticks{height:22px;font-size:11px;position:relative;color:#64736c}
+.ticks i{position:absolute;top:1px;transform:translateX(-50%);font-style:normal;text-align:center}
+.ticks i:before{content:"";display:block;height:4px;border-left:1px solid #97a59e;width:0;margin:auto auto 2px}
+.ticks .marked:before{border-left:2px solid var(--accent)}
+.ticks .marked{color:#a93918}
+.bar .cluster{gap:6px}
+#play{background:var(--ink);color:white;min-width:102px;border-color:var(--ink);font-size:14px}
+#play:hover{background:#2b4540}
+.square{width:40px;padding:0}
+.frame{font-size:14px;margin-left:10px}
+.frame span,.clock{color:var(--muted);font-size:13px}
+.clock{margin-right:7px}
+footer{font-size:12px;color:var(--muted);margin:14px 3px 0}
+kbd{font:inherit;padding:0 5px;background:var(--white);border:1px solid var(--border);border-radius:4px}
+@media(max-width:800px){
+ header{align-items:flex-start;flex-direction:column;gap:14px}
+ .tools{align-self:flex-start}
+ .stage{gap:8px}
+ .cue .row{align-items:flex-start;gap:10px}
+ .cue p{font-size:13px}
+ .transport,.cue{padding:13px}
+ figcaption{left:8px;top:8px;padding:7px 9px}
+ .counter{right:8px;top:8px;font-size:11px;padding:7px}
+ figcaption strong{font-size:14px}
+ figcaption span{font-size:10px}
+ footer p:last-child{display:none}
+}
+@media(max-width:560px){
+ .stage{gap:6px}
+ figure{border-radius:12px}
+ figcaption{position:static;border:0;border-radius:0;background:var(--white);padding:8px 9px}
+ .counter{font-size:10px;top:10px;right:7px;padding:5px}
+ .clock{display:none}
+ .frame{font-size:12px;margin:0 3px}
+ .frame span{font-size:12px}
+ #play{min-width:0;width:40px;padding:0}
+ #play span{display:none}
+ .square{width:34px}
+ .bar{gap:4px}
+ .cue{gap:4px;align-items:flex-start}
+ .cue .row{display:block}
+ .cue b{float:left;margin-right:8px;padding:4px 6px;font-size:11px}
+ .cue p{margin-top:5px;min-height:38px}
+ .cue strong{font-size:15px}
+ .cue button{padding:0 5px}
+ .cue .cluster{gap:4px}
+ .ticks i:nth-child(even){display:none}
+ .deck{margin-top:9px}
+ .tools{gap:6px}
+ .tools button{padding:0 10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <div class="tag"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1 5h4v14H1zM8 2h4v20H8zM15 5l8 7-8 7z"/></svg>R6 Motion study &nbsp; / &nbsp; 01</div>
+    <h1>A sound offscreen</h1>
+    <p>One turn, two timings. Watch the head lead and the hand catch up.</p>
+  </div>
+  <div class="tools">
+    <button id="trail" aria-pressed="false" title="Trace the right hand through the turn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 19C12 19 3 5 14 5" stroke-dasharray="3 2"/><circle cx="17" cy="5" r="3"/></svg>Hand path</button>
+    <label for="speed" style="font-size:13px;margin-left:5px">Speed</label>
+    <select id="speed" aria-label="Playback speed"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option><option value="2">2×</option></select>
+  </div>
+</header>
+<div class="stage">
+  <figure>
+    <figcaption><strong>On ones</strong><span>Every frame</span></figcaption>
+    <canvas id="ones" width="1080" height="800" aria-label="Original R6 turn sampled every frame"></canvas>
+    <span class="counter" id="oneCount"></span>
+  </figure>
+  <figure>
+    <figcaption><strong>On twos</strong><span>Every other frame</span></figcaption>
+    <canvas id="twos" width="1080" height="800" aria-label="Same turn with each sampled pose held two frames"></canvas>
+    <span class="counter" id="twoCount"></span>
+  </figure>
+</div>
+<section class="deck" aria-label="Animation timeline">
+  <div class="cue">
+    <div class="row"><b id="cueFrame"></b><div><strong id="cueName"></strong><p id="cueText"></p></div></div>
+    <div class="cluster">
+      <button id="prevCue" title="Previous cue (Shift + Left)" aria-label="Previous cue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 6l-7 6 7 6M11 6l-7 6 7 6"/></svg></button>
+      <button id="nextCue" title="Next cue (Shift + Right)" aria-label="Next cue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 6l7 6-7 6M13 6l7 6-7 6"/></svg></button>
+    </div>
+  </div>
+  <div class="transport">
+    <div class="time">
+      <div class="track"><div id="progress"></div></div>
+      <input type="range" min="0" max="47" step="1" id="scrub" value="11" aria-label="Timeline frame">
+      <div class="ticks" id="ticks" aria-hidden="true"></div>
+    </div>
+    <div class="bar">
+      <div class="cluster">
+        <button id="play" title="Play or pause (Space)" aria-label="Play"></button>
+        <button class="square" id="back" title="Previous frame (Left)" aria-label="Previous frame"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 5h2v14H5zm14 0v14L9 12z"/></svg></button>
+        <button class="square" id="forward" title="Next frame (Right)" aria-label="Next frame"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 5h2v14h-2zM5 5v14l10-7z"/></svg></button>
+        <div class="frame"><b id="index"></b><span> / 47</span></div>
+      </div>
+      <div class="cluster">
+        <span class="clock" id="clock"></span>
+        <button id="repeat" class="square" aria-pressed="true" aria-label="Repeat playback" title="Repeat playback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 8a6 6 0 0 0-5-3H4m4-4L4 5l4 4M4 16a6 6 0 0 0 5 3h11m-4-4 4 4-4 4"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><p>Original R6 exercise &nbsp; · &nbsp; 48 frames &nbsp; · &nbsp; 30 fps &nbsp; · &nbsp; 1.60 s</p><p><kbd>Space</kbd> Play or pause &nbsp; <kbd>←</kbd> <kbd>→</kbd> Step &nbsp; <kbd>Shift</kbd> + arrows Jump cue</p></footer>
+</main>
+<script>
+"use strict";
+// Embedded copy of roblox-animation-direction/assets/turn.json.
+const track={
+  "name": "A floorboard creaks off to one side",
+  "fps": 30,
+  "frames": 48,
+  "loop": false,
+  "notes": "Original R6 acting study, feet planted. Add local XYZ offsets after rig.reset(). Pitch about X, yaw about Y, roll about Z, waistY in studs. Neck yaw is relative to the turning waist. Use one degree-to-radian conversion on the joint angles.",
+  "cues": {"4": "Creak", "6": "Compress", "8": "Head leads", "12": "Gaze catches", "16": "Shoulder follows", "22": "Settle", "46": "Still listening"},
+  "channels": {
+    "neckYawDeg":   [[0,0,"hold"],[4,0,"ease"],[6,-3],[8,7],[10,29],[12,39,"ease"],[16,24,"ease"],[22,27,"ease"],[46,26]],
+    "neckPitchDeg": [[0,1,"hold"],[4,1,"ease"],[6,4,"ease"],[12,-6,"ease"],[18,-1,"ease"],[24,-2,"ease"],[46,-1]],
+    "waistYawDeg":  [[0,0,"hold"],[6,0,"ease"],[8,-2],[10,1],[12,9],[14,19],[16,23,"ease"],[22,19,"ease"],[46,20]],
+    "waistRollDeg": [[0,0,"hold"],[6,0,"ease"],[10,2,"ease"],[16,-3,"ease"],[24,-1,"ease"],[46,-1.5]],
+    "waistY":       [[0,0,"hold"],[4,0,"ease"],[8,-0.055,"ease"],[14,0.025,"ease"],[22,-0.012,"ease"],[46,0]],
+    "rightPitchDeg":[[0,-4,"hold"],[8,-4,"ease"],[12,7,"ease"],[18,-16,"ease"],[26,-6,"ease"],[46,-7]],
+    "rightRollDeg": [[0,-6,"hold"],[10,-6,"ease"],[16,-17,"ease"],[24,-9,"ease"],[46,-8]],
+    "leftPitchDeg": [[0,3,"hold"],[8,3,"ease"],[14,-9,"ease"],[20,7,"ease"],[28,4,"ease"],[46,3]]
+  }
+}
+
+// Embedded interpolation from roblox-animation-direction/scripts/pose_track.mjs.
+function interpolate(keys, frame) {
+  let i = 0
+  while (i + 1 < keys.length && keys[i + 1][0] <= frame) ++i
+  const [start, a, mode] = keys[i]
+  if (mode === 'hold' || i + 1 === keys.length) return a
+  const [end, b] = keys[i + 1]
+  const t = (frame - start) / (end - start)
+  return a + (b - a) * (mode === 'ease' ? t * t * (3 - 2 * t) : t)
+}
+
+function compilePoseTrack({ fps, frames, loop = false, channels }, { step = 1 } = {}) {
+  if (!Number.isFinite(fps) || fps <= 0 || typeof loop !== 'boolean')
+    throw Error('Expected positive fps and boolean loop')
+  if (![frames, step].every(n => Number.isSafeInteger(n) && n > 0) || step > frames)
+    throw Error('Expected positive integer frames and step, with step <= frames')
+  if (loop && frames % step) throw Error('Each exposure must fit evenly into the loop')
+  const entries = Object.entries(channels ?? {})
+  if (!entries.length) throw Error('Missing channels')
+  for (const [name, keys] of entries) {
+    if (!/^[A-Za-z][A-Za-z0-9_]*$/.test(name) || !Array.isArray(keys) || !keys.length)
+      throw Error('Invalid or empty channel ' + name)
+    let last = -1
+    for (const key of keys) {
+      if (!Array.isArray(key) || key.length < 2 || key.length > 3)
+        throw Error(name + ' needs [frame, value, optional mode]')
+      const [f, value, mode = 'linear'] = key
+      if (!Number.isSafeInteger(f) || f <= last || f > (loop ? frames : frames - 1) ||
+          !Number.isFinite(value) || !['linear', 'hold', 'ease'].includes(mode))
+        throw Error(name + ' has an invalid or unordered key at frame ' + f)
+      last = f
+    }
+    if (keys[0][0] !== 0) throw Error(name + ' must start at frame zero')
+    const diff = keys.at(-1)[1] - keys[0][1]
+    const turns = name.endsWith('Deg') ? Math.round(diff / 360) : 0
+    if (loop && (last !== frames || Math.abs(diff - turns * 360) > 1e-7))
+      throw Error(name + ' needs a matching closure key at frame ' + frames)
+  }
+  const map = fn => Object.fromEntries(entries.map(([name, keys]) => [name, fn(name, keys)]))
+  const poseAt = f => map((_, keys) => interpolate(keys, f))
+  const delta = (a, b) => map(name => b[name] - a[name])
+  function exposure(f) {
+    if (!Number.isFinite(f)) throw Error('Expected a finite frame number')
+    if (loop) { f %= frames; if (f < 0) f += frames }
+    else f = Math.max(0, Math.min(f, frames - 1))
+    return step === 1 ? f : Math.floor(f / step) * step
+  }
+  const sample = f => poseAt(exposure(f))
+  const seam = loop ? {
+    incoming: delta(poseAt(frames - step), poseAt(frames)),
+    outgoing: delta(poseAt(0), poseAt(step))
+  } : null
+  function rows() {
+    let prev = poseAt(0)
+    return Array.from({length: frames}, (_, frame) => {
+      const poseFrame = exposure(frame)
+      const pose = poseAt(poseFrame)
+      const change = frame === 0 && loop ? seam.incoming : delta(prev, pose)
+      prev = pose
+      return {frame, seconds: frame / fps, poseFrame, pose, delta: change}
+    })
+  }
+  return {fps, frames, step, loop, seam, sample, rows}
+}
+
+
+// Small software renderer. All dimensions use studs. Local X/Y/Z rotations
+// match the rig's Three.js Euler order, with +Y up and +Z forward.
+const W = 1080, H = 800, rad = Math.PI / 180
+const add = (a,b) => [a[0]+b[0], a[1]+b[1], a[2]+b[2]]
+const sub = (a,b) => [a[0]-b[0], a[1]-b[1], a[2]-b[2]]
+const mul = (v,s) => [v[0]*s, v[1]*s, v[2]*s]
+const dot = (a,b) => a[0]*b[0]+a[1]*b[1]+a[2]*b[2]
+const cross = (a,b) => [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
+const unit = a => mul(a,1/Math.hypot(...a))
+const world = a => a
+function joint(parent, at, x=0, y=0, z=0) {
+  const [cx,cy,cz] = [x,y,z].map(a=>Math.cos(a*rad))
+  const [sx,sy,sz] = [x,y,z].map(a=>Math.sin(a*rad))
+  return ([i,j,k]) => {
+    const a=i*cz-j*sz, b=i*sz+j*cz, c=k*cy-a*sy
+    return parent([at[0]+a*cy+k*sy,at[1]+b*cx-c*sx,at[2]+b*sx+c*cx])
+  }
+}
+const eye=[4.45,4.6,12.3], center=[0,2.8,0]
+const forward=unit(sub(center,eye)), right=unit(cross(forward,[0,1,0])), up=cross(right,forward)
+function project(v) {
+  const d=sub(v,eye), iz=1/dot(d,forward)
+  return [W/2+1550*iz*dot(d,right),H/2-1550*iz*dot(d,up),iz]
+}
+function skeleton(p) {
+  const waist=joint(world,[0,2.01+p.waistY,0],0,p.waistYawDeg,p.waistRollDeg)
+  const neck=joint(waist,[0,2.01,0],p.neckPitchDeg,p.neckYawDeg)
+  const armR=joint(waist,[-1.51,1.55,0],p.rightPitchDeg,0,p.rightRollDeg)
+  const armL=joint(waist,[1.51,1.55,0],p.leftPitchDeg,0,6)
+  return {waist,neck,armR,armL,hand:armR([-.43,-1.39,.46])}
+}
+const key=unit([-3,5,4]), half=unit(add(key,unit(sub(eye,center)))), rim=unit([4,4,-2])
+const zbuf=new Float32Array(W*H)
+let pixels
+function triangle(a,b,c,color) {
+  const dx=b[0]-a[0],dy=b[1]-a[1],ex=c[0]-a[0],ey=c[1]-a[1], det=dx*ey-dy*ex
+  if (Math.abs(det)<1e-5) return
+  const left=Math.max(0,Math.floor(Math.min(a[0],b[0],c[0]))),top=Math.max(0,Math.floor(Math.min(a[1],b[1],c[1])))
+  const endX=Math.min(W,Math.ceil(Math.max(a[0],b[0],c[0]))),endY=Math.min(H,Math.ceil(Math.max(a[1],b[1],c[1])))
+  const ux=ey/det, uy=-ex/det, vx=-dy/det, vy=dx/det, dz=b[2]-a[2], ez=c[2]-a[2]
+  for (let y=top; y<endY; y++) {
+    let u=ux*(left+.5-a[0])+uy*(y+.5-a[1]), v=vx*(left+.5-a[0])+vy*(y+.5-a[1])
+    for (let x=left,i=y*W+x; x<endX; x++,i++,u+=ux,v+=vx) {
+      if (u<0 || v<0 || u+v>1) continue
+      const depth=a[2]+u*dz+v*ez
+      if (depth<=zbuf[i]) continue
+      zbuf[i]=depth
+      const k=i*4
+      pixels[k]=color[0]; pixels[k+1]=color[1]; pixels[k+2]=color[2]; pixels[k+3]=255
+    }
+  }
+}
+function face(verts, normal, color) {
+  if (dot(normal,sub(eye,verts[0]))<=0) return
+  const k=Math.max(0,dot(key,normal)), r=Math.max(0,dot(rim,normal)), spec=Math.max(0,dot(half,normal))**32
+  const f=.67+.1*normal[1]+.42*k
+  const rgb=color.map((c,i)=>c*f+[20,29,34][i]*r*r+spec*50+[2,5,9][i]*(1-k))
+  const points=verts.map(project)
+  for(let i=2;i<points.length;i++) triangle(points[0],points[i-1],points[i],rgb)
+}
+// Beveled faces, edge strips and corner facets, all depth tested.
+function box(jointFn, pos, size, color, bevel=.04) {
+  const h=size.map(n=>n/2), b=Math.min(bevel,...h.map(n=>n*.94)), B=h.map(v=>v-b)
+  const center=jointFn(pos)
+  function draw(points,normal) {
+    const n=unit(sub(jointFn(add(pos,normal)),center))
+    face(points.map(p=>jointFn(add(pos,p))),n,color)
+  }
+  const signs=[-1,1], quad=[[-1,-1],[1,-1],[1,1],[-1,1]]
+  for(let i=0;i<3;i++) {
+    const perm=([a,b,c])=>i===0?[a,b,c]:i===1?[c,a,b]:[b,c,a]
+    const j=(i+1)%3, k=(i+2)%3
+    for(const s of signs) {
+      draw(quad.map(([u,v])=>perm([s*h[i],u*B[j],v*B[k]])),perm([s,0,0]))
+      for(const t of signs) draw(quad.map(([u,v])=>perm([u*B[i],t*(v<0?h[j]:B[j]),s*(v<0?B[k]:h[k])])),perm([0,t,s]))
+    }
+  }
+  for(const i of signs) for(const j of signs) for(const k of signs) {
+    const n=[i,j,k]
+    draw([0,1,2].map(axis=>n.map((s,m)=>s*(m===axis?h[m]:B[m]))),n)
+  }
+}
+// Rotate a radial silhouette around Y. Consecutive rows have [height,radius].
+function lathe(g, rows, color, n=40) {
+  const pt=([y,r],a)=>g([r*Math.sin(a),y,r*Math.cos(a)])
+  for(let k=1;k<rows.length;k++) for(let i=0;i<n;i++) {
+    const a=(i-.5)*2*Math.PI/n, b=(i+.5)*2*Math.PI/n, v=rows[k-1], w=rows[k]
+    const p=pt(v,a),q=pt(v,b),r=pt(w,b),s=pt(w,a)
+    face([p,q,r,s],unit(cross(sub(q,p),sub(s,p))),color)
+  }
+}
+const blue=[38,104,172], deepBlue=[26,65,119], gold=[255,193,61], skin=[255,194,68]
+const ink=[27,32,39], white=[248,247,230], pants=[51,66,83], sole=[230,222,202], cap=[222,74,38]
+function renderActor({waist,neck,armR,armL}) {
+  for(const s of [-1,1]) {
+    const leg=joint(world,[s*.52,0,0],0,s*5,0)
+    box(leg,[0,1.12,0],[.985,1.83,.95],pants,.044)
+    box(leg,[0,.5,0],[1,.16,.97],[67,83,98],.025)
+    box(leg,[0,.218,.08],[1.018,.408,1.21],white,.072)
+    box(leg,[0,.088,.08],[1.026,.165,1.22],sole,.04)
+    box(leg,[0,.26,.682],[.8,.07,.023],deepBlue,.012)
+    box(leg,[s*.507,.265,.01],[.024,.094,.62],deepBlue,.012)
+    const arm=s<0?armR:armL
+    box(arm,[0,-.61,0],[.903,1.91,.92],skin,.06)
+    box(arm,[0,.015,0],[.976,.925,.994],blue,.055)
+    box(arm,[0,-.35,0],[.986,.11,1.005],gold,.016)
+    box(arm,[0,-.456,0],[.988,.095,1.004],deepBlue,.015)
+    box(arm,[0,-1.09,0],[.93,.21,.948],deepBlue,.025)
+    box(arm,[0,-1.112,.47],[.35,.17,.067],white,.026)
+  }
+  box(waist,[0,1,0],[1.99,2,1.016],blue,.05)
+  box(waist,[0,.1,0],[2,.18,1.03],deepBlue,.03)
+  box(waist,[0,1.1,.514],[.46,1.8,.032],white,.009)
+  for(const s of [-1,1]) {
+    box(waist,[s*.249,1.1,.534],[.048,1.76,.036],deepBlue,.012)
+    box(joint(waist,[s*.40,1.81,.56],0,0,-s*35),[0,0,0],[.22,.495,.068],deepBlue,.025)
+    box(joint(waist,[s*.61,.54,.525],0,0,-s*25),[0,0,0],[.085,.46,.053],deepBlue,.021)
+  }
+  box(joint(waist,[.64,1.42,.548],0,0,45),[0,0,0],[.3,.3,.059],gold,.029)
+  box(waist,[.64,1.42,.583],[.09,.25,.015],white,.005)
+  lathe(neck,[[0,.52],[.065,.655],[.143,.72],[.225,.745],[1.04,.745],[1.17,.692],[1.23,.54]],skin,48)
+  const facePoint=(x,y,r=.752)=>neck([x,y,Math.sqrt(r*r-x*x)])
+  function decal(coords,color) {
+    const verts=coords.map(([x,y])=>facePoint(x,y))
+    const n=unit(sub(verts[0],neck([0,coords[0][1],0])))
+    face(verts,n,color)
+  }
+  for(const s of [-1,1]) {
+    decal(Array.from({length:20},(_,i)=>[s*.255+.053*Math.cos(i*Math.PI/10),.657+.105*Math.sin(i*Math.PI/10)]),ink)
+    // Keep the brow on the curved face even when it turns away.
+    for (let i=0;i<6;i++) {
+      const top=t=>[s*(.12+.238*t),.85+.028*t]
+      const bottom=t=>[s*(.135+.23*t),.817+.023*t]
+      const a=i/6,b=(i+1)/6
+      decal([top(a),top(b),bottom(b),bottom(a)],ink)
+    }
+  }
+  for(let i=0;i<18;i++){
+    const a=(i/18-.5)*.52, b=((i+1)/18-.5)*.52
+    const lip=(x,z)=>[x,.347+x*x*1.10+z]
+    decal([lip(a,0),lip(b,0),lip(b,.042),lip(a,.042)],ink)
+  }
+  lathe(neck,[[.962,.715],[.99,.785],[1.15,.79],[1.306,.73],[1.426,.58],[1.495,.36],[1.521,.001]],cap,36)
+  lathe(neck,[[.966,.787],[1.04,.8]],[172,47,25],36)
+  box(joint(neck,[0,1.008,.755],3),[0,0,0],[1.375,.086,.736],cap,.04)
+  box(neck,[0,1.25,.745],[.305,.239,.073],white,.035)
+  box(neck,[0,1.25,.789],[.16,.063,.027],cap,.018)
+  box(neck,[0,1.524,0],[.16,.08,.16],deepBlue,.032)
+}
+
+const makeCanvas=()=>{const c=document.createElement('canvas'); c.width=W;c.height=H;return c}
+function studio() {
+  const canvas=makeCanvas(), ctx=canvas.getContext('2d')
+  const wall=ctx.createLinearGradient(0,0,W,H)
+  wall.addColorStop(0,'#e4efe7');wall.addColorStop(.5,'#c0d9d5');wall.addColorStop(1,'#94bfbe')
+  ctx.fillStyle=wall;ctx.fillRect(0,0,W,H)
+  const poly=(points,fill)=>{
+    ctx.fillStyle=fill;ctx.beginPath()
+    for(const [x,y] of points)ctx.lineTo(x,y)
+    ctx.closePath();ctx.fill()
+  }
+  const plane=(ps,color)=>poly(ps.map(project),color)
+  for (let x=-15;x<8;x+=2.6) {
+    plane([[x,0,-5],[x,12,-5],[x+.025,12,-5],[x+.025,0,-5]],'#173f4210')
+    plane([[x+.025,0,-5],[x+.025,12,-5],[x+.048,12,-5],[x+.048,0,-5]],'#ffffff5c')
+  }
+  for (const x of [30,320,610])poly([[x,0],[x+250,0],[x-153,760],[x-403,760]],'#ffffe62f')
+  plane([[-24,0,-5],[-24,.21,-5],[13,.21,-5],[13,0,-5]],'#537e7e42')
+  plane([[-24,.21,-5],[-24,.25,-5],[13,.25,-5],[13,.21,-5]],'#ffffff7f')
+  const floor=ctx.createLinearGradient(0,445,0,H)
+  floor.addColorStop(0,'#bcd2cb');floor.addColorStop(.5,'#e4ebe0');floor.addColorStop(1,'#c8d9d3')
+  plane([[-18,0,-5],[12,0,-5],[12,0,5],[-18,0,5]],floor)
+  function oval([x,y],rx,ry,color) {
+    ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,2*Math.PI);ctx.fillStyle=color;ctx.fill()
+  }
+  for(let z=-4.65;z<3;z+=.85) for(let x=-9;x<7;x+=.85) {
+    if(Math.abs(x)<2.2&&Math.abs(z)<1) continue
+    const [px,py,iz]=project([x,0,z])
+    const rx=232*iz,ry=rx*4.6*iz
+    oval([px+3,py+1],rx+3,ry+2,'#5b747031')
+    oval([px,py],rx,ry,'#a7bfbb')
+    oval([px,py-3],rx,ry,'#edf3e7')
+  }
+  function shadow(x,z,w,h,opacity) {
+    const [px,py]=project([x,0,z])
+    ctx.save();ctx.translate(px,py);ctx.scale(w,h)
+    const shadow=ctx.createRadialGradient(0,0,0,0,0,1)
+    shadow.addColorStop(0,'rgba(21,45,46,'+opacity+')');shadow.addColorStop(1,'#152d2e00')
+    ctx.fillStyle=shadow;ctx.fillRect(-1,-1,2,2);ctx.restore()
+  }
+  shadow(.62,-.52,339,69,.26)
+  shadow(0,0,234,66,.44)
+  for(const x of [-.52,.52]) shadow(x,.11,110,46,.81)
+  return canvas
+}
+const $=id=>document.getElementById(id)
+const bg=studio(), buffer=makeCanvas(), inkLayer=buffer.getContext('2d'), image=inkLayer.createImageData(W,H)
+pixels=image.data
+const ones=compilePoseTrack(track), twos=compilePoseTrack(track,{step:2})
+const takes=[ones,twos].map(c=>c.rows().map(r=>({...r,rig:skeleton(r.pose)})))
+const cache=new Map()
+function actorLayer(row) {
+  const id=row.poseFrame
+  if (!cache.has(id)) {
+    if (cache.size>=10) cache.delete(cache.keys().next().value)
+    zbuf.fill(0);pixels.fill(0)
+    renderActor(row.rig)
+    inkLayer.putImageData(image,0,0)
+    const layer=makeCanvas(), pen=layer.getContext('2d')
+    pen.drawImage(bg,0,0);pen.drawImage(buffer,0,0)
+    cache.set(id,layer)
+  }
+  return cache.get(id)
+}
+function draw(canvas,rows,frame,trail) {
+  const g=canvas.getContext('2d')
+  g.drawImage(actorLayer(rows[frame]),0,0)
+  if (!trail) return
+  const points=rows.slice(6,29).filter((r,i)=>i===0||rows[i+5].poseFrame!==r.poseFrame).map(r=>project(r.rig.hand))
+  g.lineCap='round';g.lineJoin='round'
+  for(const [width,color] of [[9,'#183a38bd'],[5,'#ffed99']]) {
+    g.strokeStyle=color;g.lineWidth=width;g.beginPath()
+    points.forEach(([x,y])=>g.lineTo(x,y));g.stroke()
+  }
+  function dot([x,y],r,color) {
+    g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=color;g.fill();g.strokeStyle='#243a36';g.lineWidth=2.2;g.stroke()
+  }
+  points.forEach(p=>dot(p,4.3,'#ffed99'))
+  dot(project(rows[frame].rig.hand),10,'#ff6235')
+}
+const cueNames={0:'Waiting',...track.cues}
+const cueCopy={
+  0:'Start with both feet planted. The floorboard is about to creak.',
+  4:'A sound breaks the stillness. The body has yet to move.',
+  6:'A small dip and a glance the other way prepare the turn.',
+  8:'The head turns first while the waist still points slightly away.',
+  12:'The eyes find the sound. The shoulders are still catching up.',
+  16:'The torso turns through the pose and the right arm swings forward.',
+  22:'The waist eases back. The neck adjusts to keep the gaze steady.',
+  46:'The hand settles and the character keeps listening.'
+}
+const cues=Object.keys(cueNames).map(Number)
+const last=track.frames-1
+for (const f of [0,4,6,8,12,16,20,22,24,28,32,36,40,44,46,47]) {
+  const tick=document.createElement('i')
+  tick.style.left=100*f/last+'%'
+  if (cues.includes(f)) tick.className='marked'
+  tick.textContent=f%4===0&&f<44||f===47?String(f):''
+  $('ticks').append(tick)
+}
+let frame=11, running=false, trail=false, repeat=true, lastTime=null, cursor=frame
+const label=f=>'F'+String(f).padStart(2,'0')
+function paint(f) {
+  frame=Math.min(last,Math.max(0,Math.floor(f)))
+  draw($('ones'),takes[0],frame,trail);draw($('twos'),takes[1],frame,trail)
+  $('oneCount').textContent=label(frame)
+  $('twoCount').textContent=label(takes[1][frame].poseFrame)
+  $('index').textContent=label(frame)
+  $('clock').textContent=(frame/track.fps).toFixed(2)+' s'
+  $('scrub').value=frame
+  $('progress').style.width=100*frame/last+'%'
+  const cue=cues.filter(t=>t<=frame).at(-1)
+  $('cueFrame').textContent=label(cue)
+  $('cueName').textContent=cueNames[cue]
+  $('cueText').textContent=cueCopy[cue]
+  $('scrub').setAttribute('aria-valuetext','Frame '+frame+' of '+last+', '+cueNames[cue])
+  $('back').disabled=frame===0
+  $('forward').disabled=frame===last
+  $('prevCue').disabled=!frame
+  $('nextCue').disabled=frame>=cues.at(-1)
+}
+function animate(t) {
+  if (!running) return
+  if (lastTime!=null) cursor+=Math.min(250,t-lastTime)*.001*track.fps*Number($('speed').value)
+  lastTime=t
+  if (cursor>=track.frames) {
+    if (!repeat) return seek(last)
+    cursor%=track.frames
+  }
+  if (frame!==Math.floor(cursor))paint(cursor)
+  requestId=requestAnimationFrame(animate)
+}
+let requestId
+function play(on) {
+  running=on
+  lastTime=null;cursor=frame
+  cancelAnimationFrame(requestId)
+  const text=on?'Pause':'Play'
+  const d=on?'M5 4h5v16H5zM14 4h5v16h-5z':'M6 3v18l14-9z'
+  $('play').innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="'+d+'"/></svg><span>'+text+'</span>'
+  $('play').setAttribute('aria-label',text)
+  if (on) {
+    if(frame===last){cursor=0;paint(0)}
+    requestId=requestAnimationFrame(animate)
+  }
+}
+function seek(f) {play(false);paint(f)}
+function jump(direction) {
+  const cue=direction<0?cues.filter(n=>n<frame).at(-1):cues.find(n=>n>frame)
+  if (cue!==undefined)seek(cue)
+}
+$('play').onclick=()=>play(!running)
+$('scrub').oninput=e=>seek(Number(e.target.value))
+$('back').onclick=()=>seek(frame-1)
+$('forward').onclick=()=>seek(frame+1)
+$('prevCue').onclick=()=>jump(-1)
+$('nextCue').onclick=()=>jump(1)
+$('trail').onclick=()=>{$('trail').setAttribute('aria-pressed',trail=!trail);paint(frame)}
+$('repeat').onclick=()=>{$('repeat').setAttribute('aria-pressed',repeat=!repeat)}
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==='SELECT')return
+  if (e.key===' ') {
+    if(e.target.tagName==='BUTTON'&&e.target.id!=='play')return
+    e.preventDefault();if(!e.repeat)play(!running)
+  } else if (e.key==='ArrowRight'||e.key==='ArrowLeft') {
+    e.preventDefault()
+    const direction=e.key==='ArrowRight'?1:-1
+    if(e.shiftKey)jump(direction)
+    else seek(frame+direction)
+  } else if (e.key==='Home'||e.key==='End') {
+    e.preventDefault();seek(e.key==='Home'?0:last)
+  }
+})
+document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)})
+play(false);paint(frame)
+</script>
+</body>
+</html>

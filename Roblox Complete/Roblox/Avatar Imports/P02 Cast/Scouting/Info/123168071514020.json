@@ -1,0 +1,72 @@
+{
+  "asset": {
+    "id": 123168071514020,
+    "name": "Jotaro Kujo Moveset",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "\u2b50 Jotaro Kujo Moveset\n\nAdd a Jotaro-inspired combat moveset to your Roblox game. This ready-to-use system is designed for fast anime-style combat and works well for battleground games, PvP arenas, RPGs, and JoJo-inspired experiences.\n\n\u2728 Features\n-Jotaro-inspired moveset\n-Character abilities\n-Combat animations\n-Visual attack effects\n-Combo and PvP support\n-Organized setup\n-Easy to customize and expand\n\nA useful combat base for developers who want a complete character moveset without creating every ability, animation, and effect from scratch.\n\n\u26a0\ufe0f Important Note\n\nControls, damage, cooldowns, abilities, and device support may depend on the included configuration.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 20,
+    "createdUtc": "2026-07-18T15:15:00.915Z",
+    "updatedUtc": "2026-07-18T15:18:24.159Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 55743,
+        "vertices": 76494
+      },
+      "instanceCounts": {
+        "script": 20,
+        "meshPart": 23,
+        "animation": 24,
+        "decal": 3,
+        "audio": 17,
+        "tool": 4
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": [
+        114580829584758
+      ]
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 10678616639,
+    "name": "VeltraxisStudio",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 2990000000,
+        "exponent": -9
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": false
+  }
+}

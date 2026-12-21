@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 13002178909,
+    "name": "cool rp template (C.R.T)",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "a decal roleplay kit based on some pre-existing models, altered to keep the workspace clean and organized, with better server performance to boot! comes with a day and night cycle, shuffled music system, custom names, and some hud elements.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 12,
+    "createdUtc": "2023-04-04T21:13:58.113Z",
+    "updatedUtc": "2023-04-04T21:13:58.117Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 108,
+        "vertices": 138
+      },
+      "instanceCounts": {
+        "script": 12,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 2,
+        "audio": 1,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__game-systems",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 58971301,
+    "name": "rustMotherboard",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

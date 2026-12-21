@@ -1,0 +1,4 @@
+interface:
+  display_name: "World Builder"
+  short_description: "Match map footage to 3D models and plan placement"
+  default_prompt: "Use $world-builder to identify these map items, find local models and prepare an independent Asset Manager review."

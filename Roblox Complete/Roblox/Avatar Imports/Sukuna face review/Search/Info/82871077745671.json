@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 82871077745671,
+    "name": "parkjunha",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "\ubcf8\ubaa8\uc2b5 \uc2a4\ucfe0\ub098\uc785\ub2c8",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-10-11T13:52:22.93Z",
+    "updatedUtc": "2025-10-12T04:51:06.243Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 76189856402637,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 3226418753,
+    "name": "tary7349",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "title": "The gate",
+  "cut": "Timing rehearsal only",
+  "profile": "exercise",
+  "intent": "The runner sees a warning in time to change course. The audience discovers a second way out.",
+  "fps": 24,
+  "frames": 72,
+  "assets": [],
+  "takes": [
+    {
+      "id": "G01",
+      "title": "A second way out",
+      "start": 0,
+      "end": 72,
+      "actor": "Runner",
+      "target": "Teammate",
+      "landmark": "Lit gatepost",
+      "direction": "toward the threshold, then away",
+      "from": "Three-quarter wide",
+      "to": "Reveal the exit in depth",
+      "why": "Stay with the pair so the warning and the change of route read together.",
+      "assets": [],
+      "beats": [
+        {
+          "frame": 11,
+          "cue": "The gate moves",
+          "action": "Keep the edge distinct against the post."
+        },
+        {
+          "frame": 16,
+          "cue": "First to notice",
+          "action": "Teammate looks up.",
+          "after": 11
+        },
+        {
+          "frame": 19,
+          "cue": "Signal",
+          "action": "Keep the gesture clear of the head.",
+          "after": 16
+        },
+        {
+          "frame": 23,
+          "cue": "Runner notices",
+          "action": "Carry the gaze across the gap.",
+          "after": 19
+        },
+        {
+          "frame": 27,
+          "cue": "Plant",
+          "action": "Check the support corner.",
+          "after": 23
+        },
+        {
+          "frame": 30,
+          "cue": "Weight settles",
+          "action": "Lower the root without bending the leg.",
+          "after": 27
+        },
+        {
+          "frame": 31,
+          "cue": "Turn",
+          "action": "Carry the weight into the new direction.",
+          "after": 30
+        },
+        {
+          "frame": 39,
+          "cue": "Follow-through",
+          "action": "Let the arm finish.",
+          "after": 31
+        },
+        {
+          "frame": 47,
+          "cue": "Gate shuts",
+          "action": "Brake at the threshold.",
+          "after": 11
+        },
+        {
+          "frame": 55,
+          "cue": "Exit spotted",
+          "action": "Leave time to recognize the new route.",
+          "after": 47
+        }
+      ],
+      "question": "Who saw the danger first and where can they go now?"
+    }
+  ]
+}

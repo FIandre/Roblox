@@ -1,0 +1,58 @@
+{
+  "Original HD": {
+    "verified_in": "5.3.0",
+    "meshes_checked": 9,
+    "all_geometry_and_transforms_match": true,
+    "all_nonface_maps_and_uvs_match": true,
+    "source_uvs_retained": true,
+    "max_atlas_pixel_error": 0.0005097389221191406,
+    "embedded_image": "15543957823.png",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "blend_sha256": "0a9b234cfe94d0349b1ba7ad234d0eec868be27f91b5b0782bf9d117696fedbb"
+  },
+  "Blue smirk": {
+    "verified_in": "5.3.0",
+    "meshes_checked": 9,
+    "all_geometry_and_transforms_match": true,
+    "all_nonface_maps_and_uvs_match": true,
+    "source_uvs_retained": true,
+    "max_atlas_pixel_error": 0.0005097389221191406,
+    "embedded_image": "18629735636.png",
+    "dimensions": [
+      416,
+      416
+    ],
+    "blend_sha256": "50384c1a638235e928388cc83d1c390690919ad658eac700bc28c06f216986ee"
+  },
+  "Red smirk": {
+    "verified_in": "5.3.0",
+    "meshes_checked": 9,
+    "all_geometry_and_transforms_match": true,
+    "all_nonface_maps_and_uvs_match": true,
+    "source_uvs_retained": true,
+    "max_atlas_pixel_error": 0.0005097389221191406,
+    "embedded_image": "118145260045296.png",
+    "dimensions": [
+      416,
+      416
+    ],
+    "blend_sha256": "d14c43ee5c5a8a7655217144080e7bb7e22056123372683c1f86658f61832635"
+  },
+  "Red glare": {
+    "verified_in": "5.3.0",
+    "meshes_checked": 9,
+    "all_geometry_and_transforms_match": true,
+    "all_nonface_maps_and_uvs_match": true,
+    "source_uvs_retained": true,
+    "max_atlas_pixel_error": 0.0005097389221191406,
+    "embedded_image": "89095470452180.png",
+    "dimensions": [
+      416,
+      416
+    ],
+    "blend_sha256": "8e0ee9da2e85d4a39d6c16663966767c73b859084472607b0de1deb9e7c08d98"
+  }
+}

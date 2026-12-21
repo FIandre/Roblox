@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 3293887338,
+    "name": "Office Model Pack",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Includes (but not limited to) : Various cabinets, Cameras, Server farms, boxes, jars, and files. Perfect for any sort of lab or office.\r\n\r\n\r\nWARNING: MODELS ARE UNANCHORED, ANCHOR BEFORE USE.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2019-06-11T19:14:10.44Z",
+    "updatedUtc": "2019-06-11T19:49:20.977Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 10032,
+        "vertices": 15386
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__props-and-decor",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Furniture",
+      "Storage"
+    ]
+  },
+  "creator": {
+    "id": 126015681,
+    "name": "Flloraan",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

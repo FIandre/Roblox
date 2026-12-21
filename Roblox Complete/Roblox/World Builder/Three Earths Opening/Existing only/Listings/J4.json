@@ -1,0 +1,371 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 16,
+  "createdAt": "2022-09-22T13:30:02.613500",
+  "embedUrl": "https://sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/embed",
+  "faceCount": 190514,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 429,
+  "name": "F-35A Lightning II",
+  "publishedAt": "2022-09-22T13:39:09.645453",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "sky",
+      "slug": "sky",
+      "uri": "https://api.sketchfab.com/v3/tags/sky"
+    },
+    {
+      "name": "stealth",
+      "slug": "stealth",
+      "uri": "https://api.sketchfab.com/v3/tags/stealth"
+    },
+    {
+      "name": "airplane",
+      "slug": "airplane",
+      "uri": "https://api.sketchfab.com/v3/tags/airplane"
+    },
+    {
+      "name": "fighter",
+      "slug": "fighter",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter"
+    },
+    {
+      "name": "fight",
+      "slug": "fight",
+      "uri": "https://api.sketchfab.com/v3/tags/fight"
+    },
+    {
+      "name": "f35",
+      "slug": "f35",
+      "uri": "https://api.sketchfab.com/v3/tags/f35"
+    },
+    {
+      "name": "f-35",
+      "slug": "f-35",
+      "uri": "https://api.sketchfab.com/v3/tags/f-35"
+    },
+    {
+      "name": "aviation",
+      "slug": "aviation",
+      "uri": "https://api.sketchfab.com/v3/tags/aviation"
+    },
+    {
+      "name": "fighters",
+      "slug": "fighters",
+      "uri": "https://api.sketchfab.com/v3/tags/fighters"
+    },
+    {
+      "name": "aircraft",
+      "slug": "aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/aircraft"
+    },
+    {
+      "name": "jet",
+      "slug": "jet",
+      "uri": "https://api.sketchfab.com/v3/tags/jet"
+    },
+    {
+      "name": "DCS",
+      "slug": "dcs",
+      "uri": "https://api.sketchfab.com/v3/tags/dcs"
+    },
+    {
+      "name": "airforce",
+      "slug": "airforce",
+      "uri": "https://api.sketchfab.com/v3/tags/airforce"
+    },
+    {
+      "name": "lightning",
+      "slug": "lightning",
+      "uri": "https://api.sketchfab.com/v3/tags/lightning"
+    },
+    {
+      "name": "fighterjet",
+      "slug": "fighterjet",
+      "uri": "https://api.sketchfab.com/v3/tags/fighterjet"
+    },
+    {
+      "name": "fighter-jet",
+      "slug": "fighter-jet",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-jet"
+    },
+    {
+      "name": "jet-fighter",
+      "slug": "jet-fighter",
+      "uri": "https://api.sketchfab.com/v3/tags/jet-fighter"
+    },
+    {
+      "name": "fighter-aircraft",
+      "slug": "fighter-aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-aircraft"
+    },
+    {
+      "name": "fighterplane",
+      "slug": "fighterplane",
+      "uri": "https://api.sketchfab.com/v3/tags/fighterplane"
+    },
+    {
+      "name": "jsf",
+      "slug": "jsf",
+      "uri": "https://api.sketchfab.com/v3/tags/jsf"
+    },
+    {
+      "name": "jetplane",
+      "slug": "jetplane",
+      "uri": "https://api.sketchfab.com/v3/tags/jetplane"
+    },
+    {
+      "name": "jetfighter",
+      "slug": "jetfighter",
+      "uri": "https://api.sketchfab.com/v3/tags/jetfighter"
+    },
+    {
+      "name": "aircrafts",
+      "slug": "aircrafts",
+      "uri": "https://api.sketchfab.com/v3/tags/aircrafts"
+    },
+    {
+      "name": "free-download",
+      "slug": "free-download",
+      "uri": "https://api.sketchfab.com/v3/tags/free-download"
+    },
+    {
+      "name": "stealth-fighter",
+      "slug": "stealth-fighter",
+      "uri": "https://api.sketchfab.com/v3/tags/stealth-fighter"
+    },
+    {
+      "name": "vehicle-aircraft",
+      "slug": "vehicle-aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/vehicle-aircraft"
+    },
+    {
+      "name": "military-vehicle",
+      "slug": "military-vehicle",
+      "uri": "https://api.sketchfab.com/v3/tags/military-vehicle"
+    },
+    {
+      "name": "aircraft-plane",
+      "slug": "aircraft-plane",
+      "uri": "https://api.sketchfab.com/v3/tags/aircraft-plane"
+    },
+    {
+      "name": "multirole",
+      "slug": "multirole",
+      "uri": "https://api.sketchfab.com/v3/tags/multirole"
+    },
+    {
+      "name": "vehicle-military",
+      "slug": "vehicle-military",
+      "uri": "https://api.sketchfab.com/v3/tags/vehicle-military"
+    },
+    {
+      "name": "military-aircraft",
+      "slug": "military-aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/military-aircraft"
+    },
+    {
+      "name": "aircraft-military-fighter",
+      "slug": "aircraft-military-fighter",
+      "uri": "https://api.sketchfab.com/v3/tags/aircraft-military-fighter"
+    },
+    {
+      "name": "downloadfree",
+      "slug": "downloadfree",
+      "uri": "https://api.sketchfab.com/v3/tags/downloadfree"
+    },
+    {
+      "name": "downloadable-model",
+      "slug": "downloadable-model",
+      "uri": "https://api.sketchfab.com/v3/tags/downloadable-model"
+    },
+    {
+      "name": "f35-jet",
+      "slug": "f35-jet",
+      "uri": "https://api.sketchfab.com/v3/tags/f35-jet"
+    },
+    {
+      "name": "military",
+      "slug": "military",
+      "uri": "https://api.sketchfab.com/v3/tags/military"
+    },
+    {
+      "name": "fifth-generation-fighter-aircraft",
+      "slug": "fifth-generation-fighter-aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/fifth-generation-fighter-aircraft"
+    },
+    {
+      "name": "fifth-generation-jet-fighter",
+      "slug": "fifth-generation-jet-fighter",
+      "uri": "https://api.sketchfab.com/v3/tags/fifth-generation-jet-fighter"
+    },
+    {
+      "name": "f35a",
+      "slug": "f35a",
+      "uri": "https://api.sketchfab.com/v3/tags/f35a"
+    },
+    {
+      "name": "usmilitary",
+      "slug": "usmilitary",
+      "uri": "https://api.sketchfab.com/v3/tags/usmilitary"
+    },
+    {
+      "name": "f-35a",
+      "slug": "f-35a",
+      "uri": "https://api.sketchfab.com/v3/tags/f-35a"
+    },
+    {
+      "name": "dcs-world",
+      "slug": "dcs-world",
+      "uri": "https://api.sketchfab.com/v3/tags/dcs-world"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "c548b3cebe074d41a1f56ca28e84e25c",
+        "width": 64,
+        "height": 36,
+        "size": 939,
+        "url": "https://media.sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/thumbnails/77819c327e8c4872b84d4a34c6fce704/3a53d55d738544ff97b8dbc0a16499c4.jpeg"
+      },
+      {
+        "uid": "f295b95342574566acf48f132e8548fe",
+        "width": 256,
+        "height": 144,
+        "size": 3003,
+        "url": "https://media.sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/thumbnails/77819c327e8c4872b84d4a34c6fce704/a0ef6cd10f554cd9b439621d589a52e4.jpeg"
+      },
+      {
+        "uid": "a7a46ec66b424c3494bdd59e8c16f1a7",
+        "width": 720,
+        "height": 405,
+        "size": 13612,
+        "url": "https://media.sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/thumbnails/77819c327e8c4872b84d4a34c6fce704/94753a447ddd42ee9e3f8edd7bd0b331.jpeg"
+      },
+      {
+        "uid": "d01a654febe44abeb28ceef3cfea6f42",
+        "width": 1024,
+        "height": 576,
+        "size": 23538,
+        "url": "https://media.sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/thumbnails/77819c327e8c4872b84d4a34c6fce704/b27dbf9a96d54b6b92b67ad8ea714acf.jpeg"
+      },
+      {
+        "uid": "8ef95a3fb1014c4d883e95dc5c524eb3",
+        "width": 1920,
+        "height": 1080,
+        "size": 72918,
+        "url": "https://media.sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/thumbnails/77819c327e8c4872b84d4a34c6fce704/ec863def6ca84272a1abb0c3e211be0d.jpeg"
+      }
+    ]
+  },
+  "uid": "a06d6113cfb44a0aa7b8f17106aca9c4",
+  "uri": "https://api.sketchfab.com/v3/models/a06d6113cfb44a0aa7b8f17106aca9c4",
+  "user": {
+    "uid": "adda2b7d19464269b20f186e25ba39c9",
+    "username": "shangus930",
+    "displayName": "shangus930",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/shangus930",
+    "avatar": {
+      "uid": "43e5c92e20a945368ba549af06d64616",
+      "uri": "https://api.sketchfab.com/v3/avatars/43e5c92e20a945368ba549af06d64616",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 7569,
+          "url": "https://media.sketchfab.com/avatars/43e5c92e20a945368ba549af06d64616/044f9274dba94319877468650a70192f.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 6429,
+          "url": "https://media.sketchfab.com/avatars/43e5c92e20a945368ba549af06d64616/608f06b264f9474da2090c6010acce85.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2624,
+          "url": "https://media.sketchfab.com/avatars/43e5c92e20a945368ba549af06d64616/95ebff16af284d5d95285f57d3e9a4fc.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1464,
+          "url": "https://media.sketchfab.com/avatars/43e5c92e20a945368ba549af06d64616/600c77d65b1d4beab9e22849452ecaf6.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/adda2b7d19464269b20f186e25ba39c9"
+  },
+  "vertexCount": 96619,
+  "viewCount": 115725,
+  "viewerUrl": "https://sketchfab.com/3d-models/f-35a-lightning-ii-a06d6113cfb44a0aa7b8f17106aca9c4",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "The front gear wasn't rotated correctly, So I fixed it.\n\nThe Lockheed Martin F-35 Lightning II is an American family of single-seat, single-engine, all-weather stealth multirole combat aircraft that is intended to perform both air superiority and strike missions. It is also able to provide electronic warfare and intelligence, surveillance, and reconnaissance capabilities. Lockheed Martin is the prime F-35 contractor, with principal partners Northrop Grumman and BAE Systems. The aircraft has three main variants: the conventional takeoff and landing (CTOL) F-35A, the short take-off and vertical-landing (STOVL) F-35B, and the carrier-based (CV/CATOBAR) F-35C.\n\n\nModel is from DCS World's abandoned F-35 community mod.\n\n\nCheck the [.Blend file with hardpoints and USAF skin.](https://drive.google.com/drive/folders/1YUFs6joVmg3wmxXoexKh60bZKbzIi1aC?usp=sharing)",
+  "price": null,
+  "downloadCount": 18069,
+  "editorUrl": "https://sketchfab.com/models/a06d6113cfb44a0aa7b8f17106aca9c4/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-11-12T19:43:31.537644",
+  "pbrType": "metalness",
+  "textureCount": 31,
+  "materialCount": 10
+}

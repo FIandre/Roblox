@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 9172261887,
+    "name": "Akaza",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "new killer",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 5,
+    "createdUtc": "2022-03-22T22:44:17.02Z",
+    "updatedUtc": "2024-04-30T16:52:51.64Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 6078,
+        "vertices": 3811
+      },
+      "instanceCounts": {
+        "script": 5,
+        "meshPart": 0,
+        "animation": 10,
+        "decal": 2,
+        "audio": 2,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Avatar",
+      "Character"
+    ]
+  },
+  "creator": {
+    "id": 3225276758,
+    "name": "judsjif",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

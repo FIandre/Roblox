@@ -1,0 +1,109 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-15 01:37:33)
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\10149751091\Avatar.blend"
+Fra:1 Mem:19.69M (Peak 19.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | Sukuna | hair, face and scarf
+Fra:1 Mem:19.69M (Peak 19.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | LeftUpperArm
+Fra:1 Mem:21.70M (Peak 21.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | RightUpperLeg
+Fra:1 Mem:21.71M (Peak 21.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | RightFoot
+Fra:1 Mem:21.72M (Peak 21.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | LeftFoot
+Fra:1 Mem:21.75M (Peak 21.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | LeftUpperLeg
+Fra:1 Mem:21.76M (Peak 21.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | LeftLowerLeg
+Fra:1 Mem:23.58M (Peak 25.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Initializing
+Fra:1 Mem:23.51M (Peak 25.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:23.51M (Peak 25.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Updating Images | Loading Sukuna101497510911_diff.png
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Waiting for render to start
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Updating Scene
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Updating Shaders
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Procedurals
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Background
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Camera
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Objects
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Particle Systems
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Meshes
+Fra:1 Mem:28.99M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:29.51M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:6.51M, Peak:6.51M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:6.51M, Peak:6.51M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:6.78M, Peak:6.78M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.02 | Mem:7.11M, Peak:7.39M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.02 | Mem:7.11M, Peak:7.39M | SUKUNA | R15, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:7.11M, Peak:7.39M | SUKUNA | R15, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Objects Flags
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Images
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Camera Volume
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Lights
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Integrator
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Film
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.11M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Baking
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.02 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Sample 0/10
+Fra:1 Mem:111.28M (Peak 111.28M) | Time:00:00.26 | Remaining:00:02.15 | Mem:88.92M, Peak:88.92M | SUKUNA | R15, ViewLayer | Sample 1/10
+Fra:1 Mem:145.27M (Peak 196.25M) | Time:00:06.92 | Mem:88.92M, Peak:88.92M | SUKUNA | R15, ViewLayer | Sample 10/10
+Fra:1 Mem:145.27M (Peak 196.25M) | Time:00:06.92 | Mem:88.92M, Peak:88.92M | SUKUNA | R15, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\10149751091\Preview.png'
+Time: 00:07.06 (Saving: 00:00.13)
+
+Fra:1 Mem:21.99M (Peak 21.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | Sukuna | hair, face and scarf
+Fra:1 Mem:21.99M (Peak 21.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | RightUpperArm
+Fra:1 Mem:21.99M (Peak 21.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | RightLowerArm
+Fra:1 Mem:22.00M (Peak 22.00M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | LeftHand
+Fra:1 Mem:22.02M (Peak 22.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | RightLowerLeg
+Fra:1 Mem:22.24M (Peak 22.24M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Synchronizing object | LeftFoot
+Fra:1 Mem:23.58M (Peak 25.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Initializing
+Fra:1 Mem:23.51M (Peak 25.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:23.51M (Peak 25.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | SUKUNA | R15, ViewLayer | Updating Images | Loading Sukuna101497510911_diff.png
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Waiting for render to start
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Updating Scene
+Fra:1 Mem:28.76M (Peak 35.48M) | Time:00:00.01 | Mem:5.98M, Peak:5.98M | SUKUNA | R15, ViewLayer | Updating Shaders
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Procedurals
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Background
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Camera
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Objects
+Fra:1 Mem:28.84M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Particle Systems
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:28.85M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Meshes
+Fra:1 Mem:28.99M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:29.51M (Peak 35.48M) | Time:00:00.01 | Mem:5.99M, Peak:5.99M | SUKUNA | R15, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:6.51M, Peak:6.51M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:6.51M, Peak:6.51M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:6.78M, Peak:6.78M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:7.11M, Peak:7.39M | SUKUNA | R15, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:29.50M (Peak 35.48M) | Time:00:00.01 | Mem:7.11M, Peak:7.39M | SUKUNA | R15, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:7.11M, Peak:7.39M | SUKUNA | R15, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Objects Flags
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Images
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Camera Volume
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.11M, Peak:8.11M | SUKUNA | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Lights
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Integrator
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Film
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.11M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Baking
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:30.50M (Peak 35.48M) | Time:00:00.01 | Mem:8.19M, Peak:8.19M | SUKUNA | R15, ViewLayer | Sample 0/10
+Fra:1 Mem:111.28M (Peak 111.28M) | Time:00:00.22 | Remaining:00:01.86 | Mem:88.92M, Peak:88.92M | SUKUNA | R15, ViewLayer | Sample 1/10
+Fra:1 Mem:145.27M (Peak 196.25M) | Time:00:06.82 | Mem:88.92M, Peak:88.92M | SUKUNA | R15, ViewLayer | Sample 10/10
+Fra:1 Mem:145.27M (Peak 196.25M) | Time:00:06.82 | Mem:88.92M, Peak:88.92M | SUKUNA | R15, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\10149751091\Back.png'
+Time: 00:06.96 (Saving: 00:00.13)
+
+Verification 16 groups; 2 matching texture hashes. Max position difference 6.435162687805052e-07
+
+Blender quit

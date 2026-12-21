@@ -1,0 +1,261 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "606f202e5a3c4e62bf9aab1cd9f63e1b",
+      "name": "Furniture & Home",
+      "slug": "furniture-home",
+      "uri": "https://api.sketchfab.com/v3/categories/606f202e5a3c4e62bf9aab1cd9f63e1b",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/c999ae9e0525ccfb8fd8953190d5307d-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/606f202e5a3c4e62bf9aab1cd9f63e1b/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/606f202e5a3c4e62bf9aab1cd9f63e1b/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-11-03T16:49:57.139083",
+  "embedUrl": "https://sketchfab.com/models/455e472da32f47d5986a8296ea499977/embed",
+  "faceCount": 3616,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 6,
+  "name": "Low Poly Skyscraper - Cartoon City Building",
+  "publishedAt": "2025-11-03T17:02:01.370996",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "tower",
+      "slug": "tower",
+      "uri": "https://api.sketchfab.com/v3/tags/tower"
+    },
+    {
+      "name": "urban",
+      "slug": "urban",
+      "uri": "https://api.sketchfab.com/v3/tags/urban"
+    },
+    {
+      "name": "geometric",
+      "slug": "geometric",
+      "uri": "https://api.sketchfab.com/v3/tags/geometric"
+    },
+    {
+      "name": "skyscraper",
+      "slug": "skyscraper",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscraper"
+    },
+    {
+      "name": "minimalist",
+      "slug": "minimalist",
+      "uri": "https://api.sketchfab.com/v3/tags/minimalist"
+    },
+    {
+      "name": "Game-ready",
+      "slug": "game-ready",
+      "uri": "https://api.sketchfab.com/v3/tags/game-ready"
+    },
+    {
+      "name": "3D Model,",
+      "slug": "3d-model",
+      "uri": "https://api.sketchfab.com/v3/tags/3d-model"
+    },
+    {
+      "name": "game-asset",
+      "slug": "game-asset",
+      "uri": "https://api.sketchfab.com/v3/tags/game-asset"
+    },
+    {
+      "name": "art-deco",
+      "slug": "art-deco",
+      "uri": "https://api.sketchfab.com/v3/tags/art-deco"
+    },
+    {
+      "name": "high-rise",
+      "slug": "high-rise",
+      "uri": "https://api.sketchfab.com/v3/tags/high-rise"
+    },
+    {
+      "name": "city-building",
+      "slug": "city-building",
+      "uri": "https://api.sketchfab.com/v3/tags/city-building"
+    },
+    {
+      "name": "city-scene",
+      "slug": "city-scene",
+      "uri": "https://api.sketchfab.com/v3/tags/city-scene"
+    },
+    {
+      "name": "clean-topology",
+      "slug": "clean-topology",
+      "uri": "https://api.sketchfab.com/v3/tags/clean-topology"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "low-poly",
+      "slug": "low-poly",
+      "uri": "https://api.sketchfab.com/v3/tags/low-poly"
+    },
+    {
+      "name": "cartoon",
+      "slug": "cartoon",
+      "uri": "https://api.sketchfab.com/v3/tags/cartoon"
+    },
+    {
+      "name": "stylized",
+      "slug": "stylized",
+      "uri": "https://api.sketchfab.com/v3/tags/stylized"
+    },
+    {
+      "name": "blue",
+      "slug": "blue",
+      "uri": "https://api.sketchfab.com/v3/tags/blue"
+    },
+    {
+      "name": "environment",
+      "slug": "environment",
+      "uri": "https://api.sketchfab.com/v3/tags/environment"
+    },
+    {
+      "name": "modern-building",
+      "slug": "modern-building",
+      "uri": "https://api.sketchfab.com/v3/tags/modern-building"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "1462c35e85ef477db409203ad05b2e93",
+        "width": 64,
+        "height": 36,
+        "size": 855,
+        "url": "https://media.sketchfab.com/models/455e472da32f47d5986a8296ea499977/thumbnails/ad389327abbf4e9ab7c7776d108d8786/20b8a44c8a0a4973a94b21c8a09f3e07.jpeg"
+      },
+      {
+        "uid": "3d90a480af8c4aeaa2a9db31042ccb32",
+        "width": 256,
+        "height": 144,
+        "size": 2464,
+        "url": "https://media.sketchfab.com/models/455e472da32f47d5986a8296ea499977/thumbnails/ad389327abbf4e9ab7c7776d108d8786/bed7bd2fc5684c88a0d7adee9202c267.jpeg"
+      },
+      {
+        "uid": "cd4070940a194e108e2658f321274eaa",
+        "width": 720,
+        "height": 405,
+        "size": 17459,
+        "url": "https://media.sketchfab.com/models/455e472da32f47d5986a8296ea499977/thumbnails/ad389327abbf4e9ab7c7776d108d8786/8f8274bb797c46fe959a65d08b37aba6.jpeg"
+      },
+      {
+        "uid": "78f4c77792d943f89c515965f8ac8fa0",
+        "width": 1024,
+        "height": 576,
+        "size": 45778,
+        "url": "https://media.sketchfab.com/models/455e472da32f47d5986a8296ea499977/thumbnails/ad389327abbf4e9ab7c7776d108d8786/534fb1624bd44777bb1d7ff125756878.jpeg"
+      },
+      {
+        "uid": "ba17d4eb4cb948f3a31efde133e5891a",
+        "width": 1920,
+        "height": 1080,
+        "size": 422785,
+        "url": "https://media.sketchfab.com/models/455e472da32f47d5986a8296ea499977/thumbnails/ad389327abbf4e9ab7c7776d108d8786/ada47b78db6a45ccac9d1a697d5096b8.jpeg"
+      }
+    ]
+  },
+  "uid": "455e472da32f47d5986a8296ea499977",
+  "uri": "https://api.sketchfab.com/v3/models/455e472da32f47d5986a8296ea499977",
+  "user": {
+    "uid": "c26863e89f04447aadcd6642127bfd42",
+    "username": "AudimXStudio",
+    "displayName": "AudimX Studio",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/AudimXStudio",
+    "avatar": {
+      "uid": "a17961184a54435f848dc25ba401af17",
+      "uri": "https://api.sketchfab.com/v3/avatars/a17961184a54435f848dc25ba401af17",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5693,
+          "url": "https://media.sketchfab.com/avatars/a17961184a54435f848dc25ba401af17/c8e5bea005f1411caf25d37cc93fd85d.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4743,
+          "url": "https://media.sketchfab.com/avatars/a17961184a54435f848dc25ba401af17/573f22ee7edb4358a9306386f0ecf29b.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1774,
+          "url": "https://media.sketchfab.com/avatars/a17961184a54435f848dc25ba401af17/f35573b9d0c5433a88b5be841ce32c3a.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1224,
+          "url": "https://media.sketchfab.com/avatars/a17961184a54435f848dc25ba401af17/96d1b1167ae54341b00e96af327b00c4.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/c26863e89f04447aadcd6642127bfd42"
+  },
+  "vertexCount": 1840,
+  "viewCount": 439,
+  "viewerUrl": "https://sketchfab.com/3d-models/low-poly-skyscraper-cartoon-city-building-455e472da32f47d5986a8296ea499977",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "High-quality stylized skyscraper with clean geometry and a classic stepped tower design.\n\nFeatures \n* vertical stripe detailing\n* Art Deco-inspired proportions \n* and a professional cartoon aesthetic \n\nOptimized for game engines and perfect for creating **vibrant, stylized** metropolitan scenes.",
+  "price": null,
+  "downloadCount": 193,
+  "editorUrl": "https://sketchfab.com/models/455e472da32f47d5986a8296ea499977/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-11-03T17:02:01.449382",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 2
+}

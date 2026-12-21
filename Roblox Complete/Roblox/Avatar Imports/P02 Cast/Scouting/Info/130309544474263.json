@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 130309544474263,
+    "name": "denzzo Robot - Chaser Robot Script NPC R15",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "NPC Humanoid Robot RIG R15 + Robot Script is guaranteed 100% safe.\n\n\ud83d\udee0 Features Scripted:\n\u2705 AI Sleep System (performance saving).\n\u2705 Territory + Return Home.\n\u2705 Multi-target handling (nearest target).\n\u2705 Direct damage to players.\n\u2705 Attack cooldown.\n\u2705 Custom animation for Idle , Walk, and Attack.\n\u2705 Detect player with Robot sound.\n\u2705 Monster chases player until out of range.\n   \nthis NPC Perfect for sci-fi maps, cyberpunk cities, futuristic arenas, action-based survival games, and etc.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 2,
+    "createdUtc": "2025-12-12T01:43:23.157Z",
+    "updatedUtc": "2026-04-12T03:23:50.56Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 6230,
+        "vertices": 9150
+      },
+      "instanceCounts": {
+        "script": 2,
+        "meshPart": 15,
+        "animation": 27,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Robot",
+      "Mech"
+    ]
+  },
+  "creator": {
+    "id": 9576488033,
+    "name": "daku_okarun",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 5990000000,
+        "exponent": -9
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": false
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "614345",
+  "name": "Qingce Heronleaf Bamboo",
+  "blend": "Blender/Furniture/614345 Qingce Heronleaf Bamboo.blend",
+  "collections": [
+    "Qingce Heronleaf Bamboo"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Furniture",
+  "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Furniture",
+    "614345",
+    "The Models Resource",
+    "bamboo plant"
+  ],
+  "inputs": {
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_Diffuse.png": "afd47a787fa186ebcd8f7a33f2269418c0418054ec7a85252201152c45ead3dc",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_Normal.png": "afdd8401b7b149cb147e8e15b0abf9c3cad4a494ac11f72d3fe5ad2d725efe0f",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_SMBE_B.png": "ddd2a8603605c19308f8dad881f0eb04c7b87b09ab99f9160bcac2c4d878f049",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_SMBE_G.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_SMBE_R.png": "a55b87ad5624166272c3304b6624403ba2d9eb0c4a697ca111e876b90f3b6e8a",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_Alpha.png": "e325f0665db2578a262ac32d4dfdc9329ac7e84caef3dbfd2282dbe0c24efba5",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_B.png": "e45a1db546767170fbbbb4bfe23f3808ee4c852d884a851583fef6757e8e8c4c",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_G.png": "8cc83cade11200390ed7147c0e8004079f4cf6e3429680d2ae75a5f93e9c6721",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_R.png": "800211d018868b6f067291106c518680cc632799ff5165f6ae0a177f46298e5d",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.dae": "bf98c1bb803f53139b0df607800550f7a01fbd957455f3e52675ae96b5f3211f",
+    "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx": "80a3b631da8dbf2df7b51c94d8cc403ffb2a7cbf95f069f28c27f87045c8423e",
+    "Previews/614345.png": "742ac975c35ffd1a235e365fd8d8cbae32ee48b74bdf7c39818f9e24a47d71ae"
+  },
+  "models": {
+    "Qingce Heronleaf Bamboo": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx"
+  },
+  "previews": {
+    "Qingce Heronleaf Bamboo": "Previews/614345.png"
+  },
+  "image_sources": {
+    "Area_Ly_Tree_QC_Bamboo_01_Bark_Diffuse.png": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_Diffuse.png",
+    "Area_Ly_Tree_QC_Bamboo_01_Bark_Diffuse.png.002": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_Diffuse.png",
+    "Area_Ly_Tree_QC_Bamboo_01_Bark_Normal.png": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_01_Bark_Normal.png",
+    "Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_Alpha.png": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_Alpha.png",
+    "Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_Alpha.png.002": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/Area_Ly_Tree_QC_Bamboo_02_Leaf_LSAB_Alpha.png"
+  },
+  "stats": {
+    "Qingce Heronleaf Bamboo": {
+      "objects": 2,
+      "meshes": 2,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Ly_Tree_QC_Bamboo_01_Bark_Lod0": {
+          "geometry": "f92e301fd4b592f824efaf0327e3b5f766feb236a60bece15d162a7cea94396a",
+          "vertices": 192,
+          "triangles": 266,
+          "uv": {
+            "UV0": "95e9ab5f65fb4b6d0d8c5a91381602828fb5bdf77d2d60d93abe547de68af4b7"
+          },
+          "materials": [
+            "Area_Ly_Tree_QC_Bamboo_01_Bark_Lod0"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Tree_QC_Bamboo_01_Leaf_Lod0": {
+          "geometry": "496e756c4c4a93f61c1cb80f5adf20be1c701124657f3f180dd40ac6c45a973f",
+          "vertices": 1240,
+          "triangles": 992,
+          "uv": {
+            "UV0": "d750df9932db0266190eb7e285b6d5fda5498f1ec4919fc2b4377b1c0eefa6ff"
+          },
+          "materials": [
+            "Area_Ly_Tree_QC_Bamboo_01_Leaf_Lod0"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 1258,
+      "visible_triangles": 1258
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 3,
+  "bounds": {
+    "min": [
+      -4.071989059448242,
+      -4.576602458953857,
+      -4.2044477462768555
+    ],
+    "max": [
+      3.94852876663208,
+      3.6746084690093994,
+      15.490084648132324
+    ]
+  },
+  "packed_images": 5,
+  "blend_sha256": "5c5397184faa74d826f44d651b08887a7e870c2d79197d6ca0cfecd0c9f143af"
+}

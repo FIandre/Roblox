@@ -1,0 +1,342 @@
+[
+  {
+    "asset": {
+      "id": 84150443515126,
+      "name": "Nue Totality",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-03-24T18:19:25.394Z",
+      "updatedUtc": "2026-03-24T18:19:25.462Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {},
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 1726889412,
+      "name": "itishiccup",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 7118237,
+      "name": "Supergate",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 4,
+      "createdUtc": "2009-01-16T13:41:03.373Z",
+      "updatedUtc": "2009-01-16T13:41:03.373Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 4164,
+          "vertices": 7188
+        },
+        "instanceCounts": {
+          "script": 4,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "gameplay__mechanics",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 422492,
+      "name": "cirbyfirst",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 3309278,
+      "name": "Chaosky",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Just a chao named chaosky =3",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 2,
+      "createdUtc": "2008-08-02T17:03:29.97Z",
+      "updatedUtc": "2008-08-02T17:03:29.97Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 1498,
+          "vertices": 1021
+        },
+        "instanceCounts": {
+          "script": 2,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 1,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Avatar",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 479222,
+      "name": "jacob0116",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 176865288,
+      "name": "AW-Yggdrasil",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Yggdrasil Place For Dororo",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 1,
+      "createdUtc": "2014-09-07T21:50:27.93Z",
+      "updatedUtc": "2014-09-09T22:56:33.01Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 795444,
+          "vertices": 1048554
+        },
+        "instanceCounts": {
+          "script": 1,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "gameplay__mechanics",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 8343523,
+      "name": "Neko_Overlord",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 11481470118,
+      "name": "Seek Buddy",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "NOTE - DO NOT COPY OR REPOST THIS MODEL!\n\nIf you are a fan of Doors, why not add this into your game?\nI mean look at this dude... you cannot resist that plushie... maybe...\n\n--//NOTE//--\nThis model is fully customizable!\nYou can script, edit, re shape, animate, etc.\nJust don't do anything inappropriate to it please, lol.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 2,
+      "createdUtc": "2022-11-06T04:16:59.273Z",
+      "updatedUtc": "2024-07-08T08:03:57.327Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 1470,
+          "vertices": 1142
+        },
+        "instanceCounts": {
+          "script": 2,
+          "meshPart": 2,
+          "animation": 0,
+          "decal": 2,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "gameplay__utilities",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 2750275255,
+      "name": "solace_x0x",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 100
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 184318809,
+    "name": "Official Bayside Uniform Stand",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Official Bayside Uniform Stand",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 4,
+    "createdUtc": "2014-10-27T12:40:51.697Z",
+    "updatedUtc": "2014-10-27T12:40:51.727Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 550,
+        "vertices": 870
+      },
+      "instanceCounts": {
+        "script": 4,
+        "meshPart": 0,
+        "animation": 9,
+        "decal": 4,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Display Stand",
+      "Furniture"
+    ]
+  },
+  "creator": {
+    "id": 36628732,
+    "name": "SlendRBX",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "i": 21,
+  "profile": "campus",
+  "name": "Earlier vodka prop",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/vodka.glb",
+  "status": "superseded",
+  "source_sha256": "2cc513f4b4547b1815726e495dd0b922681c3bb205ba85f9b83a2da1169e2c3b",
+  "preview_sha256": "550f1ce1bd31d3003ef18ffc0e492021cfc3de2406bc76e54d8bd9fcad0f5d62",
+  "meshes": 11,
+  "triangles": 5172,
+  "materials": 7,
+  "images": [],
+  "hidden": [
+    "Cube"
+  ],
+  "view": [
+    9,
+    11
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

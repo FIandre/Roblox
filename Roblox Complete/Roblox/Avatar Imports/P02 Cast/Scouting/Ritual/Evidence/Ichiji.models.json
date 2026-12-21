@@ -1,0 +1,2276 @@
+{
+  "url": "https://apis.roblox.com/toolbox-service/v1/marketplace/10?keyword=Ichiji",
+  "totalResults": 246,
+  "filteredKeyword": "Ichiji",
+  "spellCheckerResult": {
+    "correctionState": 0
+  },
+  "queryFacets": {
+    "appliedFacets": [],
+    "availableFacets": []
+  },
+  "nextPageCursor": "MV8xXzFfMzA=_c18aac40fda957bebfab8a5990f13383",
+  "data": [
+    {
+      "id": 119325842243228,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 126562430455323,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 2306327658,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10507067251,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9370883929,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11308623619,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 12895146135,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 18211401404,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 74645926795653,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 93658676457364,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 133534291801728,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10249619152,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 15479326001,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10815231430,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10815357966,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10815333344,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 2001230497,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 120322654135273,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8509013011,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 460227194,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 251426341,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 10448733055,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 119801920683799,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8110487523,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11755051899,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 200866128,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 17529630090,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 2104006771,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 12193444765,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14986520550,
+      "searchResultSource": "LexicalWithSort"
+    }
+  ],
+  "details": {
+    "url": "https://apis.roblox.com/toolbox-service/v1/items/details?assetIds=119325842243228,126562430455323,2306327658,10507067251,9370883929,11308623619,12895146135,18211401404,74645926795653,93658676457364,133534291801728,10249619152,15479326001,10815231430,10815357966,10815333344,2001230497,120322654135273,8509013011,460227194,251426341,10448733055,119801920683799,8110487523,11755051899,200866128,17529630090,2104006771,12193444765,14986520550",
+    "data": [
+      {
+        "asset": {
+          "id": 119325842243228,
+          "name": "Nezuko Sky",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Nezuko Sky",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-01-11T08:57:10.5Z",
+          "updatedUtc": "2025-01-11T08:57:10.507Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Anime"
+          ]
+        },
+        "creator": {
+          "id": 3691291717,
+          "name": "MelinoucheGirl2",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 126562430455323,
+          "name": "Ichigo_Ichigoat_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Ichigo_Ichigoat_Verified",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-04-23T00:40:15.571Z",
+          "updatedUtc": "2026-04-23T00:40:15.636Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7304,
+              "vertices": 13843
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 2,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 548810060,
+          "name": "demondudes12345",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 2306327658,
+          "name": "Dylan Kaneki Mask Gimmick",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2018-09-03T22:36:13.66Z",
+          "updatedUtc": "2018-09-03T22:36:13.66Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10804,
+              "vertices": 11163
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 14,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 50447930,
+          "name": "KennyAxios",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10507067251,
+          "name": "ahhhh",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "awedfawsg",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-08-07T06:05:07.687Z",
+          "updatedUtc": "2022-08-07T06:05:07.763Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 13042,
+              "vertices": 22185
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 494131823,
+          "name": "lunabear553",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9370883929,
+          "name": "yeah",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "yeahy",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-04-15T03:26:01.353Z",
+          "updatedUtc": "2022-04-15T03:26:01.373Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 6294,
+              "vertices": 10229
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 494131823,
+          "name": "lunabear553",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11308623619,
+          "name": "yes",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "weewewewe",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-10-18T01:10:43.28Z",
+          "updatedUtc": "2022-10-18T01:10:43.283Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10939,
+              "vertices": 15586
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 1446877943,
+          "name": "zezadx",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 12895146135,
+          "name": "Makima (Shrine)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-03-25T15:59:19.37Z",
+          "updatedUtc": "2023-03-25T15:59:19.37Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 15362,
+              "vertices": 32227
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 30,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 33153,
+          "name": "neverforgotten",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 18211401404,
+          "name": "Model",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2024-06-26T00:28:47.607Z",
+          "updatedUtc": "2024-06-26T00:28:47.61Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 52313,
+              "vertices": 38478
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 13,
+              "animation": 0,
+              "decal": 0,
+              "audio": 3,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 5417734206,
+          "name": "lolamodra123_32",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 74645926795653,
+          "name": "Zoro[Time-Skip]_Ichigo_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Zoro[Time-Skip]_Ichigo_Verified",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-11-14T13:14:26.85Z",
+          "updatedUtc": "2026-11-14T13:14:26.924Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 7606,
+              "vertices": 16910
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 3,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1479430932,
+          "name": "Flxtraw",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 93658676457364,
+          "name": "Chika Fujiwara_TenmaTsukamoto_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "guru gu mawaru",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-12-13T20:01:51.199Z",
+          "updatedUtc": "2026-12-13T20:01:51.244Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4702,
+              "vertices": 5767
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 2,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2016853940,
+          "name": "sakyso",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 133534291801728,
+          "name": "Chika Fujiwara_TenmaTsukamoto_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "guru gu mawaruuuu guru gu mawaruuu",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-12-13T20:07:25.748Z",
+          "updatedUtc": "2026-12-13T20:07:25.794Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {},
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 2016853940,
+          "name": "sakyso",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10249619152,
+          "name": "ACS Vietnamese Enemy",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "bro why the trees talkin",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-07-16T20:07:01.713Z",
+          "updatedUtc": "2022-07-16T20:07:01.747Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1404,
+              "vertices": 1088
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 2,
+              "audio": 12,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 68339032,
+          "name": "clemmy1525",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 15479326001,
+          "name": "Japanese empoloyee",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-11-27T07:45:46.553Z",
+          "updatedUtc": "2023-11-27T07:45:46.56Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 10630,
+              "vertices": 20709
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 1358941716,
+          "name": "ijomaru8000",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10815231430,
+          "name": "Dai-yu Yīng",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-09-04T07:51:37.167Z",
+          "updatedUtc": "2022-09-04T07:51:37.187Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 13941,
+              "vertices": 17512
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 14,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3119540888,
+          "name": "autumnn_ly",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10815357966,
+          "name": "dai-yu ying",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "daybreak wowowow",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-09-04T08:08:15.37Z",
+          "updatedUtc": "2022-09-04T08:08:15.407Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 13941,
+              "vertices": 17512
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 14,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3119540888,
+          "name": "autumnn_ly",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10815333344,
+          "name": "Dai-yu Ying",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2022-09-04T08:04:58.717Z",
+          "updatedUtc": "2022-09-04T08:04:58.747Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 13941,
+              "vertices": 17512
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 14,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3119540888,
+          "name": "autumnn_ly",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 2001230497,
+          "name": "Feudal Japanese House",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2018-06-25T21:23:44.903Z",
+          "updatedUtc": "2021-01-21T08:51:29.07Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {},
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__structures",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "House",
+            "Building"
+          ]
+        },
+        "creator": {
+          "id": 71289358,
+          "name": "BrotoBrother",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 62
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 120322654135273,
+          "name": "~tomioka-san~",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "roupa do giyu tomioka de demon slayer (kimetsu no yaiba)",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-01-16T21:25:03.973Z",
+          "updatedUtc": "2025-01-22T05:32:51.683Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1066,
+              "vertices": 727
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 3100597971,
+          "name": "yuriiiiiiiidoida",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8509013011,
+          "name": "Monster",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-01-10T22:53:22.68Z",
+          "updatedUtc": "2022-01-10T22:53:22.747Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 68419,
+              "vertices": 104186
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 27,
+              "animation": 0,
+              "decal": 18,
+              "audio": 1,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Monster"
+          ]
+        },
+        "creator": {
+          "id": 2486195461,
+          "name": "DXcoolcat123XD",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 460227194,
+          "name": "Gaiani VFC",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Gaiani's VFC kimono, usually know for his combat attire.\r\n\r\nCredit goes to Gaiani for the uniform, good work!",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2016-07-20T04:08:39.777Z",
+          "updatedUtc": "2016-07-22T22:13:12.99Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 3124,
+              "vertices": 2820
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 34580092,
+          "name": "ExclusiveRobloxian68",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 251426341,
+          "name": "Model",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2015-05-23T23:17:48.47Z",
+          "updatedUtc": "2015-05-23T23:17:48.517Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 5130,
+              "vertices": 3891
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 16308382,
+          "name": "Samurott88",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 10448733055,
+          "name": "Olega (Genderbend Oleg)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "e",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-08-02T06:54:45.24Z",
+          "updatedUtc": "2022-08-02T06:54:45.267Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 46074,
+              "vertices": 76643
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 18,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 952820680,
+          "name": "OlegMalytin",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 119801920683799,
+          "name": "Momiji Onsen: Japanese Hot Spring Inn",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "A playable two-storey Japanese hot spring inn in autumn maples, furnished in every room.\n\nBUILT TO BE USED\n\n97 seats with a small \"E\" prompt: cushions, chairs, benches, stall stools, bath ledges. Prompts hide while you sit\nWalk-in water: rock pool, cypress tub, barrel baths, foot bath and a deep koi pond\nOpen doorways, a working staircase and clear paths to every room\n\nWHAT YOU GET\n\nEntry hall, dining hall with 24 tray meals, game lounge, kitchen, pantry\n4 tatami guest rooms, changing room, indoor and outdoor baths\nGrounds: tiled gate, lantern strings, food stall, koi pond, foot bath, hot spring source, tea parasol, rock garden, shrine\nCountry lane: power lines, bus stop, vending machine, delivery truck, rice field\nShiba dog, deer, crows, frogs, cats, maples and cedar hills\n\nDETAILS\n\n18,800+ parts in 500+ named models, all anchored\nNo meshes or textures. Two short, readable seating scripts\nLighting preset included\n\nGreat for roleplay, anime and hangout games.",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 2,
+          "createdUtc": "2026-11-21T18:31:14.926Z",
+          "updatedUtc": "2026-11-21T18:31:14.99Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2766986,
+              "vertices": 2264887
+            },
+            "instanceCounts": {
+              "script": 2,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [
+              109513490575480,
+              97998701715406,
+              89381293885687,
+              80968811430549,
+              119626707519524
+            ],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__structures",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 26019012,
+          "name": "acted",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 2990000000,
+              "exponent": -9
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": false
+        }
+      },
+      {
+        "asset": {
+          "id": 8110487523,
+          "name": "Geisha",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "The Mimic Fanmade",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2021-11-27T06:19:13.243Z",
+          "updatedUtc": "2021-11-27T06:19:13.267Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 12919,
+              "vertices": 10622
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 10,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 2525095220,
+          "name": "hamori7654",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11755051899,
+          "name": "Onihei",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "the samurai of the century ",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-12-06T03:16:12.15Z",
+          "updatedUtc": "2022-12-06T03:56:21.797Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14320,
+              "vertices": 21370
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Samurai",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 57705484,
+          "name": "iceprince1000",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 200866128,
+          "name": "For llcookie",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 1,
+          "createdUtc": "2015-01-05T18:26:53.4Z",
+          "updatedUtc": "2015-01-05T18:26:53.413Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 14,
+              "vertices": 28
+            },
+            "instanceCounts": {
+              "script": 1,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 10037652,
+          "name": "Tethamet",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 17529630090,
+          "name": "Shaku model",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 6,
+          "createdUtc": "2024-05-18T08:54:47.653Z",
+          "updatedUtc": "2024-05-18T08:54:47.657Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 18752,
+              "vertices": 26853
+            },
+            "instanceCounts": {
+              "script": 6,
+              "meshPart": 13,
+              "animation": 2,
+              "decal": 32,
+              "audio": 4,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 4588886420,
+          "name": "mikey_326520",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 2104006771,
+          "name": "nayuki",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "new game",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 4,
+          "createdUtc": "2018-07-20T02:09:24.307Z",
+          "updatedUtc": "2018-07-20T02:09:24.323Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4214,
+              "vertices": 5461
+            },
+            "instanceCounts": {
+              "script": 4,
+              "meshPart": 14,
+              "animation": 27,
+              "decal": 1,
+              "audio": 9,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Avatar",
+            "Character"
+          ]
+        },
+        "creator": {
+          "id": 96181104,
+          "name": "bella52057",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 12193444765,
+          "name": "Japanese Lancer",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "A Japanese soldier with a spear .",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-01-18T10:53:03.373Z",
+          "updatedUtc": "2023-01-18T10:53:03.377Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4804,
+              "vertices": 6172
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 14,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 3839422624,
+          "name": "Edgar948011",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14986520550,
+          "name": "kagura ball but small????",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "kagura heaaaaaadD???????",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-10-07T00:08:14.157Z",
+          "updatedUtc": "2023-10-07T00:08:14.163Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 886,
+              "vertices": 632
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 11,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Sphere",
+            "3D Model"
+          ]
+        },
+        "creator": {
+          "id": 423864233,
+          "name": "world_drop555",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      }
+    ]
+  }
+}

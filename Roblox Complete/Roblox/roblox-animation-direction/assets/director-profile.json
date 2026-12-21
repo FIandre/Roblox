@@ -1,0 +1,124 @@
+{
+  "director_feedback_through": "2026-12-15",
+  "selected_master": "rescue_flow",
+  "scope": "Roblox R6 short films by this director. Later instructions override project history.",
+  "workflow": {
+    "source_order": [
+      "Approved saved model or Studio export",
+      "Existing free Roblox Creator Store and catalog assets",
+      "Show verified alternatives for a missing match"
+    ],
+    "assemble_in": "Roblox Studio",
+    "refine_in": "Blender",
+    "designer_review": "Show actual models, creator IDs, faces and full outfits when new designs require approval. Preserve approvals once given.",
+    "report": "Label tests, compare revisions at matching timecodes, verify full deliverables and disclose gaps."
+  },
+  "style": {
+    "study": "../../r6-film-director/references/rescue-flow.md",
+    "lighting": {
+      "default": "Rescue Flow, Genshin Impact-inspired cel lighting. A warm lead against cooler shade, opposing hues and readable faces even in a dark field.",
+      "scope": "Future animations unless the owner specifies another look. Preserve locked footage and the current project's assets.",
+      "key": "Warm directional light with restrained sky fill",
+      "shadows": "Deep blue-violet shade in one or two broad bands, with contact shadows and readable face and clothing detail",
+      "effects": "Narrow light-facing rim, localized coloured spill and tight bloom. Separate cool moonlight from warm windows and fire.",
+      "review": "Compare the same pose and camera before, during and after the effect. Check the eyes and returning shadows at delivery size.",
+      "guide": "../references/genshin-lighting.md"
+    },
+    "outlines": {
+      "default": "Soft Lines from Red Tide Director’s Cut, right column of the comparison",
+      "scope": "All future animations unless the owner directs otherwise. Apply only to character and scene contours.",
+      "finish": "Use a single luminance edge pass on clean graded picture or match the look in the renderer. Preserve detail and avoid double processing.",
+      "protected": ["Subtitles", "Titles", "UI", "Locked footage"],
+      "review": "Compare a moving silhouette and a close-up at delivery size. Composite sharp typography after the picture pass.",
+      "reference": "soft-lines.png",
+      "ffmpeg_filter": "soft-lines.ffgraph",
+      "guide": "../references/genshin-lighting.md#finish-the-outlines"
+    },
+    "body": "Rigid R6 with solid block arm ends",
+    "faces": "Whole Roblox face images only",
+    "avoid": [
+      "Generated substitute characters or buildings",
+      "Added fingers or articulated joints",
+      "Lip-sync and moving mouths",
+      "Repeated camera switches during one exchange",
+      "Trees or fog hiding the protected town"
+    ],
+    "movement": [
+      "Weight shift",
+      "Planted contacts",
+      "Smooth run and jump arcs",
+      "Landing compression and recovery",
+      "Staggered head, torso and arm follow-through"
+    ],
+    "camera": [
+      "Establish the destination and sight lines. Keep space between performers and a clear view of the witness.",
+      "Hold screen direction through evasions. Lead toward the landing, then brake with the performer.",
+      "Follow the gaze and open the view before an arrival. Ease camera position, aim, lens and focus together.",
+      "Keep a landmark through the turn. Verify continuous foot support and source pose progression at both joins.",
+      "Watch the whole exchange at speed. Keep each consequence legible.",
+      "Cut on new information"
+    ],
+    "effects": [
+      "Stagger separate attack paths and vary height or outcome on repeat hits.",
+      "Anchor pressure and brief shake to the contact, then settle for the result.",
+      "Readable shadows and motivated moon, fire and power lighting",
+      "Keep impact light narrow and brief so recoil and facial reactions stay visible"
+    ],
+    "format": {
+      "aspect": "9:16",
+      "width": 1080,
+      "height": 1920,
+      "subtitles": true
+    }
+  },
+  "projects": {
+    "rescue_flow": {
+      "status": "Selected final master with Raiden mix",
+      "manifest": "Red Tide Full/Rescue Flow Final Master/manifest.json",
+      "sha256": "bb77de373190c13f6c5361e7649c21125291eaad3f92dfe579cb8e76d10a1b42",
+      "fps": 27.6,
+      "frames": 4249,
+      "seconds": 153.949275,
+      "captions": 84,
+      "voice_takes": 6,
+      "rescue_frames_inclusive": [1740, 2021],
+      "monster": "Single-headed Azhdaha as Vorath",
+      "effects": ["Studio blue butterfly with Nixon's powers", "Defeat dissolves the character into dust coloured by their power"]
+    },
+    "butterfly_effect": {
+      "status": "Historical original harbour project only",
+      "nixon": "Approved. Proceed with existing R6 design.",
+      "fps": 24,
+      "seconds": 178,
+      "frames": 4272,
+      "monster": {
+        "base": "Sea Dweller",
+        "roblox_id": 388890327,
+        "version": "M6 Vorath, three heads, leviathan scale"
+      },
+      "setting": [
+        "Visible coastal town",
+        "Eagles Castle",
+        "Quay and lantern-lit wooden docks",
+        "Red sky warning",
+        "Full-moon night battle"
+      ],
+      "voice_takes": 6,
+      "score": "TEMPOREX - Numbers (Instrumental Perfect intro loop)",
+      "dust": {
+        "James": "amber",
+        "Reinhart": "yellow",
+        "eagle": "silver-blue"
+      }
+    },
+    "earlier_duel": {
+      "seconds": 40,
+      "enemy": "Ruin Grader",
+      "music": "Raiden Shogun Theme Music - Judgment of Euthymia (tnbee mix)",
+      "source_in_seconds": 25,
+      "ultimate_cue_seconds": 31,
+      "ultimate_duration_seconds": null,
+      "note": "The 1.6-second comparison was followed by a correction that the shot felt too short. No final duration specified."
+    }
+  }
+}

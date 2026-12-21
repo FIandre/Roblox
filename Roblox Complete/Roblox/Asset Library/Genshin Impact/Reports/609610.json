@@ -1,0 +1,861 @@
+{
+  "id": "609610",
+  "name": "Alcor",
+  "blend": "Blender/Points of Interest/609610 Alcor.blend",
+  "collections": [
+    "Alcor"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Points of Interest",
+  "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+  "warnings": [
+    "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+  ],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609610/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Points of Interest",
+    "609610",
+    "The Models Resource",
+    "boat",
+    "ship",
+    "sailing ship"
+  ],
+  "inputs": {
+    "Sources/Points of Interest/609610/Alcor/Alcor.dae": "a7cb0d0ebb18893da2fb5a4a5689da582c540184c5f1e337f59e94e8040397d3",
+    "Sources/Points of Interest/609610/Alcor/Alcor.fbx": "bef1fc100dc2ac041f3d83765dbc0c1ab0dba1ef113901197ea0dbb7ffce7630",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_Diffuse.png": "4c34a3d519e302d2d149f6b211a4820866f6e728bc35a0d7f60b9c800f9a7e8c",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_Diffuse_A.png": "fadb7fa2dba3cb8c1974a3b7a64e1dc9a328080ffe4fd4a9533fb182df6eca84",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_Normal.png": "b073bccdd0e4ed2b20ccf65cad9b647b920d29125011b74bac5a10028ec5dffd",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_SMBE_G.png": "d2de174fedef2b62528f8750bb0fad310c54234e00096faf6b58d806ba0675a8",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_SMBE_R.png": "4d6c4d5d8225320d576113a6871fce68c40e38df8f8b92b3104d4513ed16db00",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_Diffuse.png": "6cc4574af7769823983392d039b34f8ca5637acfef0f9a6c311af73862245145",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_Normal.png": "29896d6a777d6778924d1391e9867e6434cb84d76e390c9871d35e7a40ebf894",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_Normal_B.png": "d61ae4fdc29869b7392a8939da909f5a97f53bd0dd40d32d89f171e8d3793464",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_SMBE_R.png": "1f39d360b175a0e990598bcdfcbbb513a0e0d691acde7af54a8c327e23b2fa47",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_Diffuse.png": "3810fa2d19f7f3e8d33a3f08ea2c24f844c7dc87246b7e20ee6ccb412ebd363d",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_Normal.png": "06e867ece4289cdea2561f2219d541fed14bf4916a19d235eb56012d11ce8a7c",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_Normal_B.png": "dc7c3337542d1103109311a9b55a79d65c0911c9ac2cb2c175512d03d379ea29",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_SMBE_A.png": "ea3b10707406c40ee2dbe203c4969cf9bbbc341395fe1b86ac2ca450888283d7",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_SMBE_G.png": "db49d649cae55e9f24f4ebdd3851c86d036e6b3601429aab8b827fcde04a1742",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_SMBE_R.png": "c0a4d09cd6eef5367529fbc93b0f7354d0d1a55c4f038a667f4e3b0052f9725d",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_Diffuse.png": "ea561f4789820809094717649a2a48d57e33c10d3bcab8075b1a5abf5d7e8466",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_Normal.png": "88c8827fdc12a8323d168a8d5fab9acddf2a944167d293bc62c38e53e6a76996",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_Normal_B.png": "9e79792f5965280d624fc1d8b3fdaaff9479245da169ba2a5db472d3ca997a86",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_SMBE_G.png": "327ed50b5c3cd84cf9586f4163a195daf80457e5a1e5a9e1c52c80bfe5bba83b",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_SMBE_R.png": "f2307107202c4b93bfdc90b3f32f483d70dbe8245a23ba04af59144d7c98b3f2",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_05_T2_Diffuse.png": "6c8c2cb3f51d9d74299dcd5855871ff75d7710aa2853f43e9a40ebd18905afd2",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png": "db0690a531e83857714aa0ac39efffcb7f54563ff2b6c77fc0f344c6e0adc725",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Normal.png": "1c76055d871eb94224e2071ee0990cf21d302ebd3fa9f784629871edbbdafbe3",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Normal_B.png": "914da9a666edb9902328b17cfcf04a5a2c881cdb51a81f66fb2e19b33cdc2662",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_SMBE_NoMip_A.png": "5674b5872ded4fd411da0d2ee2ac8253c6d1827a302c4989212542016e188c9b",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_SMBE_NoMip_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_SMBE_NoMip_G.png": "a05a883efac1f8d360e4fa36e73e3c195fdee5c47b192848b2a6f00741ddf287",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_SMBE_NoMip_R.png": "d108c195c551e63adcf408573c9975bc8ba44930d3a33b6ae21469aa4aec7055",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_Diffuse.png": "ce9cbed8eae0c2fcc668111b05e79892ec71ef67e16c3c1846d6cb0fd252b8e7",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_Normal.png": "41a58ca1bf3a480d22ab0f1e82a0b344a285c619603e5644076c1a95258069ba",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_Normal_B.png": "1388fb4d72d154a250425a5a4a8d1d1474f44f73a5ca8b498f24d65f2f906189",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_SMBE_R.png": "0691875253d018d505cbd078c8a6125fbf170950254aab3e0472a4ebd2281b52",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_02_Diffuse.png": "a415ed9aa5d7762b689f1c7ab5c3b208bc9527be80f61aad5e2e6c4bb34c528c",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_02_SMBE_A.png": "79110d733f89e9e2c4943e7b5eee3ba7cd95314e27bffc9be61bf7308725cc9b",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_02_SMBE_B.png": "a9776d6c9b59a3e5e0c1f7c41a4e1e668a03211fe7d36a54e101c5e867d40dba",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_02_SMBE_G.png": "fd16bdf7005122a7a6051cf5a3fd7840cc95ae0687311f3ef0982bebf22717c0",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_02_SMBE_R.png": "4d51660ff610ddfaf878ba33ff41e89b9492b4699a284c8db66468fe5fb411d7",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_03_T4_Diffuse.png": "449e1a029d85d4c78837e42b156f63e75b2fd8baab43786e9afef356884b995a",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_03_T4_Normal.png": "e40515d58a014229a0a582d8128494d58f5a0fd8b88241f16ec5092dc0eaa022",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_03_T4_Normal_B.png": "f805795c1a0d8b63337299a3826bbd136c26937df7ccf4e84516ba31d613b74c",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_03_T4_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_03_T4_SMBE_G.png": "b462a0be6d94323ec777f2a5bb585bee47b5cceac07b425f777285bca411851c",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_03_T4_SMBE_R.png": "6ee733ab536b4c046fe3200ed46ff0b91afccf25cbe3e45ff8ab717f97b755ba",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_Diffuse.png": "0d96dfbed840e723f9fdaa727580af67f2fe37b1a12df4a09c6ed492bc3dcd64",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_Normal.png": "adbcbea9ca7388d2b15951bc3021b30beb59eacdfdae2bf140a44d4c33a2c813",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_Normal_B.png": "506fe08be10b0480eeea014e7a842eb8878c0bc56c057937c92d2b05007145e5",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_SMBE_A.png": "76f12f8bb308ea4d58cdf483a0b317e4fcb24fc2dcef280935e1bd7a50ad46de",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_SMBE_B.png": "1a114c8d2a2e9e57bfea9cc745ccb7fdd36e97210d4c7563b9fca73e87efd134",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_SMBE_G.png": "2c7956dce153d05a31e502fcbaefff7d36ef6cc47c630afd61b74990dbb3bb49",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_SMBE_R.png": "c8d6418ad3262c96c0fd02943cb2f0933ec565fca377a5bbd74d06e30b7a6055",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_LYG_ZCC_Assembly_01_Diffuse.png": "feafd69da44ea42cec999742697bc061c4c3578213046439666fc0810f8322b5",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_LYG_ZCC_Assembly_01_Normal.png": "1f73aae18839f01ed28165b7b0fbc9f74d6ad0af8450d2a88465c16e289cae88",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_LYG_ZCC_Assembly_01_Normal_B.png": "0a9e92733755adf58d3ef7dc6feb0fad70904534505d2b43e47b3dd7d5ded5ce",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_LYG_ZCC_Assembly_01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_LYG_ZCC_Assembly_01_SMBE_G.png": "7aa1d43d09c1acfc645271bd149ffbcb5fe1679194a6d89163216b737066ecc2",
+    "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_LYG_ZCC_Assembly_01_SMBE_R.png": "fd2199237e539cc5ce61e5d652956ceae26090c77d0409434a6adedb87b4f051",
+    "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_Diffuse.png": "a53e3be559c1b793c8013613093321abdec1fbf03246b2757937fcc7fcfcf6f5",
+    "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_Normal.png": "a0fde1641ca8ecfe96287cac22bea724fc0cd341b6009d8e7acd9b5b0a9b325b",
+    "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_Normal_B.png": "39cc041559080ea6308634d2b2cb819c5795f92e3162ce2493198e50ea28b47e",
+    "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_SMBE_G.png": "e8b75837184fc02507f3290132184a8e7c8694abab550d7519f30a1c9ba7b30b",
+    "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_SMBE_R.png": "55033afbe0e1aea95c2ac566e5edca7c99996869c6e828cd8d77d601e9e26781",
+    "Sources/Points of Interest/609610/Alcor/Stages_Dirt_01_T4_Mask.png": "85a76af473f9d1d3749f367bc4c0cafd94c0553135d3a512aeb50f96fa2cea7c",
+    "Sources/Points of Interest/609610/Alcor/Stages_Dirt_01_T4_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Stages_Dirt_01_T4_SMBE_R.png": "ca58d373612232d572c6652fffe926fd24483a4aa2a5174b37805e515f5a00d4",
+    "Sources/Points of Interest/609610/Alcor/Stages_Dirt_02_T4_Mask.png": "d3c5ef872004958ee7913f17574fe3eb314d7314db95d7ed4dca09145681bc3b",
+    "Sources/Points of Interest/609610/Alcor/Stages_Dirt_Smbe_01_T4_Mask_B.png": "92ca21bc741328f31c366f64f5d1b69ae65351945b54b2d5a5cd4efb950a5e4e",
+    "Sources/Points of Interest/609610/Alcor/Stages_Dirt_Smbe_01_T4_Mask_R_G.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Pillar_04_T2_Diffuse.png": "22a4cd7fd9d020f9e81089f91876c0e119fce95a89851eb7676fc08ef6150027",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Pillar_04_T2_Normal.png": "0ad3bf3821695476a5ffcdb6ceabdd11fb8941ff6e10b92ac2dbb52d67f17bbd",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Pillar_04_T2_Normal_B.png": "8b2011a59e333265c3aa44a91e1c75fff24b223abe8505a76e32c91dc0bfcecc",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Pillar_04_T2_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Pillar_04_T2_SMBE_R.png": "23e4bfb5e92549123029158f84dd0824884268bf82de76d12447b3954acdab14",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Diffuse.png": "228b4937d963ae58e9aed8409905b20fdd19c008aeb2ad0d4a8c47046e812a93",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Height_G_B.png": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Height_R.png": "3dfccb170dfc4b345ed6e7d82abc469859351bdc96bd2684c664ca9897d86dda",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Mask_B.png": "8d7e400e15e7c4e558123fdf52677f52fd1482b6df7293839d08c65fd6f15a7a",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Mask_G.png": "aec0eea5bdb09db4227371e4ed644ecf0881f695b4a7769a249e98a994eb0f81",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Mask_R.png": "5ed12104b3264f079d1d8f46f5b7fc0ce1bbbe9e5d648fcabc195f3c70376f42",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Normal.png": "2a928c21cf9e405ab23dcf76ba943afe5083e0f2eff529dd1ac540f82739cf23",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Normal_A.png": "4f0e91643d4ca3efb2871a15b49da80b3c57979e04e81a66df433ac665d1e8df",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Normal_B.png": "d85f4d6b72ebda4ae90124c768c2328c2a920e01e149b5c621095e41d011458e",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Diffuse.png": "5fd8a30325e7548d8963e46b7510882e5613405fd102a0ee02cc638d9539e1ce",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Normal.png": "d30458761d42161e4dcf12c50d3cea8fa10350970203e15742839f391b14d93b",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_SMBE_R.png": "788f366ecd36bfb118df544aee2484e47db248ada97e6897a606ba8e270457b3",
+    "Previews/609610.png": "3175bd15e4539c84168560f4f978b93fceea48e4be3b24787e862e74144cb747"
+  },
+  "models": {
+    "Alcor": "Sources/Points of Interest/609610/Alcor/Alcor.fbx"
+  },
+  "previews": {
+    "Alcor": "Previews/609610.png"
+  },
+  "image_sources": {
+    "Area_Ly_Build_Common_Tile_01_T2_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_Diffuse.png",
+    "Area_Ly_Build_Common_Tile_01_T2_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_Diffuse.png",
+    "Area_Ly_Build_Common_Tile_01_T2_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_Common_Tile_01_T2_Normal.png",
+    "Area_Ly_Build_LYG_Common_Wall_02_T2_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_Diffuse.png",
+    "Area_Ly_Build_LYG_Common_Wall_02_T2_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_Diffuse.png",
+    "Area_Ly_Build_LYG_Common_Wall_02_T2_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wall_02_T2_Normal.png",
+    "Area_Ly_Build_LYG_Common_Window_01_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_Diffuse.png",
+    "Area_Ly_Build_LYG_Common_Window_01_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_Diffuse.png",
+    "Area_Ly_Build_LYG_Common_Window_01_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Window_01_Normal.png",
+    "Area_Ly_Build_LYG_Common_Wood_01_T2_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_Diffuse.png",
+    "Area_Ly_Build_LYG_Common_Wood_01_T2_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_Diffuse.png",
+    "Area_Ly_Build_LYG_Common_Wood_01_T2_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_Common_Wood_01_T2_Normal.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png.003": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png.004": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Diffuse.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_01_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_01_Normal.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_01_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_Diffuse.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_01_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_Diffuse.png",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_01_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Build_LYG_ZCC_Boat_D_01_Normal.png",
+    "Area_Ly_Prop_Common_Varia_01_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_Diffuse.png",
+    "Area_Ly_Prop_Common_Varia_01_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_Diffuse.png",
+    "Area_Ly_Prop_Common_Varia_01_Normal.png": "Sources/Points of Interest/609610/Alcor/Area_Ly_Prop_Common_Varia_01_Normal.png",
+    "Item_Gear_Ballista_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_Diffuse.png",
+    "Item_Gear_Ballista_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_Diffuse.png",
+    "Item_Gear_Ballista_Normal.png": "Sources/Points of Interest/609610/Alcor/Item_Gear_Ballista_Normal.png",
+    "Stages_Wood_Plane_01_T4_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Diffuse.png",
+    "Stages_Wood_Plane_01_T4_Diffuse.png.002": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Diffuse.png",
+    "Stages_Wood_Plane_01_T4_Normal.png": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_01_T4_Normal.png",
+    "Stages_Wood_Plane_04_T4_Diffuse.png": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Diffuse.png",
+    "Stages_Wood_Plane_04_T4_Diffuse.png.004": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Diffuse.png",
+    "Stages_Wood_Plane_04_T4_Diffuse.png.005": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Diffuse.png",
+    "Stages_Wood_Plane_04_T4_Diffuse.png.006": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Diffuse.png",
+    "Stages_Wood_Plane_04_T4_Normal.png": "Sources/Points of Interest/609610/Alcor/Stages_Wood_Plane_04_T4_Normal.png"
+  },
+  "stats": {
+    "Alcor": {
+      "objects": 44,
+      "meshes": 44,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Ly_Build_LYG_ZCC_Boat_D_01_Lod0": {
+          "geometry": "a43d8cf015ea3bfe9c1a51dce142d384f88bd34a697b25187758c2a6fd56b77b",
+          "vertices": 29704,
+          "triangles": 21586,
+          "uv": {
+            "UV0": "3063cc5b64a8c6560c81d2174aecbc8e553ed39fbafdd15227b8293c37f4bdec"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_01",
+            "Area_Ly_Build_LYG_ZCC_Boat_01",
+            "Area_Ly_Build_LYG_Common_Window_01",
+            "Area_Ly_Build_LYG_ZCC_Wood_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_01_Ocl": {
+          "geometry": "c5932f0cbcc66bb311c83ade4912a8cc8c9d08e525b2560ec678d2cc205d04ad",
+          "vertices": 32,
+          "triangles": 26,
+          "uv": {
+            "UV0": "d237724ce1105b682642bc8d04fdcfb07c77a2f9044b8749a25c4c26cc094be9"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_01_ShadowMesh": {
+          "geometry": "2e2be74227aa6c99a8c3eeb40df0d7e12ce6728cea77d57e31d54bb34ef682ac",
+          "vertices": 5051,
+          "triangles": 6364,
+          "uv": {
+            "UV0": "b1dea6833dfa56d555397e2e79983fa44446e352f5a8bdd656dab366ad4a57b3"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_02_Lod0": {
+          "geometry": "a74a17b8c7433b2b46c3b82eda220215c1f926db790e7725de0c7e4a4801a48c",
+          "vertices": 4168,
+          "triangles": 2760,
+          "uv": {
+            "UV0": "e492ba2745abd77884688c27f4b810f8f1f3a93783c68fba42ec8871f109b5cf"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_02"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_02_Lod0.001": {
+          "geometry": "21d0ff8934441c9f455e1b42708fb7b50b4eff929728e3b30f71a169e43562fb",
+          "vertices": 4168,
+          "triangles": 2760,
+          "uv": {
+            "UV0": "e492ba2745abd77884688c27f4b810f8f1f3a93783c68fba42ec8871f109b5cf"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_02"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_03_Lod0": {
+          "geometry": "d61df9f89215b748364bcbea0cb803d351ca943c08da2219e3aac1e137ae6647",
+          "vertices": 3021,
+          "triangles": 2068,
+          "uv": {
+            "UV0": "ee9f4f83b37c12229c207a3743379ab3edce21483793a7dad0d553ce25a9c29c"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_02"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_Lod0": {
+          "geometry": "d689f5df7c5dbff5375bf8bd301fc932d882847d241139670799353d850206c9",
+          "vertices": 5610,
+          "triangles": 3748,
+          "uv": {
+            "UV0": "7f828268cb3e8c254b307a865ee41252e168913aca127cf4032de39061c03b60"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_Common_Window_01",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_03_T4",
+            "Area_Ly_Build_LYG_Common_Wall_03",
+            "Area_Ly_Build_Common_Tile_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_Lod0.001": {
+          "geometry": "53bf530a73e03741989d811021da038f2f0b86a342b70001b15945682a943215",
+          "vertices": 5610,
+          "triangles": 3748,
+          "uv": {
+            "UV0": "7f828268cb3e8c254b307a865ee41252e168913aca127cf4032de39061c03b60"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_Common_Window_01",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_03_T4",
+            "Area_Ly_Build_LYG_Common_Wall_03",
+            "Area_Ly_Build_Common_Tile_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_Ocl": {
+          "geometry": "6ff61544f245bd1bafbf5cb3316de0789ed94ec68cb5f9d08c88ee08585aad12",
+          "vertices": 12,
+          "triangles": 8,
+          "uv": {
+            "UV0": "22b6728bd2bc69e68f71e1b0018a6f5152d3a28e06dbde3831aae1c3d34111d0"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_Ocl.001": {
+          "geometry": "c689329162ac3594ca9d9e01fd29543528d86077f5d6fe20c95fedc21ea79986",
+          "vertices": 12,
+          "triangles": 8,
+          "uv": {
+            "UV0": "22b6728bd2bc69e68f71e1b0018a6f5152d3a28e06dbde3831aae1c3d34111d0"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_ShadowMesh": {
+          "geometry": "20a503420bcf19fef1c0cfbff5b3254669d237bda2426e191a575f3316a3d2b4",
+          "vertices": 1035,
+          "triangles": 1185,
+          "uv": {
+            "UV0": "2347a504e0a5f45b5d0013b7b082b715d2c3888c3f353f17c23eb8c15336383a"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_ShadowMesh.001": {
+          "geometry": "3803d8c83f3a548f0fd0a5aad5bf40d82590b6b9d8f8b492606f57a07786394a",
+          "vertices": 1035,
+          "triangles": 1185,
+          "uv": {
+            "UV0": "2347a504e0a5f45b5d0013b7b082b715d2c3888c3f353f17c23eb8c15336383a"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_Lod0": {
+          "geometry": "ac69905d563e8d47da0ee3f1b1aee455f63980164d86fb9e927d070def734fc1",
+          "vertices": 2076,
+          "triangles": 1312,
+          "uv": {
+            "UV0": "83c06992365985a24667085ddfe60287b1661c0ec7b449d57daec81691521486"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_Common_Window_01",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_03_T4",
+            "Area_Ly_Build_LYG_Common_Wall_03",
+            "Area_Ly_Build_Common_Tile_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_Lod0.001": {
+          "geometry": "a2182d3db972b23a28c5c996dd886d6cba0d65ac08044530e97d3b1f6b260808",
+          "vertices": 2076,
+          "triangles": 1312,
+          "uv": {
+            "UV0": "83c06992365985a24667085ddfe60287b1661c0ec7b449d57daec81691521486"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_Common_Window_01",
+            "Area_Ly_Build_LYG_ZCC_Boat_D_03_T4",
+            "Area_Ly_Build_LYG_Common_Wall_03",
+            "Area_Ly_Build_Common_Tile_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_Ocl": {
+          "geometry": "354d620c5fb868960e2c855dc39204124b276d9bf9e2d001ce04b49ec7c30db5",
+          "vertices": 9,
+          "triangles": 8,
+          "uv": {
+            "UV0": "c60570ab52faf217250d5cc9d5c9f6e26bd8b244a2e252a646870766b6c5ad84"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_Ocl.001": {
+          "geometry": "804da35d25f4264937a0ea8bf3c0f0db1f0bf7ef6263442f13d758f9edb088c3",
+          "vertices": 9,
+          "triangles": 8,
+          "uv": {
+            "UV0": "c60570ab52faf217250d5cc9d5c9f6e26bd8b244a2e252a646870766b6c5ad84"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_ShadowMesh": {
+          "geometry": "ce0744221d0a6a1e5f9f61384c979a9925b82f9c9417657522c4dedb95c647a8",
+          "vertices": 592,
+          "triangles": 598,
+          "uv": {
+            "UV0": "58bbc55703e68772d45ceefc15c9f6e871c863663c77b176f3b7d0ee858695ae"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_ShadowMesh.001": {
+          "geometry": "e9552f34760418a2972b298a780bee93130138cf586f9b9c3efc24e2c70af925",
+          "vertices": 592,
+          "triangles": 598,
+          "uv": {
+            "UV0": "58bbc55703e68772d45ceefc15c9f6e871c863663c77b176f3b7d0ee858695ae"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_06_Lod0": {
+          "geometry": "65187cc39e0c13b6df6fa4f83f09a91e1174abc28c244cb64824c21f0a2d974d",
+          "vertices": 4130,
+          "triangles": 2834,
+          "uv": {
+            "UV0": "e992d95e916464c550cfc5306e88669a2e30a485c7d45fa108ee505349006cd6"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_Common_Window_01",
+            "Area_Ly_Build_LYG_Common_Wall_03",
+            "Area_Ly_Build_Common_Tile_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_06_Ocl": {
+          "geometry": "4a6ac55e16ad4e50e92b0c5e611a2806d40b64cf0d8e1bfe65f62eba63cf13e8",
+          "vertices": 36,
+          "triangles": 28,
+          "uv": {
+            "UV0": "7def0f92ab7dc099c4f59ce2b5672bf02016ee4e7e5ff804eabb6c1c02a6cda9"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_06_ShadowMesh": {
+          "geometry": "3f9c4b5d938dc26248260305ca280f33c4a3d7bc2065c8f5b56a737630d513de",
+          "vertices": 857,
+          "triangles": 1120,
+          "uv": {
+            "UV0": "2cb6547f199ded612db35b1aacad558257c7c7193386912c42ee1bfcb4646fb5"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_07_Lod0": {
+          "geometry": "7a849e64946a3bf29c1d5f38f412fa237918b4c00304e569c31c909acec72eae",
+          "vertices": 3989,
+          "triangles": 3328,
+          "uv": {
+            "UV0": "7b211cdebaa9560e70f417af99ba4dfabeaa75a32997e72e918e7e7ad5bfe9ab"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_Common_Ground_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_07_Lod0 (1)": {
+          "geometry": "a248416bc06937460bef0a72d3e57b6ce9219c4bfcc4dd03389cebf3dad6c738",
+          "vertices": 3989,
+          "triangles": 3328,
+          "uv": {
+            "UV0": "7b211cdebaa9560e70f417af99ba4dfabeaa75a32997e72e918e7e7ad5bfe9ab"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_Common_Ground_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_07_ShadowMesh": {
+          "geometry": "6623af7601d8db92d5b7515802b2e3f2468346ef5a5c8b6d72f5353c823017d4",
+          "vertices": 614,
+          "triangles": 848,
+          "uv": {
+            "UV0": "432cdf640e1aa6834de934d16f3bd8ff86764e7fb129bd231b761c1215fc603a"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Build_LYG_ZCC_Boat_D_07_ShadowMesh.001": {
+          "geometry": "385a7c07793b2e8f8641d8bc3593db26ccbbc62cd7dead340c5c4b4237bd7950",
+          "vertices": 614,
+          "triangles": 848,
+          "uv": {
+            "UV0": "432cdf640e1aa6834de934d16f3bd8ff86764e7fb129bd231b761c1215fc603a"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Ly_Prop_LYG_ZCC_Assembly_01_Lod0": {
+          "geometry": "5f9d1bc4aa413e2503441c4a3f150061f7dc75439eab24488fea6d88c2371bc1",
+          "vertices": 519,
+          "triangles": 488,
+          "uv": {
+            "UV0": "f7e5aab64814fe2537cb94e5b210dcacc8076422f4eae20228dbf8d8cf062de6"
+          },
+          "materials": [
+            "Area_Ly_Prop_LYG_ZCC_Assembly_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Assembly_01_Lod0 (1)": {
+          "geometry": "21349e8e26bda41be3f33ee58096215613f7157f19ef2a34db73eb933df75a8c",
+          "vertices": 519,
+          "triangles": 488,
+          "uv": {
+            "UV0": "f7e5aab64814fe2537cb94e5b210dcacc8076422f4eae20228dbf8d8cf062de6"
+          },
+          "materials": [
+            "Area_Ly_Prop_LYG_ZCC_Assembly_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_01_Lod0": {
+          "geometry": "4459304442b8388c6fe80c571a48c49a84511be8c492f6dccaf88ae5137f2b40",
+          "vertices": 3644,
+          "triangles": 2562,
+          "uv": {
+            "UV0": "cfb9afc3aa25e162f121f109d746c8ba9d7398e4ed961b390a108ec89498d674"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Item_Gear_Ballista"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_01_Lod0.001": {
+          "geometry": "db1c8d78c81cc40438781cbe5cefe10797dad785cebf23f963cc7d012c8dc4bb",
+          "vertices": 3644,
+          "triangles": 2562,
+          "uv": {
+            "UV0": "cfb9afc3aa25e162f121f109d746c8ba9d7398e4ed961b390a108ec89498d674"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Item_Gear_Ballista"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_01_Lod0.002": {
+          "geometry": "3fb2302fd39fa7b9c5a675635d332ae53ca523159fd865694beda886319cb189",
+          "vertices": 3644,
+          "triangles": 2562,
+          "uv": {
+            "UV0": "cfb9afc3aa25e162f121f109d746c8ba9d7398e4ed961b390a108ec89498d674"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Item_Gear_Ballista"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_01_Lod0.003": {
+          "geometry": "418a4e4d2d71b07d4d294c0ce3fc8f812827e24c53309954469f629cc4ce82ef",
+          "vertices": 3644,
+          "triangles": 2562,
+          "uv": {
+            "UV0": "cfb9afc3aa25e162f121f109d746c8ba9d7398e4ed961b390a108ec89498d674"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Item_Gear_Ballista"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_01_Lod0.004": {
+          "geometry": "217f806106a905513d71e561efc89c2a0a0d1b77e74846758587a017aeae2456",
+          "vertices": 3644,
+          "triangles": 2562,
+          "uv": {
+            "UV0": "cfb9afc3aa25e162f121f109d746c8ba9d7398e4ed961b390a108ec89498d674"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Item_Gear_Ballista"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0": {
+          "geometry": "177d8134372db0f290c2d8df8917c1285162faa5e0e53e4186ef73ba80e08abd",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (1)": {
+          "geometry": "506a7100f2ce5ec417844c1b34d5d9c01caae202c7a6bb2702d2b3f3e0ee5478",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (2)": {
+          "geometry": "2d9568eafa5cdcc234db01a4e013f36cf428c6fbde3ab03aa36832e6896bad33",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (3)": {
+          "geometry": "75c4a41258c02e9136e47ae17a63cec22ec2018e33e1361df5ed31039a0c58fa",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (4)": {
+          "geometry": "89cbe7716647762b95625a08adba176b6b650661a63733bfaeb83e2c66066f3b",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (5)": {
+          "geometry": "6c6068c53cc3031d8f276f408718e3f0a3939d1e9ca6ef58cffd0d958fa4c643",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (6)": {
+          "geometry": "6a3ea746bd69e37949ac9666343c7881c566677625c02fdec53c06fe60e1384a",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (7)": {
+          "geometry": "6752aba6c7aea7837aab51f157b54a9c3a703817904ff6643848bab8fb52567c",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (8)": {
+          "geometry": "1037b57b8056ce8db942190aec549df38e51431f84634d5e3dcde76b4173e0cb",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_02_Lod0 (9)": {
+          "geometry": "1940180917a1d961c85c48d340d237364e6ad548ab76fe6baa9bbe7f842aa706",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "b5099241be6bc8ce74d958cf099016955eeada034041a2a145a39d378b76953a"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_04_Vo": {
+          "geometry": "e013bb0b865ae3f96b746a6085fe636ba4f78b7db97b7637067488889866a62c",
+          "vertices": 40,
+          "triangles": 24,
+          "uv": {
+            "UV0": "426b5c6a7ce70592f1c2db36c7402f0908a83c4b28bd9c365651457e2ae5c4d3"
+          },
+          "materials": [
+            "Area_Ly_Prop_Common_Varia_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Ly_Prop_LYG_ZCC_Boat_D_05_Lod0": {
+          "geometry": "776029296d528ec70b79daf6cf595c0cec5821446988fba930e06dd37801ec3a",
+          "vertices": 2187,
+          "triangles": 1536,
+          "uv": {
+            "UV0": "30966e5636bf9671adb5fbe039a2c8fd723fdc4de988b1edbde0a87aebbcb373"
+          },
+          "materials": [
+            "Area_Ly_Build_LYG_ZCC_Wood_03",
+            "Area_Ly_Build_LYG_ZCC_Boat_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 77682,
+      "visible_triangles": 64850
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [
+    "Area_Ly_Build_LYG_ZCC_Boat_D_01_Ocl",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_01_ShadowMesh",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_04_Ocl",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_04_Ocl.001",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_04_ShadowMesh",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_04_ShadowMesh.001",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_05_Ocl",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_05_Ocl.001",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_05_ShadowMesh",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_05_ShadowMesh.001",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_06_Ocl",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_06_ShadowMesh",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_07_ShadowMesh",
+    "Area_Ly_Build_LYG_ZCC_Boat_D_07_ShadowMesh.001"
+  ],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 20,
+  "bounds": {
+    "min": [
+      -22.19898796081543,
+      -60.744449615478516,
+      -14.856170654296875
+    ],
+    "max": [
+      22.088329315185547,
+      51.050655364990234,
+      61.31228256225586
+    ]
+  },
+  "packed_images": 33,
+  "blend_sha256": "5b2eba41d3214389e4f01e8b63b4ea75b203f8cedfa992262e9895db7fee1328"
+}

@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 7840630,
+    "name": "burnout city 1(2 weeks and this iteam are closed)",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 28,
+    "createdUtc": "2009-02-11T15:15:34.09Z",
+    "updatedUtc": "2009-02-11T15:15:34.107Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 374880,
+        "vertices": 331055
+      },
+      "instanceCounts": {
+        "script": 28,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 160,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "City",
+      "Building"
+    ]
+  },
+  "creator": {
+    "id": 1480153,
+    "name": "jangad",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

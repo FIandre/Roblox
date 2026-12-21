@@ -1,0 +1,47 @@
+# Textures
+
+[Browse textures](../index.html#Textures) · [All categories](../README.md)
+
+Generated from the registry and collection manifest. Production paths and approval scopes stay with each source.
+
+## Campus
+
+| Preview | Asset | Status | Reference |
+| --- | --- | --- | --- |
+| ![buildings brick\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/brick/color.png) | [buildings brick](../../Campus%20Animation/_Work/texture_bg/textures/buildings/brick/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-brick) |
+| ![buildings ceramic\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/ceramic/color.png) | [buildings ceramic](../../Campus%20Animation/_Work/texture_bg/textures/buildings/ceramic/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-ceramic) |
+| ![buildings glass\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/glass/color.png) | [buildings glass](../../Campus%20Animation/_Work/texture_bg/textures/buildings/glass/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-glass) |
+| ![buildings metal\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/metal/color.png) | [buildings metal](../../Campus%20Animation/_Work/texture_bg/textures/buildings/metal/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-metal) |
+| ![buildings planks\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/planks/color.png) | [buildings planks](../../Campus%20Animation/_Work/texture_bg/textures/buildings/planks/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-planks) |
+| ![buildings render\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/render/color.png) | [buildings render](../../Campus%20Animation/_Work/texture_bg/textures/buildings/render/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-render) |
+| ![buildings slabs\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/slabs/color.png) | [buildings slabs](../../Campus%20Animation/_Work/texture_bg/textures/buildings/slabs/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-slabs) |
+| ![buildings slate\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/slate/color.png) | [buildings slate](../../Campus%20Animation/_Work/texture_bg/textures/buildings/slate/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-slate) |
+| ![buildings stone blocks\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png) | [buildings stone blocks](../../Campus%20Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-stone-blocks) |
+| ![buildings wood\|120](../../Campus%20Animation/_Work/texture_bg/textures/buildings/wood/color.png) | [buildings wood](../../Campus%20Animation/_Work/texture_bg/textures/buildings/wood/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-buildings-wood) |
+| ![chaoshi brick buff\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/brick_buff/color.png) | [chaoshi brick buff](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/brick_buff/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-brick-buff) |
+| ![chaoshi brick red\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/brick_red/color.png) | [chaoshi brick red](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/brick_red/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-brick-red) |
+| ![chaoshi cobble\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/cobble/color.png) | [chaoshi cobble](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/cobble/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-cobble) |
+| ![chaoshi deck\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/deck/color.png) | [chaoshi deck](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/deck/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-deck) |
+| ![chaoshi floor tile\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/floor_tile/color.png) | [chaoshi floor tile](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/floor_tile/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-floor-tile) |
+| ![chaoshi metal\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/metal/color.png) | [chaoshi metal](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/metal/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-metal) |
+| ![chaoshi render\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/render/color.png) | [chaoshi render](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/render/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-render) |
+| ![chaoshi roof\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/roof/color.png) | [chaoshi roof](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/roof/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-roof) |
+| ![chaoshi wood\|120](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/wood/color.png) | [chaoshi wood](../../Campus%20Animation/_Work/texture_bg/textures/chaoshi/wood/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-chaoshi-wood) |
+| ![grass lawn\|120](../../Campus%20Animation/_Work/texture_bg/textures/grass/lawn/color.png) | [grass lawn](../../Campus%20Animation/_Work/texture_bg/textures/grass/lawn/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-grass-lawn) |
+| ![Roblox default sky\|120](../../Campus%20Animation/_Packages/jr_studio/engine/assets/sky/ft.png) | [Roblox default sky](../../Campus%20Animation/_Packages/jr_studio/engine/assets/sky/ft.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Canon%20-%20Look%20Rules.md) · [Record](../index.html#campus-material-roblox-default-sky) |
+| ![trees bark\|120](../../Campus%20Animation/_Work/texture_bg/textures/trees/bark/color.png) | [trees bark](../../Campus%20Animation/_Work/texture_bg/textures/trees/bark/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-trees-bark) |
+| ![trees leaf\|120](../../Campus%20Animation/_Work/texture_bg/textures/trees/leaf/color.png) | [trees leaf](../../Campus%20Animation/_Work/texture_bg/textures/trees/leaf/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-trees-leaf) |
+| ![trees pine\|120](../../Campus%20Animation/_Work/texture_bg/textures/trees/pine/color.png) | [trees pine](../../Campus%20Animation/_Work/texture_bg/textures/trees/pine/color.png) | in-use | [Evidence](../../Campus%20Animation/Systems/Background%20Texture%20Pipeline.md) · [Record](../index.html#campus-material-trees-pine) |
+
+## Harbour
+
+| Preview | Asset | Status | Reference |
+| --- | --- | --- | --- |
+| ![Full moon\|120](../../Campus%20Animation/Roblox%20Asset%20Review/Film/vorath/moon.jpg) | [Full moon](../../Campus%20Animation/Roblox%20Asset%20Review/Film/vorath/moon.jpg) | in-use | [Evidence](../../Campus%20Animation/Roblox%20Asset%20Review/Film/Film%20notes.md) · [Record](../index.html#harbour-material-full-moon) |
+
+## Red Tide
+
+| Preview | Asset | Status | Reference |
+| --- | --- | --- | --- |
+| ![Moon\|120](../../Butterfly%20-%20Red%20Tide/source/models/moon.jpg) | [Moon](../../Butterfly%20-%20Red%20Tide/source/models/moon.jpg) | in-use | [Evidence](../../asset-manager/Butterfly%20Redo/README.md) · [Record](../index.html#red-tide-material-moon) |
+

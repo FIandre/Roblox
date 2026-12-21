@@ -1,0 +1,157 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 3,
+  "createdAt": "2024-07-02T05:47:01.064004",
+  "embedUrl": "https://sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/embed",
+  "faceCount": 67911,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/72eb2b1960364637901eacce19283624",
+    "label": "Free Standard",
+    "fullName": "Free Standard",
+    "requirements": "Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works",
+    "url": "https://sketchfab.com/licenses",
+    "slug": "free-st"
+  },
+  "likeCount": 206,
+  "name": "Free Ocean wave animation",
+  "publishedAt": "2024-07-02T07:53:52.998167",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "waves",
+      "slug": "waves",
+      "uri": "https://api.sketchfab.com/v3/tags/waves"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "fcca79b80f3b4e22b63ae36d51099344",
+        "width": 64,
+        "height": 36,
+        "size": 1284,
+        "url": "https://media.sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/thumbnails/545cfdfc5d254d03b8bcfe68cd3a250e/c23ef949ea42470f9c4efbf647142317.jpeg"
+      },
+      {
+        "uid": "e082f64d741c4cf4adac9da640f43c73",
+        "width": 256,
+        "height": 144,
+        "size": 7772,
+        "url": "https://media.sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/thumbnails/545cfdfc5d254d03b8bcfe68cd3a250e/326c2d57509d4705ad1545dcda24feff.jpeg"
+      },
+      {
+        "uid": "499d9c432efc403b839bbbe5c29fa8b0",
+        "width": 720,
+        "height": 405,
+        "size": 57009,
+        "url": "https://media.sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/thumbnails/545cfdfc5d254d03b8bcfe68cd3a250e/cebda741658d4e24acd7ad752d37c4be.jpeg"
+      },
+      {
+        "uid": "32228ee65868400aa5129a7fdf07f786",
+        "width": 1024,
+        "height": 576,
+        "size": 111399,
+        "url": "https://media.sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/thumbnails/545cfdfc5d254d03b8bcfe68cd3a250e/924fca6b27184168be423f352896aa2c.jpeg"
+      },
+      {
+        "uid": "d53330adbe9e4398ba65379652051c11",
+        "width": 1920,
+        "height": 1080,
+        "size": 410450,
+        "url": "https://media.sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/thumbnails/545cfdfc5d254d03b8bcfe68cd3a250e/28301bb3a6294b5f935be8acd8f3e25c.jpeg"
+      }
+    ]
+  },
+  "uid": "83d3a7d7fe5a4aaa8cc48ef5b242c9a8",
+  "uri": "https://api.sketchfab.com/v3/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8",
+  "user": {
+    "uid": "55f374de2ef942fdbc4f80707c316efb",
+    "username": "the9thearl",
+    "displayName": "the9thearl",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/the9thearl",
+    "avatar": {
+      "uid": "c6a1f83bca924c2e9b9d96721479c645",
+      "uri": "https://api.sketchfab.com/v3/avatars/c6a1f83bca924c2e9b9d96721479c645",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4973,
+          "url": "https://media.sketchfab.com/avatars/c6a1f83bca924c2e9b9d96721479c645/794e1c0ed22848a98da14b907029c490.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4277,
+          "url": "https://media.sketchfab.com/avatars/c6a1f83bca924c2e9b9d96721479c645/b435b3bfdfeb45c5958a8e359c7cecc7.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1755,
+          "url": "https://media.sketchfab.com/avatars/c6a1f83bca924c2e9b9d96721479c645/21b6ee07a1084580abf5e57e58b4c665.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1170,
+          "url": "https://media.sketchfab.com/avatars/c6a1f83bca924c2e9b9d96721479c645/e562d47ed90e4b54a35f355648d765cf.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/55f374de2ef942fdbc4f80707c316efb"
+  },
+  "vertexCount": 34442,
+  "viewCount": 20551,
+  "viewerUrl": "https://sketchfab.com/3d-models/free-ocean-wave-animation-83d3a7d7fe5a4aaa8cc48ef5b242c9a8",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "I created this cold looking sea in Blender,Using an armature and weight painting to animate the mesh, Its quick and dirty with only one material, There are 16 bones, 13 to drive the mesh and 3 to animate the  floating objects, The bones of the objects are parented to the nearest mesh deforming bones so that it all moves together, all the wave deforming bones are contrained to the movement and rotation of the most central bone which has been animated with keyframes,  \nHas a little boat, bottle and liferaft, One looping animation, low poly, cheap to run\n\n*You could parent objects to any of the bones and they will move in motion with the wave mesh*, FBX file with 8bit PNG textures 2k plus a 4k colour map, Optimized for Unreal Engine,________________Enjoy for free without restriction please check out our latest music video and subscribe to our official artist youtube channel for intensely good rock n roll and updates on new models _, https://youtu.be/wEANLGQA4jY?si=ne5MoknfAYcTR759",
+  "price": null,
+  "downloadCount": 4402,
+  "editorUrl": "https://sketchfab.com/models/83d3a7d7fe5a4aaa8cc48ef5b242c9a8/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-07-03T03:33:42.135198",
+  "pbrType": "metalness",
+  "textureCount": 4,
+  "materialCount": 1
+}

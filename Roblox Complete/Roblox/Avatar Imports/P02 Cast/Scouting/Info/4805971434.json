@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 4805971434,
+    "name": "Demon Slayers",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Personagens principais do anime \"Kimetsu no Yaiba\" (Demon Slayer)",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2020-03-22T05:24:17.853Z",
+    "updatedUtc": "2020-03-22T05:56:25.393Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 179603,
+        "vertices": 193652
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 85,
+        "animation": 0,
+        "decal": 11,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Characters",
+      "Figures"
+    ]
+  },
+  "creator": {
+    "id": 339674476,
+    "name": "ONixgameBR",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 8,
+    "downVotes": 2,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 84
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

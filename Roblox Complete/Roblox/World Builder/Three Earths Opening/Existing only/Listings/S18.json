@@ -1,0 +1,152 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "b3631aefd82b4eeba37aa5fc0b73b05a",
+      "name": "Food & Drink",
+      "slug": "food-drink",
+      "uri": "https://api.sketchfab.com/v3/categories/b3631aefd82b4eeba37aa5fc0b73b05a",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/dac08ea5b8779b2cef7a4c81327df721-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 1,
+  "createdAt": "2023-02-28T08:28:22.328920",
+  "embedUrl": "https://sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/embed",
+  "faceCount": 2124,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 31,
+  "name": "Water Drop",
+  "publishedAt": "2023-02-28T08:28:55.178291",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "RTX",
+      "slug": "rtx",
+      "uri": "https://api.sketchfab.com/v3/tags/rtx"
+    },
+    {
+      "name": "rangontech",
+      "slug": "rangontech",
+      "uri": "https://api.sketchfab.com/v3/tags/rangontech"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "bffac3d734b04f1cb752b16bf972305c",
+        "width": 64,
+        "height": 36,
+        "size": 1064,
+        "url": "https://media.sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/thumbnails/5a7c5bad7daa40c28e23de6d0a1415c1/a4f29f422b1c4dbfbc97625081567c44.jpeg"
+      },
+      {
+        "uid": "69c7a0af4c924b0a9514be58e077580d",
+        "width": 256,
+        "height": 144,
+        "size": 3358,
+        "url": "https://media.sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/thumbnails/5a7c5bad7daa40c28e23de6d0a1415c1/b109822789b64caabf751091f1d92b4b.jpeg"
+      },
+      {
+        "uid": "df4c76e1afb04e2d970fa4c511f0ac81",
+        "width": 720,
+        "height": 405,
+        "size": 14145,
+        "url": "https://media.sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/thumbnails/5a7c5bad7daa40c28e23de6d0a1415c1/c28c84a9fe1d4e1aa92b288966196e19.jpeg"
+      },
+      {
+        "uid": "4be6d68e3f5345779d241d0cdb0c9ec5",
+        "width": 1024,
+        "height": 576,
+        "size": 24029,
+        "url": "https://media.sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/thumbnails/5a7c5bad7daa40c28e23de6d0a1415c1/a0f1901b0417402dabb8b9a97d44897d.jpeg"
+      },
+      {
+        "uid": "55591fa16bd8429bba8c65eb3e8953ed",
+        "width": 1920,
+        "height": 1080,
+        "size": 69381,
+        "url": "https://media.sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/thumbnails/5a7c5bad7daa40c28e23de6d0a1415c1/bf2ae5a34e1f407583eeefcc0ae062aa.jpeg"
+      }
+    ]
+  },
+  "uid": "0f786fd014ea4299acd2449622b2a38b",
+  "uri": "https://api.sketchfab.com/v3/models/0f786fd014ea4299acd2449622b2a38b",
+  "user": {
+    "uid": "d96bda93365342ea95157e543c01e991",
+    "username": "RTx.tech",
+    "displayName": "rangoon.tech",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/RTx.tech",
+    "avatar": {
+      "uid": "91aaf802b47d490cbbde1d5f90db47b7",
+      "uri": "https://api.sketchfab.com/v3/avatars/91aaf802b47d490cbbde1d5f90db47b7",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 7594,
+          "url": "https://media.sketchfab.com/avatars/91aaf802b47d490cbbde1d5f90db47b7/b78fb098ff674f59b45b317d724f63c1.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 6413,
+          "url": "https://media.sketchfab.com/avatars/91aaf802b47d490cbbde1d5f90db47b7/9ca9e07539af4701864d4ce680cea56a.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2465,
+          "url": "https://media.sketchfab.com/avatars/91aaf802b47d490cbbde1d5f90db47b7/66196d1e66b84ac4842265c8baf60473.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1367,
+          "url": "https://media.sketchfab.com/avatars/91aaf802b47d490cbbde1d5f90db47b7/fcbb652092fb4879a6ab8e9f06a0371d.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/d96bda93365342ea95157e543c01e991"
+  },
+  "vertexCount": 1068,
+  "viewCount": 5138,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-drop-0f786fd014ea4299acd2449622b2a38b",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Water drop element for ABC Portal Experience",
+  "price": null,
+  "downloadCount": 2718,
+  "editorUrl": "https://sketchfab.com/models/0f786fd014ea4299acd2449622b2a38b/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2023-02-28T08:28:55.304779",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

@@ -1,0 +1,1563 @@
+{
+  "id": "615256",
+  "name": "Favonius Cathedral (Exterior)",
+  "blend": "Blender/Points of Interest/615256 Favonius Cathedral (Exterior).blend",
+  "collections": [
+    "Favonius Cathedral (Exterior)"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Points of Interest",
+  "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+  "warnings": [
+    "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+  ],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615256/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Points of Interest",
+    "615256",
+    "The Models Resource",
+    "church",
+    "cathedral"
+  ],
+  "inputs": {
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Diffuse.png": "e645d88c9df7165c5efe0a50f9e50708fbe625d40ae115b4605a268cfaed85bb",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Normal.png": "2e1feb8037230d6175ae458cd255bdb0480b79b034455604d1b69ff26425eff9",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Normal_B.png": "0dfd9af1db9ad71ff2c7023a503b38976b0818ffa92c8bb559bff275daec12b6",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_A.png": "45d4ae7bb435cda0826895854e72540211ae621cfe6bfc1525bdda8ba6e9f8c5",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_G.png": "d8ddf6923066d4f8d72a71b75a046e0a2597061124764e4a57133ff860e18255",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_SMBE_R.png": "df3c4dc3abfbddd557d6cada87903adf76c3ae68cf1f0b5365bca82d10f6710c",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Diffuse.png": "80c3b0324ef3e9098c343fdb1826ab2b98c64470c51149f830fea2dd3065b538",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Normal.png": "f7c00e25751074fba2a40531da08a2b26190eefe824f8ac5ee105535109bb0bd",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Normal_B.png": "6bd5e35fb25311341833a7a25acd9d7e26965e809b8104429d33ec21dbe2926b",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_SMBE_G.png": "d2d1b3552e66efd8ea53dbb4937809ea6a679002f732d421ecb5ba06db59839e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_SMBE_R.png": "3aff9f50794821b532122772b2e0522a775282153638734df8b7edbc309f4e4d",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Diffuse.png": "712bb48948ed90e7d8d4e8064294e6adc42d5702600f0d2165a0acf0b8ddf3d7",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Normal.png": "713cc7f5eea2c7ba01e8afa71eb60b1674ff80d2ba2bb63a599bbb07ff9f8489",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Normal_B.png": "b3ff7640cc1e8bb0f1e48e99e6f90a2af8abe788a82c4cb9c461119356b60878",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_SMBE_R.png": "fbcbb1777abe07641377acd9a5cd4afc59e3823683ef505ed94f9846aac6303a",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Diffuse.png": "32a236ea784ad9b0e92691231101a84b53895cdee188f34d2b742aba25226928",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Normal.png": "f9c1ef5f2549ed397e522e7c81dc69e351837a81ecb3bd366d89327648990927",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Normal_B.png": "6bc6116dfe29ef9dc01c8f9421d56a136bf72fa9005f99a25c6a938d2ccc9b50",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_SMBE_R.png": "14b97bde666d5bb522f0398f71992915b463e54610b85108ceb9083d8c7e675d",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Diffuse.png": "47272897b6fb75779e95b98064c2b68a1cbc335278c0d2b619ed4845c902b596",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Height_G_B.png": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Height_R.png": "361f57ecaf97c19721886b80ee70121172a696a6be49dcac778f401656ae6569",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Normal.png": "74d2fb58da9804f573fca15ba22cfa01f12798060da8a865e7c019dc94860bb7",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Normal_B.png": "a82bce77ed92bb3678312525af01814d2ad6d0930376d313d2e9eb033890491f",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_SMBE_R.png": "aea82959d90cf8c75bca5fea778f11d38da33e68d9ce31cc75ff22d743a4e687",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Diffuse.png": "ae923dfce39509b14fb94c8a0e8a622b3af4e587cbc7c4e483a8409a97f053e2",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Normal.png": "62d112d88b0d7c6763e7a31f51266fe1033e13d84355ed4e7ace59c939d43780",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Normal_B.png": "a0df92f8356e48be2a9934b0ca584b07b8ad469f745307a44b712e0339aa66c9",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_SMBE_B.png": "b237a196b0a9925230ba2c3e36670fa79c562c8ff053a06ce6e57ddaf3638dba",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_SMBE_G.png": "00adf7b409f0f7c01a40ed02e26613854cc909a396565a41dd989421ee0ef1fd",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_SMBE_R.png": "24c0dd44c01b9593ed7d8bf09b11e643e7113bb6d042431a74bc070c52461574",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Height_G_B.png": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Height_R.png": "fd2ccb5f0ec301934a87bc7506bbe0954b90e2153d2432f04ec8ca9a318c57c0",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Normal.png": "b07ac5b72d0881c4b36502cb9d47136bec1d7aeeef6af19d8fcfd8eb74f1a416",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Normal_B.png": "7c88d3c7da290feb24d24c2860739a5644481fc878945b2025bc34e50d2d03da",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_SMBE_R.png": "0355c59ac88aada085574f12ae607699faced840666026a18354fb0f3f233c59",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof05_Diffuse.png": "76822a85ab4161865d152ff6b2e20d07ae6bb9acae3f6e4fbbef7a80e62263ad",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Diffuse.png": "7336a670f18083b6d89aa01fd1891afe7042913ba9fb8add4c1636b8acdb09da",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Normal.png": "24a96509e91557718463166dd1fd3e788c70e74f41e69a864a433d793c232bb0",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Normal_B.png": "e157e00686fe7207ddcbd3c64c1c975be89053cd7596b655b9079ea20fa9a4fc",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_SMBE_R.png": "316e377cb741c0a83d8df31d5d284fe8e42763dc26d7b58b2ba327b9cbd9f96a",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.dae": "026307d7a27a4316fac101492f9ec42e5450c466cc08ea21544b095a63976eae",
+    "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.fbx": "59f1e468382670192664a98e5a08b0c38e64b5a47ab24dfacbfc44b0345dcfe2",
+    "Previews/615256.png": "79e8291d0300d44be44e8394b8eb3d30c0569394a21c72ee8a4e54da36e2336b"
+  },
+  "models": {
+    "Favonius Cathedral (Exterior)": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.fbx"
+  },
+  "previews": {
+    "Favonius Cathedral (Exterior)": "Previews/615256.png"
+  },
+  "image_sources": {
+    "Area_MdBuild_Church01_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Diffuse.png",
+    "Area_MdBuild_Church01_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Diffuse.png",
+    "Area_MdBuild_Church01_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church01_Normal.png",
+    "Area_MdBuild_Church02_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Diffuse.png",
+    "Area_MdBuild_Church02_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Diffuse.png",
+    "Area_MdBuild_Church02_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church02_Normal.png",
+    "Area_MdBuild_Church03_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Diffuse.png",
+    "Area_MdBuild_Church03_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Diffuse.png",
+    "Area_MdBuild_Church03_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church03_Normal.png",
+    "Area_MdBuild_Church04_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Diffuse.png",
+    "Area_MdBuild_Church04_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Diffuse.png",
+    "Area_MdBuild_Church04_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church04_Normal.png",
+    "Area_MdBuild_Church05_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Diffuse.png",
+    "Area_MdBuild_Church05_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Diffuse.png",
+    "Area_MdBuild_Church05_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church05_Normal.png",
+    "Area_MdBuild_Church06_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Diffuse.png",
+    "Area_MdBuild_Church06_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Diffuse.png",
+    "Area_MdBuild_Church06_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_Church06_Normal.png",
+    "Area_MdBuild_House_Roof04_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof04_Normal.png",
+    "Area_MdBuild_House_Roof05_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof05_Diffuse.png",
+    "Area_MdBuild_House_Roof05_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_MdBuild_House_Roof05_Diffuse.png",
+    "Area_Mdbuild_Stage01_Diffuse.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Diffuse.png",
+    "Area_Mdbuild_Stage01_Diffuse.png.002": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Diffuse.png",
+    "Area_Mdbuild_Stage01_Normal.png": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/Area_Mdbuild_Stage01_Normal.png"
+  },
+  "stats": {
+    "Favonius Cathedral (Exterior)": {
+      "objects": 91,
+      "meshes": 91,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_MdBuild_Church01_Lod0": {
+          "geometry": "179815b9dce5aa1f35b269dbf4371c2e245921d37d1ac31098c19f91001951b4",
+          "vertices": 64624,
+          "triangles": 43615,
+          "uv": {
+            "UV0": "15172f2b47dcb9134f4278dee72aac102e07f673ca1d6b45247e401685f75178"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04",
+            "Area_MdBuild_House_Roof_05",
+            "Area_Mdbuild_Stage"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_ShadowMesh": {
+          "geometry": "ebaa3b019de13cf7602529bc6a15fc48f2dbe6c1f376d365164b84ee510bb4e7",
+          "vertices": 33504,
+          "triangles": 36742,
+          "uv": {
+            "UV0": "30cc3d5cfb48bb07bd298b0277513e761b1b70bda3bbc444f26be22eab3fe982"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_MdBuild_Church01_Window01_Lod0": {
+          "geometry": "bed6ede627a3ed2eb22700b4ba7c3cc712596ca8ff25528a7684da90d61a765e",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.001": {
+          "geometry": "304fee500529602955beab8b6da143b559467ac62877a71da949ce5715deed1a",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.002": {
+          "geometry": "85a1381d74748546787ebbf9d77c993229eaa318e78e8b88a1b06a47a62aa0dd",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.003": {
+          "geometry": "7163b6057ab2e35f8fd6a39739fa24502ea1476041d049b9cac0e81ae60397e1",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.004": {
+          "geometry": "5043ba9a767fe5cf2f4cbc1816f9aa63f2c322d684b381f31315ac487142d749",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.005": {
+          "geometry": "cd013596f2be2020701c9a944dacd44b8b68f52de07fd062996a5fb8a51e6dd6",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.006": {
+          "geometry": "4f137e7825b49c2091f2f7cc6a73aba662425f76fefe1af580e13531e643a8f5",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.007": {
+          "geometry": "e77efc5a84a47ab6985f0969140452d0616a14c9d5ff3782f325d2a0f74d5d87",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.008": {
+          "geometry": "126e5eb2d214d0ff4fcdc1979724d374f291e3127a15516483cd1a50b0c60839",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.009": {
+          "geometry": "9fdec9f8f1c5b5b5de4f085ec195cb10d1bef3ad9eaf1ce94f5747a00f0d7aba",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.010": {
+          "geometry": "3520ed2331983ebaa5f75035500d89fda1a6883f86796fee1d006b71a0505f73",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.011": {
+          "geometry": "d1cf74f56535ffc49bfcc7d1b456d47fd6b130c0175fc4c262e0ee4a66599d0a",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window01_Lod0.012": {
+          "geometry": "ada41262202a593018e2b39f52644903467a6f64e3b565e29107329a284485da",
+          "vertices": 214,
+          "triangles": 164,
+          "uv": {
+            "UV0": "8593ad32cb806065429dc492d9bbe07e570be8a191e5bd45669bbf24b74a37b3"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0": {
+          "geometry": "550383dde443a17532556574c793c8ebc115e61eacc8bbdb6daf83acd2864c5d",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.001": {
+          "geometry": "4a2c693fdfe58a1bfb1411d27bcf19d5a66ae177d4f5fc6672e07deb9ad1f7b9",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.002": {
+          "geometry": "a5fed3194d669abab64d8b683493eda856cced6765aab4ceb355202083b99274",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.003": {
+          "geometry": "ce4be94768e57cdf4a236ec93187b9d008f549b113b983c28d7efcd126d0dc05",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.004": {
+          "geometry": "3d30fd74cebac26f32b24414b188d8408779002fd325ba95558cb46cf02ee35c",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.005": {
+          "geometry": "80c334826a305b0f0134ee9eb93daac2e03ebe47f54d6a387545280232b783da",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.006": {
+          "geometry": "21167fb9719fbb0d9bca6c12a464fe70d14fffae83f716981d5421356e02370b",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.007": {
+          "geometry": "383ede1ba51bc9385da7ff84c21bc53b4a645e844f27ba512c30e9b9036b53a4",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.008": {
+          "geometry": "64691091906f23f2d8e18b8969177a0dc8a4cda93f092ed4556237208fd635d2",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.009": {
+          "geometry": "cce32c67d4d9b0131466538765fa34017d27ac3af4e74620898cf798a9238c20",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.010": {
+          "geometry": "0a5960b0385780453184296fce733e5481977743e2b6655e87e9b146737b86d2",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.011": {
+          "geometry": "6d81291312b9eafbead585421c9c120d547e39bac6b52f160d7313608eaf114a",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window02_Lod0.012": {
+          "geometry": "083d43a51bf1afac7219e32fbfc239369c796705b7de717ea6172d41ec9fdc62",
+          "vertices": 218,
+          "triangles": 166,
+          "uv": {
+            "UV0": "2e5d7e00b52b272d11429c72b19db11d4e67de3af29dcf5b139431bd3367e00f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0": {
+          "geometry": "129d64e9fd17a1c4aa42e49a0a512add233dc90e9940469173cda52c4a0c6ca5",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.001": {
+          "geometry": "f27f9d9fa7f362dd4f83f146699d87fbe99b9e94a99209e6a70017e483905363",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.002": {
+          "geometry": "b7157404cbcc90f44740d047daac31cbcf5fcd42aaef7a9e7231b9ffbf316ee0",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.003": {
+          "geometry": "4c83fa2c12876cf3422b23c2873f422e81f0fdae57e3185dfb811024ce248620",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.004": {
+          "geometry": "19e84a1b910cf0611e69c2bab2e44b6e9552b71f5e69dcbf361ad081bef02256",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.005": {
+          "geometry": "3fb375e5eb6a548643cf24658f94230fb62131439d14ce0ac9f2aff1d13a242c",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.006": {
+          "geometry": "28d730a787a0f1e00a9249d100fe667bebec6dbccbf4c169f88f610683281055",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.007": {
+          "geometry": "a0b413cf96c991e1e695f3657086a3cf4e1855a2abf3e16f12f1c79d4d5b0a9f",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.008": {
+          "geometry": "bf2eb6c75b5cd567b70345fe2a9f1a98b789070be3d76b2e58636a93a38dec6d",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.009": {
+          "geometry": "47b8ab04cc06c931740baba2085383fe68f1cf2a0b5ee5a663738d1db2b9b824",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.010": {
+          "geometry": "1992ef8aaf31d4d806b6fb794e52536813e08e870de4fb260a6c0885cd787e15",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.011": {
+          "geometry": "aecc2f2b2c6a051aa32fbd8ff068bf3156651e02fc3cb795c4502e42ec6fc940",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.012": {
+          "geometry": "23e8bcd30086de26f85e2eb8de604a2a473885a281aa0aff904cad2300c9d367",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.013": {
+          "geometry": "9ed36abb81156a4f4e10d714370cec1e4a05fe5bce9017cc98fb68c0955de45e",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.014": {
+          "geometry": "431aed366b8599ce37f8cd3fb5f1c738a3ce4395d123e793772562618da4377f",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window03_Lod0.015": {
+          "geometry": "f9bca77908b25ad407e4185b40cd56cced6c294c5d05dd016b225bd61c1a256a",
+          "vertices": 94,
+          "triangles": 72,
+          "uv": {
+            "UV0": "333ebcf1f238f924c7d19266bf7172207844eec02475ca3afa39e176abc4647a"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0": {
+          "geometry": "4bc3fbd3b394acbe7c1c5f3c76834905f559d0c67c58b09c47e67474dd5aa0fd",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.001": {
+          "geometry": "8c6f4efcd94f42aeeb0b9ca2fa497188b03774cdf6e161144012f31730e222c3",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.002": {
+          "geometry": "e940a316bb1be36780f504a2e6189a0651513faa4bb537ebb9478beb52496a0a",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.003": {
+          "geometry": "72caa9953883867d4ec320de37687666f3402414049b08608cf57c3179ebc616",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.004": {
+          "geometry": "ec5f3fb74dc87d01d28e938523383015d74f206737cd5ebae7ac358f677b3018",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.005": {
+          "geometry": "4b6b5b0adaa8acdb028447f06a965e5b4f12b24721e0e96f05381b58ea272bfa",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.006": {
+          "geometry": "55038376559b8f58aa4db66fd271b14cd5c676d6910c202b1f8dede812e4a819",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.007": {
+          "geometry": "6f3fb25ac0e8625eb14046799c7532f610f88951a0c153236f4c0edea857e82e",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.008": {
+          "geometry": "5d91ea9891baffe17af56e70857235db0e6026dada5de225f741414565adc815",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.009": {
+          "geometry": "7999c95de768a4909bd0ca55342b8323eb5b8811e19f12c1f05026c6c7a97643",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.010": {
+          "geometry": "1a4540eb2f1317c1eb5391da87e50ccd403856fbaad955e0a65cf37fda888ead",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.011": {
+          "geometry": "acdb775ad0ff31d26cc02bf82918a6479d2183ba9c8df55e14e3b2fe489e6ceb",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.012": {
+          "geometry": "9df012f5d511fc6e1cbee07d2f038a33b3cbc1568a534b39e7ac022d4d1898af",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.013": {
+          "geometry": "4c550f5405ff38b1cbe1be9da975ca7556218b965531ad695e2a932e93cb84dc",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.014": {
+          "geometry": "34d69038adc00743fca3fba28c7bf6abeed12e5c9ef9686c5a90ea8e28845ed8",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church01_Window04_Lod0.015": {
+          "geometry": "e1a582d2153e3c02026e289917d436975afc38e749a4083580b93fff73165184",
+          "vertices": 246,
+          "triangles": 172,
+          "uv": {
+            "UV0": "f3700449f749fd6098a2285716972f7220ce4edd9b7e327068388e39fdb215b0"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0": {
+          "geometry": "e3b0c6b86dbba4254fa9ec25ccfe35dfc89dddfb7ef4578b1e1b79def049314f",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.001": {
+          "geometry": "5141d2c179a22d6c563167563fa1ea9a612a059e0c7f1e9035aaf36293f5e2b7",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.002": {
+          "geometry": "2a68347604f1ee50261a43fdf6938c8bcf45d5059959d0ef014d782896be4fae",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.003": {
+          "geometry": "5878945794e5e5802d1c9e8f73c2c351d00ebebe686cac71401e6b4f45c34ada",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.004": {
+          "geometry": "a976754ce9836430608be609548fa1317f59f46b64e8029adad080c6b6a719ab",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.005": {
+          "geometry": "22e1aeadfbaa0e1cea0a2bfa490c22ac9bee9f831a18da2139296d9fb695b775",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.006": {
+          "geometry": "1f70062409071bf2606f6b2b4bf32c2f3301a003773392727fc1311c49a21b4b",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.007": {
+          "geometry": "b2e47d4e1dba631a7f44032e471d8ce6bd01a3048850e8ad02e1e8a4eb6680d8",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.008": {
+          "geometry": "1e0b442bbf5fbb2b92983d9d2078de77eee29ef58f1374678dafafbf411ee937",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church02_Lod0.009": {
+          "geometry": "1b36bde9b17330e05e2e564f21fca74f164de5d6594fef36835c997030f46ad3",
+          "vertices": 1324,
+          "triangles": 1034,
+          "uv": {
+            "UV0": "1ae753aa7f842650d2519da3b950aabb7b5a1d917efdc77eeb801d4fa514b7fc"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0": {
+          "geometry": "41ea97811091c216d653363437a3a7995709d5bf65df21ea5e68894a77bc74be",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.001": {
+          "geometry": "64d2fb927bbbb323f28169da107a7b506492031a23a3b92285e9eaa182521596",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.002": {
+          "geometry": "6ad2334172163edfb330e2ad8227e0d94242fde5bd50b04ac45eaa7249dcd2ac",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.003": {
+          "geometry": "959510799502cb8ee479a61365dfd05fbda070069be37cd650e0eb970df13905",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.004": {
+          "geometry": "a6a4d9212e7130e2f116c99721cb7702d679dee208425c62cedac03d22446492",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.005": {
+          "geometry": "bc1bf9b8ee653f4435a605f8f9df7861325ecb798d1a2f88b13504988552157d",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.006": {
+          "geometry": "c2b887c7f7091720f21c39a97597890e85278d5630607b8a5700268cd92c2e61",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.007": {
+          "geometry": "490902d9d31880a3432fc925e3a9c70ee6e5adaa5ab4a86bc008a701a1559703",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.008": {
+          "geometry": "c627ac488a0e0807de9d30195446be29e688bd5196d84f06f0225788f1636410",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church03_Lod0.009": {
+          "geometry": "f1b8573eaa6e8d01a9544ecf959e5d5418b1b19c5e664c735ca40ead09b9b871",
+          "vertices": 846,
+          "triangles": 624,
+          "uv": {
+            "UV0": "5a87193e40bcc29f21e0e882f025291a26798e1c22c313f51b91422f1a7fee9f"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_03",
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0": {
+          "geometry": "35519a7a6395a5e4e767849310fcc839b5b37719bc5b13c26ed31df15b88cc23",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.001": {
+          "geometry": "76134640fbed5c9488d3eef3aaf68f92ef7ed7c5b83c930568cbf303015fa603",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.002": {
+          "geometry": "a9dd67398b38e9d5148b3567f66ec1949cb7dcd69686040458780744347c583c",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.003": {
+          "geometry": "c8f8d83bdadd263e68d7589598a1fec95d51d241e5535580c0c000ca561930f1",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.004": {
+          "geometry": "fa1b7a6aa716d9c96d4a486e044330bafc335da18edce83f2a80f56827df522f",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.005": {
+          "geometry": "f4bc4f983d36151ca1da695ac91596e028b061c58af1bb0c2058dcd697e2bcfb",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.006": {
+          "geometry": "40ea245c9b887c40db6b422ff42d58d94d004ea1c913ba8fee04dafb81954f56",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.007": {
+          "geometry": "fe5f76a1a9f122889274975a4053a679e43ea4ed5852ff3d17255874f7da1311",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.008": {
+          "geometry": "ed562eedf47542e3022f06f82febf5ad4081ee68ba1f645e37776397c5218803",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church04_Lod0.009": {
+          "geometry": "290731c1ef6ab41f5cdd028602a9477d2aa0c92afbb9a89761cefd54a529069b",
+          "vertices": 632,
+          "triangles": 414,
+          "uv": {
+            "UV0": "ddeb43d6086d119c70df8bc2890d9e300fc489d503ff298917051fd57ad3da62"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_02",
+            "Area_MdBuild_Church01_05",
+            "Area_MdBuild_Church01_04"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_MdBuild_Church05_Lod0": {
+          "geometry": "7e1c751e236dca584ef29c93cd7e33dd7a9ed3a603590c8f5aca5c8509686110",
+          "vertices": 1446,
+          "triangles": 1080,
+          "uv": {
+            "UV0": "350175b43bda1a4d96934bd7d176c77302819daf68060f7d6f6d05458a6b9934"
+          },
+          "materials": [
+            "Area_MdBuild_Church01_06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 110351,
+      "visible_triangles": 73609
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [
+    "Area_MdBuild_Church01_ShadowMesh"
+  ],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 16,
+  "bounds": {
+    "min": [
+      -22.39842414855957,
+      -0.639960527420044,
+      -0.025162989273667336
+    ],
+    "max": [
+      22.428424835205078,
+      71.25859832763672,
+      64.6714096069336
+    ]
+  },
+  "packed_images": 24,
+  "blend_sha256": "1d54978183a21e27945f8170842bb3e314a94c6496e63f0a67bf8fa1d12ee143"
+}

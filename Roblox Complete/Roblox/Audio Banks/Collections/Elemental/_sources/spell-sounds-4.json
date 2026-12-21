@@ -1,0 +1,15 @@
+{
+  "source": "https://opengameart.org/content/spell-sounds",
+  "page": "https://opengameart.org/content/spell-sounds",
+  "author": "HaelDB",
+  "bank": "Spell sounds",
+  "license": "CC0-1.0",
+  "license_urls": [
+    "http://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "file": "https://opengameart.org/sites/default/files/electricspell2.ogg",
+  "original": "electricspell2.ogg",
+  "sha256": "5fcb8824064d9dba2e3880d439a44b798ecdc2a58041cd028f094d774302a9a1",
+  "retrieved": "2026-12-17T20:00:00.104660+00:00",
+  "stored_at": "Spell Sounds/electricspell2.ogg"
+}

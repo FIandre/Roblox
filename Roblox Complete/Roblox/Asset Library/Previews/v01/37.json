@@ -1,0 +1,22 @@
+{
+  "i": 37,
+  "profile": "campus",
+  "name": "Charming Brown-haired Fellow",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_charming_brown/part0.obj",
+  "status": "approved",
+  "source_sha256": "74c23777de7cbfa20e923c7b4e6a07840e619c0c29056cfaa27c2fdc6d3054cf",
+  "preview_sha256": "cacc440e4e63033a1e636350d3e1f674efd07c46bbce4421e938fae862ae4cf8",
+  "meshes": 1,
+  "triangles": 1978,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

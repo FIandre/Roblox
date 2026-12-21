@@ -1,0 +1,22 @@
+{
+  "i": 44,
+  "profile": "red-tide",
+  "name": "Homa",
+  "path": "Butterfly - Red Tide/source/models/homa.glb",
+  "status": "in-use",
+  "source_sha256": "7517aac096929384b79acfd35a65e777e2ca03bcdbf8582b7e5926ce26652b16",
+  "preview_sha256": "7cfe488f1d30a05836fe24d02577c8ba3dac10cda901241a410511c5bb957811",
+  "meshes": 1,
+  "triangles": 2588,
+  "materials": 1,
+  "images": [
+    "Equip_Pole_Homa_01_Tex_Diffuse"
+  ],
+  "hidden": [],
+  "view": [
+    8,
+    4
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

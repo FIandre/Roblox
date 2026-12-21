@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Animation Direction"
+  short_description: "Direct R6 acting, action cameras and Blender shots"
+  default_prompt: "Use $roblox-animation-direction to block an original two-actor R6 scene, check planted contacts and plan the camera around the change of attention."

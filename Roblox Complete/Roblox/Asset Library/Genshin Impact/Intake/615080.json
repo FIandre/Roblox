@@ -1,0 +1,230 @@
+{
+  "id": "615080",
+  "name": "Angel's Share (Exterior)",
+  "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615080/",
+  "section": "Points of Interest",
+  "submitter": "Adverse56",
+  "formats": "dae, fbx, png",
+  "file_count": 41,
+  "aliases": [
+    "tavern",
+    "pub"
+  ],
+  "archive": "PC _ Computer - Genshin Impact - Points of Interest - Angel's Share (Exterior).zip",
+  "archive_sha256": "a6d7900b26f0d91341fc11c200d0a4cb43380d61c5e03f841776b437aeb66e9b",
+  "source_dir": "Sources/Points of Interest/615080",
+  "provider": "The Models Resource",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "counts": {
+    "dae": 1,
+    "fbx": 1,
+    "png": 39
+  },
+  "files": [
+    {
+      "path": "Angel's Share (Exterior)/AngelsShare.dae",
+      "bytes": 3293091,
+      "sha256": "6418c4a73685cb87a817e94c04697b801b9e96c3e95fe409adbfbb9d5479a6df"
+    },
+    {
+      "path": "Angel's Share (Exterior)/AngelsShare.fbx",
+      "bytes": 745564,
+      "sha256": "dfeee4479eaa6da111e9cc8058d576d8c87bedd3a0165873d4e814fa96c60a63"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_AngelShare_Diffuse.png",
+      "bytes": 52981,
+      "sha256": "7321ca41574966b45435e194de6b9e2a59e2fa27d83ba5b8165a65298a9686ca"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Edge01_Diffuse.png",
+      "bytes": 364606,
+      "sha256": "543e59ce1da68687f5c171db8dcb0ab5aa948b60a2fd274999b95020000c5c82"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Edge01_Normal.png",
+      "bytes": 523816,
+      "sha256": "079b54d7190eeb75374fdb290388f4f695f18c38b82017a2fb6f8c7f1c3240ed"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Edge01_Normal_B.png",
+      "bytes": 213415,
+      "sha256": "ab98f46bfc6fdd040d1d91840733d101eb691d855408e0bc841afd31d5963bf8"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Edge01_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Edge01_SMBE_R.png",
+      "bytes": 750948,
+      "sha256": "32a07fcd3deac1b943cf97486eb120b50d80b2f06abf2f303668ffbe0f2f8519"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_Height_G_B.png",
+      "bytes": 875,
+      "sha256": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_Height_R.png",
+      "bytes": 52121,
+      "sha256": "fd2ccb5f0ec301934a87bc7506bbe0954b90e2153d2432f04ec8ca9a318c57c0"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_Normal.png",
+      "bytes": 485321,
+      "sha256": "b07ac5b72d0881c4b36502cb9d47136bec1d7aeeef6af19d8fcfd8eb74f1a416"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_Normal_B.png",
+      "bytes": 457503,
+      "sha256": "7c88d3c7da290feb24d24c2860739a5644481fc878945b2025bc34e50d2d03da"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_SMBE_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_SMBE_G.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof04_SMBE_R.png",
+      "bytes": 729565,
+      "sha256": "0355c59ac88aada085574f12ae607699faced840666026a18354fb0f3f233c59"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Roof05_Diffuse.png",
+      "bytes": 459523,
+      "sha256": "76822a85ab4161865d152ff6b2e20d07ae6bb9acae3f6e4fbbef7a80e62263ad"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_Diffuse.png",
+      "bytes": 447321,
+      "sha256": "687590b1a3da8bc5c84f27f55c12de670e728f6078fd4fe1e48dd65dd5b8299d"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_Height_G_B.png",
+      "bytes": 875,
+      "sha256": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_Height_R.png",
+      "bytes": 20463,
+      "sha256": "57c2a4a50a609132b15475845050f7ba6d4ffd75e7e319fa83cbcd3556186d32"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_Normal.png",
+      "bytes": 523307,
+      "sha256": "b5eca30751f3955897a70e92e72375a02538ae769a8cc7a34b316fe58c43999a"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_Normal_B.png",
+      "bytes": 253099,
+      "sha256": "db4d33803fae909d82a43bb068dd33fa159c46c134b873b59d449c7d4772408e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_House_Wall07_SMBE_R.png",
+      "bytes": 702629,
+      "sha256": "daaefbc8ab6cbbc5bbf032152c89f3ce569bd2f8bcc6b86f0e6868e2aa49dc4e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Stage01_Diffuse.png",
+      "bytes": 434953,
+      "sha256": "7336a670f18083b6d89aa01fd1891afe7042913ba9fb8add4c1636b8acdb09da"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Stage01_Normal.png",
+      "bytes": 247679,
+      "sha256": "24a96509e91557718463166dd1fd3e788c70e74f41e69a864a433d793c232bb0"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Stage01_Normal_B.png",
+      "bytes": 230138,
+      "sha256": "e157e00686fe7207ddcbd3c64c1c975be89053cd7596b655b9079ea20fa9a4fc"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Stage01_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_Mdbuild_Stage01_SMBE_R.png",
+      "bytes": 791125,
+      "sha256": "316e377cb741c0a83d8df31d5d284fe8e42763dc26d7b58b2ba327b9cbd9f96a"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_Diffuse.png",
+      "bytes": 2504898,
+      "sha256": "46ec9d25b74843dae9c56584168c776ab20a5ffb57e99ed1253aee6f44a0c3c5"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_Diffuse_A.png",
+      "bytes": 443039,
+      "sha256": "fc7af59d1e33e0cdffe02315406aa896f85daf390669eaddca131b76d9c0b4ff"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_Normal.png",
+      "bytes": 2403949,
+      "sha256": "c641a078882273dc4ef86b559fba37e8fabf7fe2b3c3885119f06124d4f7a813"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_Normal_B.png",
+      "bytes": 1361881,
+      "sha256": "e96e8fa2492818f9200f2dd85c85c2c7c08d8faaf7db7c41b66ac4471822e554"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_SMBE_A.png",
+      "bytes": 388345,
+      "sha256": "0f14150a5285f459fd6dae3fec9eb42831c40ee3fe9b6159c3cecf0b4cfa6f4b"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_SMBE_B.png",
+      "bytes": 21551,
+      "sha256": "f18625469ff54f056b29ff4349273fc1e0eaf40eb9b4cf05d8390a46d7075e39"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_SMBE_G.png",
+      "bytes": 1085868,
+      "sha256": "30289c5b375f0e14bab22ece3dee4b5e94d8c5b99e7c8373698c1ecda8dea252"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Area_MdBuild_Window_A_SMBE_R.png",
+      "bytes": 3605311,
+      "sha256": "02008a94fbb0c92b8cef82b881107b1dfb5f96b9e094617cb08a487aefaaba07"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Stages_Wood_Pillar_01_T2_Diffuse.png",
+      "bytes": 297963,
+      "sha256": "b5b372dbd74ced634973c05b380d1ba6f7494a2b75ecc94e5117168207614b65"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Stages_Wood_Pillar_01_T2_Normal.png",
+      "bytes": 167065,
+      "sha256": "493c81f77cf1757e3b1edc143ab3d985679c5e9b35a166e8f0f4daad44b2f624"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Stages_Wood_Pillar_01_T2_SMBE_G_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Stages_Wood_Pillar_01_T2_SMBE_R.png",
+      "bytes": 829010,
+      "sha256": "08f50dab595719ef04e1a8472216b32f3413dac3b3ca24f69cf1db8feb6a850c"
+    },
+    {
+      "path": "Angel's Share (Exterior)/Stages_Wood_Pillar_02_T2_Diffuse.png",
+      "bytes": 380576,
+      "sha256": "dd2600937d111cd1bece940d7b216f25d9c658a09409c5cc4d07d96153b95d3f"
+    }
+  ]
+}

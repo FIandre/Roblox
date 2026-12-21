@@ -1,0 +1,22 @@
+{
+  "i": 20,
+  "profile": "campus",
+  "name": "Smirnoff No. 21",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/smirnoff.glb",
+  "status": "in-use",
+  "source_sha256": "1e135b4fde03479e814f8ee436f3ea3665cb647bf02eb3e6bdd40e81b1a3a512",
+  "preview_sha256": "a78bffbcb8a2f00b56224b784845019312729adc105fec7e36b31af7ba71c1c1",
+  "meshes": 11,
+  "triangles": 11200,
+  "materials": 6,
+  "images": [
+    "smirnoff-reference"
+  ],
+  "hidden": [],
+  "view": [
+    8,
+    12
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

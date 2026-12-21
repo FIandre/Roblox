@@ -1,0 +1,29 @@
+{
+  "i": 28,
+  "profile": "campus",
+  "name": "Finals dorm narrator",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_narrator.glb",
+  "status": "in-use",
+  "source_sha256": "4e839d959cfb5d3c24111b63db27211c27ee4df9b7863005f87b9c68771e6cfc",
+  "preview_sha256": "26cd758a85c6969cfd7452a20f2f5bd5b105253713b5862eba186512a2911a11",
+  "meshes": 72,
+  "triangles": 7776,
+  "materials": 19,
+  "images": [],
+  "hidden": [],
+  "view": [
+    [
+      1.5,
+      3.4,
+      5.9
+    ],
+    [
+      1.5,
+      12.5,
+      2.4
+    ],
+    18
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

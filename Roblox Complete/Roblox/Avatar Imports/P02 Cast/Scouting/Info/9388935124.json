@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 9388935124,
+    "name": "SCP 939 CHAMBER 2",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "GG",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 8,
+    "createdUtc": "2022-04-16T21:54:59.19Z",
+    "updatedUtc": "2022-04-16T21:54:59.227Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 19666,
+        "vertices": 30970
+      },
+      "instanceCounts": {
+        "script": 8,
+        "meshPart": 24,
+        "animation": 0,
+        "decal": 34,
+        "audio": 37,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__structures",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Room",
+      "Interior"
+    ]
+  },
+  "creator": {
+    "id": 1897914507,
+    "name": "RenX360",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

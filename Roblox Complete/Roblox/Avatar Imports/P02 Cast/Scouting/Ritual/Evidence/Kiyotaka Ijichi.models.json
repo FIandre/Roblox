@@ -1,0 +1,2284 @@
+{
+  "url": "https://apis.roblox.com/toolbox-service/v1/marketplace/10?keyword=Kiyotaka+Ijichi",
+  "totalResults": 283,
+  "filteredKeyword": "Kiyotaka Ijichi",
+  "spellCheckerResult": {
+    "correctionState": 0
+  },
+  "queryFacets": {
+    "appliedFacets": [],
+    "availableFacets": []
+  },
+  "nextPageCursor": "MV8xXzFfMzA=_922209874addb675dd5929b746b75d00",
+  "data": [
+    {
+      "id": 121704237290655,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9525540219,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 5307248913,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 103236387074509,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 574501625,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 179735787,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14660289929,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8789410592,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9813714985,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 925088772,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 94062808624239,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8856422549,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8978669262,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 2058100930,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 94401640371605,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 1146579192,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 12583155050,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 8470074351,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 13194599835,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 135849618154675,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 2001230497,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 706111459,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 110474178605278,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 1314654429,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 14649423878,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 122395403631928,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 3334932950,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 11414949059,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 9465126453,
+      "searchResultSource": "LexicalWithSort"
+    },
+    {
+      "id": 4612910222,
+      "searchResultSource": "LexicalWithSort"
+    }
+  ],
+  "details": {
+    "url": "https://apis.roblox.com/toolbox-service/v1/items/details?assetIds=121704237290655,9525540219,5307248913,103236387074509,574501625,179735787,14660289929,8789410592,9813714985,925088772,94062808624239,8856422549,8978669262,2058100930,94401640371605,1146579192,12583155050,8470074351,13194599835,135849618154675,2001230497,706111459,110474178605278,1314654429,14649423878,122395403631928,3334932950,11414949059,9465126453,4612910222",
+    "data": [
+      {
+        "asset": {
+          "id": 121704237290655,
+          "name": "Rengoku Lei Heng",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Rengoku Lei Heng",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-04-19T19:45:47.784Z",
+          "updatedUtc": "2026-04-19T19:45:47.839Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 2903,
+              "vertices": 3942
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 3,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 159904616,
+          "name": "Fireno_o",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9525540219,
+          "name": "japanese ww2 carrier (no planes)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-05-02T10:41:26.813Z",
+          "updatedUtc": "2022-05-02T10:41:26.853Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 750,
+              "vertices": 1156
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 3,
+              "animation": 0,
+              "decal": 11,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Carrier"
+          ]
+        },
+        "creator": {
+          "id": 3465720830,
+          "name": "genral_pilotww2ER56",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 5307248913,
+          "name": "LuLu",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2020-07-07T19:59:07.6Z",
+          "updatedUtc": "2020-07-07T19:59:07.293Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1225882359,
+          "name": "willybones_2012",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 103236387074509,
+          "name": "P.S MISSISSIPPI model 1 ",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "this is a model of p.s Mississippi this is the first progress the second will come soon  \n\ncheck out the group if you want to see more ships https://www.roblox.com/communities/35246918/Roblox-shipping-line#!/about",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 16,
+          "createdUtc": "2025-03-14T04:42:55.253Z",
+          "updatedUtc": "2026-03-05T15:03:17.964Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 221880,
+              "vertices": 231602
+            },
+            "instanceCounts": {
+              "script": 16,
+              "meshPart": 38,
+              "animation": 0,
+              "decal": 12,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 3392954305,
+          "name": "Oliverthecuteguy99",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 574501625,
+          "name": "Japanese Aircraft Carrier",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "yeah",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 55,
+          "createdUtc": "2016-12-14T23:23:03.713Z",
+          "updatedUtc": "2020-10-27T17:15:34.133Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 132560,
+              "vertices": 138444
+            },
+            "instanceCounts": {
+              "script": 55,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 29,
+              "audio": 7,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Aircraft Carrier",
+            "Ship"
+          ]
+        },
+        "creator": {
+          "id": 59917292,
+          "name": "so_fx",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 179735787,
+          "name": "Japanese Aircraft Carrier Akagi",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "For Military Flight Simulator 2014",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2014-09-27T05:34:24.483Z",
+          "updatedUtc": "2014-09-27T05:34:24.53Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1450,
+              "vertices": 2627
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 3,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Aircraft Carrier",
+            "Ship"
+          ]
+        },
+        "creator": {
+          "id": 603565,
+          "name": "GUY199R",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14660289929,
+          "name": "MNF Mogador",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Final remake",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-09-02T17:48:16.047Z",
+          "updatedUtc": "2023-09-02T17:48:16.05Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 191720,
+              "vertices": 250265
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 203,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8789410592,
+          "name": "HGLMS Judus",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-02-11T05:49:14.96Z",
+          "updatedUtc": "2022-02-11T05:54:21.927Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 33116,
+              "vertices": 42560
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 818086798,
+          "name": "ErikaReloaderTH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9813714985,
+          "name": "City sky",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-06-04T07:54:55.4Z",
+          "updatedUtc": "2022-06-04T07:54:55.443Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 0,
+              "vertices": 0
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Cityscape",
+            "Building"
+          ]
+        },
+        "creator": {
+          "id": 1673597502,
+          "name": "gamerjaycee0805",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 16,
+          "downVotes": 14,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 30,
+          "upVotePercent": 55
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 925088772,
+          "name": "Kawasaki Ki-61",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "My #1 favorite Japanese plane.\r\n\r\n\r\ncredits to original maker of both mesh and the texture",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2017-07-19T00:36:12.747Z",
+          "updatedUtc": "2017-07-19T00:36:12.763Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4890,
+              "vertices": 6635
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 94062808624239,
+          "name": "Yuji Itadori Moveset",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "👊 Itadori Yuji / Sukuna Moveset\n\nAdd an anime-inspired cursed combat moveset to your Roblox game. This system combines fast melee attacks with powerful Sukuna-style abilities, detailed animations, and impactful visual effects.\n\n✨ Features\n-Itadori and Sukuna-inspired abilities\n-Fast melee attacks and combo mechanics\n-Powerful special moves and finishers\n-Cursed-energy visual effects\n-Damage, stun, knockback, and ragdoll effects\n-Camera shake and combat sound effects\n-Smooth character animations\n-Customizable damage and cooldown settings\n-Easy to edit and expand\n\nGreat for battlegrounds, PvP arenas, anime games, fighting projects, and action experiences.\n\n⚠️ Note\n\nSome animations and audio may need to be uploaded under your own account. Character names, images, and other third-party intellectual property should only be used when you have permission.",
+          "duration": 0,
+          "hasScripts": true,
+          "scriptCount": 30,
+          "createdUtc": "2026-07-19T01:03:25.808Z",
+          "updatedUtc": "2026-07-19T01:22:45.599Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 4765,
+              "vertices": 3986
+            },
+            "instanceCounts": {
+              "script": 30,
+              "meshPart": 3,
+              "animation": 8,
+              "decal": 3,
+              "audio": 8,
+              "tool": 4
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": [
+              136001135720314
+            ]
+          },
+          "categoryPath": "gameplay__mechanics",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Character",
+            "Avatar"
+          ]
+        },
+        "creator": {
+          "id": 10678616639,
+          "name": "VeltraxisStudio",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 2990000000,
+              "exponent": -9
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": false
+        }
+      },
+      {
+        "asset": {
+          "id": 8856422549,
+          "name": "HGLMS Yanton",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-02-18T08:54:04.84Z",
+          "updatedUtc": "2022-02-18T08:54:04.88Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 33184,
+              "vertices": 42672
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 818086798,
+          "name": "ErikaReloaderTH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8978669262,
+          "name": "Николай II",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-03-01T14:46:52.85Z",
+          "updatedUtc": "2022-03-01T14:46:52.877Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 26,
+              "vertices": 52
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "visual-effects__materials-and-textures",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1029013905,
+          "name": "MountainDew2007a9",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 2058100930,
+          "name": "Gremyashchiy destroyer",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "A much more improved version of my previous Gremyashchiy",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2018-07-10T02:11:06.687Z",
+          "updatedUtc": "2018-07-10T02:11:07.36Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 64878,
+              "vertices": 76502
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 40,
+              "animation": 0,
+              "decal": 23,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Boat"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 94401640371605,
+          "name": "Altar Ritual Modular Minka Pack",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Third Time Part building a pack.\n\nBased off of the Masters Room from FATAL FRAME II: REMAKE.\n\nTags: Japanese, The Mimic, Minka, Fatal Frame, Altar, Ritual, Modular\n\nMade by epilogueStar.",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-11-17T23:49:43.443Z",
+          "updatedUtc": "2026-11-17T23:49:43.51Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 42546,
+              "vertices": 117848
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 1177,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__building-blocks",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1501932966,
+          "name": "epilogueStar",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 1146579192,
+          "name": "Destroyer \"Snowbell\"",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "fictional\r\nHeavily modified model from EpsilonPineapples ship model so credit goes to him! :)\r\nEvolved and built from the scratch by using captured destroyer Akigoso. Called \"ghost ship\" by the Clenosneu navy due to it just sailing far away with the its white color in dark nights. Snowbell barely engaged into any combat due to being hidden away as a special ship. Snowbell survived the war",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2017-11-01T17:05:17.57Z",
+          "updatedUtc": "2017-11-01T17:05:18.087Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 24446,
+              "vertices": 28893
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 4,
+              "audio": 21,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 12583155050,
+          "name": "Antares Battleship",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-02-23T10:36:34.023Z",
+          "updatedUtc": "2023-02-23T10:44:49.587Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 194116,
+              "vertices": 340629
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 83,
+              "animation": 0,
+              "decal": 55,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Battleship",
+            "Ship"
+          ]
+        },
+        "creator": {
+          "id": 818086798,
+          "name": "ErikaReloaderTH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 9,
+          "downVotes": 1,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 10,
+          "upVotePercent": 92
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 8470074351,
+          "name": "USSR Aircraft Carrier",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-01-06T16:50:38.88Z",
+          "updatedUtc": "2022-01-07T02:57:48.48Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 40670,
+              "vertices": 61197
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 4,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Aircraft Carrier",
+            "Ship"
+          ]
+        },
+        "creator": {
+          "id": 818086798,
+          "name": "ErikaReloaderTH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 46,
+          "downVotes": 4,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 50,
+          "upVotePercent": 92
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 13194599835,
+          "name": "The Great",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-04-20T17:12:43.77Z",
+          "updatedUtc": "2023-04-20T17:13:18.42Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 33483,
+              "vertices": 45885
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 0,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 818086798,
+          "name": "ErikaReloaderTH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 135849618154675,
+          "name": "HMS Tiger",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "HMS Tiger",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2025-10-23T19:12:30.287Z",
+          "updatedUtc": "2025-10-23T19:12:30.297Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 231021,
+              "vertices": 296908
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 169,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 2001230497,
+          "name": "Feudal Japanese House",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2018-06-25T21:23:44.903Z",
+          "updatedUtc": "2021-01-21T08:51:29.07Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {},
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__structures",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "House",
+            "Building"
+          ]
+        },
+        "creator": {
+          "id": 71289358,
+          "name": "BrotoBrother",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 62
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 706111459,
+          "name": "HMS Dreadnought",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Dreadnought class battleship from ww1\r\n\r\nAssets (model, textures etc.) by Firaxis games\r\nOriginal port from Gmod workshop by Lori",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2017-03-22T14:37:38.63Z",
+          "updatedUtc": "2017-03-22T14:40:57.157Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 1260,
+              "vertices": 1095
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 1,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 67
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 110474178605278,
+          "name": "Kaigaku_Zenitsu_Verified",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "ICHINO KATA BUT FLASHIE\n",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-08-06T17:15:08.884Z",
+          "updatedUtc": "2026-08-06T17:15:08.95Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 13263,
+              "vertices": 20645
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 5,
+              "animation": 0,
+              "decal": 1,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__characters",
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 1218645637,
+          "name": "shincoapap",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 1314654429,
+          "name": "Z-16 Friedrich Eckoldt",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "The Type-1934A class destroyer Z-16 \r\n\r\nBecause warship girs c:\r\n\r\nModel and textures: Ubisoft",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2018-01-09T13:59:42.603Z",
+          "updatedUtc": "2018-01-09T13:59:43.167Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 17640,
+              "vertices": 52916
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 9,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 50
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 14649423878,
+          "name": "MNF Dupleix",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2023-09-01T21:04:59.01Z",
+          "updatedUtc": "2023-09-01T21:04:59.013Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 282293,
+              "vertices": 370037
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 319,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 122395403631928,
+          "name": "Nero",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Nero",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2026-04-10T15:09:59.197Z",
+          "updatedUtc": "2026-04-10T15:09:59.262Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 16070,
+              "vertices": 35662
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 9,
+              "animation": 0,
+              "decal": 2,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "capabilities": {
+            "shouldSandbox": true
+          }
+        },
+        "creator": {
+          "id": 316300600,
+          "name": "RYAN_Flake",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 3334932950,
+          "name": "MNF Vauquelin",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2019-06-19T21:46:36.71Z",
+          "updatedUtc": "2019-06-19T21:46:37.543Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 147696,
+              "vertices": 390514
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 27,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 11414949059,
+          "name": "FNS Vainamoinen",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "Sadly no textures, but i tried my best.",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-10-29T23:37:12.84Z",
+          "updatedUtc": "2022-10-29T23:37:12.843Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 584589,
+              "vertices": 631667
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 128,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 0
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 9465126453,
+          "name": "HMS Daring",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "boat",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2022-04-25T13:20:58.137Z",
+          "updatedUtc": "2022-04-25T13:20:58.173Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 274266,
+              "vertices": 719750
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 84,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 39651780,
+          "name": "creepercatchanel",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      },
+      {
+        "asset": {
+          "id": 4612910222,
+          "name": "Vladivostok (Remodel)",
+          "typeId": 10,
+          "assetSubTypes": [],
+          "assetGenres": [
+            "All"
+          ],
+          "isEndorsed": false,
+          "description": "",
+          "duration": 0,
+          "hasScripts": false,
+          "createdUtc": "2020-01-19T13:41:00.06Z",
+          "updatedUtc": "2020-01-27T14:46:39.41Z",
+          "isAssetHashApproved": true,
+          "visibilityStatus": 1,
+          "socialLinks": [],
+          "modelTechnicalDetails": {
+            "objectMeshSummary": {
+              "triangles": 112481,
+              "vertices": 175126
+            },
+            "instanceCounts": {
+              "script": 0,
+              "meshPart": 3,
+              "animation": 0,
+              "decal": 0,
+              "audio": 0,
+              "tool": 0
+            }
+          },
+          "previewAssets": {
+            "imagePreviewAssets": [],
+            "videoPreviewAssets": []
+          },
+          "categoryPath": "3d__vehicles",
+          "capabilities": {
+            "shouldSandbox": true
+          },
+          "objectTypes": [
+            "Ship",
+            "Vehicle"
+          ]
+        },
+        "creator": {
+          "id": 818086798,
+          "name": "ErikaReloaderTH",
+          "type": 1,
+          "isVerifiedCreator": true
+        },
+        "voting": {
+          "showVotes": true,
+          "upVotes": 0,
+          "downVotes": 0,
+          "canVote": false,
+          "hasVoted": false,
+          "voteCount": 0,
+          "upVotePercent": 100
+        },
+        "fiatProduct": {
+          "purchasePrice": {
+            "currencyCode": "USD",
+            "quantity": {
+              "significand": 0,
+              "exponent": 0
+            }
+          },
+          "published": true,
+          "purchasable": true,
+          "isFree": true
+        }
+      }
+    ]
+  }
+}

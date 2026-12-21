@@ -1,0 +1,4 @@
+interface:
+  display_name: "Promo Video Editing"
+  short_description: "Cut and check ads with the Blender Video Sequencer"
+  default_prompt: "Use $promo-video-editing to plan and cut a short ad from my footage."

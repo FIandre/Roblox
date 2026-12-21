@@ -1,0 +1,26 @@
+{
+  "map": "Gojo vs Sukuna P02",
+  "reviewer": "asset-manager",
+  "items": [
+    {
+      "review_key": "a156984e4bfdbe4823d0",
+      "decision": "HOLD",
+      "reason": "WB01 · 224.09 and 224.11 show the same torn deck with a dark paving strip, thin rails, exposed bars and a gridded underside. The nature-kit archive does not establish a detachable urban span. Which Shinjuku export contains the deck and both rails?"
+    },
+    {
+      "review_key": "70d98988e51e1803d898",
+      "decision": "HOLD",
+      "reason": "WB02 · 224.11 shows a low parapet and clear roof below the impact. Cross-bracing appears beneath Sukuna in 224.12. The campus roof preview is a tile texture. Which roof source permits verification of the landing strip and route to the braces?"
+    },
+    {
+      "review_key": "880b209443f6d55299d4",
+      "decision": "HOLD",
+      "reason": "WB03 · 224.14–15 show a separated upper block and a breach through a rectangular window band after the catch. The Lakeside Lawn preview has arched openings. Which office tower export connects the moving upper floors to the entry corridor?"
+    },
+    {
+      "review_key": "e179460baecbb009dee7",
+      "decision": "HOLD",
+      "reason": "WB04 · 224.16–17 show a narrow tilted corridor and a loose door with a short lever passing over Gojo. The broad RC4 vestibule and classroom door records do not establish the required release or sweep clearance. Which corridor and removable door should be checked together?"
+    }
+  ]
+}

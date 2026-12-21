@@ -1,0 +1,119 @@
+{
+  "id": "612947",
+  "name": "Bamboo Outdoor Tea Table",
+  "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/612947/",
+  "section": "Furniture",
+  "submitter": "Adverse56",
+  "formats": "dae, fbx, png",
+  "file_count": 19,
+  "aliases": [
+    "tea table"
+  ],
+  "archive": "PC _ Computer - Genshin Impact - Furniture - Bamboo Outdoor Tea Table.zip",
+  "archive_sha256": "fa25fbbd73d22ac54b315ad450bde1471b5bf8742b9e3644a90ecda90111711d",
+  "source_dir": "Sources/Furniture/612947",
+  "provider": "The Models Resource",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "counts": {
+    "png": 13,
+    "dae": 3,
+    "fbx": 3
+  },
+  "files": [
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png",
+      "bytes": 2840637,
+      "sha256": "3dd2a75a44c3b7953a6538b79f87644350aad2617d9462a17a2a4bda2fbcba41"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Normal.png",
+      "bytes": 857297,
+      "sha256": "8ff6ce565042c4ce18ad1bc25904e378f72dd737c27342d23ca03843906723be"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Normal_B.png",
+      "bytes": 431258,
+      "sha256": "68c6eeefebc69f0352fa1155be66ffbe38daca6922860d1372d12610c3b550ba"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_A.png",
+      "bytes": 14976,
+      "sha256": "e43d392ebed7dfc94200d27568f4953ffdb9e87956ce71917e9f899a2bfabeac"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_G.png",
+      "bytes": 83149,
+      "sha256": "68ddb1d5271d9397c7b0f26cca31c7d7caa170c3dd14af8743d63f63b9b3f695"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_R.png",
+      "bytes": 985237,
+      "sha256": "99788a05f7295eadf075f9c2e210a08cc7a8456954264addc2466f5000c246ed"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Diffuse.png",
+      "bytes": 783142,
+      "sha256": "77dafe1505a7349b1dd5da1b4680ee32fd54f1411a652bf8256e6ac5afbc7b83"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Normal.png",
+      "bytes": 663633,
+      "sha256": "6a9c8ce5d363ea833ea0859a7efdc763fb1e90215af2a33cd6ea6b9e5aae5ad5"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Normal_B.png",
+      "bytes": 251262,
+      "sha256": "948e560e360bf2c3bb8684d4f7c0c4a05702dddb700d9508e6ae96407cbae52b"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_SMBE_B.png",
+      "bytes": 6509,
+      "sha256": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_SMBE_G.png",
+      "bytes": 158289,
+      "sha256": "872dc514d1eb4aa6f2a0214f75a4c57d3b992e24629d63cad5b61ab859f4f212"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_SMBE_R.png",
+      "bytes": 874611,
+      "sha256": "7dc8c1da7010f44d53a5e0df8ee7348e93a3fb6b09b92363b4ef9a9f003302a7"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.dae",
+      "bytes": 59275,
+      "sha256": "1131215d35e47f5fd356257cf4cac93f67611cb3e694b21270e1caba5437bdb5"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx",
+      "bytes": 33756,
+      "sha256": "c7cf0bc61e290affd0098395a2f2b845d1982e765bdc9a646613dbe2d85f4591"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.dae",
+      "bytes": 57721,
+      "sha256": "ba7f67144d2e24c04119b72d9188d077d05bb9fbfc6e7ad95c32e74bd897e8c1"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx",
+      "bytes": 33580,
+      "sha256": "d5525c4e8705fc76a12945357a3a4d4161f065501b4b394c33480f885f607879"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.dae",
+      "bytes": 67694,
+      "sha256": "45e805dccf44b2194b0367d17ba4e8be3131ea9a656ac73aac83b892b6712f0b"
+    },
+    {
+      "path": "Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx",
+      "bytes": 35420,
+      "sha256": "9ddeb4066d6c073d647c2e0689df0d7723fefdcd77b1c5ce5cae2bf7a0aadfa1"
+    }
+  ]
+}

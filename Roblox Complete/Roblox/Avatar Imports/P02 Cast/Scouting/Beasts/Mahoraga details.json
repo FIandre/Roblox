@@ -1,0 +1,2210 @@
+{
+  "data": [
+    {
+      "asset": {
+        "id": 15748584575,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2023-12-25T16:55:14.383Z",
+        "updatedUtc": "2023-12-25T16:55:14.393Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 30099,
+            "vertices": 23264
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 1099270109,
+        "name": "Noahs_allt",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 119151740632551,
+        "name": "JJS mahoraga recreation",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "hasty recreation of jjs mahoraga, using official ugc and part building when necessary\n\nnot very good",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-04-06T20:35:53.638Z",
+        "updatedUtc": "2026-04-06T20:35:53.704Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 4690,
+            "vertices": 7621
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 5,
+            "animation": 0,
+            "decal": 1,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 72578449,
+        "name": "xXxAZNGamingxXx",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 16649794476,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-03-06T22:26:55.07Z",
+        "updatedUtc": "2024-03-06T22:26:55.077Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 12106,
+            "vertices": 9116
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 5,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Creature"
+        ]
+      },
+      "creator": {
+        "id": 1079034492,
+        "name": "hhhinguyuhguguhuh",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 29,
+        "downVotes": 1,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 30,
+        "upVotePercent": 97
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 18415566534,
+        "name": "boss_MAHORAGA",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-07-09T21:50:18.137Z",
+        "updatedUtc": "2024-08-24T15:42:07.107Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 16015,
+            "vertices": 14471
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 15,
+            "animation": 0,
+            "decal": 1,
+            "audio": 2,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 419874371,
+        "name": "vanneosbourne",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 138637503686232,
+        "name": "Mahoraga Rig [FREE]",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "For jjk fans! Use this for help in your amazing jjk game! Made by STINKSPOP.",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-10-12T15:10:36.523Z",
+        "updatedUtc": "2024-10-12T15:11:33.833Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3832,
+            "vertices": 5802
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 3109391517,
+        "name": "pluposc",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 100602890146943,
+        "name": "Accessory (Mahoraga Wheel)",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "for me sash",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-09-06T15:17:00.723Z",
+        "updatedUtc": "2024-09-06T15:18:52.007Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3920,
+            "vertices": 2620
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Wheel",
+          "Accessory"
+        ]
+      },
+      "creator": {
+        "id": 5365346116,
+        "name": "dogepro12347",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 15559930617,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 2,
+        "createdUtc": "2023-12-06T14:12:44.953Z",
+        "updatedUtc": "2023-12-06T14:12:44.957Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 21539,
+            "vertices": 16351
+          },
+          "instanceCounts": {
+            "script": 2,
+            "meshPart": 0,
+            "animation": 1,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 5242841353,
+        "name": "iidudarr_gamer",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 67
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 133425015609061,
+        "name": "JJS Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "script not ready yet so i have to fix some bugs",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 4,
+        "createdUtc": "2025-03-16T11:30:34.99Z",
+        "updatedUtc": "2025-03-16T11:40:14.067Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 31017,
+            "vertices": 22294
+          },
+          "instanceCounts": {
+            "script": 4,
+            "meshPart": 31,
+            "animation": 5,
+            "decal": 0,
+            "audio": 2,
+            "tool": 1
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 7982753738,
+        "name": "LeoPoldTheUndying",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 71627232808360,
+        "name": "Mahoraga wheel",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Mesh",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-02-12T22:16:25.437Z",
+        "updatedUtc": "2026-02-12T22:16:25.53Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3920,
+            "vertices": 2620
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1750399443,
+        "name": "MrGuyThatIsPro",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 116543407924663,
+        "name": "Cat Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "nyaw :3",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 1,
+        "createdUtc": "2026-03-18T23:11:51.784Z",
+        "updatedUtc": "2026-03-18T23:45:40.929Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 9003,
+            "vertices": 15703
+          },
+          "instanceCounts": {
+            "script": 1,
+            "meshPart": 17,
+            "animation": 8,
+            "decal": 5,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 9639586317,
+        "name": "AmberDuelist152",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 15701672617,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2023-12-21T14:37:45.923Z",
+        "updatedUtc": "2023-12-21T14:39:39.96Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 19870,
+            "vertices": 15625
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__building-blocks",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 2461125473,
+        "name": "AnimeGodKira6",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 17674013932,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "MAHORAGA HELP",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-05-30T23:54:03.933Z",
+        "updatedUtc": "2026-03-10T23:14:41.523Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3674,
+            "vertices": 5449
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Avatar",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 4119203927,
+        "name": "Error101_s",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 120233992984011,
+        "name": "MAHORAGA",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-05-13T13:23:52.717Z",
+        "updatedUtc": "2026-05-14T10:56:11.093Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 10158,
+            "vertices": 20659
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 17,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__weapons",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1943397326,
+        "name": "ken15826",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 108837538811210,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Mahoraga",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 1,
+        "createdUtc": "2024-12-28T19:53:46.087Z",
+        "updatedUtc": "2024-12-28T19:53:46.097Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 1530,
+            "vertices": 2830
+          },
+          "instanceCounts": {
+            "script": 1,
+            "meshPart": 0,
+            "animation": 9,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Avatar",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 35168447,
+        "name": "Zgraja Developeruw z zap\u0119dem do hazardu",
+        "type": 2,
+        "isVerifiedCreator": true,
+        "latestGroupUpdaterUserId": 1807254145,
+        "latestGroupUpdaterUserName": "10fokus"
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 94663574326131,
+        "name": "Mahoraga wheel",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-01-01T13:17:18.55Z",
+        "updatedUtc": "2026-01-01T13:17:18.593Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 1352,
+            "vertices": 2647
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [
+            116117567464211
+          ],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__building-blocks",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 3995466890,
+        "name": "ZinyroSPko",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 85489860855497,
+        "name": "mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-02-23T04:01:11.852Z",
+        "updatedUtc": "2026-02-23T04:01:11.943Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3674,
+            "vertices": 7655
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 21,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 3017359240,
+        "name": "Alexandgrady83",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 18111462026,
+        "name": "MAHORAGA!!!!",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "Lo creeewd",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-06-18T20:43:27.297Z",
+        "updatedUtc": "2024-06-18T20:44:25.05Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3938,
+            "vertices": 3436
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 5164008024,
+        "name": "Elpana_miguel784",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 15701872701,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2023-12-21T15:01:05.23Z",
+        "updatedUtc": "2023-12-21T15:13:59.69Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 19870,
+            "vertices": 15625
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Wheel",
+          "Object"
+        ]
+      },
+      "creator": {
+        "id": 2461125473,
+        "name": "AnimeGodKira6",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 85989356199511,
+        "name": "mahoraga wheel",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "mahoraga wheel",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-02-16T18:25:33.991Z",
+        "updatedUtc": "2026-02-16T18:25:34.077Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 498,
+            "vertices": 1300
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 3214792378,
+        "name": "maestropokem16",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 97762486407844,
+        "name": "jjs mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-05-12T20:50:34.388Z",
+        "updatedUtc": "2026-05-12T20:50:34.455Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 5502,
+            "vertices": 9913
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 21,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 2338064527,
+        "name": "tholb12121",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 17322350751,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-04-28T20:13:41.75Z",
+        "updatedUtc": "2024-04-28T20:13:41.753Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 70342,
+            "vertices": 56809
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 23,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 3549923774,
+        "name": "DeveloperDev4",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 17587490967,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "made by skate1456",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-05-23T15:16:54.573Z",
+        "updatedUtc": "2024-05-23T15:17:28.79Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3708,
+            "vertices": 7416
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Avatar",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 84218570,
+        "name": "Skate1456",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 103412846415483,
+        "name": "Mahoraga n agto",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "stuff",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-07-12T17:59:57.996Z",
+        "updatedUtc": "2026-07-12T17:59:58.059Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 26081,
+            "vertices": 23536
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 7,
+            "animation": 0,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 6231163308,
+        "name": "11ybolivia",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 108798891186730,
+        "name": "mahoraga mesh rig",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2026-10-15T19:57:21.944Z",
+        "updatedUtc": "2026-10-15T19:57:22.003Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 19416,
+            "vertices": 13067
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 9036403378,
+        "name": "gagmiddelmanverified",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 85128378416593,
+        "name": "JJS Mahoraga!!!",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "JJS Mahoraga!!!",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 3,
+        "createdUtc": "2024-09-09T19:40:59.51Z",
+        "updatedUtc": "2024-09-09T19:40:59.513Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 750,
+            "vertices": 1076
+          },
+          "instanceCounts": {
+            "script": 3,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 0,
+            "audio": 1,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1301935135,
+        "name": "Abdoumera",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 106188097694427,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "This is mahoraga from jjk use it for ur avatar?? if u want it doesnt have anims u have to animate urself but uh enjoy",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 1,
+        "createdUtc": "2026-01-12T03:59:11.357Z",
+        "updatedUtc": "2026-01-12T03:59:11.407Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 3674,
+            "vertices": 5449
+          },
+          "instanceCounts": {
+            "script": 1,
+            "meshPart": 0,
+            "animation": 9,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 158644792,
+        "name": "m1ntlikesmints",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 15388849828,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 9,
+        "createdUtc": "2023-11-18T12:42:46.08Z",
+        "updatedUtc": "2023-11-18T12:42:46.083Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 31028,
+            "vertices": 18912
+          },
+          "instanceCounts": {
+            "script": 9,
+            "meshPart": 19,
+            "animation": 19,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 1727799883,
+        "name": "JawdeRBXL",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 8,
+        "downVotes": 2,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 10,
+        "upVotePercent": 86
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 16754655696,
+        "name": "Mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 2,
+        "createdUtc": "2024-03-15T20:21:37.06Z",
+        "updatedUtc": "2024-03-15T20:21:56.2Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 21595,
+            "vertices": 20784
+          },
+          "instanceCounts": {
+            "script": 2,
+            "meshPart": 0,
+            "animation": 0,
+            "decal": 2,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Avatar",
+          "Character"
+        ]
+      },
+      "creator": {
+        "id": 294891234,
+        "name": "Cynosa0",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 100
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 16210403783,
+        "name": "Mahoraga's Wheel",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-02-02T14:21:53.31Z",
+        "updatedUtc": "2024-02-02T14:24:25.183Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 5216,
+            "vertices": 11675
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 1,
+            "animation": 0,
+            "decal": 0,
+            "audio": 0,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__props-and-decor",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Wheel",
+          "Object"
+        ]
+      },
+      "creator": {
+        "id": 1892546195,
+        "name": "VersatileGamerYT",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 0
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 16854483426,
+        "name": "boss_mahoraga",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": false,
+        "createdUtc": "2024-03-24T12:31:54.96Z",
+        "updatedUtc": "2024-03-27T06:15:40.943Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 24923,
+            "vertices": 20893
+          },
+          "instanceCounts": {
+            "script": 0,
+            "meshPart": 15,
+            "animation": 0,
+            "decal": 1,
+            "audio": 24,
+            "tool": 0
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "3d__characters",
+        "capabilities": {
+          "shouldSandbox": true
+        },
+        "objectTypes": [
+          "Character",
+          "Avatar"
+        ]
+      },
+      "creator": {
+        "id": 358424298,
+        "name": "MichaelBeneventi",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 40
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    },
+    {
+      "asset": {
+        "id": 17721526038,
+        "name": "Mahoraga Ritual",
+        "typeId": 10,
+        "assetSubTypes": [],
+        "assetGenres": [
+          "All"
+        ],
+        "isEndorsed": false,
+        "description": "",
+        "duration": 0,
+        "hasScripts": true,
+        "scriptCount": 3,
+        "createdUtc": "2024-06-03T15:40:33.217Z",
+        "updatedUtc": "2024-06-03T15:40:33.22Z",
+        "isAssetHashApproved": true,
+        "visibilityStatus": 1,
+        "socialLinks": [],
+        "modelTechnicalDetails": {
+          "objectMeshSummary": {
+            "triangles": 21539,
+            "vertices": 16351
+          },
+          "instanceCounts": {
+            "script": 3,
+            "meshPart": 10,
+            "animation": 15,
+            "decal": 1,
+            "audio": 6,
+            "tool": 1
+          }
+        },
+        "previewAssets": {
+          "imagePreviewAssets": [],
+          "videoPreviewAssets": []
+        },
+        "categoryPath": "gameplay__mechanics",
+        "capabilities": {
+          "shouldSandbox": true
+        }
+      },
+      "creator": {
+        "id": 1467756565,
+        "name": "YEETdevs",
+        "type": 1,
+        "isVerifiedCreator": true
+      },
+      "voting": {
+        "showVotes": true,
+        "upVotes": 0,
+        "downVotes": 0,
+        "canVote": false,
+        "hasVoted": false,
+        "voteCount": 0,
+        "upVotePercent": 89
+      },
+      "fiatProduct": {
+        "purchasePrice": {
+          "currencyCode": "USD",
+          "quantity": {
+            "significand": 0,
+            "exponent": 0
+          }
+        },
+        "published": true,
+        "purchasable": true,
+        "isFree": true
+      }
+    }
+  ]
+}

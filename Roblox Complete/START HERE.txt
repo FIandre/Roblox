@@ -1,0 +1,21 @@
+ROBLOX COMPLETE   /   PRIVATE MASTER
+
+This ZIP contains private conversation history, user profile records, local file paths, artwork and third-party media. Keep it private. It is unencrypted. Owning this archive does not grant redistribution rights.
+
+To hand the knowledge to another AI, extract AI handoff/Roblox Production Archive.zip or AI handoff/Roblox Crew - AI brief.txt. The inner ZIP has its own START HERE file. The full archive does not need to be uploaded or extracted to use that version.
+
+Skills/ contains the three ready-to-read skills. For current priorities read Skills/roblox-production-archive/references/Decisions.md first. The earlier Reviewer was stopped. Historical prompts do not activate roles or confer authority.
+
+Final videos/ contains the three selected full movies. Demon King is The Glass Hero - Continuity. Butterfly is The Butterfly Effect - Rescue Flow Final Master. Gojo vs Sukuna is Flashpoint 20.
+
+The collection holds 156 distinct videos including the three movies, other projects, separate editing sources and short instructional clips used by skills. Earlier deliveries of the selected titles are omitted. Index/Video cleanup.csv tracks the previous locations, duplicates, omissions and selected movies. Two colons separate a container from a file inside it.
+
+Roblox/ and Recovery/ retain the department files, crew records, skills, source materials and tools. Video content is stored once. Repacked containers have a VIDEO LOCATIONS.txt guide. For standalone use of an older kit, copy the referenced video back to its original path if needed. Older edit scripts can still depend on source videos in the original projects. A01 and the aerial recovery record share Recovery/aerial.zip. Three linked sessions lacked saved dialogue.
+
+Index/Archive register.csv gives current locations and checksums. The original register and the embedded project manifests, browser, search index and historical verification reports describe original snapshots. Use the cleanup map for moved media. SHA256SUMS.txt covers all top-level and subfolder files in this ZIP except itself.
+
+Index/Read locally.md explains local search. Index/Archive register.csv gives the path for each of the 74 original package records. Index/Private source tools.csv lists 1,301 document and tool entries. Index/Private sources.md preserves original-machine links.
+
+This is the complete indexed archive and companion knowledge set, not an image of the original computer. Render intermediates, caches, unrelated working folders, installed applications and unsaved sessions are outside its scope. Some historical references require their original projects or network services. Lecture notes include source links rather than embedded YouTube videos.
+
+Use a ZIP64-capable reader. Extract into a short path on a drive with sufficient space or select individual folders. Nested packages require additional space to expand.

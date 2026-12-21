@@ -1,0 +1,3672 @@
+{
+  "comment": "Kenney originals. All OGG files matched archived bytes and decoded fully. The original licenses are stored beside each pack.",
+  "archives": [
+    {
+      "bank": "Digital Audio",
+      "source": "https://kenney.nl/assets/digital-audio",
+      "archive_sha256": "24e6ce28b76a6d8c89cff4d331e0965ff5c3de8a73c612028e9d363cc64e4f06",
+      "license": "CC0-1.0",
+      "notice": "Digital Audio/License.txt",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": 62
+    },
+    {
+      "bank": "Impact Sounds",
+      "source": "https://kenney.nl/assets/impact-sounds",
+      "archive_sha256": "029d734af1582474edf3a694d1b0cebc97c1c152f2f39fa34d4c2bafc5de77f8",
+      "license": "CC0-1.0",
+      "notice": "Impact Sounds/License.txt",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": 130
+    },
+    {
+      "bank": "RPG Audio",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "archive_sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b",
+      "license": "CC0-1.0",
+      "notice": "RPG Audio/License.txt",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": 51
+    },
+    {
+      "bank": "Sci-fi Sounds",
+      "source": "https://kenney.nl/assets/sci-fi-sounds",
+      "archive_sha256": "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04",
+      "license": "CC0-1.0",
+      "notice": "Sci-fi Sounds/License.txt",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": 73
+    },
+    {
+      "bank": "Voiceover Pack (Fighter)",
+      "source": "https://kenney.nl/assets/voiceover-pack-fighter",
+      "archive_sha256": "368ac0711e59521aff965a833e22e2b5218c397cf8b059ce3cb72e8d13219ee2",
+      "license": "CC0-1.0",
+      "notice": "Voiceover Pack (Fighter)/License.txt",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "files": 46
+    }
+  ],
+  "files": [
+    {
+      "path": "Digital Audio/highDown.ogg",
+      "sha256": "cdbea353b2e435b4f869c7b045af81079c5d5eb81cfbbc805013ccc3a7a0f36a",
+      "crc32": "595c33b0",
+      "bytes": 5803,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23040,
+      "seconds": 0.522449
+    },
+    {
+      "path": "Digital Audio/highUp.ogg",
+      "sha256": "cbc1c3c7ccf5d7903818144a4c3f5b2ed2385095792f29d8d7c76360ba4fa559",
+      "crc32": "ac95eb97",
+      "bytes": 6135,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 24192,
+      "seconds": 0.548571
+    },
+    {
+      "path": "Digital Audio/laser1.ogg",
+      "sha256": "0bf468769b48a834dc1c6e38e457f2c71159b010225a9aedf84316795e8cc3e5",
+      "crc32": "7f456d30",
+      "bytes": 9315,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 48526,
+      "seconds": 1.100363
+    },
+    {
+      "path": "Digital Audio/laser2.ogg",
+      "sha256": "50470d64f9397855e5d9a334484da9c5232b3e0524c52f088b8a73822bd89f45",
+      "crc32": "a7753a89",
+      "bytes": 8524,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 48111,
+      "seconds": 1.090952
+    },
+    {
+      "path": "Digital Audio/laser3.ogg",
+      "sha256": "caede23d2b65299acdc4e9cab16d06c247d69c7ca1c74caa5e9da21cbdbc1400",
+      "crc32": "d0986ddd",
+      "bytes": 8302,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 43416,
+      "seconds": 0.98449
+    },
+    {
+      "path": "Digital Audio/laser4.ogg",
+      "sha256": "13f34561740aadbd3438b971dfe248cf56ea09d333eb7a0278561e09e27c3557",
+      "crc32": "e1f1e01b",
+      "bytes": 9208,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 49915,
+      "seconds": 1.131859
+    },
+    {
+      "path": "Digital Audio/laser5.ogg",
+      "sha256": "8d7b30b35112bedf4dd6f03796a5f33af85414b02947187e4063819fd80cf3e2",
+      "crc32": "6920d24a",
+      "bytes": 8484,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 44703,
+      "seconds": 1.013673
+    },
+    {
+      "path": "Digital Audio/laser6.ogg",
+      "sha256": "cec018b67fdd9a857e692be0596cec070617346853e5341c3e2df3aae950473d",
+      "crc32": "071f930e",
+      "bytes": 8928,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42838,
+      "seconds": 0.971383
+    },
+    {
+      "path": "Digital Audio/laser7.ogg",
+      "sha256": "ec67a33a99dce15b93d74ee4d32c903150dcd04b822853f417eafd526ca041fd",
+      "crc32": "d36cdedb",
+      "bytes": 8848,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 41143,
+      "seconds": 0.932948
+    },
+    {
+      "path": "Digital Audio/laser8.ogg",
+      "sha256": "c87572c683af43f2c0050138a0d72ca049d7cae0ad0a6ae27ba3bd7ddf29bcd6",
+      "crc32": "30c233d3",
+      "bytes": 9383,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 43517,
+      "seconds": 0.98678
+    },
+    {
+      "path": "Digital Audio/laser9.ogg",
+      "sha256": "ae77fe3e3f3488e64b83f0526640af512e5ef452d88e79b4b97404803a047e9f",
+      "crc32": "406eb196",
+      "bytes": 9331,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 44514,
+      "seconds": 1.009388
+    },
+    {
+      "path": "Digital Audio/lowDown.ogg",
+      "sha256": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d",
+      "crc32": "e7b64640",
+      "bytes": 5956,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 34560,
+      "seconds": 0.783673
+    },
+    {
+      "path": "Digital Audio/lowRandom.ogg",
+      "sha256": "ceefeeeb6982838d78ac9059a845ca614b3bd94580a9a9127fd5834d6206f739",
+      "crc32": "a7ef64ae",
+      "bytes": 5416,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 24192,
+      "seconds": 0.548571
+    },
+    {
+      "path": "Digital Audio/lowThreeTone.ogg",
+      "sha256": "b4b3bc7420e71bfbec49a6ea13b8c12d76a5751cbdf063d8a8ac017c0b1e1d87",
+      "crc32": "62da9f8c",
+      "bytes": 7035,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 44928,
+      "seconds": 1.018776
+    },
+    {
+      "path": "Digital Audio/pepSound1.ogg",
+      "sha256": "f2f44effce087e47683f0fea05a71002bd8dca78fb10bf93d9f0b38d49f9590e",
+      "crc32": "4c5b5aa6",
+      "bytes": 6019,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23040,
+      "seconds": 0.522449
+    },
+    {
+      "path": "Digital Audio/pepSound2.ogg",
+      "sha256": "5a33494e622c15c4587e0a19447cf55c86283faac0e6c1238b550f43a30f16a3",
+      "crc32": "84cb1513",
+      "bytes": 5910,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 24192,
+      "seconds": 0.548571
+    },
+    {
+      "path": "Digital Audio/pepSound3.ogg",
+      "sha256": "5e9f2b4a0b14e65a157d0bbcb28cf816926583afa96e753489c722ec3d810a78",
+      "crc32": "a5454082",
+      "bytes": 5590,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 19584,
+      "seconds": 0.444082
+    },
+    {
+      "path": "Digital Audio/pepSound4.ogg",
+      "sha256": "8afd1776651eb3155e1b588f26d6c9b5cc183e9c53297685763f51ac63e63673",
+      "crc32": "4aedb34c",
+      "bytes": 5948,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 27648,
+      "seconds": 0.626939
+    },
+    {
+      "path": "Digital Audio/pepSound5.ogg",
+      "sha256": "4dc9824b319efd915bac82d8e2767e51d5f6503224d358fda6e2d445f2934bc8",
+      "crc32": "1dc1e8ec",
+      "bytes": 6422,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 27648,
+      "seconds": 0.626939
+    },
+    {
+      "path": "Digital Audio/phaseJump1.ogg",
+      "sha256": "c60069ed7108678dd6a1306404d168a93cc2575cda37b06add9dd6c4d46352a3",
+      "crc32": "07ebb97d",
+      "bytes": 6733,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 20736,
+      "seconds": 0.470204
+    },
+    {
+      "path": "Digital Audio/phaseJump2.ogg",
+      "sha256": "5d85717cfca231f7da7887cef5f44b2131bbe3308eb0c1fee0b4f9e61d59b571",
+      "crc32": "1b17c05c",
+      "bytes": 6342,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 17280,
+      "seconds": 0.391837
+    },
+    {
+      "path": "Digital Audio/phaseJump3.ogg",
+      "sha256": "69e25a1b7b0781f57af84eb4424973ec406d34bc48eed8b6964787b2d74093a9",
+      "crc32": "a19c8864",
+      "bytes": 6854,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 19584,
+      "seconds": 0.444082
+    },
+    {
+      "path": "Digital Audio/phaseJump4.ogg",
+      "sha256": "90e1c90b9da3d0be66b54f4daa926f0fde79eba867dec7e9d1eef10524756e19",
+      "crc32": "234a20a2",
+      "bytes": 7117,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 20736,
+      "seconds": 0.470204
+    },
+    {
+      "path": "Digital Audio/phaseJump5.ogg",
+      "sha256": "322d62ab7da973880d86c5ad217a2da85916ed95aa6c8d29991de392fd0f7522",
+      "crc32": "fe5b207a",
+      "bytes": 6770,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 18432,
+      "seconds": 0.417959
+    },
+    {
+      "path": "Digital Audio/phaserDown1.ogg",
+      "sha256": "d2d046cd0247045f8819905fc9719a7237ccbd590b3128ce58a61a81f50d208b",
+      "crc32": "25a3b465",
+      "bytes": 7113,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 20736,
+      "seconds": 0.470204
+    },
+    {
+      "path": "Digital Audio/phaserDown2.ogg",
+      "sha256": "0eaadbbc5c259cc89a1dfbb0c99b61ca07e08710d035cc9bfc805b68cb0bdc9e",
+      "crc32": "afe2ec1b",
+      "bytes": 6093,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13824,
+      "seconds": 0.313469
+    },
+    {
+      "path": "Digital Audio/phaserDown3.ogg",
+      "sha256": "19fd2f5bb8448e022381f1a72c36117d4adcb521ebeb697e888bfaf7945cfa56",
+      "crc32": "01aaab8e",
+      "bytes": 7329,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 21888,
+      "seconds": 0.496327
+    },
+    {
+      "path": "Digital Audio/phaserUp1.ogg",
+      "sha256": "4423d459fc15fdd8593a4584d71e272ec2e5f8bdc11b759db623fc613ffd957c",
+      "crc32": "80704249",
+      "bytes": 7390,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 21888,
+      "seconds": 0.496327
+    },
+    {
+      "path": "Digital Audio/phaserUp2.ogg",
+      "sha256": "8f158744623b8d7a6d68aec5ba0716b8edd76a7461646071120c81f81dc54792",
+      "crc32": "05067692",
+      "bytes": 6895,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 18432,
+      "seconds": 0.417959
+    },
+    {
+      "path": "Digital Audio/phaserUp3.ogg",
+      "sha256": "d6edcbde2c7190e275ef3eba08a8886129153a361cd0e16dc0fb58206deb5e53",
+      "crc32": "8cadcb55",
+      "bytes": 7222,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23040,
+      "seconds": 0.522449
+    },
+    {
+      "path": "Digital Audio/phaserUp4.ogg",
+      "sha256": "a64a69368af9d85dfce8dd38432fd6c9935a7766621782193102c9cb276571fc",
+      "crc32": "dc8e3e7b",
+      "bytes": 6332,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16128,
+      "seconds": 0.365714
+    },
+    {
+      "path": "Digital Audio/phaserUp5.ogg",
+      "sha256": "704433167121712c456fa7f06af96c975a28f9a022d91feb68196bb073704ea0",
+      "crc32": "a8c21f83",
+      "bytes": 6289,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13824,
+      "seconds": 0.313469
+    },
+    {
+      "path": "Digital Audio/phaserUp6.ogg",
+      "sha256": "39616fbeb3cf28288873502e99acfc590705d54bf7f58ef3f1a23cec72dd22db",
+      "crc32": "6350b27a",
+      "bytes": 6349,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 14976,
+      "seconds": 0.339592
+    },
+    {
+      "path": "Digital Audio/phaserUp7.ogg",
+      "sha256": "47ff0828ef14d4944689e771a50bc4e991a88067bea1ba46a06c6aeb1e03c2a3",
+      "crc32": "f7683f0e",
+      "bytes": 6410,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16128,
+      "seconds": 0.365714
+    },
+    {
+      "path": "Digital Audio/powerUp1.ogg",
+      "sha256": "8c361b624b560c0bc30ea3063b71212bc30caebf425c9df2481c13b25561485c",
+      "crc32": "a002753c",
+      "bytes": 9011,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 52992,
+      "seconds": 1.201633
+    },
+    {
+      "path": "Digital Audio/powerUp10.ogg",
+      "sha256": "e4d2c7707655361678ccd358048b7956753e4f333e99545b4ae25e07a9b2ef9b",
+      "crc32": "19222f35",
+      "bytes": 6568,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 28800,
+      "seconds": 0.653061
+    },
+    {
+      "path": "Digital Audio/powerUp11.ogg",
+      "sha256": "d673bfcd3aee32202908708fdadb3ad3033f65162c6dbae4615e181e19eee0d3",
+      "crc32": "7342616d",
+      "bytes": 6495,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 29952,
+      "seconds": 0.679184
+    },
+    {
+      "path": "Digital Audio/powerUp12.ogg",
+      "sha256": "a9387a2cb0b13b8c794579e61ae1fb7e666e22d46a36aec6c77471635096f2fc",
+      "crc32": "a73152a5",
+      "bytes": 7278,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 38016,
+      "seconds": 0.862041
+    },
+    {
+      "path": "Digital Audio/powerUp2.ogg",
+      "sha256": "83786b43d828a399e14ac20604b63a60ca05385977f5477d00304c2adc696204",
+      "crc32": "0e95be74",
+      "bytes": 5577,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 20736,
+      "seconds": 0.470204
+    },
+    {
+      "path": "Digital Audio/powerUp3.ogg",
+      "sha256": "59e7591f7a068882767bc1fd61edabf479b78787466d3a70bc49dfa0533777d2",
+      "crc32": "76b6e392",
+      "bytes": 9043,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 50688,
+      "seconds": 1.149388
+    },
+    {
+      "path": "Digital Audio/powerUp4.ogg",
+      "sha256": "df6992456056af760815460b66d2ca1c3a07c200cca26325db5820b90104d177",
+      "crc32": "1ad1701c",
+      "bytes": 6288,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 24192,
+      "seconds": 0.548571
+    },
+    {
+      "path": "Digital Audio/powerUp5.ogg",
+      "sha256": "528e7245a1b61c6fd94bcb8df1d747e6e9b76dce58a36e44be992cf9e09884f8",
+      "crc32": "e5005c0a",
+      "bytes": 5652,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 19584,
+      "seconds": 0.444082
+    },
+    {
+      "path": "Digital Audio/powerUp6.ogg",
+      "sha256": "d1007bc67852cc767fad077a6b7ee016c0eb3d52a2032f1496726d7ab590e22d",
+      "crc32": "91daddf4",
+      "bytes": 5607,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 19584,
+      "seconds": 0.444082
+    },
+    {
+      "path": "Digital Audio/powerUp7.ogg",
+      "sha256": "9048d651b51f528099c384566b0d4c6c597bee8b56c48f3adab7a901feba0fa5",
+      "crc32": "b7394774",
+      "bytes": 5868,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23040,
+      "seconds": 0.522449
+    },
+    {
+      "path": "Digital Audio/powerUp8.ogg",
+      "sha256": "2a2adebaacbf07cc89c194e5d088c8e01cad8557800559d6cb5b6106b6739508",
+      "crc32": "a5af47c0",
+      "bytes": 6363,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 25344,
+      "seconds": 0.574694
+    },
+    {
+      "path": "Digital Audio/powerUp9.ogg",
+      "sha256": "7dfa3198ab951f09bee096bcd08db6faafcdb57a6bf416c91e1fa9a8321076e5",
+      "crc32": "e16a9435",
+      "bytes": 6101,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 24192,
+      "seconds": 0.548571
+    },
+    {
+      "path": "Digital Audio/spaceTrash1.ogg",
+      "sha256": "8f702781627c95cf9f91724dab3bcdb46bb87cc0ccf2a350748798dba6bc82aa",
+      "crc32": "3a2c8219",
+      "bytes": 12132,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 64003,
+      "seconds": 1.451315
+    },
+    {
+      "path": "Digital Audio/spaceTrash2.ogg",
+      "sha256": "1b3a14886d25a471273eec5d55ff3a7e7c7c6df4e82f3659046dafed982a76d4",
+      "crc32": "8c099f0c",
+      "bytes": 12640,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 65038,
+      "seconds": 1.474785
+    },
+    {
+      "path": "Digital Audio/spaceTrash3.ogg",
+      "sha256": "03fd29fd857c67b4401e7ffbc321568229844a10051ae455af497b2335f37d6c",
+      "crc32": "bb535209",
+      "bytes": 12413,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 67694,
+      "seconds": 1.535011
+    },
+    {
+      "path": "Digital Audio/spaceTrash4.ogg",
+      "sha256": "d0c659b2c8108a7bccfeac94dbac6b770f89e4b71c0b4c6c3024941287094f34",
+      "crc32": "94e0a142",
+      "bytes": 12685,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 65147,
+      "seconds": 1.477256
+    },
+    {
+      "path": "Digital Audio/spaceTrash5.ogg",
+      "sha256": "7b74e7c5c9df8023bd6bdc595045ef96bd3e606da5457cfbbb6ff9d4dd32a005",
+      "crc32": "7fdc815d",
+      "bytes": 11729,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 62872,
+      "seconds": 1.425669
+    },
+    {
+      "path": "Digital Audio/threeTone1.ogg",
+      "sha256": "bdf21eb12e65507f091d074886fdac820e1ccae51d060caa168e5567acadb84b",
+      "crc32": "3503f1ab",
+      "bytes": 7361,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 36473,
+      "seconds": 0.827052
+    },
+    {
+      "path": "Digital Audio/threeTone2.ogg",
+      "sha256": "124198c80ff2e1826230be606aa3dcdd90262272bb545f621a9eb91dccfd5c9d",
+      "crc32": "227db0ad",
+      "bytes": 8082,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 38180,
+      "seconds": 0.86576
+    },
+    {
+      "path": "Digital Audio/tone1.ogg",
+      "sha256": "12c6a1955aad54cb04206b5e9985df4379ebc598a01b65070609e0b0a3b9b026",
+      "crc32": "a5246464",
+      "bytes": 6634,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 29138,
+      "seconds": 0.660726
+    },
+    {
+      "path": "Digital Audio/twoTone1.ogg",
+      "sha256": "8732f14d6398407a8f1df77b986c2099cfd88f6583e1272cb60497cb2fe8da1d",
+      "crc32": "61d50498",
+      "bytes": 7362,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 31920,
+      "seconds": 0.72381
+    },
+    {
+      "path": "Digital Audio/twoTone2.ogg",
+      "sha256": "e8e4a2d9faa4344f4722de9ef81103290858bbcd80f1dc686879128cae52e9f0",
+      "crc32": "91d53500",
+      "bytes": 7349,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 32248,
+      "seconds": 0.731247
+    },
+    {
+      "path": "Digital Audio/zap1.ogg",
+      "sha256": "4e4bf11c671a4be0723022a7177f8e122329fa32a0c59555581f4193ed111585",
+      "crc32": "10ffa99f",
+      "bytes": 8126,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 44928,
+      "seconds": 1.018776
+    },
+    {
+      "path": "Digital Audio/zap2.ogg",
+      "sha256": "169cf3876647bae0a28a7eb3fc5b5bd573ab9efae7b56b64a8700ff9bafb3494",
+      "crc32": "d33ed480",
+      "bytes": 9819,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 54144,
+      "seconds": 1.227755
+    },
+    {
+      "path": "Digital Audio/zapThreeToneDown.ogg",
+      "sha256": "272e60bc62a1685f990fa50d163c3cb7f85073c1c3f89e3c3409e7ec938703c5",
+      "crc32": "a973fc84",
+      "bytes": 9936,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 58752,
+      "seconds": 1.332245
+    },
+    {
+      "path": "Digital Audio/zapThreeToneUp.ogg",
+      "sha256": "52da0ff5e219179df4521b38276abde0ed6ba27e0cf030b0d1209b8857406eff",
+      "crc32": "2ba90166",
+      "bytes": 9590,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 52992,
+      "seconds": 1.201633
+    },
+    {
+      "path": "Digital Audio/zapTwoTone.ogg",
+      "sha256": "7d5871b7b01f631bee006772cc4fb6ab6a1eb5c78d5be42edc722b57157c00f5",
+      "crc32": "989a917d",
+      "bytes": 9847,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 57600,
+      "seconds": 1.306122
+    },
+    {
+      "path": "Digital Audio/zapTwoTone2.ogg",
+      "sha256": "9da93e8dade111d1913cb9dc582925712afed9f69206a80ebf89510756909a06",
+      "crc32": "459cddfb",
+      "bytes": 9016,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 52992,
+      "seconds": 1.201633
+    },
+    {
+      "path": "Impact Sounds/footstep_carpet_000.ogg",
+      "sha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330",
+      "crc32": "9c8d04c3",
+      "bytes": 6353,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6385,
+      "seconds": 0.144785
+    },
+    {
+      "path": "Impact Sounds/footstep_carpet_001.ogg",
+      "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781",
+      "crc32": "0f24b8e2",
+      "bytes": 6411,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6385,
+      "seconds": 0.144785
+    },
+    {
+      "path": "Impact Sounds/footstep_carpet_002.ogg",
+      "sha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781",
+      "crc32": "0f24b8e2",
+      "bytes": 6411,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6385,
+      "seconds": 0.144785
+    },
+    {
+      "path": "Impact Sounds/footstep_carpet_003.ogg",
+      "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c",
+      "crc32": "3b7d8583",
+      "bytes": 6301,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6385,
+      "seconds": 0.144785
+    },
+    {
+      "path": "Impact Sounds/footstep_carpet_004.ogg",
+      "sha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c",
+      "crc32": "3b7d8583",
+      "bytes": 6301,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6385,
+      "seconds": 0.144785
+    },
+    {
+      "path": "Impact Sounds/footstep_concrete_000.ogg",
+      "sha256": "d7267e183067757c92c169de2a379abea592cfca6b39bb2e8feea15221ad79fe",
+      "crc32": "542fa390",
+      "bytes": 5808,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 4671,
+      "seconds": 0.105918
+    },
+    {
+      "path": "Impact Sounds/footstep_concrete_001.ogg",
+      "sha256": "507a75eb19b897087855a3be3cf11a12d7fa37d143ad535eeebe0b8031c7325d",
+      "crc32": "e308c9d1",
+      "bytes": 6308,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 4747,
+      "seconds": 0.107642
+    },
+    {
+      "path": "Impact Sounds/footstep_concrete_002.ogg",
+      "sha256": "b21fa546d74941196b25da8a20b7010abd8c05c4fcf93545d1f344e66a664e13",
+      "crc32": "25530f92",
+      "bytes": 6255,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 4974,
+      "seconds": 0.112789
+    },
+    {
+      "path": "Impact Sounds/footstep_concrete_003.ogg",
+      "sha256": "8b513c2f0316324060b9174b8f28df6c2147418c506e6a53b77f18e149a5547b",
+      "crc32": "ec0670dd",
+      "bytes": 5805,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 4873,
+      "seconds": 0.110499
+    },
+    {
+      "path": "Impact Sounds/footstep_concrete_004.ogg",
+      "sha256": "24dd8db2413e5b81ad181e1205c12a1c7801da5f85715d471b92a4b2f632e45e",
+      "crc32": "715d2c51",
+      "bytes": 5912,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5043,
+      "seconds": 0.114354
+    },
+    {
+      "path": "Impact Sounds/footstep_grass_000.ogg",
+      "sha256": "9d49497777405d78d7cf7f2888e28277f3a23192300cfd1d79d54876b20f479f",
+      "crc32": "b8bc0b95",
+      "bytes": 8290,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 34291,
+      "seconds": 0.777574
+    },
+    {
+      "path": "Impact Sounds/footstep_grass_001.ogg",
+      "sha256": "fb28781bd22b2eefdc14077f1adf5c94d7fe9c3a130194633b55f3e0d39d9f04",
+      "crc32": "308c016e",
+      "bytes": 8313,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 29706,
+      "seconds": 0.673605
+    },
+    {
+      "path": "Impact Sounds/footstep_grass_002.ogg",
+      "sha256": "73a520139f5be716a403bfe9c80e0e94d1e61d8e9de04a354b336392164b53dc",
+      "crc32": "67d22bc5",
+      "bytes": 8278,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 30537,
+      "seconds": 0.692449
+    },
+    {
+      "path": "Impact Sounds/footstep_grass_003.ogg",
+      "sha256": "0546e1d8ab2def714425701a18bd34c5ee2794b12e858e5b595aabcf38a34137",
+      "crc32": "59a87ab2",
+      "bytes": 8129,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 29517,
+      "seconds": 0.66932
+    },
+    {
+      "path": "Impact Sounds/footstep_grass_004.ogg",
+      "sha256": "086fd4ab3546a507ea5f5c759a9a10e535c95ade13705c238bc0eeffd7d4e8ba",
+      "crc32": "0b9af34a",
+      "bytes": 7800,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 26029,
+      "seconds": 0.590227
+    },
+    {
+      "path": "Impact Sounds/footstep_snow_000.ogg",
+      "sha256": "c05fa4a9dc9a7aabc04996466fb589537e49af76de9998d8f9e6270ec92dcef7",
+      "crc32": "dc9fbc46",
+      "bytes": 7880,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16503,
+      "seconds": 0.374218
+    },
+    {
+      "path": "Impact Sounds/footstep_snow_001.ogg",
+      "sha256": "980fb9a1c9227aed7995067b0357f373053337f2416316db8ea0438418542fb4",
+      "crc32": "a8ca4a7c",
+      "bytes": 7794,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16503,
+      "seconds": 0.374218
+    },
+    {
+      "path": "Impact Sounds/footstep_snow_002.ogg",
+      "sha256": "db52bafdc66304f3b999f2c29227826c65993916e630ac2ffbca17d07b263178",
+      "crc32": "4e12c368",
+      "bytes": 7694,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16503,
+      "seconds": 0.374218
+    },
+    {
+      "path": "Impact Sounds/footstep_snow_003.ogg",
+      "sha256": "68272e3f1cabcabd02d328fd344454d7c04cb58b5a86972fcdd858f845e3d007",
+      "crc32": "6196b4d6",
+      "bytes": 7860,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16503,
+      "seconds": 0.374218
+    },
+    {
+      "path": "Impact Sounds/footstep_snow_004.ogg",
+      "sha256": "7fe9ce5f5732aaa0a50ef02bb1ac162c27f6bd85214e86aaea6e13e7a41dbc00",
+      "crc32": "bc2f3d3a",
+      "bytes": 7630,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 16503,
+      "seconds": 0.374218
+    },
+    {
+      "path": "Impact Sounds/footstep_wood_000.ogg",
+      "sha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e",
+      "crc32": "9d459162",
+      "bytes": 5949,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11007,
+      "seconds": 0.249592
+    },
+    {
+      "path": "Impact Sounds/footstep_wood_001.ogg",
+      "sha256": "e4f68e1c9fd55b4dc8ca89ed2bbab6f200171bc54bdc18aa96b80d8e7336f462",
+      "crc32": "e2e73733",
+      "bytes": 5929,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11094,
+      "seconds": 0.251565
+    },
+    {
+      "path": "Impact Sounds/footstep_wood_002.ogg",
+      "sha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd",
+      "crc32": "7c44ac09",
+      "bytes": 5895,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11086,
+      "seconds": 0.251383
+    },
+    {
+      "path": "Impact Sounds/footstep_wood_003.ogg",
+      "sha256": "2a68a083daa9eda08fed0ea5da5280dfbe0de226196c576be02f95259dd139d9",
+      "crc32": "83ee8f6c",
+      "bytes": 6207,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11092,
+      "seconds": 0.251519
+    },
+    {
+      "path": "Impact Sounds/footstep_wood_004.ogg",
+      "sha256": "b33e0854e2b3f6b6492e25c25ef8f90447a332f7c6bb25dd02edced9581d3441",
+      "crc32": "082229b0",
+      "bytes": 5799,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 10933,
+      "seconds": 0.247914
+    },
+    {
+      "path": "Impact Sounds/impactBell_heavy_000.ogg",
+      "sha256": "94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f",
+      "crc32": "bc935208",
+      "bytes": 13915,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 65276,
+      "seconds": 1.480181
+    },
+    {
+      "path": "Impact Sounds/impactBell_heavy_001.ogg",
+      "sha256": "9df61e3ae9a83dc65e5a1fd3ed19d480876f3b22b963a1b9ef6fa293592dcec4",
+      "crc32": "02d0f5b8",
+      "bytes": 15577,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 76772,
+      "seconds": 1.740862
+    },
+    {
+      "path": "Impact Sounds/impactBell_heavy_002.ogg",
+      "sha256": "a4171ed1a4a17fb858a38de1c59b5b42e50d8f046c525706c0e3ac8671f189f5",
+      "crc32": "d5b5b78d",
+      "bytes": 9252,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 30750,
+      "seconds": 0.697279
+    },
+    {
+      "path": "Impact Sounds/impactBell_heavy_003.ogg",
+      "sha256": "5572ccdeb3b62373b86fa955355b3a222c36e815f0636ba16165189a21cf2514",
+      "crc32": "afc59e2d",
+      "bytes": 9429,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 28824,
+      "seconds": 0.653605
+    },
+    {
+      "path": "Impact Sounds/impactBell_heavy_004.ogg",
+      "sha256": "49fe4fafa2001bd0d312976796824571ca8429851f285997e1327d17bb34fd00",
+      "crc32": "dd6c6dc7",
+      "bytes": 6529,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13294,
+      "seconds": 0.301451
+    },
+    {
+      "path": "Impact Sounds/impactGeneric_light_000.ogg",
+      "sha256": "f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb",
+      "crc32": "d0353e00",
+      "bytes": 5827,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6116,
+      "seconds": 0.138685
+    },
+    {
+      "path": "Impact Sounds/impactGeneric_light_001.ogg",
+      "sha256": "c3cd1c073d186ae8fa35788ba94de581f1826e7427a7bb26490b2695fac18efa",
+      "crc32": "e5f4f3fa",
+      "bytes": 5636,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5182,
+      "seconds": 0.117506
+    },
+    {
+      "path": "Impact Sounds/impactGeneric_light_002.ogg",
+      "sha256": "d0bf60905b59ff630ffe01eb0edeeacd2504eaa8fb6523aeef7d2458b78264d3",
+      "crc32": "ba53ebae",
+      "bytes": 5795,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6156,
+      "seconds": 0.139592
+    },
+    {
+      "path": "Impact Sounds/impactGeneric_light_003.ogg",
+      "sha256": "0e8896706130f6bc88cdf1f0157aaacdbe88dce86cf0330f9136e44eb1209e81",
+      "crc32": "42f089ba",
+      "bytes": 5792,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6085,
+      "seconds": 0.137982
+    },
+    {
+      "path": "Impact Sounds/impactGeneric_light_004.ogg",
+      "sha256": "f906fa3a37acc4372787b496efcedefa2856045d5ec9456a3bd6c303c0eabb41",
+      "crc32": "c78085ad",
+      "bytes": 5747,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6189,
+      "seconds": 0.14034
+    },
+    {
+      "path": "Impact Sounds/impactGlass_heavy_000.ogg",
+      "sha256": "b44b39a940e8948e74b9bd3776bff980df43cf220abdaf0d467dc4c43c0244a5",
+      "crc32": "5e4aef71",
+      "bytes": 7403,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 10638,
+      "seconds": 0.241224
+    },
+    {
+      "path": "Impact Sounds/impactGlass_heavy_001.ogg",
+      "sha256": "58686e0e562612cc566791844a10e269f8d1921f4766c14ba43976fd0a429f4e",
+      "crc32": "a16360c2",
+      "bytes": 8946,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 18919,
+      "seconds": 0.429002
+    },
+    {
+      "path": "Impact Sounds/impactGlass_heavy_002.ogg",
+      "sha256": "4978654ac840ad519692d5d5ba48a8101cabce13b9a577be73ad589185e5e9ed",
+      "crc32": "5b52d07e",
+      "bytes": 7661,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 10900,
+      "seconds": 0.247166
+    },
+    {
+      "path": "Impact Sounds/impactGlass_heavy_003.ogg",
+      "sha256": "aed07b154f24410c17e5262bbef832842fb275d41fe297f721af7501d0e9c23a",
+      "crc32": "68a4abca",
+      "bytes": 6956,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 7565,
+      "seconds": 0.171542
+    },
+    {
+      "path": "Impact Sounds/impactGlass_heavy_004.ogg",
+      "sha256": "c7742b0e33c1733ddaf902aa68464a4f5364e4d4cb6ff11b76a7aa4151a138dd",
+      "crc32": "22901acc",
+      "bytes": 8300,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 17604,
+      "seconds": 0.399184
+    },
+    {
+      "path": "Impact Sounds/impactGlass_light_000.ogg",
+      "sha256": "d750cf88097d0c3e69920e6e14496e1444e1a9da01aa4cca8f5ec8cb44c57b4f",
+      "crc32": "ab56fa97",
+      "bytes": 6526,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9243,
+      "seconds": 0.209592
+    },
+    {
+      "path": "Impact Sounds/impactGlass_light_001.ogg",
+      "sha256": "05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2",
+      "crc32": "43df7fde",
+      "bytes": 6544,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9243,
+      "seconds": 0.209592
+    },
+    {
+      "path": "Impact Sounds/impactGlass_light_002.ogg",
+      "sha256": "710db7451bb7857b9140dfe6afe4621ea2188ad65eda3919c569d1bb285b933d",
+      "crc32": "b55be674",
+      "bytes": 6562,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9243,
+      "seconds": 0.209592
+    },
+    {
+      "path": "Impact Sounds/impactGlass_light_003.ogg",
+      "sha256": "765290ce32fa108c939a0dbd6fbacbcd05abde622b57b708eb8a64058ef4225a",
+      "crc32": "8ea1fe63",
+      "bytes": 6618,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9243,
+      "seconds": 0.209592
+    },
+    {
+      "path": "Impact Sounds/impactGlass_light_004.ogg",
+      "sha256": "f535b7cb7835400d8d28bcf9e1cf047ce3c0eb7a6456bdb1a4a27acbec1ed2cb",
+      "crc32": "a02afbc6",
+      "bytes": 6641,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9243,
+      "seconds": 0.209592
+    },
+    {
+      "path": "Impact Sounds/impactGlass_medium_000.ogg",
+      "sha256": "9252d50bfb85edb17d6073c4a7806e10cdb9de56d3dbfc93a4b9727146d2df6d",
+      "crc32": "e4cc0079",
+      "bytes": 8400,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23962,
+      "seconds": 0.543356
+    },
+    {
+      "path": "Impact Sounds/impactGlass_medium_001.ogg",
+      "sha256": "d3d806cb3012c9ddd87010b30295ccb74d6d8b690077d19e67afd09a9d8feb03",
+      "crc32": "233021df",
+      "bytes": 8605,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23962,
+      "seconds": 0.543356
+    },
+    {
+      "path": "Impact Sounds/impactGlass_medium_002.ogg",
+      "sha256": "48616f22c95589ed9fe55babf0fd012721d7b2ef1b9e85c2ad6408a2cd7c164f",
+      "crc32": "091737c4",
+      "bytes": 8341,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23962,
+      "seconds": 0.543356
+    },
+    {
+      "path": "Impact Sounds/impactGlass_medium_003.ogg",
+      "sha256": "dccea1ecc3d942ee5fd217c684632638f6c039c97cd3ae59c75ab15d0c3f0b59",
+      "crc32": "d20117c4",
+      "bytes": 8596,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23962,
+      "seconds": 0.543356
+    },
+    {
+      "path": "Impact Sounds/impactGlass_medium_004.ogg",
+      "sha256": "853fe77ad46bd0cf106e40e741b039e15b90f73edecd92cde524fbad9e3ebe00",
+      "crc32": "4dad26b5",
+      "bytes": 8397,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23962,
+      "seconds": 0.543356
+    },
+    {
+      "path": "Impact Sounds/impactMetal_heavy_000.ogg",
+      "sha256": "e07045693e4a2b3d165c424e3dab4c781d9ff8880a386880ac89a51315d7f831",
+      "crc32": "82059070",
+      "bytes": 6110,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 7394,
+      "seconds": 0.167664
+    },
+    {
+      "path": "Impact Sounds/impactMetal_heavy_001.ogg",
+      "sha256": "83554049f81f4db9209379e103c30bfa63f65c42189a03f300b045c2c82e23ae",
+      "crc32": "a278aab7",
+      "bytes": 7279,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 15844,
+      "seconds": 0.359274
+    },
+    {
+      "path": "Impact Sounds/impactMetal_heavy_002.ogg",
+      "sha256": "b914c8f1eb7c0f34bb165d7c77f4be0351f6be0660c13c53e65424e262e2c093",
+      "crc32": "eacaee34",
+      "bytes": 5634,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5173,
+      "seconds": 0.117302
+    },
+    {
+      "path": "Impact Sounds/impactMetal_heavy_003.ogg",
+      "sha256": "b0f2ba4dabde9a87eb9c188a19d31e0c2300fd321adeba08d3b9b8aa011d7037",
+      "crc32": "978ac10d",
+      "bytes": 6209,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9125,
+      "seconds": 0.206916
+    },
+    {
+      "path": "Impact Sounds/impactMetal_heavy_004.ogg",
+      "sha256": "6d65b463c0555dd5be16b8db6d2cbe23a94e07a4637779b8ad17d0db3e500a87",
+      "crc32": "9fbf25ef",
+      "bytes": 5788,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5901,
+      "seconds": 0.13381
+    },
+    {
+      "path": "Impact Sounds/impactMetal_light_000.ogg",
+      "sha256": "33b5e6e37c6e9d54e07bf5a89b12c76e879f40c1ea83cdd82714df1d6f9fec6d",
+      "crc32": "3b4f8cb1",
+      "bytes": 7651,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 15500,
+      "seconds": 0.351474
+    },
+    {
+      "path": "Impact Sounds/impactMetal_light_001.ogg",
+      "sha256": "fba69c467ddd85da7b1d82e259f936b876d9ba6a3d6f1b24bdd10468e46bfe08",
+      "crc32": "6c7e887d",
+      "bytes": 6967,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11106,
+      "seconds": 0.251837
+    },
+    {
+      "path": "Impact Sounds/impactMetal_light_002.ogg",
+      "sha256": "25a96f90a9a1f88a531e824e126f0519504625e5635e65a72e4f31611428db29",
+      "crc32": "0b48de1d",
+      "bytes": 6804,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 10398,
+      "seconds": 0.235782
+    },
+    {
+      "path": "Impact Sounds/impactMetal_light_003.ogg",
+      "sha256": "92d5db6bfc672d9dc1b4f390b2900504f013187fa36335472554fafefa9050b1",
+      "crc32": "7d1634fb",
+      "bytes": 9023,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 21258,
+      "seconds": 0.482041
+    },
+    {
+      "path": "Impact Sounds/impactMetal_light_004.ogg",
+      "sha256": "9b1c35820fba507081261f19ab5f461f69a5e2627a7d91acdb73ca3cfc997979",
+      "crc32": "e8a1f34f",
+      "bytes": 6675,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9411,
+      "seconds": 0.213401
+    },
+    {
+      "path": "Impact Sounds/impactMetal_medium_000.ogg",
+      "sha256": "a96f879fec0864a8938e0c745b6996a6c5679c16a234ce31a01cc995e8401003",
+      "crc32": "013243f0",
+      "bytes": 7117,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11985,
+      "seconds": 0.271769
+    },
+    {
+      "path": "Impact Sounds/impactMetal_medium_001.ogg",
+      "sha256": "e8a9eaba7c4d27422e4eeb3e6c7100d5d7dc0f83e005efc98c960adcc5265337",
+      "crc32": "a870e15e",
+      "bytes": 6151,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6326,
+      "seconds": 0.143447
+    },
+    {
+      "path": "Impact Sounds/impactMetal_medium_002.ogg",
+      "sha256": "7e89ce2ca0dbda95ea2b78d4b50791cab35c10d20e9f5ccd45dd0b00e99ff548",
+      "crc32": "c1108a7c",
+      "bytes": 5857,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5254,
+      "seconds": 0.119138
+    },
+    {
+      "path": "Impact Sounds/impactMetal_medium_003.ogg",
+      "sha256": "2a185e2e57211d02c1bdd33b872d6b6a2fe83e6c14f4e56f426a95e717acf08e",
+      "crc32": "423a90fc",
+      "bytes": 6964,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11200,
+      "seconds": 0.253968
+    },
+    {
+      "path": "Impact Sounds/impactMetal_medium_004.ogg",
+      "sha256": "03e10f800199c7166208e41c11cf4acfac6cc265467f02357da71972bc967295",
+      "crc32": "77d8a3db",
+      "bytes": 5744,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 4826,
+      "seconds": 0.109433
+    },
+    {
+      "path": "Impact Sounds/impactMining_000.ogg",
+      "sha256": "36b4ea107222d073c67ca64dde26944975609202d5090b2f2021213c1a7e35cd",
+      "crc32": "9bad04c8",
+      "bytes": 12035,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 41341,
+      "seconds": 0.937438
+    },
+    {
+      "path": "Impact Sounds/impactMining_001.ogg",
+      "sha256": "61235a18de3f3d92118235398222dbf51d448f1be70b1c8bc962b10b86f2d9c6",
+      "crc32": "1dfec8ca",
+      "bytes": 11481,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 38341,
+      "seconds": 0.86941
+    },
+    {
+      "path": "Impact Sounds/impactMining_002.ogg",
+      "sha256": "059558ec751115ca6b1441e00f0adc837c1a3eeb0a066b109e0fd879fc5d0b0c",
+      "crc32": "737f0876",
+      "bytes": 11235,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 35486,
+      "seconds": 0.804671
+    },
+    {
+      "path": "Impact Sounds/impactMining_003.ogg",
+      "sha256": "4237fa2cd80364ad81cd0af44f67d7497f1c5edcc7bdb02cd22be2ba4580c83d",
+      "crc32": "d8f5624d",
+      "bytes": 12160,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 43735,
+      "seconds": 0.991723
+    },
+    {
+      "path": "Impact Sounds/impactMining_004.ogg",
+      "sha256": "8ca3a99d85d845751ad8ce7b40509da58263a62e48cde70e5a30b5ccef4c9a3b",
+      "crc32": "19c4559a",
+      "bytes": 11668,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 36616,
+      "seconds": 0.830295
+    },
+    {
+      "path": "Impact Sounds/impactPlank_medium_000.ogg",
+      "sha256": "8403cd7a043f0391574c88c55dd205743725b5363d2407f6de145f201690b68f",
+      "crc32": "752fb8f7",
+      "bytes": 12016,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 34354,
+      "seconds": 0.779002
+    },
+    {
+      "path": "Impact Sounds/impactPlank_medium_001.ogg",
+      "sha256": "d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+      "crc32": "ef19c964",
+      "bytes": 12082,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 34354,
+      "seconds": 0.779002
+    },
+    {
+      "path": "Impact Sounds/impactPlank_medium_002.ogg",
+      "sha256": "f6a14da45994229676b4f29e6a35f504b5c2ec2b8166fb1a3b1aa004bc6911ef",
+      "crc32": "b958cb09",
+      "bytes": 12313,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 34354,
+      "seconds": 0.779002
+    },
+    {
+      "path": "Impact Sounds/impactPlank_medium_003.ogg",
+      "sha256": "0602a7b3eab5f53484f10fe775ee4204e7a2ba9703c886b302e012f7f6fab8de",
+      "crc32": "4d62baa2",
+      "bytes": 12138,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 34354,
+      "seconds": 0.779002
+    },
+    {
+      "path": "Impact Sounds/impactPlank_medium_004.ogg",
+      "sha256": "6a51318c1c63821ea757622b57fafbf44c16c28129f6d39406a784260d87c447",
+      "crc32": "7a97100a",
+      "bytes": 12084,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 34354,
+      "seconds": 0.779002
+    },
+    {
+      "path": "Impact Sounds/impactPlate_heavy_000.ogg",
+      "sha256": "112d4f93ddcc370b410630f971c0f5d991856102da9c76bc5c5540d388e75aaa",
+      "crc32": "628e3e68",
+      "bytes": 10032,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 21550,
+      "seconds": 0.488662
+    },
+    {
+      "path": "Impact Sounds/impactPlate_heavy_001.ogg",
+      "sha256": "142fd6c77f13d25f318265901163f70f8dfe12f87829169a570025be43de7011",
+      "crc32": "de94276c",
+      "bytes": 8713,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 15538,
+      "seconds": 0.352336
+    },
+    {
+      "path": "Impact Sounds/impactPlate_heavy_002.ogg",
+      "sha256": "b0cab75d1befa32b4cf215d8ee7e1c400a39182e8b105963b8e310f825b198a1",
+      "crc32": "6eb363cf",
+      "bytes": 10188,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 21794,
+      "seconds": 0.494195
+    },
+    {
+      "path": "Impact Sounds/impactPlate_heavy_003.ogg",
+      "sha256": "59775f8979a396c8a793b0a1db206d5bdc651eae808d858e9acaee8ebda5bc6d",
+      "crc32": "bd92c967",
+      "bytes": 8490,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 15283,
+      "seconds": 0.346553
+    },
+    {
+      "path": "Impact Sounds/impactPlate_heavy_004.ogg",
+      "sha256": "e31bfec90630155bcc6af541d1d14ae8202c435c52b42e6b6183fdb6ffb248b0",
+      "crc32": "bbc80b37",
+      "bytes": 11092,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 24655,
+      "seconds": 0.55907
+    },
+    {
+      "path": "Impact Sounds/impactPlate_light_000.ogg",
+      "sha256": "6e797cf8a5bfc52d7ed5eb47c227974c1cf2a674954fec5b539cea7d62c7282c",
+      "crc32": "3f521abd",
+      "bytes": 10474,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23921,
+      "seconds": 0.542426
+    },
+    {
+      "path": "Impact Sounds/impactPlate_light_001.ogg",
+      "sha256": "947915c2eb6ac57ee08fd3a48b297fd108d69abc72076e79882c21cad0eef56e",
+      "crc32": "3a649fed",
+      "bytes": 11730,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 28871,
+      "seconds": 0.654671
+    },
+    {
+      "path": "Impact Sounds/impactPlate_light_002.ogg",
+      "sha256": "8ac5869ea434cf0d364872774efe70b2d666a4f02ba35ddfc1e051d336721be8",
+      "crc32": "b9943645",
+      "bytes": 9932,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 21557,
+      "seconds": 0.488821
+    },
+    {
+      "path": "Impact Sounds/impactPlate_light_003.ogg",
+      "sha256": "dbfb7c1d002576696df3e9a43d6639ee3f342068398b5e7b55bc2389d20508a9",
+      "crc32": "0fac2ca7",
+      "bytes": 10626,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23267,
+      "seconds": 0.527596
+    },
+    {
+      "path": "Impact Sounds/impactPlate_light_004.ogg",
+      "sha256": "9cb33b0c0cce948313f078b60769d2f8e4075472494fc8f8129aa4a23c951897",
+      "crc32": "c54dc0e0",
+      "bytes": 11928,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 28956,
+      "seconds": 0.656599
+    },
+    {
+      "path": "Impact Sounds/impactPlate_medium_000.ogg",
+      "sha256": "b670d30452983369771081319c268475edaaafe782bf4e8d70bd7eef09d8823c",
+      "crc32": "90e3b03e",
+      "bytes": 10921,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 26869,
+      "seconds": 0.609274
+    },
+    {
+      "path": "Impact Sounds/impactPlate_medium_001.ogg",
+      "sha256": "68ba7701b71ef620f498f3038e832157d71ac8db7ad59424545890b250ceb24e",
+      "crc32": "786bf3a3",
+      "bytes": 11491,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 27175,
+      "seconds": 0.616213
+    },
+    {
+      "path": "Impact Sounds/impactPlate_medium_002.ogg",
+      "sha256": "68762e1ed49bb59ae6602fad6ce2ebac61958478ddb2668de9106f010cd4b6b0",
+      "crc32": "ad8465ed",
+      "bytes": 10250,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 22722,
+      "seconds": 0.515238
+    },
+    {
+      "path": "Impact Sounds/impactPlate_medium_003.ogg",
+      "sha256": "964c5fcfb91e7710e2af25c2243c8b7160756b223b0984bacc9eb25bfeea057b",
+      "crc32": "3a8373ac",
+      "bytes": 11616,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 28827,
+      "seconds": 0.653673
+    },
+    {
+      "path": "Impact Sounds/impactPlate_medium_004.ogg",
+      "sha256": "f0e8164081190839caff6c2958361b22780ffba5617f77f2d4ee3a4275b318bf",
+      "crc32": "81ee99b8",
+      "bytes": 10803,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23563,
+      "seconds": 0.534308
+    },
+    {
+      "path": "Impact Sounds/impactPunch_heavy_000.ogg",
+      "sha256": "b33a8f14068aec24ec69ba85e5e87fdc41228975f6a1a3e44a6e7d6fc3d9f8d8",
+      "crc32": "a010478d",
+      "bytes": 11617,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 28622,
+      "seconds": 0.649025
+    },
+    {
+      "path": "Impact Sounds/impactPunch_heavy_001.ogg",
+      "sha256": "f92f5cb6ba4ff2766497292ffd90865654317eeca976f5652e0708dbdcdc0dd9",
+      "crc32": "e2bb3628",
+      "bytes": 10861,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23635,
+      "seconds": 0.535941
+    },
+    {
+      "path": "Impact Sounds/impactPunch_heavy_002.ogg",
+      "sha256": "7993dd4c156b9979ad69f17be5ebe31850b16039a3857f8477141be54dfee1b3",
+      "crc32": "58a2cc9b",
+      "bytes": 9025,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 20175,
+      "seconds": 0.457483
+    },
+    {
+      "path": "Impact Sounds/impactPunch_heavy_003.ogg",
+      "sha256": "4ab53b26f4ea575120dcc1348526c9e0db2afc6af7a442aa0489bdead2ca80b6",
+      "crc32": "6d2ebb1e",
+      "bytes": 10029,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 20895,
+      "seconds": 0.47381
+    },
+    {
+      "path": "Impact Sounds/impactPunch_heavy_004.ogg",
+      "sha256": "f4c0c3eb8ab6517583b8218ed03f28923d1b687379aab4c1d5a6d4c10cf8e500",
+      "crc32": "8105dfc6",
+      "bytes": 10452,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23653,
+      "seconds": 0.536349
+    },
+    {
+      "path": "Impact Sounds/impactPunch_medium_000.ogg",
+      "sha256": "486988aa2d6440ffc4c62a0e8ccf3c23673ba84424bd4723378d451b7255eb5c",
+      "crc32": "8ac25a49",
+      "bytes": 8800,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 18987,
+      "seconds": 0.430544
+    },
+    {
+      "path": "Impact Sounds/impactPunch_medium_001.ogg",
+      "sha256": "e71d23abcc3f10d9d6bc9615b2a431fff70b12333a5fcdd9964457564ace4349",
+      "crc32": "b9250a40",
+      "bytes": 8701,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 17843,
+      "seconds": 0.404603
+    },
+    {
+      "path": "Impact Sounds/impactPunch_medium_002.ogg",
+      "sha256": "6492f9ccbc8d24dcef607bb1b48790b7870961474561f7fe5601e1c73a3018ef",
+      "crc32": "3583641b",
+      "bytes": 10399,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23876,
+      "seconds": 0.541406
+    },
+    {
+      "path": "Impact Sounds/impactPunch_medium_003.ogg",
+      "sha256": "2d7c719c05999e0532f4384e1018e04cd916db715140bf16dee2dff3f820e908",
+      "crc32": "f0d564da",
+      "bytes": 9509,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 20077,
+      "seconds": 0.455261
+    },
+    {
+      "path": "Impact Sounds/impactPunch_medium_004.ogg",
+      "sha256": "4a256878a3afb994ec9a4399336687748e68c7c136872c08c9c797d8c4e2464a",
+      "crc32": "d4655d41",
+      "bytes": 10032,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23943,
+      "seconds": 0.542925
+    },
+    {
+      "path": "Impact Sounds/impactSoft_heavy_000.ogg",
+      "sha256": "49e7ca88743fca974bb8676ea138b751cfd8f9033b5e7af8736c2a215d6edbc1",
+      "crc32": "1438ca06",
+      "bytes": 6570,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 22275,
+      "seconds": 0.505102
+    },
+    {
+      "path": "Impact Sounds/impactSoft_heavy_001.ogg",
+      "sha256": "4d0096364ba9e46119d2ff6df493fdc101bd2e1efae061da5e5f77a53b3fdcb6",
+      "crc32": "18bbf2f7",
+      "bytes": 6689,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 25227,
+      "seconds": 0.572041
+    },
+    {
+      "path": "Impact Sounds/impactSoft_heavy_002.ogg",
+      "sha256": "d130ae541951243d3f6ed963d0057450a445ffe117fbf9a084d34eb1635cb563",
+      "crc32": "82cc7661",
+      "bytes": 6749,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 25239,
+      "seconds": 0.572313
+    },
+    {
+      "path": "Impact Sounds/impactSoft_heavy_003.ogg",
+      "sha256": "d00286a2dc62ee5cb4d42bf56120e7050a855f69e655fc1294410aadd337eba3",
+      "crc32": "387bbcd8",
+      "bytes": 6665,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 23998,
+      "seconds": 0.544172
+    },
+    {
+      "path": "Impact Sounds/impactSoft_heavy_004.ogg",
+      "sha256": "e008f0b6b14f62339c8fe9f9b45cbd6317ba4f66604c4899053b8017020a36f0",
+      "crc32": "fc9908df",
+      "bytes": 6478,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 22092,
+      "seconds": 0.500952
+    },
+    {
+      "path": "Impact Sounds/impactSoft_medium_000.ogg",
+      "sha256": "7d3ba0bb5e60a11b5d3e558c141303dcf494256675fbf753c0d252d2cf0481e3",
+      "crc32": "a2f29d7e",
+      "bytes": 5351,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5204,
+      "seconds": 0.118005
+    },
+    {
+      "path": "Impact Sounds/impactSoft_medium_001.ogg",
+      "sha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+      "crc32": "4267483d",
+      "bytes": 5506,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 8083,
+      "seconds": 0.183288
+    },
+    {
+      "path": "Impact Sounds/impactSoft_medium_002.ogg",
+      "sha256": "5069e3571a77d7f7aae9ef71d0364aa245fb7d64a7c8cc9956f221d03088c089",
+      "crc32": "c0ecd1dd",
+      "bytes": 5358,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5962,
+      "seconds": 0.135193
+    },
+    {
+      "path": "Impact Sounds/impactSoft_medium_003.ogg",
+      "sha256": "5c4a1f35fde7e14046931da7bc3d1b23736541b7190ba107e08a379c4ca43cd6",
+      "crc32": "c7987aae",
+      "bytes": 5392,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6184,
+      "seconds": 0.140227
+    },
+    {
+      "path": "Impact Sounds/impactSoft_medium_004.ogg",
+      "sha256": "b0a4dea90eed47accf50b768beff1166f2f1486fb139e4d025b2427637624bca",
+      "crc32": "0382695b",
+      "bytes": 5438,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6489,
+      "seconds": 0.147143
+    },
+    {
+      "path": "Impact Sounds/impactTin_medium_000.ogg",
+      "sha256": "f4bbee66ca191ec744b84fc07ac9ed2a6fda955d51cfed8360f12b62815d3cbd",
+      "crc32": "e9a329cd",
+      "bytes": 6509,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 6999,
+      "seconds": 0.158707
+    },
+    {
+      "path": "Impact Sounds/impactTin_medium_001.ogg",
+      "sha256": "84253095543c094d83cd749f42ecfbc96e356b60385f18a192c18eafb25b3cc6",
+      "crc32": "95b50ad5",
+      "bytes": 6603,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 7687,
+      "seconds": 0.174308
+    },
+    {
+      "path": "Impact Sounds/impactTin_medium_002.ogg",
+      "sha256": "c1d2c4f9910d4529581ae56a9a9a01454c4619fbb7d6da7616221d8ec58cc0c4",
+      "crc32": "50e32fea",
+      "bytes": 6156,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 5900,
+      "seconds": 0.133787
+    },
+    {
+      "path": "Impact Sounds/impactTin_medium_003.ogg",
+      "sha256": "0d18737d93ba7aa0669f751094cbc1671bbebac4fe207783922938ce75e24334",
+      "crc32": "0fbdf70d",
+      "bytes": 6541,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 9462,
+      "seconds": 0.214558
+    },
+    {
+      "path": "Impact Sounds/impactTin_medium_004.ogg",
+      "sha256": "fd53e24efec3d5c1cee5a46fee70f97efd4bd01e53ac5d9b5f3b6719dfe9f5aa",
+      "crc32": "3a79a41b",
+      "bytes": 6362,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 7874,
+      "seconds": 0.178549
+    },
+    {
+      "path": "Impact Sounds/impactWood_heavy_000.ogg",
+      "sha256": "15ff82332f342c30e469215539e1cc57e11b221aa2cf7e11e811d313a9927f3d",
+      "crc32": "c1ab837b",
+      "bytes": 6233,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13805,
+      "seconds": 0.313039
+    },
+    {
+      "path": "Impact Sounds/impactWood_heavy_001.ogg",
+      "sha256": "f1b07a53ac10c615fff9ba470511fdeb722b5902e1a8520759fc20ad6f546015",
+      "crc32": "5664e7c6",
+      "bytes": 6239,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13805,
+      "seconds": 0.313039
+    },
+    {
+      "path": "Impact Sounds/impactWood_heavy_002.ogg",
+      "sha256": "ce1e06f2a05f2634c645cb72f6a1623e64bc2d92be34917430a61031fb6597d4",
+      "crc32": "31c3a7c9",
+      "bytes": 6146,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13805,
+      "seconds": 0.313039
+    },
+    {
+      "path": "Impact Sounds/impactWood_heavy_003.ogg",
+      "sha256": "af07511902b309b3f6d8f0e1fafbe93869127fb88099ebdc0aa6a00a98dc3cb0",
+      "crc32": "c695128a",
+      "bytes": 6181,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13805,
+      "seconds": 0.313039
+    },
+    {
+      "path": "Impact Sounds/impactWood_heavy_004.ogg",
+      "sha256": "2c647ae6bd29c72ae2523f7e16e325d8d331b75cc99ab4f637c48a0e11c34677",
+      "crc32": "0e4bd174",
+      "bytes": 6253,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13805,
+      "seconds": 0.313039
+    },
+    {
+      "path": "Impact Sounds/impactWood_light_000.ogg",
+      "sha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+      "crc32": "8b5fbd5d",
+      "bytes": 6343,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11713,
+      "seconds": 0.265601
+    },
+    {
+      "path": "Impact Sounds/impactWood_light_001.ogg",
+      "sha256": "4b76bf3ccc8e60d19188f3165b778a7817786faa6887c55d9049bcbeef3b425f",
+      "crc32": "32bafe1a",
+      "bytes": 6373,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11713,
+      "seconds": 0.265601
+    },
+    {
+      "path": "Impact Sounds/impactWood_light_002.ogg",
+      "sha256": "b183cf7a5bd783817e0e4b82af34ac6658fa1927049089dadc8b15c2ecc771dc",
+      "crc32": "d5ef20ce",
+      "bytes": 6366,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11713,
+      "seconds": 0.265601
+    },
+    {
+      "path": "Impact Sounds/impactWood_light_003.ogg",
+      "sha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004",
+      "crc32": "2adffd21",
+      "bytes": 6381,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11713,
+      "seconds": 0.265601
+    },
+    {
+      "path": "Impact Sounds/impactWood_light_004.ogg",
+      "sha256": "e10009f67ddaeb3a59a3e1129cfc1615d84ba60ab578eae07e7092ac223f099c",
+      "crc32": "20461062",
+      "bytes": 6395,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 11713,
+      "seconds": 0.265601
+    },
+    {
+      "path": "Impact Sounds/impactWood_medium_000.ogg",
+      "sha256": "1723a9fd25103ed41af06054814e84e65f4a772bac86ab2dc927da93d9592ff5",
+      "crc32": "cf31b15c",
+      "bytes": 6575,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 14671,
+      "seconds": 0.332676
+    },
+    {
+      "path": "Impact Sounds/impactWood_medium_001.ogg",
+      "sha256": "15271dbe8e2872dbb0ff1aeb7b12b2d2b92b7c1951c88532b9ab9158c36dfc73",
+      "crc32": "18d2071b",
+      "bytes": 6555,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 14671,
+      "seconds": 0.332676
+    },
+    {
+      "path": "Impact Sounds/impactWood_medium_002.ogg",
+      "sha256": "3f3f1917428b828f733a963167833c707bf88296ff158e1559c57c5cb813d799",
+      "crc32": "f175fd1f",
+      "bytes": 6607,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 14671,
+      "seconds": 0.332676
+    },
+    {
+      "path": "Impact Sounds/impactWood_medium_003.ogg",
+      "sha256": "635c37cfcd854b187d643d450ff0397798dcc29ae94da32192b814fae6bd854c",
+      "crc32": "5b98d13b",
+      "bytes": 6598,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 14671,
+      "seconds": 0.332676
+    },
+    {
+      "path": "Impact Sounds/impactWood_medium_004.ogg",
+      "sha256": "7ba48f2f99c91c71be420841a91f1e69c0cbc4fe887fcd7213144d67bb87b13a",
+      "crc32": "92545090",
+      "bytes": 6481,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 14671,
+      "seconds": 0.332676
+    },
+    {
+      "path": "RPG Audio/beltHandle1.ogg",
+      "sha256": "2ef665bd8b65dbe669f4560be38a6d8f04a162e618b15a49e3e71b58e558aab0",
+      "crc32": "a29e92a6",
+      "bytes": 10820,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 13282,
+      "seconds": 0.276708
+    },
+    {
+      "path": "RPG Audio/beltHandle2.ogg",
+      "sha256": "f3b692d5c83263c25bce779805b212dbab515d18a603c695fc6a1e8650cf5366",
+      "crc32": "5c40203b",
+      "bytes": 15410,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 22875,
+      "seconds": 0.476562
+    },
+    {
+      "path": "RPG Audio/bookClose.ogg",
+      "sha256": "81e976532565f4372abd14e83d2684195fa548d0a28d345de221e56052454f32",
+      "crc32": "c7755a94",
+      "bytes": 9292,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 11069,
+      "seconds": 0.230604
+    },
+    {
+      "path": "RPG Audio/bookFlip1.ogg",
+      "sha256": "fa81ac2fedc8c641661b87e349630a36c9800e795e0c800e029214efdbe26a7d",
+      "crc32": "feb945fd",
+      "bytes": 18248,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 36895,
+      "seconds": 0.768646
+    },
+    {
+      "path": "RPG Audio/bookFlip2.ogg",
+      "sha256": "3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c",
+      "crc32": "15b1efc9",
+      "bytes": 12393,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 20661,
+      "seconds": 0.430437
+    },
+    {
+      "path": "RPG Audio/bookFlip3.ogg",
+      "sha256": "c85db5dceb3f1df073e960630277eaa88a5afda0477c1ddd68dad707621767be",
+      "crc32": "a0040bc2",
+      "bytes": 9077,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 11069,
+      "seconds": 0.230604
+    },
+    {
+      "path": "RPG Audio/bookOpen.ogg",
+      "sha256": "953390534377222bee89ac8cd9e60a58fdc037c71a4d7c18c43cd647c7f34ba8",
+      "crc32": "a68c295f",
+      "bytes": 8273,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 7379,
+      "seconds": 0.153729
+    },
+    {
+      "path": "RPG Audio/bookPlace1.ogg",
+      "sha256": "26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977",
+      "crc32": "3ec6c90a",
+      "bytes": 9901,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 13282,
+      "seconds": 0.276708
+    },
+    {
+      "path": "RPG Audio/bookPlace2.ogg",
+      "sha256": "831874e8fd142d4d0a03ff009f1f83966338a7878c0f6f38c613ae5b80dd731e",
+      "crc32": "32352795",
+      "bytes": 11185,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 16972,
+      "seconds": 0.353583
+    },
+    {
+      "path": "RPG Audio/bookPlace3.ogg",
+      "sha256": "b1afa711e1cabfe5b2c56e20e20e0f9d82142d067727447fa992ddc43dbdb06e",
+      "crc32": "9beee6a4",
+      "bytes": 9570,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 12544,
+      "seconds": 0.261333
+    },
+    {
+      "path": "RPG Audio/chop.ogg",
+      "sha256": "d00c2b3c9fff07e376145c8c8c45c90e5084ec192f6ce0387db233f7b86f1486",
+      "crc32": "41dc6787",
+      "bytes": 9370,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 11532,
+      "seconds": 0.24025
+    },
+    {
+      "path": "RPG Audio/cloth1.ogg",
+      "sha256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d",
+      "crc32": "ef746d46",
+      "bytes": 16508,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 31730,
+      "seconds": 0.661042
+    },
+    {
+      "path": "RPG Audio/cloth2.ogg",
+      "sha256": "8a7451193c38bc05483aec25dd193e163a15d44cf7fff04ac7912573231b0201",
+      "crc32": "c9cf4028",
+      "bytes": 11787,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 19923,
+      "seconds": 0.415063
+    },
+    {
+      "path": "RPG Audio/cloth3.ogg",
+      "sha256": "a48632d17a4f1416541d261a32a31612e01267144c407fa3ecab3ff410f0085b",
+      "crc32": "b08069c3",
+      "bytes": 12432,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 22875,
+      "seconds": 0.476562
+    },
+    {
+      "path": "RPG Audio/cloth4.ogg",
+      "sha256": "e7ab9a6c4466dea874196c61f59bf1da05cfe58748f42fadd695d441a154a99b",
+      "crc32": "eaf8eda1",
+      "bytes": 11043,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 18448,
+      "seconds": 0.384333
+    },
+    {
+      "path": "RPG Audio/clothBelt.ogg",
+      "sha256": "f29560a2aea95bbfeb643e1e8f56ec2b6f7e32f32ce4e140645a36db81de3253",
+      "crc32": "09d21548",
+      "bytes": 21491,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 34681,
+      "seconds": 0.722521
+    },
+    {
+      "path": "RPG Audio/clothBelt2.ogg",
+      "sha256": "d545b1d9f20e6188140aaf551a96f1e82fe0d15f7ca066fac8b065e1231e0038",
+      "crc32": "1e0a342b",
+      "bytes": 20013,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 36158,
+      "seconds": 0.753292
+    },
+    {
+      "path": "RPG Audio/creak1.ogg",
+      "sha256": "8a346186fd297254248cab8e8117060a52a5cf2a84f603153a762108550ea95e",
+      "crc32": "0c1a3325",
+      "bytes": 15761,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 31730,
+      "seconds": 0.661042
+    },
+    {
+      "path": "RPG Audio/creak2.ogg",
+      "sha256": "8a990afdc03aebb91d528f5385e2f95582dbfa8e2c12c71098ab01be9142294a",
+      "crc32": "10540683",
+      "bytes": 19012,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 39847,
+      "seconds": 0.830146
+    },
+    {
+      "path": "RPG Audio/creak3.ogg",
+      "sha256": "f9638787f95004b9d2d06f8eff8e99d4e594c21b51947daf562856fbcec905d1",
+      "crc32": "7bfbf3aa",
+      "bytes": 10408,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 16234,
+      "seconds": 0.338208
+    },
+    {
+      "path": "RPG Audio/doorClose_1.ogg",
+      "sha256": "834d29c60a8a8bfb50b158cdb6b7dfa8f02812a408a1ee9703d038dfab0b1aeb",
+      "crc32": "30771e5f",
+      "bytes": 18564,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 32402,
+      "seconds": 0.675042
+    },
+    {
+      "path": "RPG Audio/doorClose_2.ogg",
+      "sha256": "4aa4fe79836c53cd6d0cb0b22ddc33b9901429463ae1bb75131f072683f63f21",
+      "crc32": "5e42946b",
+      "bytes": 17598,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 29399,
+      "seconds": 0.612479
+    },
+    {
+      "path": "RPG Audio/doorClose_3.ogg",
+      "sha256": "d0a2540e5e1639bc2fbeef34e76f28e9f9cb8a151736a0ac4c13859994328d0e",
+      "crc32": "6a8f15ea",
+      "bytes": 20889,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 34269,
+      "seconds": 0.713938
+    },
+    {
+      "path": "RPG Audio/doorClose_4.ogg",
+      "sha256": "fd21c0e7a9d0317375d2561590f0770dd3380ee35507d064862cb44d6f71595b",
+      "crc32": "c4f22b9a",
+      "bytes": 16902,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 28962,
+      "seconds": 0.603375
+    },
+    {
+      "path": "RPG Audio/doorOpen_1.ogg",
+      "sha256": "4ab93bab96522d8eb109ff96dc57cb6765deb02448fe14c10472084be5bb2a0b",
+      "crc32": "afeb8438",
+      "bytes": 22848,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 44110,
+      "seconds": 0.918958
+    },
+    {
+      "path": "RPG Audio/doorOpen_2.ogg",
+      "sha256": "68962fb0458c9bac59dec3adefa9849703c7c89d34712de03dd0075d095e79e9",
+      "crc32": "be9d7869",
+      "bytes": 30280,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 67839,
+      "seconds": 1.413312
+    },
+    {
+      "path": "RPG Audio/drawKnife1.ogg",
+      "sha256": "276403e72c3b71c47bc24db3083970c23f8e5551ffa78f436f83483c56f3f0bb",
+      "crc32": "bf0946f9",
+      "bytes": 11134,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 19186,
+      "seconds": 0.399708
+    },
+    {
+      "path": "RPG Audio/drawKnife2.ogg",
+      "sha256": "d5df6a4130cbb016f97b4883769a418917b9629cb4c21717030b186e0c73281a",
+      "crc32": "abfc3fcd",
+      "bytes": 12395,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 21400,
+      "seconds": 0.445833
+    },
+    {
+      "path": "RPG Audio/drawKnife3.ogg",
+      "sha256": "a11ae62fb1a628425769d11a9de394980ad8909c31f4c9a4316f226963e21caf",
+      "crc32": "f49ce5e2",
+      "bytes": 12726,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 22875,
+      "seconds": 0.476562
+    },
+    {
+      "path": "RPG Audio/dropLeather.ogg",
+      "sha256": "097e1d3b74949b0145fda0519d40b7e0773ab82ec4858727f95be830927e1a45",
+      "crc32": "3c3a90b0",
+      "bytes": 11695,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 19924,
+      "seconds": 0.415083
+    },
+    {
+      "path": "RPG Audio/footstep00.ogg",
+      "sha256": "6fe61ef1fc3bcf0e253bf2eb64759db6cb69e2fe452f4d88cc597ecf78a3d601",
+      "crc32": "68fd5ddf",
+      "bytes": 9475,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 11945,
+      "seconds": 0.248854
+    },
+    {
+      "path": "RPG Audio/footstep01.ogg",
+      "sha256": "313472dba31fd0c855376069fa368bb5a198c27251cc8398ef464578b7047a4c",
+      "crc32": "4cb37c71",
+      "bytes": 9900,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 13559,
+      "seconds": 0.282479
+    },
+    {
+      "path": "RPG Audio/footstep02.ogg",
+      "sha256": "2d9575b7dead6e1217ca113991fc5229e9b6d998ea0726ebbb277e7398ab888f",
+      "crc32": "e822f2cc",
+      "bytes": 9528,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 11623,
+      "seconds": 0.242146
+    },
+    {
+      "path": "RPG Audio/footstep03.ogg",
+      "sha256": "a86756b9af9f370455ab47844239bb07fd1bee7a113068c91f0fcd9b72703fae",
+      "crc32": "a388c393",
+      "bytes": 10559,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 12913,
+      "seconds": 0.269021
+    },
+    {
+      "path": "RPG Audio/footstep04.ogg",
+      "sha256": "fd264d72a7cd622b82abde202f4ed09fa7de95d34c36473ee938ce66cdf39830",
+      "crc32": "74319b7e",
+      "bytes": 11303,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 15496,
+      "seconds": 0.322833
+    },
+    {
+      "path": "RPG Audio/footstep05.ogg",
+      "sha256": "817957e1f95d97fd36870064c41673895575cde17bccb245f50364c86ed10198",
+      "crc32": "50b62430",
+      "bytes": 10288,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 13237,
+      "seconds": 0.275771
+    },
+    {
+      "path": "RPG Audio/footstep06.ogg",
+      "sha256": "6cabfe7ae95d227a84066c6e17014ac31cc7c89b14ef51d7877e98352d4a64fb",
+      "crc32": "b0258517",
+      "bytes": 9885,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 11622,
+      "seconds": 0.242125
+    },
+    {
+      "path": "RPG Audio/footstep07.ogg",
+      "sha256": "42924cdbf998d5b3db180a339fd74afc94c570d594a536687e337ef1bdfdb346",
+      "crc32": "aee29d99",
+      "bytes": 10264,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 12268,
+      "seconds": 0.255583
+    },
+    {
+      "path": "RPG Audio/footstep08.ogg",
+      "sha256": "668f14dc1254d0d0f33025e9c7dbcdf2c2f00462ed0e07fb8f099c1d711c1337",
+      "crc32": "6064713d",
+      "bytes": 9242,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 12268,
+      "seconds": 0.255583
+    },
+    {
+      "path": "RPG Audio/footstep09.ogg",
+      "sha256": "9324ebb9b2c5bcd078dcb523c6518d38a9f34081069d511602c2efb14ce06ce2",
+      "crc32": "1a9347cb",
+      "bytes": 9356,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 10331,
+      "seconds": 0.215229
+    },
+    {
+      "path": "RPG Audio/handleCoins.ogg",
+      "sha256": "8a91f969e932df709df80ee124d86a51389eed9b67f22e5e716bc2bbf60d8dab",
+      "crc32": "48c09b01",
+      "bytes": 25394,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 40585,
+      "seconds": 0.845521
+    },
+    {
+      "path": "RPG Audio/handleCoins2.ogg",
+      "sha256": "4b857968d64f9ac9336a10ffac6694d7547e1f01566ad6857b30bc8db3ee6c32",
+      "crc32": "de86f16c",
+      "bytes": 13094,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 16234,
+      "seconds": 0.338208
+    },
+    {
+      "path": "RPG Audio/handleSmallLeather.ogg",
+      "sha256": "ae3cbf695aa0a8b98b5a80a835be5a3ccbd5446a24db2235cd4c3cd6fc92ed96",
+      "crc32": "23c41b52",
+      "bytes": 10492,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 16234,
+      "seconds": 0.338208
+    },
+    {
+      "path": "RPG Audio/handleSmallLeather2.ogg",
+      "sha256": "a66f6db5918ad016c28a9f2768f127a7f39b5fa04481e5a3b4e78ebe2a1c282d",
+      "crc32": "2cdb08a9",
+      "bytes": 10028,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 14759,
+      "seconds": 0.307479
+    },
+    {
+      "path": "RPG Audio/knifeSlice.ogg",
+      "sha256": "4cd96dc630bed9840c15f1dd2306da2cc56a4da26a5d3f1a03c5a7265ac5e54f",
+      "crc32": "59907c0c",
+      "bytes": 15532,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 28778,
+      "seconds": 0.599542
+    },
+    {
+      "path": "RPG Audio/knifeSlice2.ogg",
+      "sha256": "6c2064d0ef988d1ec3d56868e823ea8823a5cac00f2742560052633529407def",
+      "crc32": "1f6596a1",
+      "bytes": 15099,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 27302,
+      "seconds": 0.568792
+    },
+    {
+      "path": "RPG Audio/metalClick.ogg",
+      "sha256": "9851a69d0c613e13bceef08060ecc4148f098ef487927cbebe270d642398a3b3",
+      "crc32": "bfef0402",
+      "bytes": 13615,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 21400,
+      "seconds": 0.445833
+    },
+    {
+      "path": "RPG Audio/metalLatch.ogg",
+      "sha256": "ba9ba60b172b3ebc131a940f25793cd2e207aca7af73dc80d637277f060f1708",
+      "crc32": "9751c62d",
+      "bytes": 10208,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 12544,
+      "seconds": 0.261333
+    },
+    {
+      "path": "RPG Audio/metalPot1.ogg",
+      "sha256": "159def979e8e386c2c539f5e99cc30a080eb2dcb6c911fa2e4ccc0785b2522fd",
+      "crc32": "fe0f5623",
+      "bytes": 31619,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 70102,
+      "seconds": 1.460458
+    },
+    {
+      "path": "RPG Audio/metalPot2.ogg",
+      "sha256": "8e1f820d217d380fde10e969d109db34303e3f4d11c3951926eddef813d04ae2",
+      "crc32": "c08f5d27",
+      "bytes": 22471,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 45013,
+      "seconds": 0.937771
+    },
+    {
+      "path": "RPG Audio/metalPot3.ogg",
+      "sha256": "d306e5b848f6843332d0ca19f8f7dfe5796aeb56d8273902b085df463273f1dc",
+      "crc32": "f635c57c",
+      "bytes": 23142,
+      "rate": 48000,
+      "channels": 2,
+      "frames": 43536,
+      "seconds": 0.907
+    },
+    {
+      "path": "Sci-fi Sounds/computerNoise_000.ogg",
+      "sha256": "1527944e16eb14b48ee03fe3e7ce6aae94262833a4e1f83928d451a7414fe4e1",
+      "crc32": "db1c440f",
+      "bytes": 119024,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/computerNoise_001.ogg",
+      "sha256": "29b4842f6d8c0ba2b0cb00bfaff3b852b492bb43197a82e697917aacbe106757",
+      "crc32": "68156d8b",
+      "bytes": 120178,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/computerNoise_002.ogg",
+      "sha256": "6ae9bb261c6536d1699972da0cdbf6e0762cf7e9b925adb64a06ff375255cb71",
+      "crc32": "a02a41a0",
+      "bytes": 130861,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/computerNoise_003.ogg",
+      "sha256": "5b1b73bbe6e6ad1b1d39422f640f1bbee3376e8e18916f9305b04b9d143f5cf3",
+      "crc32": "99c9f684",
+      "bytes": 123515,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/doorClose_000.ogg",
+      "sha256": "c9134651ebbd7c016f90393aee495ff8120bd343bb7569b689a7506987ebd6c2",
+      "crc32": "dddd353b",
+      "bytes": 20369,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23444,
+      "seconds": 0.53161
+    },
+    {
+      "path": "Sci-fi Sounds/doorClose_001.ogg",
+      "sha256": "2153e83ff9880c78f9539aa5dcce80fc9e3b39c6fa0f8dec9325ec6d7ea2c9d5",
+      "crc32": "a7c879c4",
+      "bytes": 21561,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23311,
+      "seconds": 0.528594
+    },
+    {
+      "path": "Sci-fi Sounds/doorClose_002.ogg",
+      "sha256": "01c7d15e90ae1b218812597d04c20e3df872367ebf22cd99d66dddd5fdb542a4",
+      "crc32": "0f839fc3",
+      "bytes": 20530,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23487,
+      "seconds": 0.532585
+    },
+    {
+      "path": "Sci-fi Sounds/doorOpen_000.ogg",
+      "sha256": "5b7e07eccd4413ad9ef3720c2d14f9cc699f4c50111e9b2f48bd60e6f1a164c3",
+      "crc32": "df82cdd7",
+      "bytes": 19616,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23444,
+      "seconds": 0.53161
+    },
+    {
+      "path": "Sci-fi Sounds/doorOpen_001.ogg",
+      "sha256": "8c204ca94eb722d3af95f29221f4551938ca3c217fda32c14dabe2cf6a9c782b",
+      "crc32": "0cea7397",
+      "bytes": 21442,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23311,
+      "seconds": 0.528594
+    },
+    {
+      "path": "Sci-fi Sounds/doorOpen_002.ogg",
+      "sha256": "84473b70b0b2f69bd325fffee5790f030ff6597d178efddc7e4c201933a6c6c1",
+      "crc32": "f22a106d",
+      "bytes": 19864,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 23487,
+      "seconds": 0.532585
+    },
+    {
+      "path": "Sci-fi Sounds/engineCircular_000.ogg",
+      "sha256": "8ab85f9fa85e9e692287f98acb36b9ac3ba15313b007c039055e286b736f4e3a",
+      "crc32": "0143f7d8",
+      "bytes": 177470,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/engineCircular_001.ogg",
+      "sha256": "e1df3a942842a24f7c4056db3177e8008edd73d4f3985fd95f55362bc85058bc",
+      "crc32": "5fe7fbe9",
+      "bytes": 199100,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/engineCircular_002.ogg",
+      "sha256": "5f364bd42269e111df1d421fa2b45f0b2f0cc99a873ceae2d55b34898ad0d779",
+      "crc32": "30fa8d0f",
+      "bytes": 188542,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/engineCircular_003.ogg",
+      "sha256": "f592ec53043887cf5aeec60d545372da3b4459fba3f634265ee9d5251a4edf4e",
+      "crc32": "e6ac2a8e",
+      "bytes": 184193,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/engineCircular_004.ogg",
+      "sha256": "ce286b2d637b0d71c230f0f12bc95c1d2a8cf0419aa13e66fcdde1f9096acae7",
+      "crc32": "ba56f6aa",
+      "bytes": 180870,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/explosionCrunch_000.ogg",
+      "sha256": "4b597d658d0ae101f0a030fbeea5fc3a4292ab85f017470a8254a8e7959cbd69",
+      "crc32": "8d4576d5",
+      "bytes": 28274,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 34286,
+      "seconds": 0.77746
+    },
+    {
+      "path": "Sci-fi Sounds/explosionCrunch_001.ogg",
+      "sha256": "fdd04d6f0032d4d57c134ad37f3587d2d00e58c9572715275bd8cf4f43593576",
+      "crc32": "5d782bad",
+      "bytes": 47916,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 59834,
+      "seconds": 1.35678
+    },
+    {
+      "path": "Sci-fi Sounds/explosionCrunch_002.ogg",
+      "sha256": "be2b8ddc62e4a24c91e2e77793de98549ce216faf2f323a917e7d6f34321ff97",
+      "crc32": "c98b1831",
+      "bytes": 47907,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 55379,
+      "seconds": 1.25576
+    },
+    {
+      "path": "Sci-fi Sounds/explosionCrunch_003.ogg",
+      "sha256": "8c7197bb3a1c504690319c3abe0e62a5423ee246dd70caab57963d0b7aa8144f",
+      "crc32": "6201a55b",
+      "bytes": 54824,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 68505,
+      "seconds": 1.553401
+    },
+    {
+      "path": "Sci-fi Sounds/explosionCrunch_004.ogg",
+      "sha256": "9c3a1c73cadf0de5d5a578b31a264f20b1ac7cb6ec9bbd34a203f58402ea5390",
+      "crc32": "6c1cd374",
+      "bytes": 79250,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 87324,
+      "seconds": 1.980136
+    },
+    {
+      "path": "Sci-fi Sounds/forceField_000.ogg",
+      "sha256": "c2916f2a062c8ddd1aca2826d134fe90847037db31342726ffb0f9097afe339c",
+      "crc32": "bb9501f0",
+      "bytes": 25672,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42072,
+      "seconds": 0.954014
+    },
+    {
+      "path": "Sci-fi Sounds/forceField_001.ogg",
+      "sha256": "5574e69dd04e5f59322c5ddffde5978f077b09170ae5e29cec0bd9901828cd90",
+      "crc32": "c85d2685",
+      "bytes": 28947,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42046,
+      "seconds": 0.953424
+    },
+    {
+      "path": "Sci-fi Sounds/forceField_002.ogg",
+      "sha256": "051b0eafc479695af4ca3607d41fd4be41bae7c21f4f9508d004722b09f1bd63",
+      "crc32": "350e52a7",
+      "bytes": 27647,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42119,
+      "seconds": 0.955079
+    },
+    {
+      "path": "Sci-fi Sounds/forceField_003.ogg",
+      "sha256": "15e3fe971ffd3415e5ab641d3a4d043fb31f6712b0956315b524ba29c3889cda",
+      "crc32": "c0543688",
+      "bytes": 23938,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42157,
+      "seconds": 0.955941
+    },
+    {
+      "path": "Sci-fi Sounds/forceField_004.ogg",
+      "sha256": "05609bb296cbc287ae95ac8924c89809d69c89d7bb357cc6a117ec1b1ef65e09",
+      "crc32": "7bf206e1",
+      "bytes": 26885,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42091,
+      "seconds": 0.954444
+    },
+    {
+      "path": "Sci-fi Sounds/impactMetal_000.ogg",
+      "sha256": "956c6612a256aa1a67a2327fffe2454f6b1d82e4c1c2be28fd66916335d5b1d6",
+      "crc32": "248b55b8",
+      "bytes": 15491,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 27999,
+      "seconds": 0.634898
+    },
+    {
+      "path": "Sci-fi Sounds/impactMetal_001.ogg",
+      "sha256": "4a2b76f20052819c6ace57cc5ba55ec58deffcf74e3ed30694d619c582cc8e8e",
+      "crc32": "c4c649a4",
+      "bytes": 15305,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 30322,
+      "seconds": 0.687574
+    },
+    {
+      "path": "Sci-fi Sounds/impactMetal_002.ogg",
+      "sha256": "0c1bb4db8a4d48b2b8c2e65a175d9056b845f1063837599995d81be1c5957d2c",
+      "crc32": "867c1309",
+      "bytes": 12708,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 20776,
+      "seconds": 0.471111
+    },
+    {
+      "path": "Sci-fi Sounds/impactMetal_003.ogg",
+      "sha256": "ef29c3943ee701616f65e3d596c13eb3ff6b11ca5b3ac01e7bc923366a5c6f76",
+      "crc32": "28efec3b",
+      "bytes": 17303,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 34256,
+      "seconds": 0.77678
+    },
+    {
+      "path": "Sci-fi Sounds/impactMetal_004.ogg",
+      "sha256": "0032710d1fc88c217946cd54492f275eb4363bb8025a4bc1b7ce08df7b3c60de",
+      "crc32": "2d536cdc",
+      "bytes": 11290,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 17178,
+      "seconds": 0.389524
+    },
+    {
+      "path": "Sci-fi Sounds/laserLarge_000.ogg",
+      "sha256": "a56d95794cd732d6c2d66ce488c14cf557fe526c282897c9a77675c2bd9b77e6",
+      "crc32": "bafd7476",
+      "bytes": 25566,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 29840,
+      "seconds": 0.676644
+    },
+    {
+      "path": "Sci-fi Sounds/laserLarge_001.ogg",
+      "sha256": "e678aca631495b7dfef4ac625f0349875ccac81a60f538d530e072241af3e4bd",
+      "crc32": "b4710773",
+      "bytes": 26220,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 31796,
+      "seconds": 0.720998
+    },
+    {
+      "path": "Sci-fi Sounds/laserLarge_002.ogg",
+      "sha256": "e5e0b6ccc4d5720c8174a3e5b7cc6f9be3057352a89cbb2e99a00efc6fe5cc11",
+      "crc32": "3f3b5353",
+      "bytes": 27440,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 32792,
+      "seconds": 0.743583
+    },
+    {
+      "path": "Sci-fi Sounds/laserLarge_003.ogg",
+      "sha256": "3c7b3c9d856ee31fa1b92d29322f6ee472446627381595baeaba2af35c07135f",
+      "crc32": "aa7fe084",
+      "bytes": 26104,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 31566,
+      "seconds": 0.715782
+    },
+    {
+      "path": "Sci-fi Sounds/laserLarge_004.ogg",
+      "sha256": "86c749483b40e1bba9bfea6a04e884d479e5481e52efb6f113341141de516b3b",
+      "crc32": "56108a4d",
+      "bytes": 26283,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 30570,
+      "seconds": 0.693197
+    },
+    {
+      "path": "Sci-fi Sounds/laserRetro_000.ogg",
+      "sha256": "2a203a007d24cc7e607eb8bec1d86bedba7f551911217ce2c4c1f31393aed32c",
+      "crc32": "2915ff64",
+      "bytes": 12588,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 10382,
+      "seconds": 0.23542
+    },
+    {
+      "path": "Sci-fi Sounds/laserRetro_001.ogg",
+      "sha256": "a0a99efaa755594982d5dfebf3d9cecaed5249bdf1f0de29cf26ca9ea24c191a",
+      "crc32": "18e610bd",
+      "bytes": 12732,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 10386,
+      "seconds": 0.23551
+    },
+    {
+      "path": "Sci-fi Sounds/laserRetro_002.ogg",
+      "sha256": "df6112dc4eba5444bc28a1c8b80f6ce942bb2696beb466ac8e736b2ebf3e15b9",
+      "crc32": "94e1b22b",
+      "bytes": 13130,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 11248,
+      "seconds": 0.255057
+    },
+    {
+      "path": "Sci-fi Sounds/laserRetro_003.ogg",
+      "sha256": "4442b847419f5f203ef8ba16f19957124884da176c843d68d48a22e9cd022796",
+      "crc32": "402d1334",
+      "bytes": 14271,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 11236,
+      "seconds": 0.254785
+    },
+    {
+      "path": "Sci-fi Sounds/laserRetro_004.ogg",
+      "sha256": "e42c226741e73fa6f3a501835dcca8c6d51105ee039f5d0ee29e0a3e5450a635",
+      "crc32": "34e11617",
+      "bytes": 12701,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 12288,
+      "seconds": 0.278639
+    },
+    {
+      "path": "Sci-fi Sounds/laserSmall_000.ogg",
+      "sha256": "72b589eadd41781257ac859e4f4d030222e623390e4a1a83f6d05329a6e026f1",
+      "crc32": "8eeb988a",
+      "bytes": 7286,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 10549,
+      "seconds": 0.239206
+    },
+    {
+      "path": "Sci-fi Sounds/laserSmall_001.ogg",
+      "sha256": "ab87913aba9790a0c5fa173d086267ba521ad522fcad2252271db49988313cf5",
+      "crc32": "5e712f37",
+      "bytes": 7448,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 10908,
+      "seconds": 0.247347
+    },
+    {
+      "path": "Sci-fi Sounds/laserSmall_002.ogg",
+      "sha256": "e70139466c3e801358c9041ee17db7ff82c0e9a9cdf44647ad0ea6b9f8458f63",
+      "crc32": "bd6f79c5",
+      "bytes": 8973,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 15182,
+      "seconds": 0.344263
+    },
+    {
+      "path": "Sci-fi Sounds/laserSmall_003.ogg",
+      "sha256": "cfa4391ca280933f567ce81c646b16f7cb2a090866eae674159a20f07641833c",
+      "crc32": "4b876dc6",
+      "bytes": 8179,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 13246,
+      "seconds": 0.300363
+    },
+    {
+      "path": "Sci-fi Sounds/laserSmall_004.ogg",
+      "sha256": "a464e34436f3c2a09f0e3a03dc0658a9036148062bbf293722007df4cfd8ff08",
+      "crc32": "f8353b88",
+      "bytes": 8632,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 18272,
+      "seconds": 0.414331
+    },
+    {
+      "path": "Sci-fi Sounds/lowFrequency_explosion_000.ogg",
+      "sha256": "3cb48d86dab63140cfb9aaeea4d4a6846abaca5831d157d8adbec0490da26343",
+      "crc32": "1f9c7561",
+      "bytes": 14317,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 88202,
+      "seconds": 2.000045
+    },
+    {
+      "path": "Sci-fi Sounds/lowFrequency_explosion_001.ogg",
+      "sha256": "cdda50600a4928f2f1b8371224d53c171ac799c1cf2c30b11999508985250b3b",
+      "crc32": "90f05d44",
+      "bytes": 9408,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 44102,
+      "seconds": 1.000045
+    },
+    {
+      "path": "Sci-fi Sounds/slime_000.ogg",
+      "sha256": "480ee82b690136ea9db6966a3c3033356b8274752795c4e37afd6b6defcfacff",
+      "crc32": "9a395ff0",
+      "bytes": 20870,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 22050,
+      "seconds": 0.5
+    },
+    {
+      "path": "Sci-fi Sounds/slime_001.ogg",
+      "sha256": "822ca475d71e18ef6bba707dbe6bff2bd493d3457b2552f7473d23022c1257ca",
+      "crc32": "8f1da610",
+      "bytes": 159177,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 207704,
+      "seconds": 4.709841
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLarge_000.ogg",
+      "sha256": "885aeda16116b715be5e8fd03d0d77959761015e1ca5823fd3b53d4fd965107f",
+      "crc32": "8c2a75b9",
+      "bytes": 189900,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLarge_001.ogg",
+      "sha256": "fcf4aec5587aa29cdb82fd24801ebd37accd57d61eb67683de8c48cb73ba899e",
+      "crc32": "0d559fcb",
+      "bytes": 212818,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLarge_002.ogg",
+      "sha256": "dc1a5c00a93d24bd5fd1d3cfca70483054e7c025b40d255980309544428084de",
+      "crc32": "baa9224d",
+      "bytes": 214424,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLarge_003.ogg",
+      "sha256": "c1e6542f9ad0839083072d9b2d4d77208b9ceb60e5f3fd9873047de7f0c57a83",
+      "crc32": "3908c445",
+      "bytes": 214580,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLarge_004.ogg",
+      "sha256": "1021ea050c664d021e4e847d92148fa6781bcf1fe573d94e91b6b18aea1c16ee",
+      "crc32": "8585c1f6",
+      "bytes": 210809,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLow_000.ogg",
+      "sha256": "d7deee8d7217ce63aab802ad7365a59cacfd243392dc1bd03b0a9d454aa494df",
+      "crc32": "3f238fc3",
+      "bytes": 99760,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLow_001.ogg",
+      "sha256": "307dfd8fbfe7e6f2d59dec4de445cf02bd4fff86005803096b8c95e333836a70",
+      "crc32": "0829dc1d",
+      "bytes": 99120,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLow_002.ogg",
+      "sha256": "3b1adf8645a40c35fcad25eee224c82c9836dc443102a9af5586eb22cbedabcc",
+      "crc32": "2d08c1a5",
+      "bytes": 72688,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLow_003.ogg",
+      "sha256": "e8f7ce4dbc20b5aeead35b94f1c8927b0baa416edaa5b39f1699703031111488",
+      "crc32": "822deb19",
+      "bytes": 85760,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineLow_004.ogg",
+      "sha256": "c489079d9e8d577ceae4b1ea71fbe282ea1bce8b873dfa9166f9c962f7df81d3",
+      "crc32": "bb0eace8",
+      "bytes": 100444,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineSmall_000.ogg",
+      "sha256": "2bec8ff75d81f0c37a6b78bd63beea6c70375e49ee30b0bbe7f38d654d576831",
+      "crc32": "3471c26d",
+      "bytes": 116880,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineSmall_001.ogg",
+      "sha256": "a87d5d8b2233f7bd803df78927b52c27be251e8d1354c6cc9ea00ce26215e3da",
+      "crc32": "4e959cb9",
+      "bytes": 133181,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineSmall_002.ogg",
+      "sha256": "3d7da67ca2d24ca2abd1e257556d74ff28cf152402968c2035d6f1ea92517f25",
+      "crc32": "efd3b7c4",
+      "bytes": 120467,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineSmall_003.ogg",
+      "sha256": "78f6c1f0a46e3693f56ed6922bd23e5af9a4093aac9b653c1ce9ee7b33081c29",
+      "crc32": "c8dff9bb",
+      "bytes": 129935,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngineSmall_004.ogg",
+      "sha256": "009ef3beadec605ab0e60cd64c73b6ca42590058e8491e72b4bc813ba0e3ab57",
+      "crc32": "2099e190",
+      "bytes": 130520,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngine_000.ogg",
+      "sha256": "c06e84fb6734ddd0ce7242351e0952d560b3b3e47430172e8944f761d7bb1fc8",
+      "crc32": "34434650",
+      "bytes": 109059,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngine_001.ogg",
+      "sha256": "ee53af299758b664c086d9ca99efecb41168596ea9fb1c5c24ac4389f94aea6b",
+      "crc32": "559f0ef0",
+      "bytes": 121385,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngine_002.ogg",
+      "sha256": "5a1b1cc6d335944dd9ef94578b6bad939195d3020f61780c19425d2f6b3583db",
+      "crc32": "fcfafeb6",
+      "bytes": 111072,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 220502,
+      "seconds": 5.000045
+    },
+    {
+      "path": "Sci-fi Sounds/spaceEngine_003.ogg",
+      "sha256": "e100065a0c2ddc2c4aa301fe5b002e251fb31a07bad674a51183964a6b6a0e6a",
+      "crc32": "a40ad6b4",
+      "bytes": 67503,
+      "rate": 44100,
+      "channels": 2,
+      "frames": 220502,
+      "seconds": 5.000045
+    },
+    {
+      "path": "Sci-fi Sounds/thrusterFire_000.ogg",
+      "sha256": "0fdc474d93f209debf1fc4ea77765a669dcb7676db31b4d8a0a509685bccf374",
+      "crc32": "a567da93",
+      "bytes": 201216,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/thrusterFire_001.ogg",
+      "sha256": "924636edc923fe4aab5829b69dc5dc1c5d659dec5739865434dabee752a3bb79",
+      "crc32": "9f40c120",
+      "bytes": 204218,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/thrusterFire_002.ogg",
+      "sha256": "5f7731c30196d73777d62eec7cb36a28bf63852e70244057b7625b888e71a3a8",
+      "crc32": "30d9c6ff",
+      "bytes": 205657,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/thrusterFire_003.ogg",
+      "sha256": "04f558ca5abf30788e49ed4370289dfd7e38c7f054d2ea35c2a013210374f1e5",
+      "crc32": "4a81193e",
+      "bytes": 196273,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Sci-fi Sounds/thrusterFire_004.ogg",
+      "sha256": "5297afd01c3e91a13d08ec1f673d89997bd17012fa8645a20c94fba240f0f1b2",
+      "crc32": "0e7e2aaf",
+      "bytes": 209339,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 220500,
+      "seconds": 5.0
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/1.ogg",
+      "sha256": "232c59c88113298e4d7de15a0ad4e00efb4d040d3efec683dd5f9b1394ce0eac",
+      "crc32": "45fa98a9",
+      "bytes": 15705,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42393,
+      "seconds": 0.961293
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/10.ogg",
+      "sha256": "4bcce4637acaad6cb0ce949ad2adaeb71a1f6382cc3c143488a65c47173e154d",
+      "crc32": "359aa18f",
+      "bytes": 14689,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 45446,
+      "seconds": 1.030522
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/2.ogg",
+      "sha256": "95155ea07826b3c4f5fb034441f460e02e1d9e8646ee82260959f98045c86990",
+      "crc32": "d4aea2f3",
+      "bytes": 13736,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 40358,
+      "seconds": 0.915147
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/3.ogg",
+      "sha256": "44ea4ef78e6cc9c871f9eb7c13398142109dcc657d33216f57b8883b767044a1",
+      "crc32": "d9d5d5ab",
+      "bytes": 16480,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 44089,
+      "seconds": 0.999751
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/4.ogg",
+      "sha256": "983d7bcfa1efdd1ffb80aaca4b5a28526d0acad4193398317a1dd210bae97723",
+      "crc32": "df9ac463",
+      "bytes": 16416,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 47141,
+      "seconds": 1.068957
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/5.ogg",
+      "sha256": "07df8663092138a779965fe27fbebd841fd5a944861b3d18ae44a60fd4557588",
+      "crc32": "387bab06",
+      "bytes": 15379,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 49176,
+      "seconds": 1.115102
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/6.ogg",
+      "sha256": "7caef2f1872c5422b63e66cc0f92b98d2e648361ac0a30f2cd88724adb0b54cb",
+      "crc32": "bb6ccb09",
+      "bytes": 15939,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 48159,
+      "seconds": 1.092041
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/7.ogg",
+      "sha256": "95252ecad565d4bf0ef659b6d951d38a9f4ba93f1dfbc59897bf23590e002101",
+      "crc32": "833af114",
+      "bytes": 16488,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 51551,
+      "seconds": 1.168957
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/8.ogg",
+      "sha256": "3ac6ec321f4a9bb64207cdd1a3ea11e6faa1d3bac3adb2ca181979d82a14a6c0",
+      "crc32": "38e54c6b",
+      "bytes": 13153,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 33915,
+      "seconds": 0.769048
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/9.ogg",
+      "sha256": "41389bf806d221a287bb87568ddcba48f17bf22691a3aa008c29409de807340c",
+      "crc32": "459402ef",
+      "bytes": 17705,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 45446,
+      "seconds": 1.030522
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/arcade_mode.ogg",
+      "sha256": "7913712826f12d3072885e37f079103d3ac38d3b41a164d5d3d0cdc398a47188",
+      "crc32": "31b4915c",
+      "bytes": 24413,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 71899,
+      "seconds": 1.630363
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/battle_mode.ogg",
+      "sha256": "2694898b5d28e2894b6fd9e6c4b9a8bca8dfdf6cbd36b3f3ace9066b9c41af23",
+      "crc32": "6a15d4ed",
+      "bytes": 22354,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 66473,
+      "seconds": 1.507324
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/begin.ogg",
+      "sha256": "d08e8bad2146c61d4431d0e5d8f6cf039417dba3ab0f5c4b63ac5360ef4b9904",
+      "crc32": "7290cc35",
+      "bytes": 17414,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 53924,
+      "seconds": 1.222766
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/championship_mode.ogg",
+      "sha256": "194b6c9b4109776c5e038ada1557de284425e718aef7a1c67799826e1b4d7891",
+      "crc32": "8a70a9e0",
+      "bytes": 23646,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 72917,
+      "seconds": 1.653447
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/choose_your_character.ogg",
+      "sha256": "46d420e047b743f2b4ac4807d485fd72d6b9bbd488a02e81d39d98a6f87eff7e",
+      "crc32": "ec345b81",
+      "bytes": 27343,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 91570,
+      "seconds": 2.076417
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/combo.ogg",
+      "sha256": "d44f1f04ad079964b94a0a54289632fcf4086c807a179b3b9066ef226d2066aa",
+      "crc32": "cede53e2",
+      "bytes": 17079,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 51550,
+      "seconds": 1.168934
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/combo_breaker.ogg",
+      "sha256": "134c92578245fa89a69dac489d64e2def2a74af1b0e7209a8ccd31bfafebceff",
+      "crc32": "668ce185",
+      "bytes": 21712,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 70203,
+      "seconds": 1.591905
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/deathmatch.ogg",
+      "sha256": "6a2b612d150f57f922cbafc06c78013c2205ab12af4bb482f56194d00da36e67",
+      "crc32": "ecd9be53",
+      "bytes": 18465,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 50872,
+      "seconds": 1.15356
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/fight.ogg",
+      "sha256": "fc16c61cd474da6c80fffe34fb3bfcee79b754fcc345bd916b0e66a826695e89",
+      "crc32": "cbc1d21a",
+      "bytes": 14444,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 41037,
+      "seconds": 0.930544
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/final_round.ogg",
+      "sha256": "ae0a2e59669888e6ec93d8b061c91267895a18c29fb5045572cb25e2792bdc90",
+      "crc32": "2fe3caf9",
+      "bytes": 24529,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 74612,
+      "seconds": 1.691882
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/flawless_victory.ogg",
+      "sha256": "70d80e1bdd30649edd17419e6f8cddc9c69694b4c9a4890d132e40c65bc91a5b",
+      "crc32": "e9b205a0",
+      "bytes": 24628,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 82413,
+      "seconds": 1.868776
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/game_over.ogg",
+      "sha256": "25ae813585ad19ccbbe65d09e1ab42b79daf1b1df75f3e5a03f40918ebee82c3",
+      "crc32": "5ebe3894",
+      "bytes": 22605,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 78005,
+      "seconds": 1.768821
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/it's_a_tie.ogg",
+      "sha256": "0ef08cd681459052e4173da5f5aa479a77040d9e1ce38c8e09f9f9ca0a806989",
+      "crc32": "a15a0517",
+      "bytes": 20186,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 59351,
+      "seconds": 1.345828
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/kill_her.ogg",
+      "sha256": "213a42a8af8d9389f4d70b62350e94f0a66df0d06a4961eda7330d46b30b2201",
+      "crc32": "357e645d",
+      "bytes": 16478,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 52229,
+      "seconds": 1.184331
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/kill_him.ogg",
+      "sha256": "9f67c1a3a07bb705d5bf39cb6b6e9ec3aaae933bc7bb7501b6b093599b4b1532",
+      "crc32": "e536e0e2",
+      "bytes": 15769,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 49854,
+      "seconds": 1.130476
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/kill_it.ogg",
+      "sha256": "95ccb0e8effed790d82a8a83c2382cd3eaa327c4f1a329a0fb687e5371348265",
+      "crc32": "56b98bea",
+      "bytes": 14518,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 42393,
+      "seconds": 0.961293
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/loser.ogg",
+      "sha256": "af51b89318e8a99e9c276ac4ab2043ef20b735178e7499492a1dfc9eff9218c0",
+      "crc32": "fc4e8026",
+      "bytes": 21629,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 63760,
+      "seconds": 1.445805
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/multi_kill.ogg",
+      "sha256": "bf5439f1077424c593d8908220aaed2e2bbe9fd474cdff5eda5fe3f641b75867",
+      "crc32": "e493c577",
+      "bytes": 19452,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 62742,
+      "seconds": 1.422721
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/player_1.ogg",
+      "sha256": "df1f1708cd85986526f8d010e4e429e91fcc7d45e8f3ff3bea4da7e12a74e79c",
+      "crc32": "64b113d0",
+      "bytes": 22368,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 59012,
+      "seconds": 1.338141
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/player_2.ogg",
+      "sha256": "b5982a55feb5772164f0c5a15695b08f92cde352d6e803abb07be0aaaa584ae3",
+      "crc32": "288d2879",
+      "bytes": 18108,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 53246,
+      "seconds": 1.207392
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/prepare_yourself.ogg",
+      "sha256": "220a1dc842b4ff3ed42d449d1b2ef059c928f55ec0cd56c162bda470ea96938f",
+      "crc32": "894de059",
+      "bytes": 23701,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 74613,
+      "seconds": 1.691905
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/ready.ogg",
+      "sha256": "9d72b8c1529384edbf075eaf0f37b41b6087a2528d916b6fb6ac40d864470570",
+      "crc32": "8243ed17",
+      "bytes": 17018,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 45446,
+      "seconds": 1.030522
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/round_1.ogg",
+      "sha256": "cb553cdc365409f927a659088ff08a47bcc20a20a4a113ac1a0e8d325b394df7",
+      "crc32": "f08d36ed",
+      "bytes": 21527,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 59690,
+      "seconds": 1.353515
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/round_2.ogg",
+      "sha256": "0ab798f390fcdbc58d5062fdac62ded70191ce20a7d459d2c78309ce6912408d",
+      "crc32": "5a9d42b0",
+      "bytes": 22489,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 64099,
+      "seconds": 1.453492
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/round_3.ogg",
+      "sha256": "1c5e74232f32dbe3e28556e17f485badaed777f0961b0f688523757ee59494b9",
+      "crc32": "2553387e",
+      "bytes": 23004,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 66812,
+      "seconds": 1.515011
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/round_4.ogg",
+      "sha256": "77f821add1c100e0149bb0b86fdbe0410fcb7a37adc3b6cda79970cfa49daf0e",
+      "crc32": "8b9af770",
+      "bytes": 22109,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 75291,
+      "seconds": 1.707279
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/round_5.ogg",
+      "sha256": "9f20a3a037d2937f8ac43727b9a68b416ddb66a27c976f26e72ed0ad9c9b4943",
+      "crc32": "8f76eb29",
+      "bytes": 22937,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 72238,
+      "seconds": 1.63805
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/story_mode.ogg",
+      "sha256": "a3475e806d005a0e154f58e7e56b21f6bb900d249419bd7dad34d37c3562f4d7",
+      "crc32": "383bd321",
+      "bytes": 25645,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 76308,
+      "seconds": 1.73034
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/sudden_death.ogg",
+      "sha256": "cdca9b9946fe7104a767f74e6f7d69c727cc0595adfbbdb470df388a1bed37fc",
+      "crc32": "3ed631e8",
+      "bytes": 20614,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 63421,
+      "seconds": 1.438118
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/survival_mode.ogg",
+      "sha256": "adc497742d22a77d55ec7631c99bda94baeed99d605b9f12f02d1e40a38e2cf4",
+      "crc32": "bc7e0b90",
+      "bytes": 25182,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 83430,
+      "seconds": 1.891837
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/tie.ogg",
+      "sha256": "6a7619c14a021d9a69092fd891231d2d4ab15076135ff1404bc6216ae728ae97",
+      "crc32": "d9fccc7d",
+      "bytes": 15534,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 48838,
+      "seconds": 1.107438
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/tie_breaker.ogg",
+      "sha256": "4dd9b9d914f64719dfc1764516dcc3fd0fc430f409767eaa47aa14b911423157",
+      "crc32": "87223948",
+      "bytes": 18469,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 59351,
+      "seconds": 1.345828
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/time.ogg",
+      "sha256": "648013cc8f86b0404b2fe23a24c252bf567f7b88ce8305c4580ad50b7b3532eb",
+      "crc32": "b700b68f",
+      "bytes": 16059,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 51212,
+      "seconds": 1.16127
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/winner.ogg",
+      "sha256": "109cf00bedc2dc6579dac8096c9026c66f5946074bf3d1586bc09366b6581357",
+      "crc32": "90a5b351",
+      "bytes": 22319,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 62743,
+      "seconds": 1.422744
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/you_lose.ogg",
+      "sha256": "b21aab4d4897f6d331fc354a4827edd56ab621a2a74dbbffd123e379d2f0c858",
+      "crc32": "c57e013f",
+      "bytes": 20539,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 61047,
+      "seconds": 1.384286
+    },
+    {
+      "path": "Voiceover Pack (Fighter)/you_win.ogg",
+      "sha256": "545b68cd40bc3f91af565b70ea0abcd759ed715edd23e556fa61027374660992",
+      "crc32": "ae63a54b",
+      "bytes": 17233,
+      "rate": 44100,
+      "channels": 1,
+      "frames": 55281,
+      "seconds": 1.253537
+    }
+  ]
+}

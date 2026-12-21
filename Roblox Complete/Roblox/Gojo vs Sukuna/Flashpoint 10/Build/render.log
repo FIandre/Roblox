@@ -1,0 +1,10 @@
+renderer ready
+ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)
+print 1 / 787 13.3 s
+print 120 / 787 27.7 s
+print 240 / 787 37.5 s
+print 360 / 787 50.8 s
+print 480 / 787 59.6 s
+print 600 / 787 68.9 s
+print 720 / 787 77.8 s
+end 787 print

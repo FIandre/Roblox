@@ -1,0 +1,181 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "86f23935367b4a1f9647c8a20e03d716",
+      "name": "Cultural Heritage & History",
+      "slug": "cultural-heritage-history",
+      "uri": "https://api.sketchfab.com/v3/categories/86f23935367b4a1f9647c8a20e03d716",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/bb22d75450272105e64c47756c323f1f-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 1,
+  "createdAt": "2019-11-05T12:26:08.809454",
+  "embedUrl": "https://sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/embed",
+  "faceCount": 0,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 6,
+  "name": "Houghton House - 360 Measurements (I,C)",
+  "publishedAt": "2019-11-05T12:31:45.480935",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "leica",
+      "slug": "leica",
+      "uri": "https://api.sketchfab.com/v3/tags/leica"
+    },
+    {
+      "name": "faro",
+      "slug": "faro",
+      "uri": "https://api.sketchfab.com/v3/tags/faro"
+    },
+    {
+      "name": "3dlaserscanning",
+      "slug": "3dlaserscanning",
+      "uri": "https://api.sketchfab.com/v3/tags/3dlaserscanning"
+    },
+    {
+      "name": "3dpointcloud",
+      "slug": "3dpointcloud",
+      "uri": "https://api.sketchfab.com/v3/tags/3dpointcloud"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "e6c1ef47deca44b8b260c6634f5aadb1",
+        "width": 64,
+        "height": 36,
+        "size": 1049,
+        "url": "https://media.sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/thumbnails/7d7a8e605b84474a92a85fe08cb85b07/ec154f31e3f44eb99c05a878aee4dced.jpeg"
+      },
+      {
+        "uid": "dac32792872e4883b767c1f38e3ae60c",
+        "width": 256,
+        "height": 144,
+        "size": 7858,
+        "url": "https://media.sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/thumbnails/7d7a8e605b84474a92a85fe08cb85b07/4315778159a64a4f9784265afa3ff6da.jpeg"
+      },
+      {
+        "uid": "027c48313b6c46e2b553ab73fda28762",
+        "width": 720,
+        "height": 405,
+        "size": 48139,
+        "url": "https://media.sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/thumbnails/7d7a8e605b84474a92a85fe08cb85b07/b5bc196ff90446048c3291815d09b2d5.jpeg"
+      },
+      {
+        "uid": "03230e422ed64958984b3423baa7ef4c",
+        "width": 1024,
+        "height": 576,
+        "size": 87204,
+        "url": "https://media.sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/thumbnails/7d7a8e605b84474a92a85fe08cb85b07/bfadaca1b6534db097d3eba4d1ff327c.jpeg"
+      },
+      {
+        "uid": "76c4af49765a49d3908e7faceb4671f2",
+        "width": 1920,
+        "height": 1080,
+        "size": 270790,
+        "url": "https://media.sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/thumbnails/7d7a8e605b84474a92a85fe08cb85b07/a1f89867be8a47ad8838eeb1913b8374.jpeg"
+      }
+    ]
+  },
+  "uid": "ecdb2b10f7b6470abb24fc957080ff53",
+  "uri": "https://api.sketchfab.com/v3/models/ecdb2b10f7b6470abb24fc957080ff53",
+  "user": {
+    "uid": "9564fc9faa3a42cfa51509e54b623525",
+    "username": "siadstudio",
+    "displayName": "SIAD Studio",
+    "account": "prem",
+    "profileUrl": "https://sketchfab.com/siadstudio",
+    "avatar": {
+      "uid": "e6a15eeae52c42b7b4379a0c07763e1f",
+      "uri": "https://api.sketchfab.com/v3/avatars/e6a15eeae52c42b7b4379a0c07763e1f",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 6786,
+          "url": "https://media.sketchfab.com/avatars/e6a15eeae52c42b7b4379a0c07763e1f/71badb8c09d749cd87f3e5ed121b5cef.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 6070,
+          "url": "https://media.sketchfab.com/avatars/e6a15eeae52c42b7b4379a0c07763e1f/ab9418b4d617466e91d9c9cf37b8c259.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 3001,
+          "url": "https://media.sketchfab.com/avatars/e6a15eeae52c42b7b4379a0c07763e1f/e9c67fbfa65c4b81b53aca57606ef3d5.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1830,
+          "url": "https://media.sketchfab.com/avatars/e6a15eeae52c42b7b4379a0c07763e1f/d345e1bf4da5473ea91af52476df9653.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/9564fc9faa3a42cfa51509e54b623525"
+  },
+  "vertexCount": 3173540,
+  "viewCount": 335,
+  "viewerUrl": "https://sketchfab.com/3d-models/houghton-house-360-measurements-ic-ecdb2b10f7b6470abb24fc957080ff53",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Houghton House, Bedford, UK\n\n\"Houghton House is a ruined mansion house in the parish of Houghton Conquest, Bedfordshire. It is a Grade I listed building, positioned above the surrounding countryside, and commands excellent views. It is said that the house was the model for House Beautiful in John Bunyan's The Pilgrim's Progress.\"\n\n360 Measurements - Preview (Internal, Coloured)\n\nSIAD REF: OX107",
+  "price": null,
+  "downloadCount": 44,
+  "editorUrl": "https://sketchfab.com/models/ecdb2b10f7b6470abb24fc957080ff53/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-03-23T03:08:50.413559",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

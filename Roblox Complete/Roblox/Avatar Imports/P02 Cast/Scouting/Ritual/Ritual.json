@@ -1,0 +1,189 @@
+{
+  "project": "Gojo vs Sukuna/P02",
+  "date": "2026-12-18",
+  "status": "HOLD for every listing. Thumbnail and metadata review only. No assets imported. Uploader names are Roblox listing credits. Usage rights, rig, scale and production approval remain unverified.",
+  "panelPaths": {
+    "223.01": "Originals/Manga/223/01-Jujutsu-Kaisen-Manga-Chapter-223.webp",
+    "223.02": "Originals/Manga/223/02-JJK-Manga-Chapter-223-2.webp",
+    "223.07": "Originals/Manga/223/07-JJK-Manga-Chapter-223-7.webp",
+    "223.08": "Originals/Manga/223/08-JJK-Manga-Chapter-223-8.webp",
+    "223.09": "Originals/Manga/223/09-JJK-Manga-Chapter-223-9.webp",
+    "223.11": "Originals/Manga/223/11-JJK-Manga-Chapter-223-11.webp",
+    "223.12": "Originals/Manga/223/12-JJK-Manga-Chapter-223-12.webp",
+    "223.13": "Originals/Manga/223/13-JJK-Manga-Chapter-223-13.webp",
+    "223.14": "Originals/Manga/223/14-JJK-Manga-Chapter-223-14.webp"
+  },
+  "roles": {
+    "Ijichi": {
+      "cue": "A01",
+      "finding": "Parts only. 223.01, 223.07 and 223.08 show a dark suit, then white rolled sleeves, tie, dark side-parted hair and rectangular glasses. No complete Kiyotaka Ijichi model identified in the reviewed results. Nijika Ijichi and other Kiyotaka names are unrelated.",
+      "leads": [
+        {
+          "id": 128072143057111,
+          "name": "[JJS] - Ijichi Glasses",
+          "creator": "Sandora_245",
+          "creatorId": 4123755532,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/128072143057111",
+          "scripts": 0,
+          "evidence": "Evidence/Ijichi.models.json",
+          "preview": "Previews/128072143057111.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-5366825833f6b9c0ba0aeb0e96013e82/420/420/Model/Png/noFilter",
+          "observed": "Angular rectangular frames with visible temples. Grey preview. No head."
+        },
+        {
+          "id": 81916131802189,
+          "name": "[JJS] Ijichi Tie",
+          "creator": "Sandora_245",
+          "creatorId": 4123755532,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/81916131802189",
+          "scripts": 0,
+          "evidence": "Evidence/Ijichi.models.json",
+          "preview": "Previews/81916131802189.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-cae2d1392e98f65b3fd872cd5142281d/420/420/Model/Png/noFilter",
+          "observed": "Narrow dark tie only. No shirt or avatar."
+        }
+      ],
+      "rejected": [
+        {
+          "id": 6664428888,
+          "name": "Ijichi!",
+          "creator": "The Anime Box!",
+          "creatorId": 6915639,
+          "source": "Avatar Marketplace",
+          "url": "https://www.roblox.com/catalog/6664428888",
+          "evidence": "Evidence/Ijichi.clothes.json",
+          "preview": "Previews/6664428888.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-f0645d5a23e54e0bdc797f82d776559a/420/420/Pants/Png/noFilter",
+          "observed": "Correct character name but a printed portrait spanning a blank torso and legs. No wearable suit or likeness mesh."
+        }
+      ]
+    },
+    "Utahime": {
+      "cue": "A01",
+      "finding": "Individual Marketplace items only. 223.01 and 223.08-09 show a large bow, long dark hair, scar across the face, wide white sleeves and dark lower garment. Fit and complete outfit unverified.",
+      "leads": [
+        {
+          "id": 112070920351609,
+          "name": "Utahime",
+          "creator": "EAGS",
+          "creatorId": 32995960,
+          "source": "Avatar Marketplace",
+          "url": "https://www.roblox.com/catalog/112070920351609",
+          "evidence": "Evidence/Utahime.catalog30.json",
+          "preview": "Previews/112070920351609.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-f597bc501ecdd91c8e257a683815ac56/420/420/FaceAccessory/Png/noFilter",
+          "observed": "Brown eyes and wide facial scar across the nose."
+        },
+        {
+          "id": 91934109035543,
+          "name": "Utahime",
+          "creator": "animegodzz",
+          "creatorId": 33051490,
+          "source": "Avatar Marketplace",
+          "url": "https://www.roblox.com/catalog/91934109035543",
+          "evidence": "Evidence/Utahime.catalog30.json",
+          "preview": "Previews/91934109035543.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-f0d053bcd45eed74f17473f1069c0bcc/420/420/HairAccessory/Png/noFilter",
+          "observed": "Dark hair, bangs and large white bow."
+        },
+        {
+          "id": 89372398912985,
+          "name": "Utahime",
+          "creator": "EAGS",
+          "creatorId": 32995960,
+          "source": "Avatar Marketplace",
+          "url": "https://www.roblox.com/catalog/89372398912985",
+          "evidence": "Evidence/Utahime.catalog30.json",
+          "preview": "Previews/89372398912985.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-e4f6b318d34f54462a22d315f79643a8/420/420/BackAccessory/Png/noFilter",
+          "observed": "White cross-front top with red skirt and sash. Back accessory with no arms visible. Separate sleeves unverified."
+        }
+      ],
+      "rejected": [
+        {
+          "id": 17050389151,
+          "name": "Utahime(s2)",
+          "creator": "Greyweeve",
+          "creatorId": 2487835389,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/17050389151",
+          "scripts": 0,
+          "evidence": "Evidence/Utahime.models.json",
+          "preview": "Previews/17050389151.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-5f361c6a24e4cccceb0c5c716bafc87c/420/420/Model/Png/noFilter",
+          "observed": "Unscarred head only. Does not match the adult face."
+        }
+      ]
+    },
+    "Gakuganji": {
+      "cue": "A01",
+      "finding": "Full figure lead. 223.01 and 223.09 show a bald elder with long brows and beard, pale robe and dark lower garment. Instrument is a dark lute-like silhouette with lateral pegs. The red V guitar does not match. Creator Store reports one script. Do not execute it.",
+      "leads": [
+        {
+          "id": 124379706739677,
+          "name": "gakuganji skin",
+          "creator": "siderthomash",
+          "creatorId": 687417104,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/124379706739677",
+          "scripts": 1,
+          "evidence": "Evidence/Gakuganji.models.json",
+          "preview": "Previews/124379706739677.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-152705f3e01790cf0e9990cebcb50d84/420/420/Model/Png/noFilter",
+          "observed": "Elder, white crossover robe, purple trousers, pale beard and brows, case and separate red V guitar."
+        }
+      ],
+      "instrumentHold": [
+        {
+          "id": 10248473645,
+          "name": "Kaito/Biwaki stylized biwa",
+          "creator": "just_saimerl90",
+          "creatorId": 1734185289,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/10248473645",
+          "scripts": 0,
+          "evidence": "Evidence/Japanese Biwa.models.json",
+          "preview": "Previews/10248473645.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-12f076cf1b33c9aa6976662f6a2860f8/420/420/Model/Png/noFilter",
+          "observed": "Independent biwa listing. Dark pear-shaped body, strings and crossed pegs. Crescent inlays and longer neck are not confirmed in the reference. Separate design, unapproved."
+        }
+      ]
+    },
+    "Uraume": {
+      "cue": "A03",
+      "finding": "Full figure lead. The named source pages establish the opposing roof but do not give a clear full costume in the reviewed panels. Do not infer a full-body match from the page index.",
+      "leads": [
+        {
+          "id": 129697913528039,
+          "name": "uraume",
+          "creator": "Yosupchik",
+          "creatorId": 4468668713,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/129697913528039",
+          "scripts": 0,
+          "evidence": "Evidence/Uraume.models.json",
+          "preview": "Previews/129697913528039.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-52b0de1401b8415205f3a7746e61dcef/420/420/Model/Png/noFilter",
+          "observed": "Front view. Pale bob with red marking, asymmetric black drape, pale crossing collar and purple hem. Creator Store reports seven mesh parts, one decal and no scripts."
+        }
+      ],
+      "otherListings": [
+        {
+          "id": 137746083266516,
+          "name": "Aokiji Uraume",
+          "creator": "Dabeeb21",
+          "creatorId": 2225330401,
+          "source": "Creator Store",
+          "url": "https://create.roblox.com/store/asset/137746083266516",
+          "scripts": 0,
+          "evidence": "Evidence/Uraume.models.json",
+          "preview": "Previews/137746083266516.png",
+          "thumbnail": "https://tr.rbxcdn.com/180DAY-cb00f59c65bbfc966d465dedcd45b7d3/420/420/Model/Png/noFilter",
+          "observed": "Rear view from a different listing. White bob with broad red band and similar robe. Shared design or geometry unverified."
+        }
+      ]
+    }
+  }
+}

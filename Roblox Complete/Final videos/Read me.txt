@@ -1,0 +1,9 @@
+These three files are the selected full movies, unchanged from their originals.
+
+Demon King    The Glass Hero - Continuity
+Butterfly     The Butterfly Effect - Rescue Flow Final Master
+Gojo vs Sukuna    Flashpoint 20
+
+Index/Original folders.csv records the separate cleanup on the original computer. Earlier edits may still read those project folders. Files retained there include Flashpoint 19, Shinjuku for the timed director board, the Butterfly printmaster and the Crest picture sources. That report lists disk locations, not files to expect in this ZIP.
+
+For relocated videos in the collection, see Index/Video cleanup.csv. Keep the full collection private. The smaller AI handoff is in its own folder.

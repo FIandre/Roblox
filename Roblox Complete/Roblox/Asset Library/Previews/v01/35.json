@@ -1,0 +1,22 @@
+{
+  "i": 35,
+  "profile": "campus",
+  "name": "Double Cheezburger",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_double_cheezburger/part0.obj",
+  "status": "approved",
+  "source_sha256": "bb319492f13d131f95e79e7f0776315b569fd8ed03e99f229e15d4940eeadeca",
+  "preview_sha256": "0df6ceeea9bf97ae034914a92aa734551b5ab4716593d31ebff550b102e40f9f",
+  "meshes": 1,
+  "triangles": 1032,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    23,
+    19
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

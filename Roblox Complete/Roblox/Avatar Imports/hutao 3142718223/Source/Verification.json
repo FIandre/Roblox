@@ -1,0 +1,197 @@
+{
+  "profile": "https://www.roblox.com/users/3142718223/profile",
+  "blender": "4.2.3 LTS",
+  "blend_sha256": "f4e414abcbd563e87c863b28191b16e05997578ac37142a40b0dcb49cf3458b5",
+  "meshes": {
+    "Handle1": {
+      "name": "Walnut Hair",
+      "parent": "Head",
+      "max_vertex_error": 1.7691638564653194e-06,
+      "triangles": 3262,
+      "vertices": 3232,
+      "material": "Walnut Hair",
+      "UV corners": 9786
+    },
+    "Handle2": {
+      "name": "Hutao Hat",
+      "parent": "Head",
+      "max_vertex_error": 2.0801935632962164e-06,
+      "triangles": 3792,
+      "vertices": 3436,
+      "material": "Hutao Hat",
+      "UV corners": 11376
+    },
+    "Handle3": {
+      "name": "Red Ghost",
+      "parent": "UpperTorso",
+      "max_vertex_error": 1.215700987241932e-06,
+      "triangles": 3583,
+      "vertices": 2278,
+      "material": "Red Ghost",
+      "UV corners": 10749
+    },
+    "Handle4": {
+      "name": "Funeral Director Coat Tail",
+      "parent": "LowerTorso",
+      "max_vertex_error": 1.3329877868012639e-06,
+      "triangles": 1124,
+      "vertices": 1013,
+      "material": "Funeral Director Coat Tail",
+      "UV corners": 3372
+    },
+    "Handle5": {
+      "name": "Plum Blossom Eyes",
+      "parent": "Head",
+      "max_vertex_error": 1.2895370968186093e-06,
+      "triangles": 846,
+      "vertices": 573,
+      "material": "Plum Blossom Eyes",
+      "UV corners": 2538
+    },
+    "Hutao31427182231": {
+      "name": "LeftHand",
+      "parent": "LeftLowerArm",
+      "max_vertex_error": 1.2839233415447482e-06,
+      "triangles": 254,
+      "vertices": 450,
+      "material": "Outfit and skin",
+      "UV corners": 762
+    },
+    "Hutao314271822310": {
+      "name": "RightUpperLeg",
+      "parent": "LowerTorso",
+      "max_vertex_error": 1.285306134989728e-06,
+      "triangles": 344,
+      "vertices": 374,
+      "material": "Outfit and skin",
+      "UV corners": 1032
+    },
+    "Hutao314271822311": {
+      "name": "RightLowerLeg",
+      "parent": "RightUpperLeg",
+      "max_vertex_error": 1.2548865837709486e-06,
+      "triangles": 332,
+      "vertices": 503,
+      "material": "Outfit and skin",
+      "UV corners": 996
+    },
+    "Hutao314271822312": {
+      "name": "RightFoot",
+      "parent": "RightLowerLeg",
+      "max_vertex_error": 1.273504532529205e-06,
+      "triangles": 112,
+      "vertices": 169,
+      "material": "Outfit and skin",
+      "UV corners": 336
+    },
+    "Hutao314271822313": {
+      "name": "LeftUpperLeg",
+      "parent": "LowerTorso",
+      "max_vertex_error": 1.285306134989728e-06,
+      "triangles": 344,
+      "vertices": 371,
+      "material": "Outfit and skin",
+      "UV corners": 1032
+    },
+    "Hutao314271822314": {
+      "name": "LeftLowerLeg",
+      "parent": "LeftUpperLeg",
+      "max_vertex_error": 1.2548865837709486e-06,
+      "triangles": 332,
+      "vertices": 501,
+      "material": "Outfit and skin",
+      "UV corners": 996
+    },
+    "Hutao314271822315": {
+      "name": "LeftFoot",
+      "parent": "LeftLowerLeg",
+      "max_vertex_error": 1.273504532529205e-06,
+      "triangles": 112,
+      "vertices": 174,
+      "material": "Outfit and skin",
+      "UV corners": 336
+    },
+    "Hutao31427182232": {
+      "name": "LeftLowerArm",
+      "parent": "LeftUpperArm",
+      "max_vertex_error": 1.2811749415115263e-06,
+      "triangles": 148,
+      "vertices": 271,
+      "material": "Outfit and skin",
+      "UV corners": 444
+    },
+    "Hutao31427182233": {
+      "name": "LeftUpperArm",
+      "parent": "UpperTorso",
+      "max_vertex_error": 1.2784640537978202e-06,
+      "triangles": 148,
+      "vertices": 270,
+      "material": "Outfit and skin",
+      "UV corners": 444
+    },
+    "Hutao31427182234": {
+      "name": "Head",
+      "parent": "UpperTorso",
+      "max_vertex_error": 1.0666567187412548e-06,
+      "triangles": 720,
+      "vertices": 454,
+      "material": "Head | skin 125",
+      "UV corners": 2160
+    },
+    "Hutao31427182235": {
+      "name": "RightHand",
+      "parent": "RightLowerArm",
+      "max_vertex_error": 1.2839233415447482e-06,
+      "triangles": 254,
+      "vertices": 450,
+      "material": "Outfit and skin",
+      "UV corners": 762
+    },
+    "Hutao31427182236": {
+      "name": "RightLowerArm",
+      "parent": "RightUpperArm",
+      "max_vertex_error": 1.2811749415115263e-06,
+      "triangles": 148,
+      "vertices": 272,
+      "material": "Outfit and skin",
+      "UV corners": 444
+    },
+    "Hutao31427182237": {
+      "name": "RightUpperArm",
+      "parent": "UpperTorso",
+      "max_vertex_error": 1.2784640537978202e-06,
+      "triangles": 148,
+      "vertices": 271,
+      "material": "Outfit and skin",
+      "UV corners": 444
+    },
+    "Hutao31427182238": {
+      "name": "LowerTorso",
+      "parent": "Avatar | hutao",
+      "max_vertex_error": 1.2842691794881369e-06,
+      "triangles": 252,
+      "vertices": 182,
+      "material": "Outfit and skin",
+      "UV corners": 756
+    },
+    "Hutao31427182239": {
+      "name": "UpperTorso",
+      "parent": "LowerTorso",
+      "max_vertex_error": 1.2788113681356041e-06,
+      "triangles": 598,
+      "vertices": 402,
+      "material": "Outfit and skin",
+      "UV corners": 1794
+    }
+  },
+  "packed_originals": {
+    "Handle1_diff.png": "9fb40ef146f2408a36b1158aad6834a7ed760538ac9701bc54a2f7140a44f9f9",
+    "Handle2_diff.png": "accbad2d435b868fcbc63be945093c17a06367364bc2a925528eb68b0f5b72e0",
+    "Handle3_diff.png": "9ca91e4ca482f75d15af649d2f7b7b7079ee78d898b0fb0765a27315c3c201ab",
+    "Handle4_diff.png": "560c158fd4975eebf3448e0c85097944d8326b2ccaefcb967d0a5967e547e9d2",
+    "Handle5_diff.png": "aa7e10bc5772d9504a67efafff07ae324ac0088dacc569023e07ef5b031fd83d",
+    "Hutao31427182231_diff.png": "89255c8708a4a1fe3777b968e433e59cac787cb31d1f74402d79cd1476ab7e02"
+  },
+  "max_error": 2.0801935632962164e-06,
+  "UV corners checked against Studio OBJ": 50559
+}

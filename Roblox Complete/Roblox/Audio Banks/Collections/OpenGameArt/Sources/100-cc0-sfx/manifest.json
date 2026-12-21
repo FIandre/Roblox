@@ -1,0 +1,18 @@
+{
+  "bank": "100 CC0 SFX",
+  "creator": "rubberduck",
+  "source": "https://opengameart.org/content/100-cc0-sfx",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+      "name": "100-CC0-SFX.zip",
+      "file": "01.zip",
+      "bytes": 2921904,
+      "sha256": "a5c135878c132f1c59cca54e60061c296cd0ac27ad031ca2c41b8cd5cab3c706"
+    }
+  ],
+  "page_sha256": "1bf496b332178c7ff78bee42ac5f6ab1b5f4f06ad97b7f58872a1c5d24a0b336"
+}

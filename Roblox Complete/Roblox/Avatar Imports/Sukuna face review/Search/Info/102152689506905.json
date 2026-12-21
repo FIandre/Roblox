@@ -1,0 +1,52 @@
+{
+  "asset": {
+    "id": 102152689506905,
+    "name": "heian era sukuna jjk",
+    "typeId": 13,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "had to throw my finger into the ring with this one because dude hes so cool in jjs. i really am sad that he'll probably be an admin character in the manga (someone who only the author gege uses for fun and wont actually be in the plot) which is sad. but i still think hes sick dude holy chonker dude.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2025-08-30T20:12:20Z",
+    "updatedUtc": "2025-09-05T06:34:41.83Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 0,
+    "socialLinks": [],
+    "textureId": 97754598597880,
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    }
+  },
+  "creator": {
+    "id": 2673206817,
+    "name": "YbaStinkyFingers",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

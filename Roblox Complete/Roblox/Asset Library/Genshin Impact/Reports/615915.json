@@ -1,0 +1,105 @@
+{
+  "id": "615915",
+  "name": "Stone Lantern: Fudoumyou's Light",
+  "blend": "Blender/Furniture/615915 Stone Lantern- Fudoumyou's Light.blend",
+  "collections": [
+    "Stone Lantern: Fudoumyou's Light"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Furniture",
+  "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615915/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Furniture",
+    "615915",
+    "The Models Resource",
+    "stone lamp"
+  ],
+  "inputs": {
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Diffuse.png": "bdacc98da548ea2e78b008338a860f0d95c9b152a27b44d14b0336c8143ff8e3",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Normal.png": "7921ce2f654bf7499efb3bd771ad307757e45e4bc7836ebf8de9c7abf81b9029",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Normal_B.png": "da58b1d2389523d80726742fcaed05f92530dbfb67c3090aa6963cceef0e42cf",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_SMBE_B.png": "1a114c8d2a2e9e57bfea9cc745ccb7fdd36e97210d4c7563b9fca73e87efd134",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_SMBE_G.png": "16b11fca29010d7dce447bae6b93473966b60d9e4a59375f3bc8e88e73b0afcb",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_SMBE_R.png": "96c46bea602e4a7246a6d64013f56fbe3891dafb9a0533c69fb0b0bfbc11d026",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.dae": "6eb5e436f5f16e36f2875e1d6ea4cb50efcc586ce29fafd363ee51990bed057e",
+    "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx": "a49a5b9c18fb52697f2ab424654005c97d5b613219f4379ec911141cd6031780",
+    "Previews/615915.png": "669724ff3417ccabc14100efa4d77a50b728af281278c054f0dc6c142bec41f6"
+  },
+  "models": {
+    "Stone Lantern: Fudoumyou's Light": "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx"
+  },
+  "previews": {
+    "Stone Lantern: Fudoumyou's Light": "Previews/615915.png"
+  },
+  "image_sources": {
+    "Area_Dq_Prop_MS_ObjectAll_01_Diffuse.png": "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Diffuse.png",
+    "Area_Dq_Prop_MS_ObjectAll_01_Diffuse.png.002": "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Diffuse.png",
+    "Area_Dq_Prop_MS_ObjectAll_01_Normal.png": "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/Area_Dq_Prop_MS_ObjectAll_01_Normal.png"
+  },
+  "stats": {
+    "Stone Lantern: Fudoumyou's Light": {
+      "objects": 2,
+      "meshes": 2,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Dq_Light_MS_Stonelamp_01_Vo": {
+          "geometry": "4b365a83fed38df3e3b0b6b9db8bc78ce69fb70db1155686795ec1a06807e023",
+          "vertices": 613,
+          "triangles": 428,
+          "uv": {
+            "UV0": "50a7616ceab7fadce29723867ac8f6208703348d24e3bb663900190b2691f45e"
+          },
+          "materials": [
+            "Area_Dq_Prop_MS_ObjectAll_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Eff_Light": {
+          "geometry": "6a1529866b547ae4a731b69dfcf76bcbd9662a1f057e5749f8bb35f912d24219",
+          "vertices": 16,
+          "triangles": 20,
+          "uv": {
+            "UV0": "36e832b06b5d4610a84a122c94eb5a9c8089fdaa4b56e599343c0aa9c5bf4c78"
+          },
+          "materials": [
+            "Eff_Sc_LightRamp_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 448,
+      "visible_triangles": 448
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 2,
+  "bounds": {
+    "min": [
+      -0.5311083793640137,
+      -0.4597110450267792,
+      -3.149962140014395e-06
+    ],
+    "max": [
+      0.5311083793640137,
+      0.4601941704750061,
+      1.4316222667694092
+    ]
+  },
+  "packed_images": 3,
+  "blend_sha256": "c488912fcb9458200db944d3ae695a4b9af7dce6297547c882149c981c51e783"
+}

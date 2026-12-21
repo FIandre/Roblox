@@ -1,0 +1,176 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "c51b29706d4e4e93a82e5eea7cbe6f91",
+      "name": "Places & Travel",
+      "slug": "places-travel",
+      "uri": "https://api.sketchfab.com/v3/categories/c51b29706d4e4e93a82e5eea7cbe6f91",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/49547fe422db0fdef3c06c199f367b2a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-05-15T14:20:35.687529",
+  "embedUrl": "https://sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/embed",
+  "faceCount": 1217,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 4,
+  "name": "Ocean Tornado",
+  "publishedAt": "2025-05-15T14:22:24.020165",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "sonic_the_hedgehog",
+      "slug": "sonic_the_hedgehog",
+      "uri": "https://api.sketchfab.com/v3/tags/sonic_the_hedgehog"
+    },
+    {
+      "name": "sea",
+      "slug": "sea",
+      "uri": "https://api.sketchfab.com/v3/tags/sea"
+    },
+    {
+      "name": "boat",
+      "slug": "boat",
+      "uri": "https://api.sketchfab.com/v3/tags/boat"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "3f16393fe27d452a80b9ffeeb851de3c",
+        "width": 64,
+        "height": 36,
+        "size": 815,
+        "url": "https://media.sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/thumbnails/b5133d7981f74e9e973e047ca3a1806d/cbbe3b5f76dc48618efaeb2692c61676.jpeg"
+      },
+      {
+        "uid": "cef64863b63f47d38571616a6b6f2eac",
+        "width": 256,
+        "height": 144,
+        "size": 2155,
+        "url": "https://media.sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/thumbnails/b5133d7981f74e9e973e047ca3a1806d/c7c7193dca1c4328b1b4461634991125.jpeg"
+      },
+      {
+        "uid": "ff976c402fd74fafaff1df973bbe509b",
+        "width": 720,
+        "height": 405,
+        "size": 9180,
+        "url": "https://media.sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/thumbnails/b5133d7981f74e9e973e047ca3a1806d/55583daaf5e64d89a49518aac7066033.jpeg"
+      },
+      {
+        "uid": "868f25c062f847cba1d0148e499e9883",
+        "width": 1024,
+        "height": 576,
+        "size": 15789,
+        "url": "https://media.sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/thumbnails/b5133d7981f74e9e973e047ca3a1806d/cbd83c4a87fb449c9485e81efe1e2722.jpeg"
+      },
+      {
+        "uid": "165ad3a661ce43838df2b8e123a59fdd",
+        "width": 1920,
+        "height": 1080,
+        "size": 47812,
+        "url": "https://media.sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/thumbnails/b5133d7981f74e9e973e047ca3a1806d/29c91c852aa7424d9451736e97093684.jpeg"
+      }
+    ]
+  },
+  "uid": "1e4b5d7b6c1246468284f74c870ac4fa",
+  "uri": "https://api.sketchfab.com/v3/models/1e4b5d7b6c1246468284f74c870ac4fa",
+  "user": {
+    "uid": "819419707d14409eaa9f116241adb4f2",
+    "username": "bradleywat128",
+    "displayName": "World game",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/bradleywat128",
+    "avatar": {
+      "uid": "c07866fad0e5415790a384eccf46443c",
+      "uri": "https://api.sketchfab.com/v3/avatars/c07866fad0e5415790a384eccf46443c",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3522,
+          "url": "https://media.sketchfab.com/avatars/c07866fad0e5415790a384eccf46443c/1f4c61ba3c2d4df2b7c8e921c7c2766a.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3070,
+          "url": "https://media.sketchfab.com/avatars/c07866fad0e5415790a384eccf46443c/3fbc70edfbaa40eb90309e6239d87d84.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1447,
+          "url": "https://media.sketchfab.com/avatars/c07866fad0e5415790a384eccf46443c/84af8d9e893443cda885698769c440d0.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1036,
+          "url": "https://media.sketchfab.com/avatars/c07866fad0e5415790a384eccf46443c/83014b593e95485d8634476fe052e215.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/819419707d14409eaa9f116241adb4f2"
+  },
+  "vertexCount": 918,
+  "viewCount": 54,
+  "viewerUrl": "https://sketchfab.com/3d-models/ocean-tornado-1e4b5d7b6c1246468284f74c870ac4fa",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "",
+  "price": null,
+  "downloadCount": 25,
+  "editorUrl": "https://sketchfab.com/models/1e4b5d7b6c1246468284f74c870ac4fa/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-05-22T13:49:42.138112",
+  "pbrType": null,
+  "textureCount": 23,
+  "materialCount": 23
+}

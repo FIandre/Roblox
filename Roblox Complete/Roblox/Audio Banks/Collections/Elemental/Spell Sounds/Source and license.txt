@@ -1,0 +1,10 @@
+Spell sounds
+HaelDB
+https://opengameart.org/content/spell-sounds
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+https://opengameart.org/sites/default/files/healing.ogg
+https://opengameart.org/sites/default/files/teleport.ogg
+https://opengameart.org/sites/default/files/electricspell.ogg
+https://opengameart.org/sites/default/files/electricspell2.ogg

@@ -1,0 +1,237 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-01-06T21:11:05.432683",
+  "embedUrl": "https://sketchfab.com/models/11a2928e0c23457683394b8508057920/embed",
+  "faceCount": 5443492,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 4,
+  "name": "Rockefeller Centre",
+  "publishedAt": "2026-01-06T21:16:05.810662",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "fragment",
+      "slug": "fragment",
+      "uri": "https://api.sketchfab.com/v3/tags/fragment"
+    },
+    {
+      "name": "visualization",
+      "slug": "visualization",
+      "uri": "https://api.sketchfab.com/v3/tags/visualization"
+    },
+    {
+      "name": "center",
+      "slug": "center",
+      "uri": "https://api.sketchfab.com/v3/tags/center"
+    },
+    {
+      "name": "urban",
+      "slug": "urban",
+      "uri": "https://api.sketchfab.com/v3/tags/urban"
+    },
+    {
+      "name": "architectural",
+      "slug": "architectural",
+      "uri": "https://api.sketchfab.com/v3/tags/architectural"
+    },
+    {
+      "name": "new",
+      "slug": "new",
+      "uri": "https://api.sketchfab.com/v3/tags/new"
+    },
+    {
+      "name": "york",
+      "slug": "york",
+      "uri": "https://api.sketchfab.com/v3/tags/york"
+    },
+    {
+      "name": "public",
+      "slug": "public",
+      "uri": "https://api.sketchfab.com/v3/tags/public"
+    },
+    {
+      "name": "rockefeller",
+      "slug": "rockefeller",
+      "uri": "https://api.sketchfab.com/v3/tags/rockefeller"
+    },
+    {
+      "name": "streetscape",
+      "slug": "streetscape",
+      "uri": "https://api.sketchfab.com/v3/tags/streetscape"
+    },
+    {
+      "name": "facades",
+      "slug": "facades",
+      "uri": "https://api.sketchfab.com/v3/tags/facades"
+    },
+    {
+      "name": "sketchup",
+      "slug": "sketchup",
+      "uri": "https://api.sketchfab.com/v3/tags/sketchup"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "3d",
+      "slug": "3d",
+      "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+      "name": "city",
+      "slug": "city",
+      "uri": "https://api.sketchfab.com/v3/tags/city"
+    },
+    {
+      "name": "building",
+      "slug": "building",
+      "uri": "https://api.sketchfab.com/v3/tags/building"
+    },
+    {
+      "name": "street",
+      "slug": "street",
+      "uri": "https://api.sketchfab.com/v3/tags/street"
+    },
+    {
+      "name": "space",
+      "slug": "space",
+      "uri": "https://api.sketchfab.com/v3/tags/space"
+    },
+    {
+      "name": "environment",
+      "slug": "environment",
+      "uri": "https://api.sketchfab.com/v3/tags/environment"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "8bfc2c464fc74127a5f886e3540374e6",
+        "width": 64,
+        "height": 36,
+        "size": 1737,
+        "url": "https://media.sketchfab.com/models/11a2928e0c23457683394b8508057920/thumbnails/b45cc47d860d4172b981c04e71513e39/844640c2688e4e55bc14a1416cbd1593.jpeg"
+      },
+      {
+        "uid": "a63aa6f563d1400c9a07ef247b68795a",
+        "width": 256,
+        "height": 144,
+        "size": 11951,
+        "url": "https://media.sketchfab.com/models/11a2928e0c23457683394b8508057920/thumbnails/b45cc47d860d4172b981c04e71513e39/22e2ae4bbad84be19367dd219c25b121.jpeg"
+      },
+      {
+        "uid": "867fe8cc02544347b590fbdd37a2b001",
+        "width": 720,
+        "height": 405,
+        "size": 56499,
+        "url": "https://media.sketchfab.com/models/11a2928e0c23457683394b8508057920/thumbnails/b45cc47d860d4172b981c04e71513e39/716d0ae53b50431fb6ed48b15e6a2baf.jpeg"
+      },
+      {
+        "uid": "222c7fb8b638436bb3aa8b7866a4f535",
+        "width": 1024,
+        "height": 576,
+        "size": 93441,
+        "url": "https://media.sketchfab.com/models/11a2928e0c23457683394b8508057920/thumbnails/b45cc47d860d4172b981c04e71513e39/e753662f7cc946ceb887b07551f3f235.jpeg"
+      },
+      {
+        "uid": "1c3a5dc07715417e89c09d31150a9901",
+        "width": 1920,
+        "height": 1080,
+        "size": 275188,
+        "url": "https://media.sketchfab.com/models/11a2928e0c23457683394b8508057920/thumbnails/b45cc47d860d4172b981c04e71513e39/4b48aac066464f7c8a46427a07d42411.jpeg"
+      }
+    ]
+  },
+  "uid": "11a2928e0c23457683394b8508057920",
+  "uri": "https://api.sketchfab.com/v3/models/11a2928e0c23457683394b8508057920",
+  "user": {
+    "uid": "a5ea474ca30a4489a0ce3d6184b01aba",
+    "username": "Vlad.Dumitru",
+    "displayName": "Vlad.Dumitru",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/Vlad.Dumitru",
+    "avatar": {
+      "uid": "d74fbd41dae74d40a9a3b9b442757cbf",
+      "uri": "https://api.sketchfab.com/v3/avatars/d74fbd41dae74d40a9a3b9b442757cbf",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 7312,
+          "url": "https://media.sketchfab.com/avatars/d74fbd41dae74d40a9a3b9b442757cbf/cc23b856c6f04facbb208d003c19056c.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 6287,
+          "url": "https://media.sketchfab.com/avatars/d74fbd41dae74d40a9a3b9b442757cbf/e2d2b8bb0ea14520962fd37ab160b7b9.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2800,
+          "url": "https://media.sketchfab.com/avatars/d74fbd41dae74d40a9a3b9b442757cbf/b49128cc8d3d4171a966506a6ad2aecf.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1651,
+          "url": "https://media.sketchfab.com/avatars/d74fbd41dae74d40a9a3b9b442757cbf/d4107b3baf0f46fa8cb5c96b841699fe.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/a5ea474ca30a4489a0ce3d6184b01aba"
+  },
+  "vertexCount": 1607546,
+  "viewCount": 330,
+  "viewerUrl": "https://sketchfab.com/3d-models/rockefeller-centre-11a2928e0c23457683394b8508057920",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "[Available for purchase on CGTrader.](https://www.cgtrader.com/3d-models/architectural/architectural-street/rockefeller-centre)\n\n3D model fragment of a street-level area at Rockefeller Center, New York. The model represents surrounding building façades and pedestrian-level streetscape elements, suitable for urban visualization or virtual environment use.",
+  "price": null,
+  "downloadCount": 37,
+  "editorUrl": "https://sketchfab.com/models/11a2928e0c23457683394b8508057920/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "sketchup-exporter",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-12-11T09:05:03.838390",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 38
+}

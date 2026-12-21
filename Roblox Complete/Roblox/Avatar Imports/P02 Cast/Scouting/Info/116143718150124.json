@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 116143718150124,
+    "name": "[JJS]  - Yuji (Shinjuku) Fanmade",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Used for arm:\nhttps://www.roblox.com/catalog/75988824083144/Yujis-Right-Gauntlet-JJS\n------\nTags (Js ignore ts\ud83d\ude37)\nrobloxdev, robloxstudio, lua, scripting, robloxbuilding, gamedeve, robloxmodeling, blender3d, robloxgfx, uidesign, robloxmap, coding, indiedev, robloxscripts, robloxupdate, developer, workinprogress, showcase, lowpoly, vfx, obby, horror, tycoon, simulator, rp, roleplay, parkour, survival, fighting, adventure, horrorstory, scary, fps, racing, hangout, minigames, mystery, fashion, battlegrounds, anime, bloxfruits, brookhaven, adoptme, doors, bedwars, petssimulator, mm, murder-mystery, berryavenue, fleethefacility, piggy, da-hood, towersofhell, allstardefense, bee-swarm, preppy, aesthetic, emo, slender, cnp, robloxavatar, cheapoutfits, dahoodian",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 3,
+    "createdUtc": "2026-02-08T07:38:39.233Z",
+    "updatedUtc": "2026-02-08T07:38:39.322Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 16240,
+        "vertices": 29949
+      },
+      "instanceCounts": {
+        "script": 3,
+        "meshPart": 3,
+        "animation": 18,
+        "decal": 11,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 3675148320,
+    "name": "7Temo4ka_7",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

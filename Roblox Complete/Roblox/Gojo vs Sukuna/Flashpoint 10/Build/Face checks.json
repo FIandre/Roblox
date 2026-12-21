@@ -1,0 +1,30 @@
+{
+  "frames": 2406,
+  "active": 787,
+  "verified_new_source_timestamps": 109,
+  "reused_clean_frames": 1619,
+  "same_active": 4,
+  "changed": 783,
+  "changed_range": [
+    614,
+    2393
+  ],
+  "exact_test_matches": [],
+  "matching_motion_records": 2406,
+  "source": "15543957823.png",
+  "texture_sha256": "f8de4bfd7341e6c3426e222e548a3c955f3e2f8d638c86d8d437af9cf786770d",
+  "face_uv_corners": 4752,
+  "native_uv_range": [
+    [
+      0.011719802330280173,
+      0.008969170706612723
+    ],
+    [
+      0.9873888739224138,
+      0.9717897687639508
+    ]
+  ],
+  "master_mix_sha256": "d604ac1500b99e55f0277bcaf5cd6c0e15ad7119e6e470681632edbe25828a40",
+  "srt_unchanged": true,
+  "ass_unchanged": true
+}

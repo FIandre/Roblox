@@ -1,0 +1,176 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "86f23935367b4a1f9647c8a20e03d716",
+      "name": "Cultural Heritage & History",
+      "slug": "cultural-heritage-history",
+      "uri": "https://api.sketchfab.com/v3/categories/86f23935367b4a1f9647c8a20e03d716",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/bb22d75450272105e64c47756c323f1f-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-12-04T23:51:16.018836",
+  "embedUrl": "https://sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/embed",
+  "faceCount": 756,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 2,
+  "name": "Ruin Stairs",
+  "publishedAt": "2025-12-04T23:53:15.010865",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ruins",
+      "slug": "ruins",
+      "uri": "https://api.sketchfab.com/v3/tags/ruins"
+    },
+    {
+      "name": "stairs",
+      "slug": "stairs",
+      "uri": "https://api.sketchfab.com/v3/tags/stairs"
+    },
+    {
+      "name": "Jungle",
+      "slug": "jungle",
+      "uri": "https://api.sketchfab.com/v3/tags/jungle"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "73df542d1d72491fbdd1cce879bb684b",
+        "width": 64,
+        "height": 36,
+        "size": 923,
+        "url": "https://media.sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/thumbnails/df207a40a2a343d9862c5a5bba73d73b/265f56e279e941abb1e1444bf3226d87.jpeg"
+      },
+      {
+        "uid": "193d07b76b5e4f639e61c174f9fbba3b",
+        "width": 256,
+        "height": 144,
+        "size": 3298,
+        "url": "https://media.sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/thumbnails/df207a40a2a343d9862c5a5bba73d73b/240fb814055b4a79a2be2399f169fd87.jpeg"
+      },
+      {
+        "uid": "2caa21299b25423ca3b495c94cb7aca5",
+        "width": 720,
+        "height": 405,
+        "size": 19861,
+        "url": "https://media.sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/thumbnails/df207a40a2a343d9862c5a5bba73d73b/eed7695edfea49cfa0f7af20f1e2176f.jpeg"
+      },
+      {
+        "uid": "55f171d098b54ab39807963ef2ab7d5d",
+        "width": 1024,
+        "height": 576,
+        "size": 36675,
+        "url": "https://media.sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/thumbnails/df207a40a2a343d9862c5a5bba73d73b/2f97780ef2594e848c82b66310bb849b.jpeg"
+      },
+      {
+        "uid": "860cb7bd08b54f23a9643fdc92613dff",
+        "width": 1920,
+        "height": 1080,
+        "size": 122052,
+        "url": "https://media.sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/thumbnails/df207a40a2a343d9862c5a5bba73d73b/3789079b999b40e3855c1429cae57ce0.jpeg"
+      }
+    ]
+  },
+  "uid": "c8bd416c33a14f378329f17fb8e99ee6",
+  "uri": "https://api.sketchfab.com/v3/models/c8bd416c33a14f378329f17fb8e99ee6",
+  "user": {
+    "uid": "86893a3e4daf49799625f62ac564d72d",
+    "username": "tylerf77",
+    "displayName": "tylerf77",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/tylerf77",
+    "avatar": {
+      "uid": "8d6e93f8f8c244daadad10c08b26af5d",
+      "uri": "https://api.sketchfab.com/v3/avatars/8d6e93f8f8c244daadad10c08b26af5d",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4394,
+          "url": "https://media.sketchfab.com/avatars/8d6e93f8f8c244daadad10c08b26af5d/5e37432c946c47259ab2bc69a26b63bf.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3837,
+          "url": "https://media.sketchfab.com/avatars/8d6e93f8f8c244daadad10c08b26af5d/0cf234075e95456a8abf68e8846022dd.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1638,
+          "url": "https://media.sketchfab.com/avatars/8d6e93f8f8c244daadad10c08b26af5d/852e251d29a24b11a91c086b58379ca8.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1111,
+          "url": "https://media.sketchfab.com/avatars/8d6e93f8f8c244daadad10c08b26af5d/b329607e558c445495f0db28b01c9ced.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/86893a3e4daf49799625f62ac564d72d"
+  },
+  "vertexCount": 392,
+  "viewCount": 63,
+  "viewerUrl": "https://sketchfab.com/3d-models/ruin-stairs-c8bd416c33a14f378329f17fb8e99ee6",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "",
+  "price": null,
+  "downloadCount": 31,
+  "editorUrl": "https://sketchfab.com/models/c8bd416c33a14f378329f17fb8e99ee6/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-12-04T23:53:15.161613",
+  "pbrType": null,
+  "textureCount": 2,
+  "materialCount": 1
+}

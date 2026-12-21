@@ -1,0 +1,735 @@
+{
+  "map": "The Glass Hero · Palace",
+  "items": [
+    {
+      "item": "GH02",
+      "candidate": "Eagles Castle Classic · DarkThrone",
+      "queries": [
+        "Castle and throne",
+        "castle",
+        "throne",
+        "darkthrone"
+      ]
+    },
+    {
+      "item": "GH03",
+      "candidate": "Eagles Castle Classic · eagle sculpture",
+      "queries": [
+        "Summoning ritual statue",
+        "statue",
+        "eagle",
+        "summoning"
+      ]
+    },
+    {
+      "item": "GH04",
+      "candidate": "Glass Hero · terrace and ridges",
+      "queries": [
+        "Mountain summit",
+        "ridge",
+        "peak",
+        "mountain",
+        "baseplate"
+      ]
+    },
+    {
+      "item": "GH05",
+      "candidate": "Glass Hero · original hillside town",
+      "queries": [
+        "Hill town and roads",
+        "town",
+        "house",
+        "road"
+      ]
+    }
+  ],
+  "results": {
+    "Castle and throne": {
+      "asset": "Castle and throne",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Eagles Castle",
+          "aliases": [
+            "castle",
+            "fort",
+            "palace",
+            "castle gates",
+            "turrets",
+            "castle spires",
+            "8071270382"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/fort/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/fort.js",
+            "Campus Animation/Roblox Asset Review/Film/fort/8071270382.b64"
+          ],
+          "note": "Studio parts transfer. @cgi_man. Reuse the crest, gates and turret sections. Keep the film adaptation aligned to the main street."
+        },
+        {
+          "profile": "campus",
+          "name": "Table Chair Atrium",
+          "aliases": [
+            "table_chair_atrium",
+            "atrium",
+            "table and chair"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Table Chair Atrium.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/table_chair_atrium/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.meta.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/table_chair_atrium_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Eagles Castle",
+          "aliases": [
+            "castle",
+            "fort",
+            "palace",
+            "castle gates",
+            "turrets",
+            "castle spires",
+            "8071270382"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/8071270382.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @cgi_man · 7817 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        },
+        {
+          "profile": "campus",
+          "name": "Pagoda vase",
+          "aliases": [
+            "vase",
+            "pagoda_vase",
+            "blue and white vase",
+            "vase shards",
+            "shattered vase",
+            "breakable vase",
+            "antique vase"
+          ],
+          "kind": "prop",
+          "status": "review",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/pagoda_vase.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "preview": "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CONTACT/final_series_master/contact_sheet.jpg",
+          "companions": [
+            "Campus Animation/_Work/pagoda_after_1am/out/pagoda_vase.blend",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_fx.js",
+            "Campus Animation/_Packages/jr_studio/engine/src/scenes/pagoda_series.js"
+          ],
+          "note": "PGS_REAL_CONTACT uses pagoda_series.js and pagoda_fx.js. Preserve the blue bands, Vase and Shards/Shard_00 through Shard_21."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "castle": {
+      "asset": "castle",
+      "decision": "HOLD",
+      "reason": "Multiple productions or variants. Resolve the intended production and version.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Eagles Castle",
+          "aliases": [
+            "castle",
+            "fort",
+            "palace",
+            "castle gates",
+            "turrets",
+            "castle spires",
+            "8071270382"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/fort/source.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/fort/8071270382.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/fort.js",
+            "Campus Animation/Roblox Asset Review/Film/fort/8071270382.b64"
+          ],
+          "note": "Studio parts transfer. @cgi_man. Reuse the crest, gates and turret sections. Keep the film adaptation aligned to the main street."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Eagles Castle",
+          "aliases": [
+            "castle",
+            "fort",
+            "palace",
+            "castle gates",
+            "turrets",
+            "castle spires",
+            "8071270382"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/8071270382.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @cgi_man · 7817 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "throne": {
+      "asset": "throne",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "darkthrone": {
+      "asset": "darkthrone",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Summoning ritual statue": {
+      "asset": "Summoning ritual statue",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "statue": {
+      "asset": "statue",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "eagle": {
+      "asset": "eagle",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Eagle student",
+          "aliases": [
+            "eagle warrior",
+            "eagle hero"
+          ],
+          "kind": "character",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/cast/Studio.obj",
+          "evidence": "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+          "preview": "Campus Animation/Roblox Asset Review/Studio Cast/proofGrid.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Studio Cast/R6 verification.json",
+            "Campus Animation/Roblox Asset Review/Film/cast/Studio.mtl",
+            "Campus Animation/Roblox Asset Review/Film/cast/manifest.json",
+            "Campus Animation/Roblox Asset Review/Film/cast/studio.json",
+            "Campus Animation/Roblox Asset Review/Film/cast/studio.bin",
+            "Campus Animation/Roblox Asset Review/Film/cast/Handle27_diff.png",
+            "Campus Animation/Roblox Asset Review/Film/rig.js"
+          ],
+          "note": "Select Eagle student in cast/studio.json, roster 4. Shared cast OBJ is static. Restore rigid pivots from rig.js and the matching Studio transfer."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "summoning": {
+      "asset": "summoning",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Mountain summit": {
+      "asset": "Mountain summit",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "ridge": {
+      "asset": "ridge",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "peak": {
+      "asset": "peak",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mountain": {
+      "asset": "mountain",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "baseplate": {
+      "asset": "baseplate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Hill town and roads": {
+      "asset": "Hill town and roads",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+          ],
+          "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+        },
+        {
+          "profile": "harbour",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+          ],
+          "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+        },
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        },
+        {
+          "profile": "campus",
+          "name": "Table Chair Atrium",
+          "aliases": [
+            "table_chair_atrium",
+            "atrium",
+            "table and chair"
+          ],
+          "kind": "set",
+          "status": "approved",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.glb",
+          "evidence": "Campus Animation/Assets/Backgrounds/BG Table Chair Atrium.md",
+          "preview": "Campus Animation/_Work/texture_bg/renders/table_chair_atrium/after/wide.png",
+          "companions": [
+            "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/table_chair_atrium.meta.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/table_chair_atrium_tex.blend",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/spec.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/anchors.json",
+            "Campus Animation/_Work/texture_bg/out/table_chair_atrium/assign.json",
+            "Campus Animation/_Packages/jr_studio/backgrounds/table_chair_atrium/preview.jpg"
+          ],
+          "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+        },
+        {
+          "profile": "campus",
+          "name": "Maple Street",
+          "aliases": [
+            "demo town",
+            "Maple Street town"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/_Packages/jr_studio/engine/assets/town.glb",
+          "evidence": "Campus Animation/Assets/Props.md",
+          "note": "Demo town only. Never substitute for a campus or harbour location."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "town": {
+      "asset": "town",
+      "decision": "HOLD",
+      "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Town map",
+          "aliases": [
+            "harbour town",
+            "port town",
+            "harbor town",
+            "town",
+            "waterfront",
+            "OakB2",
+            "oak tree",
+            "11435084405"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/11435084405.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/11435084405.b64"
+          ],
+          "note": "Studio parts transfer. @Bruno_B44. Base land, trees and background district. Keep the street readable."
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "Pagoda-New-Recreation/work/engine2/assets/town.glb",
+        "Campus Animation/_Packages/jr_studio/characters/_shared/town.blend",
+        "Hair-End Town/The Town at the Ends.rbxlx",
+        "Campus Animation/_Work/town45/In This Town.blend",
+        "Campus Animation/Exports/Nixon - In This Town/Nixon - In This Town.blend",
+        "Campus Animation/Exports/Nixon - In This Town.zip!/Nixon - In This Town/Nixon - In This Town.blend"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "house": {
+      "asset": "house",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases and the current inventory before asking.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "road": {
+      "asset": "road",
+      "decision": "HOLD",
+      "reason": "Multiple productions or variants. Resolve the intended production and version.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/1650955591.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/1650955591.b64"
+          ],
+          "note": "Studio parts transfer. @0xsie. Source of the homes, window frames and road."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Small Japanese town",
+          "aliases": [
+            "houses",
+            "street",
+            "harbour street",
+            "harbor street",
+            "windows",
+            "road",
+            "fences",
+            "sidewalks",
+            "1650955591"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/1650955591.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @0xsie · 1000 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "Campus Animation/_Packages/jr_studio/engine/assets/env/retro_road.png"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    }
+  }
+}

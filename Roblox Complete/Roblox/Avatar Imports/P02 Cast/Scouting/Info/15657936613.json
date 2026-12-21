@@ -1,0 +1,70 @@
+{
+  "asset": {
+    "id": 15657936613,
+    "name": "JJK83 and v0xelle's tool pack character for IW",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Features JJK83's Shield, Blaster, Medkid, Sword, a Health Monitor, and a chat gui",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 8,
+    "createdUtc": "2023-12-17T02:08:17.733Z",
+    "updatedUtc": "2023-12-17T02:08:17.74Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 12,
+        "vertices": 24
+      },
+      "instanceCounts": {
+        "script": 8,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 2,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 448325546,
+    "name": "0311_3",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

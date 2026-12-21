@@ -1,0 +1,833 @@
+{
+  "id": "609576",
+  "name": "Dawn Winery Manor (Exterior)",
+  "blend": "Blender/Points of Interest/609576 Dawn Winery Manor (Exterior).blend",
+  "collections": [
+    "Dawn Winery Manor (Exterior)"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Points of Interest",
+  "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+  "warnings": [
+    "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+  ],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Points of Interest",
+    "609576",
+    "The Models Resource",
+    "mansion",
+    "winery"
+  ],
+  "inputs": {
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_Diffuse.png": "ec5bcd0a8cc3384a458b3de80e31ec9737698b7afc8fe0b766e2f4b1c5183b6c",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_Normal.png": "21c061401dbd0c97d6116b1bddbbef266bd597761285a9c94c062c9045b77853",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_Normal_B.png": "191a353f807c215079a3c82274027af3d2e436aa4e15ff52975ff6655ed399a4",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_SMBE_G.png": "9284d200450aa96558fc0e67da4ba5208e9ef8d5fc9bb32ded372a767d761e7d",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_SMBE_R.png": "d0fbeea72da4164944673ec6cbbe079acdbce507b8f23bf8ba588300b5afa0d6",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_Diffuse.png": "543e59ce1da68687f5c171db8dcb0ab5aa948b60a2fd274999b95020000c5c82",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_Normal.png": "079b54d7190eeb75374fdb290388f4f695f18c38b82017a2fb6f8c7f1c3240ed",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_Normal_B.png": "ab98f46bfc6fdd040d1d91840733d101eb691d855408e0bc841afd31d5963bf8",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_SMBE_R.png": "32a07fcd3deac1b943cf97486eb120b50d80b2f06abf2f303668ffbe0f2f8519",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_Diffuse.png": "526961699a8d1f9eeae2c2bb098a118e36d0652e1d5e5458cff04ec10a8168e6",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_Normal.png": "dd7bcabcdf1559402afa03d50472ff967f0f017e921f2698b9f9ed1c5c7e01a3",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_Normal_B.png": "557f039dd1288c36b2fbb811c1f775255dc1473b439aa92ff955d7ab0850930d",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_SMBE_B.png": "2e4d2859999863dc9bc8bbefceb47a4bfcacddc959c5ce83b7369db0d0677595",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_SMBE_G.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_SMBE_R.png": "353a6d506646449484f7d6a4ffeecbb85fb700397f0beb6400f15fb73cb0785a",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Diffuse.png": "80c2d75bb27a51dcb93397178b17fb31fd23ec608f7f3f5809937e8cb523f745",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Height_G_B.png": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Height_R.png": "fd2ccb5f0ec301934a87bc7506bbe0954b90e2153d2432f04ec8ca9a318c57c0",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Normal.png": "b07ac5b72d0881c4b36502cb9d47136bec1d7aeeef6af19d8fcfd8eb74f1a416",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Normal_B.png": "7c88d3c7da290feb24d24c2860739a5644481fc878945b2025bc34e50d2d03da",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_SMBE_R.png": "0355c59ac88aada085574f12ae607699faced840666026a18354fb0f3f233c59",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Diffuse.png": "687590b1a3da8bc5c84f27f55c12de670e728f6078fd4fe1e48dd65dd5b8299d",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Height_G_B.png": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Height_R.png": "57c2a4a50a609132b15475845050f7ba6d4ffd75e7e319fa83cbcd3556186d32",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Normal.png": "b5eca30751f3955897a70e92e72375a02538ae769a8cc7a34b316fe58c43999a",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Normal_B.png": "db4d33803fae909d82a43bb068dd33fa159c46c134b873b59d449c7d4772408e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_SMBE_R.png": "daaefbc8ab6cbbc5bbf032152c89f3ce569bd2f8bcc6b86f0e6868e2aa49dc4e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_Diffuse.png": "7336a670f18083b6d89aa01fd1891afe7042913ba9fb8add4c1636b8acdb09da",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_Normal.png": "24a96509e91557718463166dd1fd3e788c70e74f41e69a864a433d793c232bb0",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_Normal_B.png": "e157e00686fe7207ddcbd3c64c1c975be89053cd7596b655b9079ea20fa9a4fc",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_SMBE_R.png": "316e377cb741c0a83d8df31d5d284fe8e42763dc26d7b58b2ba327b9cbd9f96a",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_Diffuse.png": "1b8847828d92f48d9bcfa0845d9e69a88751f7ffc1c1dbebbad6b52eecd04104",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_Normal.png": "c641a078882273dc4ef86b559fba37e8fabf7fe2b3c3885119f06124d4f7a813",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_Normal_B.png": "e96e8fa2492818f9200f2dd85c85c2c7c08d8faaf7db7c41b66ac4471822e554",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_SMBE_A.png": "0f14150a5285f459fd6dae3fec9eb42831c40ee3fe9b6159c3cecf0b4cfa6f4b",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_SMBE_B.png": "f18625469ff54f056b29ff4349273fc1e0eaf40eb9b4cf05d8390a46d7075e39",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_SMBE_G.png": "30289c5b375f0e14bab22ece3dee4b5e94d8c5b99e7c8373698c1ecda8dea252",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_SMBE_R.png": "02008a94fbb0c92b8cef82b881107b1dfb5f96b9e094617cb08a487aefaaba07",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_Diffuse.png": "58cf5e5c6a80df5e4f5030e368fe3376514ba689b5c74628bce5abb4c21fd450",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_Normal.png": "846b04eb33fa46af865da2e4bc10e2cb6a1a1ded88c23b80a1ddf6e17ca9077d",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_Normal_B.png": "1db183e45ea222b6c2e69538217d24df05ded6fad165f91a36f5ae155dc91684",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_SMBE_B.png": "0c4f8eb14cbef88e6348cdae1fcffcd398f00abc8a1828d4479cd05f6a2f1433",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_SMBE_G.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_SMBE_R.png": "77810888c93d21c65a12125a213e7a83e40d59568fce57b477f9907bf86a96de",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Diffuse.png": "c1427ee4235777c593486b39064c564147a766b6755e76919c7142e86a8a2019",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Height_G_B.png": "d9ce9a99015d57c7ab9610426dec85b7b0275450e220ddfe8315f3367bf29b3c",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Height_R.png": "4403b917dcc99031f219933e9962e8ba407d207116c79b6d13694eb35a3d072e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Normal.png": "f1af14929f1cda5cbad2fa12b77ba6e3fbc6e96e65446ae7d40ec1ca70b88a80",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Normal_A.png": "a3b9dcc1cd32d7a8ef3049ee727a6c74fac05981a14460c23b4615b1bbb643a8",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Normal_B.png": "2aca5a5430ddc586c08c8ca2dbeb00fea2b6f7dea5d2da334b8b0f1a9060e05d",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_SMBE_R.png": "312e98329035f724302c8703858d22989b08e249158a372aa0a861560dfae2e5",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdGroundMix_Diffuse.png": "5b43a0756e1896f56dbf20ba5d7b9f7178a0035a05454a83fd8ce835bd13fbae",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.dae": "df9dd08424452c7ce032735a48f595748eec200e7b10e17f468805689a5793f7",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx": "9c7472d9c713826f8e6c7ffbc5b0568ef3cf58bc50be2c121e32ff4f372c58a7",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_LYLvy05_Diffuse.png": "f7d9b95b0af90cb359b8346095165740afb29571d30f068c4d1e371705192427",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_LYLvy05_LSAB_B.png": "2f47ae39c211650603334bcfe515899cf1e8b7d9399495ae06433f6e5bc831ec",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_LYLvy05_LSAB_R_G.png": "1a114c8d2a2e9e57bfea9cc745ccb7fdd36e97210d4c7563b9fca73e87efd134",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain11_Diffuse.png": "9929530972a0d2ee8ab8900e0b74b54cd2bdce0515ff52e7df50bda614e472af",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain11_Diffuse_A.png": "6bc0f09721744ef6816967775ae08a1300f6bd40f0a8e1ce83995f9a2f2a8660",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain11_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain11_SMBE_R.png": "ad757e6a39b5f76b17cf18850b05d26ec53d74c5008557dbcb0f1a678da35dd8",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain13_Diffuse.png": "882daf6250841200852e5875c02d5420b4d044ff2bf90a04ef703172aa3c3e72",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain13_Diffuse_A.png": "75e48a1158e6899b7a5c453ea195306f6229cbe92b2a49a9fe9c074e8de325b2",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_Diffuse.png": "b5b372dbd74ced634973c05b380d1ba6f7494a2b75ecc94e5117168207614b65",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_Normal.png": "493c81f77cf1757e3b1edc143ab3d985679c5e9b35a166e8f0f4daad44b2f624",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_SMBE_G_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_SMBE_R.png": "08f50dab595719ef04e1a8472216b32f3413dac3b3ca24f69cf1db8feb6a850c",
+    "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_02_T2_Diffuse.png": "dd2600937d111cd1bece940d7b216f25d9c658a09409c5cc4d07d96153b95d3f",
+    "Previews/609576.png": "80e8c1812d3f642eaa1b05bd0af00fb2fff98819e5843ea94b5a298904692423"
+  },
+  "models": {
+    "Dawn Winery Manor (Exterior)": "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx"
+  },
+  "previews": {
+    "Dawn Winery Manor (Exterior)": "Previews/609576.png"
+  },
+  "image_sources": {
+    "Area_MdBuild_Column01_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_Diffuse.png",
+    "Area_MdBuild_Column01_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_Diffuse.png",
+    "Area_MdBuild_Column01_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Column01_Normal.png",
+    "Area_Mdbuild_Edge01_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_Diffuse.png",
+    "Area_Mdbuild_Edge01_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_Diffuse.png",
+    "Area_Mdbuild_Edge01_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge01_Normal.png",
+    "Area_Mdbuild_Edge03_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_Diffuse.png",
+    "Area_Mdbuild_Edge03_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_Diffuse.png",
+    "Area_Mdbuild_Edge03_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Edge03_Normal.png",
+    "Area_MdBuild_House_Roof04_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Diffuse.png",
+    "Area_MdBuild_House_Roof04_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Diffuse.png",
+    "Area_MdBuild_House_Roof04_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Roof04_Normal.png",
+    "Area_MdBuild_House_Wall07_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Diffuse.png",
+    "Area_MdBuild_House_Wall07_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Diffuse.png",
+    "Area_MdBuild_House_Wall07_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_House_Wall07_Normal.png",
+    "Area_Mdbuild_Stage01_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_Diffuse.png",
+    "Area_Mdbuild_Stage01_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_Diffuse.png",
+    "Area_Mdbuild_Stage01_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdbuild_Stage01_Normal.png",
+    "Area_MdBuild_Window_A_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_Diffuse.png",
+    "Area_MdBuild_Window_A_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_Diffuse.png",
+    "Area_MdBuild_Window_A_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_MdBuild_Window_A_Normal.png",
+    "Area_Mdcity_Brick01_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_Diffuse.png",
+    "Area_Mdcity_Brick01_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_Diffuse.png",
+    "Area_Mdcity_Brick01_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Brick01_Normal.png",
+    "Area_Mdcity_Ground14_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Diffuse.png",
+    "Area_Mdcity_Ground14_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Diffuse.png",
+    "Area_Mdcity_Ground14_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Area_Mdcity_Ground14_Normal.png",
+    "Stages_LYLvy05_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_LYLvy05_Diffuse.png",
+    "Stages_LYLvy05_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_LYLvy05_Diffuse.png",
+    "Stages_Mdterrain11_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain11_Diffuse.png",
+    "Stages_Mdterrain11_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Mdterrain11_Diffuse.png",
+    "Stages_Wood_Pillar_01_T2_Diffuse.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_Diffuse.png",
+    "Stages_Wood_Pillar_01_T2_Diffuse.png.002": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_Diffuse.png",
+    "Stages_Wood_Pillar_01_T2_Normal.png": "Sources/Points of Interest/609576/Dawn Winery Manor/Stages_Wood_Pillar_01_T2_Normal.png"
+  },
+  "stats": {
+    "Dawn Winery Manor (Exterior)": {
+      "objects": 46,
+      "meshes": 46,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Mdbuild_ManorHouse01_Lod0": {
+          "geometry": "824b6f18b79f1300464144f61c1fafcf8b51f64ea6f5fc2bd4d9c7f2dc6abd26",
+          "vertices": 43501,
+          "triangles": 31128,
+          "uv": {
+            "UV0": "d4898175151588970be70f4eb65a6c5503ae02af530baf140d7284beddb6f824"
+          },
+          "materials": [
+            "Area_MdBuild_House_Wall07",
+            "Area_MdBuild_House_Wood_01",
+            "Area_Mdcity_Edge02",
+            "Area_Mdcity_Grass11",
+            "Area_MdBuild_House_Roof_04",
+            "Area_MdBuild_Window_Time",
+            "Area_Mdcity_Ground14"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Mdbuild_ManorHouse01_ShadowMesh": {
+          "geometry": "1844218afd0b9610c29060af3011f40ded046eeee348a1952c0c7f6e2a024bdf",
+          "vertices": 19961,
+          "triangles": 23575,
+          "uv": {
+            "UV0": "0ede2ffe09c7a628a4f8f8c00c6315a3842664d7bdba2861cf9f6a13a7847aa4"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Area_Mdbuild_ManorWall01_Lod0": {
+          "geometry": "03cd3e68a5ce792eba409a7ebd74c615868acfa46f544a0e43388ace02ec2787",
+          "vertices": 2628,
+          "triangles": 1540,
+          "uv": {
+            "UV0": "1e3c9fa79ce6ebcb7df32708a83330e5bfd0565a849c7f6dc208d0ec02eb37a0"
+          },
+          "materials": [
+            "Area_Mdcity_Edge03",
+            "Area_Mdbuild_ManorWall01",
+            "Area_Mdbuild_Stage",
+            "Area_MdBuild_Column02"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Area_Mdbuild_ManorWall01_ShadowMesh": {
+          "geometry": "a69ab0966949f4b6fec3cfa71ec792c664b41d7d41f22fb431f05f77b219846e",
+          "vertices": 894,
+          "triangles": 1040,
+          "uv": {
+            "UV0": "2fe285ee5173b3bb8ebb7afe62ff7ca12a64ff0ffc6bdc897ab2652a29474bdf"
+          },
+          "materials": [
+            "Stages_ShadowMesh"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Stages_LYLvy02_Vo (1)": {
+          "geometry": "fafaf30675dffebf2d43297432396fdea9be7fd0cf21e1707ea48c883ef172cd",
+          "vertices": 72,
+          "triangles": 43,
+          "uv": {
+            "UV0": "9275a8b45f7b85182a57bbf00dd01f4e6a00c2352fef927c7508c21d41926100"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy02_Vo (2)": {
+          "geometry": "b5c1ca99368c885927d3d42b0b17f264b9647cee8d494b3564ca577a9da1fab0",
+          "vertices": 72,
+          "triangles": 43,
+          "uv": {
+            "UV0": "9275a8b45f7b85182a57bbf00dd01f4e6a00c2352fef927c7508c21d41926100"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy02_Vo (5)": {
+          "geometry": "bdc8f925b2a408d38e669bf6b9fe76f5f3e49a86cdd0b8de534657742c25a6fc",
+          "vertices": 72,
+          "triangles": 43,
+          "uv": {
+            "UV0": "9275a8b45f7b85182a57bbf00dd01f4e6a00c2352fef927c7508c21d41926100"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy03_Vo (1)": {
+          "geometry": "1bdd79478c6c1cfd319aea28060ebaa7811e8b982b0e94b6f27ae958030d8ff2",
+          "vertices": 61,
+          "triangles": 35,
+          "uv": {
+            "UV0": "e31fc2c084dd581f9e2cff3f1c1b15503e18ec60cd8a72376129bec15aa86c77"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy03_Vo (2)": {
+          "geometry": "9f579e5853f2e2b2f5733a1e13ea3d7336835a0b7bf812fc3df8153a4ff8af47",
+          "vertices": 61,
+          "triangles": 35,
+          "uv": {
+            "UV0": "e31fc2c084dd581f9e2cff3f1c1b15503e18ec60cd8a72376129bec15aa86c77"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy03_Vo (3)": {
+          "geometry": "7884ee3c9c7ea459f75007717834235eaea301673d7c3ef095e9d9af3ee36d71",
+          "vertices": 61,
+          "triangles": 35,
+          "uv": {
+            "UV0": "e31fc2c084dd581f9e2cff3f1c1b15503e18ec60cd8a72376129bec15aa86c77"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy03_Vo (4)": {
+          "geometry": "e7acaad6397a9187cceb5960f2c8fb29f9a87e420ab696323270bb0019be1434",
+          "vertices": 61,
+          "triangles": 35,
+          "uv": {
+            "UV0": "e31fc2c084dd581f9e2cff3f1c1b15503e18ec60cd8a72376129bec15aa86c77"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (1)": {
+          "geometry": "f18473a74daaf6aea4966b50db84abd97d8aef2ea1c9f91b22f07bd2c2fb1ee7",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (1).001": {
+          "geometry": "9bef1647db24f2373f4769db3dc69a6c102919eb9f95887b7e400cc147432fbe",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (2)": {
+          "geometry": "bb911f0efd772c65c2620f5704f49f8a2563f26c45b49e384bace4a14d8f5738",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (2).001": {
+          "geometry": "4cf15c793cf7141932bd366c42b0362761021cb8f773ade5082e5595331ef473",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (3)": {
+          "geometry": "14ec0f8e7a8b82c34cf1c58890730ad588da6b146a482c01699bf593c1705329",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (4)": {
+          "geometry": "3dd26ec24a2176ec691a810b8d8266881c2b4dd916accfebc8a6524cef7787ba",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (5)": {
+          "geometry": "f8e861a0242ad33948e0039b3fb733d2666daa1f30d38b947dd557b5b4542ef2",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (6)": {
+          "geometry": "b7709ff1345502c61690af4937c375b7a4a256a62356817a9a0478c71e7e6c7e",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy04_Vo (7)": {
+          "geometry": "daea3f473274b47171592b3c1f2181cee0eaeccb10179e2c0b5695aadab587ce",
+          "vertices": 28,
+          "triangles": 18,
+          "uv": {
+            "UV0": "a55da2750a8e2b2acabf96d9a51eacc5106b6fd39d10d4cec73c8855e32b09fd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy05_Vo": {
+          "geometry": "a9d33f14396d9857d51a8e12be9d1f1e7af0f98a2ff09e1a6076aeb5b3a97519",
+          "vertices": 77,
+          "triangles": 48,
+          "uv": {
+            "UV0": "c8ee9c6a643fbc65e3be665e0f961f08e33a314d756cb08e45b89185f2752c63"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy05_Vo (1)": {
+          "geometry": "299c7975df9a4800ae3bae1631e6c75a7a73d28681c492867bd3b3d66660ed16",
+          "vertices": 77,
+          "triangles": 48,
+          "uv": {
+            "UV0": "c8ee9c6a643fbc65e3be665e0f961f08e33a314d756cb08e45b89185f2752c63"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy05_Vo (1).001": {
+          "geometry": "c4bf69153739296b25673d40c10bd708a780651f092b67017681a7747c13577b",
+          "vertices": 77,
+          "triangles": 48,
+          "uv": {
+            "UV0": "c8ee9c6a643fbc65e3be665e0f961f08e33a314d756cb08e45b89185f2752c63"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy05_Vo (2)": {
+          "geometry": "e7ed6f08bc0cf349f49d0a908c5bbf98446f8861e4be42cfdc7403cbd9ff1330",
+          "vertices": 77,
+          "triangles": 48,
+          "uv": {
+            "UV0": "c8ee9c6a643fbc65e3be665e0f961f08e33a314d756cb08e45b89185f2752c63"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy05_Vo (2).001": {
+          "geometry": "7368df56c7e1a12a0ad462a3facbc929dab77f1f30e7acfaf8d85afb5e85e9e4",
+          "vertices": 77,
+          "triangles": 48,
+          "uv": {
+            "UV0": "c8ee9c6a643fbc65e3be665e0f961f08e33a314d756cb08e45b89185f2752c63"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy05_Vo.001": {
+          "geometry": "2af2f8410291a40ea677b15ca2f19f4e8141937d3315cbfd42e6dd4b5772087d",
+          "vertices": 77,
+          "triangles": 48,
+          "uv": {
+            "UV0": "c8ee9c6a643fbc65e3be665e0f961f08e33a314d756cb08e45b89185f2752c63"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy06_Vo": {
+          "geometry": "0323881d27c9c011bfd0fb4af5ccdfc8d07ae78687a4148204b9e87238e21036",
+          "vertices": 80,
+          "triangles": 49,
+          "uv": {
+            "UV0": "083ab8380bf82073b6e7d456c6f54dbf8da50b80015e00e35855268cd3948c81"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy07_Vo (1)": {
+          "geometry": "d2ea3ba2c03c4b2e9242eb6bb0e511277588dc83f21594ed983d1046f4a5a283",
+          "vertices": 39,
+          "triangles": 24,
+          "uv": {
+            "UV0": "3a48db0a40218f176931cc833be3747e03c88e237f7ccd2f39324ea92f431424"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy07_Vo (2)": {
+          "geometry": "c724e7a4247e0bb30cb90a3255c5f38b25da0da62dadc0979bbe226f6c592d3f",
+          "vertices": 39,
+          "triangles": 24,
+          "uv": {
+            "UV0": "3a48db0a40218f176931cc833be3747e03c88e237f7ccd2f39324ea92f431424"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy07_Vo (3)": {
+          "geometry": "174404dfbff532db6efa67836b70fa90446945cbd372d86bbc9ddafb8eb89d53",
+          "vertices": 39,
+          "triangles": 24,
+          "uv": {
+            "UV0": "3a48db0a40218f176931cc833be3747e03c88e237f7ccd2f39324ea92f431424"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy08_Vo": {
+          "geometry": "0bf441374dde371b604cb5eb161e6a8c225e997ff78d3be2988f4c7d130049a9",
+          "vertices": 51,
+          "triangles": 31,
+          "uv": {
+            "UV0": "99cbfefbcd8e7a6ec7bbb231379899d1111308a0d8d5899db32cff1dca23ed12"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy08_Vo (1)": {
+          "geometry": "fa8b15cd556f370307e4dad4d39d7516a071c1327fd2821288907d19d23e5cb8",
+          "vertices": 51,
+          "triangles": 31,
+          "uv": {
+            "UV0": "99cbfefbcd8e7a6ec7bbb231379899d1111308a0d8d5899db32cff1dca23ed12"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy08_Vo (3)": {
+          "geometry": "7c008f97fc3e4bc8cbeeb14a460c0d94c7718048e1696da2905a37e96237ee2a",
+          "vertices": 51,
+          "triangles": 31,
+          "uv": {
+            "UV0": "99cbfefbcd8e7a6ec7bbb231379899d1111308a0d8d5899db32cff1dca23ed12"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy09_Vo (1)": {
+          "geometry": "260bdc12c340ede17f656a87d4fbad16ae542f0bc04c7442a761a4bcbbb054aa",
+          "vertices": 28,
+          "triangles": 14,
+          "uv": {
+            "UV0": "32cc7c46fef176073ec9d098ea04f8c133516d520b1e388c1db42b8f4c4a5070"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy09_Vo (2)": {
+          "geometry": "1567676fd082d96c5ebdf6ff27093e52d70f5f93c3b9c51635fdf4f1a3b5042c",
+          "vertices": 28,
+          "triangles": 14,
+          "uv": {
+            "UV0": "32cc7c46fef176073ec9d098ea04f8c133516d520b1e388c1db42b8f4c4a5070"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy09_Vo (3)": {
+          "geometry": "1db6970b3405daabc05b583733535300327f3a4a511f08eedb3493c3835e2229",
+          "vertices": 28,
+          "triangles": 14,
+          "uv": {
+            "UV0": "32cc7c46fef176073ec9d098ea04f8c133516d520b1e388c1db42b8f4c4a5070"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy09_Vo (4)": {
+          "geometry": "c8aa6b2fa9fc7e51b0692e0a5f5ec955fa4cdf07bad211a60ad6d286a207186e",
+          "vertices": 28,
+          "triangles": 14,
+          "uv": {
+            "UV0": "32cc7c46fef176073ec9d098ea04f8c133516d520b1e388c1db42b8f4c4a5070"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy10_Vo (1)": {
+          "geometry": "9006ab0ae85b4e6b5779ee3e9cb1b48bd3d0566aea5228be28c103cb6c3ceb0c",
+          "vertices": 31,
+          "triangles": 20,
+          "uv": {
+            "UV0": "20201e1e61e8340b72cdcdd2f779f32c8b6c97f5da52dc506f8d1989a690a737"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy10_Vo (2)": {
+          "geometry": "697e1da92422306404e797c7835844d3e6d7e1f103558f89d96498c16f9df1ff",
+          "vertices": 31,
+          "triangles": 20,
+          "uv": {
+            "UV0": "20201e1e61e8340b72cdcdd2f779f32c8b6c97f5da52dc506f8d1989a690a737"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy10_Vo (3)": {
+          "geometry": "e34d46c6465252d4933f84080bca88c22278ba8e9c303dcdc0e6148bb0a5d4f8",
+          "vertices": 31,
+          "triangles": 20,
+          "uv": {
+            "UV0": "20201e1e61e8340b72cdcdd2f779f32c8b6c97f5da52dc506f8d1989a690a737"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy85_Vo": {
+          "geometry": "6a427b5d0b9880eef95cd8f37c76f72fabaf3a8b9eb04f42c804e6007f978c9e",
+          "vertices": 114,
+          "triangles": 69,
+          "uv": {
+            "UV0": "937489bb58d73aced690374416a9693cf9f3880b1475a8591483e4dcbd441cbd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy85_Vo (2)": {
+          "geometry": "b44c196aeb1861ae02810d6d5f2e6a19e24cdaa1ea61c084ccce96d628a9389d",
+          "vertices": 114,
+          "triangles": 69,
+          "uv": {
+            "UV0": "937489bb58d73aced690374416a9693cf9f3880b1475a8591483e4dcbd441cbd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy85_Vo (3)": {
+          "geometry": "c73f42571995d639e95fc17fce7c84b92af973488a10265178d7999045c38eae",
+          "vertices": 114,
+          "triangles": 69,
+          "uv": {
+            "UV0": "937489bb58d73aced690374416a9693cf9f3880b1475a8591483e4dcbd441cbd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy85_Vo (4)": {
+          "geometry": "08735225f0c8ac6b572a7424208c10296c09e4527fa2bbf5815c9cc418536b25",
+          "vertices": 114,
+          "triangles": 69,
+          "uv": {
+            "UV0": "937489bb58d73aced690374416a9693cf9f3880b1475a8591483e4dcbd441cbd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy85_Vo (5)": {
+          "geometry": "e7de5e5376bec9e5befddfdb657aaba2c361dadb860dc07d6d110c0ad33e4548",
+          "vertices": 114,
+          "triangles": 69,
+          "uv": {
+            "UV0": "937489bb58d73aced690374416a9693cf9f3880b1475a8591483e4dcbd441cbd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Stages_LYLvy85_Vo (6)": {
+          "geometry": "1f1119853edd14e83812e01e95153efd9a85999067fa2f3425cb474f6bcdd733",
+          "vertices": 114,
+          "triangles": 69,
+          "uv": {
+            "UV0": "937489bb58d73aced690374416a9693cf9f3880b1475a8591483e4dcbd441cbd"
+          },
+          "materials": [
+            "Stages_LYLvy06"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 58746,
+      "visible_triangles": 34131
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [
+    "Area_Mdbuild_ManorHouse01_ShadowMesh",
+    "Area_Mdbuild_ManorWall01_ShadowMesh"
+  ],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 22,
+  "bounds": {
+    "min": [
+      -24.347970962524414,
+      -32.35509490966797,
+      -3.3477885723114014
+    ],
+    "max": [
+      20.566909790039062,
+      21.1479434967041,
+      15.962455749511719
+    ]
+  },
+  "packed_images": 34,
+  "blend_sha256": "d64bc66c368c88dd33a872eac7870e64c3053a4837e66f07d1fe86cfb0c231d9"
+}

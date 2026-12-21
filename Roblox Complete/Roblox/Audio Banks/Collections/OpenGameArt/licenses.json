@@ -1,0 +1,425 @@
+[
+  {
+    "bank": "10 Impact/Shield Blocks",
+    "creator": "StarNinjas",
+    "source": "https://opengameart.org/content/10-impactshield-blocks",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Credit is appreciated, thanks! (Just put a link to my OGA profile)",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/impact_-_starninjas.zip",
+        "name": "impact_-_starninjas.zip",
+        "file": "01.zip",
+        "bytes": 128502,
+        "sha256": "4592764795344ae010561b0191b059a0e7ed8c2d2e6c0e96171debaa346cf311"
+      }
+    ],
+    "page_sha256": "7616423af00962386ec77f4d72c28723c90ef100dee03f35cacd3ad4237e728d",
+    "count": 10
+  },
+  {
+    "bank": "100 CC0 SFX",
+    "creator": "rubberduck",
+    "source": "https://opengameart.org/content/100-cc0-sfx",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/100-CC0-SFX_0.zip",
+        "name": "100-CC0-SFX.zip",
+        "file": "01.zip",
+        "bytes": 2921904,
+        "sha256": "a5c135878c132f1c59cca54e60061c296cd0ac27ad031ca2c41b8cd5cab3c706"
+      }
+    ],
+    "page_sha256": "1bf496b332178c7ff78bee42ac5f6ab1b5f4f06ad97b7f58872a1c5d24a0b336",
+    "count": 31
+  },
+  {
+    "bank": "150 Combat Sound Effects",
+    "creator": "untamedpixels",
+    "source": "https://opengameart.org/content/150-combat-sound-effects",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "This is a curated compilation of sounds by multiple creators, released under CC0. Credit/attribution is not required. See LICENSES.txt for details.",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/150gameeffectsounds.zip",
+        "name": "150gameeffectsounds.zip",
+        "file": "01.zip",
+        "bytes": 38273150,
+        "sha256": "11891df177ed5f74bcf6798e149733258e5550dc1a4951af323bbf66be30cd47"
+      }
+    ],
+    "page_sha256": "2583fa1f3f79c4447fcc46df9a32283bf7fbfefe919d7d3394b5c4f81ab32a8c",
+    "count": 126
+  },
+  {
+    "bank": "20 Sword Sound Effects (Attacks and Clashes)",
+    "creator": "StarNinjas",
+    "source": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Credit is appreciated, thanks! (Just put a link to my OGA profile)\r\nI'd also appreciate if you could show me the projects you use these in!",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sword_-_starninjas_1.zip",
+        "name": "sword_-_starninjas.zip",
+        "file": "01.zip",
+        "bytes": 149512,
+        "sha256": "87a1fe1cfeee5f282fe06a7a9c25ab9ebf24b7674fe19171b7f2762dffb628c1"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/sword_clash_-_starninjas_0.zip",
+        "name": "sword_clash_-_starninjas.zip",
+        "file": "02.zip",
+        "bytes": 144575,
+        "sha256": "f363c80ea1627548d336370750651b0d2d092978148ecfb3642717c2efb54b6b"
+      }
+    ],
+    "page_sha256": "0e5e49e7f7e2458d611bf7d238537d15a5afdf3a25bb6d21cd29027866cb6891",
+    "count": 20
+  },
+  {
+    "bank": "37 hits/punches",
+    "creator": "Independent.nu",
+    "source": "https://opengameart.org/node/2558",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/independent_nu_ljudbank-hits_and_punches.7z",
+        "name": "independent_nu_ljudbank-hits_and_punches.7z",
+        "file": "01.7z",
+        "bytes": 1684480,
+        "sha256": "641c65d2e1a00002171c23e2c6fa14e925ae4c12db09d3f79d130a4538916032"
+      }
+    ],
+    "page_sha256": "c0a844fafbc1aa98929f96f4ea260457744d19c6fdab48f785c8a9bbc73836f4",
+    "submitted_by": "qubodup",
+    "count": 37
+  },
+  {
+    "bank": "3 Melee sounds",
+    "creator": "Iwan Gabovitch (qubodup), edited by remaxim",
+    "source": "https://opengameart.org/content/3-melee-sounds",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/melee%20sounds.zip",
+        "name": "melee sounds.zip",
+        "file": "01.zip",
+        "bytes": 247705,
+        "sha256": "7825110b47d599b7ccdb492939806e18726ca36d1e76f06468ebbec14fc63393"
+      }
+    ],
+    "page_sha256": "7b654b31d7b76f02cf1bbcc84cac6a86e4c7d28616aaa400dc2a0ac39937cbb3",
+    "count": 3
+  },
+  {
+    "bank": "50 CC0 Sci-Fi SFX",
+    "creator": "rubberduck",
+    "source": "https://opengameart.org/content/50-cc0-sci-fi-sfx",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/sci-fi-sfx.zip",
+        "name": "sci-fi-sfx.zip",
+        "file": "01.zip",
+        "bytes": 2436465,
+        "sha256": "7824c08e54b5b68d6c70ced9d8fe9e47f86ce19c1d8d47d093e1dc1b579f78ec"
+      }
+    ],
+    "page_sha256": "cd4d5f1110f1d920e68563554cf525dfe1c57921ef9858b9c64aed78e268942b",
+    "count": 9
+  },
+  {
+    "bank": "Earth Element Magic Spell",
+    "creator": "qubodup",
+    "source": "https://opengameart.org/content/earth-element-magic-spell",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/Earth%20Element%20Magic%20Spell_0.flac",
+        "name": "Earth Element Magic Spell.flac",
+        "file": "01.flac",
+        "bytes": 723328,
+        "sha256": "1248f39e7850dc3645e3e2185a38e7a499177649bcec9c793f58aba838281e1e"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/Earth%20Element%20Magic%20Spell_3.ogg",
+        "name": "Earth Element Magic Spell.ogg",
+        "file": "02.ogg",
+        "bytes": 27579,
+        "sha256": "8cd4f45a8e0ddeee0b9f9f576a560e4cd25b5533b555ee9968c554c2d0d3494f"
+      }
+    ],
+    "page_sha256": "bc6031ed14d23cc9ca11cb5c86768c86e2665ed3db576bdbd71a020ee4fd4788",
+    "count": 1
+  },
+  {
+    "bank": "Machete vs. Spatula",
+    "creator": "CYBERDEViL",
+    "source": "https://opengameart.org/content/machete-vs-spatula",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_1.wav",
+        "name": "machete_vs_spatula_1.wav",
+        "file": "01.wav",
+        "bytes": 143684,
+        "sha256": "cbb868477c4da521b33b3065dc42a691d4ff5f15719f265192ab0049ea5e3a57"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_2.wav",
+        "name": "machete_vs_spatula_2.wav",
+        "file": "02.wav",
+        "bytes": 69672,
+        "sha256": "38d5f9c39a737ebda41a444af3e60b946a36173955af706b7abeb0dd9f03053c"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_3.wav",
+        "name": "machete_vs_spatula_3.wav",
+        "file": "03.wav",
+        "bytes": 175404,
+        "sha256": "ccf00a6a620434766bcbdf48451216f375cc6fd356c23b4f92a4204c29d90226"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_4.wav",
+        "name": "machete_vs_spatula_4.wav",
+        "file": "04.wav",
+        "bytes": 130092,
+        "sha256": "c9c7c0faa46ac03a235816c3a67998e8968f02fdcd18c947565e85a09c5c38d0"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_5.wav",
+        "name": "machete_vs_spatula_5.wav",
+        "file": "05.wav",
+        "bytes": 132268,
+        "sha256": "43b87b136e9666953cabb6d1643f99e3f00438107a1b88aee31a5019e89d684c"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_6.wav",
+        "name": "machete_vs_spatula_6.wav",
+        "file": "06.wav",
+        "bytes": 182316,
+        "sha256": "a6c8aa7fe9737bd4ca14c96324f192de47422ba36c62dff07758af9585cef8a0"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_7.wav",
+        "name": "machete_vs_spatula_7.wav",
+        "file": "07.wav",
+        "bytes": 131372,
+        "sha256": "5133246eee9e07993280bf249759282d977cd29f898abc92e80e97f40497a204"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_8.wav",
+        "name": "machete_vs_spatula_8.wav",
+        "file": "08.wav",
+        "bytes": 130800,
+        "sha256": "42620394dec68645e5eb02d796053086464e8609884f65d085849caf47feee39"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_9.wav",
+        "name": "machete_vs_spatula_9.wav",
+        "file": "09.wav",
+        "bytes": 123628,
+        "sha256": "cf3a423aaa47e03484db668e69f476115e448916dd652f6f8885b69ad90b6ce7"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_10.wav",
+        "name": "machete_vs_spatula_10.wav",
+        "file": "10.wav",
+        "bytes": 105804,
+        "sha256": "fbcb654477d3e510343828842cbb132c9ee9b2b63e6bfc44f7efaf04d004b451"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_11.wav",
+        "name": "machete_vs_spatula_11.wav",
+        "file": "11.wav",
+        "bytes": 71724,
+        "sha256": "5ad79751799bb9d786dd45ca1bbef702a54e528920133822b7c484c57258e8a0"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_12.wav",
+        "name": "machete_vs_spatula_12.wav",
+        "file": "12.wav",
+        "bytes": 85952,
+        "sha256": "8aaf9920090005be56ac80ce4428bd57aefef2f7c68c2d1d30b0800367119ce2"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_13.wav",
+        "name": "machete_vs_spatula_13.wav",
+        "file": "13.wav",
+        "bytes": 79956,
+        "sha256": "51ad72276f88273b054e2144be7d8c5ab4c68618880712e2f233584d8dd4a351"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_14.wav",
+        "name": "machete_vs_spatula_14.wav",
+        "file": "14.wav",
+        "bytes": 94824,
+        "sha256": "03a13079a6d90cf659f334c4e3a1d9c1da3b0a25ede4f03a9a2590621ff9f302"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_15.wav",
+        "name": "machete_vs_spatula_15.wav",
+        "file": "15.wav",
+        "bytes": 70700,
+        "sha256": "eb850564ed7a134c4f77c91d3886b6a031f0c30ab0f4b61b3d4d8655b70e614c"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_16.wav",
+        "name": "machete_vs_spatula_16.wav",
+        "file": "16.wav",
+        "bytes": 88620,
+        "sha256": "43acf2372f5c660ddc4758ec4bf727236044eee001c65e7095dbd46fe409cdb8"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_17.wav",
+        "name": "machete_vs_spatula_17.wav",
+        "file": "17.wav",
+        "bytes": 155692,
+        "sha256": "2e91adb87de97ca3d183946667c1fce3dab03f43d96ddc3877c9d26729033c5c"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/machete_vs_spatula_18.wav",
+        "name": "machete_vs_spatula_18.wav",
+        "file": "18.wav",
+        "bytes": 65724,
+        "sha256": "8ad960b209a7b291bc5f9e714978e3e0ba51717d1019ad290c28045203bed88e"
+      }
+    ],
+    "page_sha256": "ef329296b6845de3ed7b57b4a7eec0aeea99d48ffb75a73d74dad8dfc6c717a1",
+    "count": 18
+  },
+  {
+    "bank": "Magic Spell SFX",
+    "creator": "JaggedStone",
+    "source": "https://opengameart.org/content/magic-spell-sfx",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "None needed",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_1_0.ogg",
+        "name": "magical_1.ogg",
+        "file": "01.ogg",
+        "bytes": 59071,
+        "sha256": "119f9061a566c72c1c58444b03f8685b833079ef268dda02fe742eb34d3bc68f"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_2.ogg",
+        "name": "magical_2.ogg",
+        "file": "02.ogg",
+        "bytes": 39689,
+        "sha256": "84a70f63f3f21e5ba4a48285b760a663d422ad3feddba2f3cbadd94b76cdc52e"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_3.ogg",
+        "name": "magical_3.ogg",
+        "file": "03.ogg",
+        "bytes": 38266,
+        "sha256": "9fac648a1de869cf9ca2f4b3f1cd47f1766a3ee9d2fdec45831234401d7b2392"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_4.ogg",
+        "name": "magical_4.ogg",
+        "file": "04.ogg",
+        "bytes": 79091,
+        "sha256": "b7862d109b4013dfb2a389a10f8917203beb0efc458444bc5a1b8ada605cc118"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_5.ogg",
+        "name": "magical_5.ogg",
+        "file": "05.ogg",
+        "bytes": 37790,
+        "sha256": "69aaaaed729cacb518005a5d24074196db3c5fffc0ed2cd01ad864fbed4a62be"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_6_0.ogg",
+        "name": "magical_6.ogg",
+        "file": "06.ogg",
+        "bytes": 37434,
+        "sha256": "0a18ee3460cf3fd79c3771bbf94c20c26d34b65ab60d0b0e15694ffcad815955"
+      },
+      {
+        "url": "https://opengameart.org/sites/default/files/magical_7_0.ogg",
+        "name": "magical_7.ogg",
+        "file": "07.ogg",
+        "bytes": 76383,
+        "sha256": "2817da4f5df69ff993baffd6594a2f2a069f85ee2a02019f97db2246e350a76b"
+      }
+    ],
+    "page_sha256": "21f098b27a067ff9aae514a4d871e8fe69e14e0bf36ecdc76e68bf4fc5720cc9",
+    "count": 7
+  },
+  {
+    "bank": "Swishes Sound Pack",
+    "creator": "artisticdude",
+    "source": "https://opengameart.org/content/swishes-sound-pack",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/swishes.zip",
+        "name": "swishes.zip",
+        "file": "01.zip",
+        "bytes": 385150,
+        "sha256": "7980215241b739a787dcf26f660ce510bb237900968789395a86911619795693"
+      }
+    ],
+    "page_sha256": "de809626b147396bcdaf5bde8276cfc763c02b1678d473d9d4c3fbfce5ae9b99",
+    "count": 13
+  },
+  {
+    "bank": "Synthesized explosion",
+    "creator": "qubodup",
+    "source": "https://opengameart.org/content/synthesized-explosion",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/synthetic_explosion_1.flac",
+        "name": "synthetic_explosion_1.flac",
+        "file": "01.flac",
+        "bytes": 164444,
+        "sha256": "54b42deac4e2180f68bc87c86fd325b5b5896be3d35882ecaefd06fc756565b1"
+      }
+    ],
+    "page_sha256": "01d8679153d02e943fb6666a8b4db17af00d40a3b9f9998d4983078e08f7f963",
+    "count": 1
+  },
+  {
+    "bank": "Thwack Sounds",
+    "creator": "AntumDeluge",
+    "source": "https://opengameart.org/content/thwack-sounds",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Created by Jordan Irwin (AntumDeluge)",
+    "sources": [
+      {
+        "url": "https://opengameart.org/sites/default/files/thwack-1.0.zip",
+        "name": "thwack-1.0.zip",
+        "file": "01.zip",
+        "bytes": 378057,
+        "sha256": "8edb002735a01369ef4d6259573be4885f9fe32c9a9efa89dfbbb14067c8c8e5"
+      }
+    ],
+    "page_sha256": "342dbe968ede4f0857d39b0e5c7daaf73566138b8762b9de7073aca6b59153d7",
+    "count": 10
+  }
+]

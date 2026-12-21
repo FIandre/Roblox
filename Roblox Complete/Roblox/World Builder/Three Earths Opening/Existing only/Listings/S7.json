@@ -1,0 +1,201 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "b3631aefd82b4eeba37aa5fc0b73b05a",
+      "name": "Food & Drink",
+      "slug": "food-drink",
+      "uri": "https://api.sketchfab.com/v3/categories/b3631aefd82b4eeba37aa5fc0b73b05a",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/dac08ea5b8779b2cef7a4c81327df721-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 6,
+  "createdAt": "2024-05-01T18:19:51.942858",
+  "embedUrl": "https://sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/embed",
+  "faceCount": 462340,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 371,
+  "name": "Water Splash Spiral",
+  "publishedAt": "2024-05-01T18:32:27.261418",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "splash",
+      "slug": "splash",
+      "uri": "https://api.sketchfab.com/v3/tags/splash"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "fx",
+      "slug": "fx",
+      "uri": "https://api.sketchfab.com/v3/tags/fx"
+    },
+    {
+      "name": "spiral",
+      "slug": "spiral",
+      "uri": "https://api.sketchfab.com/v3/tags/spiral"
+    },
+    {
+      "name": "liquid",
+      "slug": "liquid",
+      "uri": "https://api.sketchfab.com/v3/tags/liquid"
+    },
+    {
+      "name": "simulations",
+      "slug": "simulations",
+      "uri": "https://api.sketchfab.com/v3/tags/simulations"
+    },
+    {
+      "name": "abstractmodels",
+      "slug": "abstractmodels",
+      "uri": "https://api.sketchfab.com/v3/tags/abstractmodels"
+    },
+    {
+      "name": "abstract",
+      "slug": "abstract",
+      "uri": "https://api.sketchfab.com/v3/tags/abstract"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "8675c734541c4994b94e879a4f84ffd8",
+        "width": 64,
+        "height": 36,
+        "size": 919,
+        "url": "https://media.sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/thumbnails/8d08c3e912f54d3b8b97aeb0f892b592/d5dc44c9ec434b52a4e17e1a71320fa1.jpeg"
+      },
+      {
+        "uid": "aefe8504873b48368644998688f13dc3",
+        "width": 256,
+        "height": 144,
+        "size": 3571,
+        "url": "https://media.sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/thumbnails/8d08c3e912f54d3b8b97aeb0f892b592/9a840a3115ff48d4b2e54d38872eedd7.jpeg"
+      },
+      {
+        "uid": "8043689dd98345edbdb6dfc55414b2fc",
+        "width": 720,
+        "height": 405,
+        "size": 19438,
+        "url": "https://media.sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/thumbnails/8d08c3e912f54d3b8b97aeb0f892b592/14793fc2e964413a9ea41ba89fddcc19.jpeg"
+      },
+      {
+        "uid": "928deff0f27a492b8081a159b6c62245",
+        "width": 1024,
+        "height": 576,
+        "size": 34261,
+        "url": "https://media.sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/thumbnails/8d08c3e912f54d3b8b97aeb0f892b592/034b4f202e044010b91d1e7a1eba69a4.jpeg"
+      },
+      {
+        "uid": "f612b81dc5f949fc83055d8786110334",
+        "width": 1920,
+        "height": 1080,
+        "size": 103297,
+        "url": "https://media.sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/thumbnails/8d08c3e912f54d3b8b97aeb0f892b592/88686e2b4b3e4fd088c9da8c5c18a9c4.jpeg"
+      }
+    ]
+  },
+  "uid": "282e1a5d84f5472281e72f35987775e7",
+  "uri": "https://api.sketchfab.com/v3/models/282e1a5d84f5472281e72f35987775e7",
+  "user": {
+    "uid": "cc86971dc80040a0a627ab31faee1359",
+    "username": "wjcvfilm",
+    "displayName": "Will VFX",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/wjcvfilm",
+    "avatar": {
+      "uid": "8ea65c5291cb4369a979b910b46b6e17",
+      "uri": "https://api.sketchfab.com/v3/avatars/8ea65c5291cb4369a979b910b46b6e17",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4864,
+          "url": "https://media.sketchfab.com/avatars/8ea65c5291cb4369a979b910b46b6e17/22bc9880f9664e08acc83a8cfe671209.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4198,
+          "url": "https://media.sketchfab.com/avatars/8ea65c5291cb4369a979b910b46b6e17/8524428108cc465ba80af8f5037c8726.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1683,
+          "url": "https://media.sketchfab.com/avatars/8ea65c5291cb4369a979b910b46b6e17/04436701ba26458e9326dee012cc64f5.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1123,
+          "url": "https://media.sketchfab.com/avatars/8ea65c5291cb4369a979b910b46b6e17/f248a6833b8e41c8a7a3149ddbfd511a.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/cc86971dc80040a0a627ab31faee1359"
+  },
+  "vertexCount": 232162,
+  "viewCount": 20167,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-splash-spiral-282e1a5d84f5472281e72f35987775e7",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "High poly 3d water splash ready to use! \nQuestions: wjcv.media@gmail.com\n\nenjoy!",
+  "price": null,
+  "downloadCount": 5742,
+  "editorUrl": "https://sketchfab.com/models/282e1a5d84f5472281e72f35987775e7/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-05-21T15:36:36.957529",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

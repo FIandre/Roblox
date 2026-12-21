@@ -1,0 +1,127 @@
+{
+  "animationCount": 0,
+  "categories": [],
+  "commentCount": 0,
+  "createdAt": "2020-11-24T18:04:26.270706",
+  "embedUrl": "https://sketchfab.com/models/1a68da7955b2404da56847ee18751eda/embed",
+  "faceCount": 67101,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/2628dbe5140a4e9592126c8df566c0b7",
+    "label": "CC Attribution-NonCommercial-ShareAlike",
+    "fullName": "CC Attribution-NonCommercial-ShareAlike",
+    "requirements": "Author must be credited. No commercial use. Modified versions must have the same license.",
+    "url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "slug": "by-nc-sa"
+  },
+  "likeCount": 3,
+  "name": "Belco Ruins #1",
+  "publishedAt": "2020-11-24T18:05:15.541965",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "polycam",
+      "slug": "polycam",
+      "uri": "https://api.sketchfab.com/v3/tags/polycam"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "acc49968b4ca478993f0e6a7a39ac033",
+        "width": 64,
+        "height": 36,
+        "size": 1478,
+        "url": "https://media.sketchfab.com/models/1a68da7955b2404da56847ee18751eda/thumbnails/fa3b3e886c8049069fd6c3d07d1a0361/654c730374cf4cc7a9c6f5d1c5bceaeb.jpeg"
+      },
+      {
+        "uid": "9bd43ef0f7274f05b3839f649bc1b328",
+        "width": 256,
+        "height": 144,
+        "size": 17274,
+        "url": "https://media.sketchfab.com/models/1a68da7955b2404da56847ee18751eda/thumbnails/fa3b3e886c8049069fd6c3d07d1a0361/d632cbcd550e4c23bc142b68f845d010.jpeg"
+      },
+      {
+        "uid": "4e22efe9229c40388615b5a777fe9775",
+        "width": 720,
+        "height": 405,
+        "size": 129609,
+        "url": "https://media.sketchfab.com/models/1a68da7955b2404da56847ee18751eda/thumbnails/fa3b3e886c8049069fd6c3d07d1a0361/5ad4e33d4da34e0d80dc424e329b4790.jpeg"
+      },
+      {
+        "uid": "62d4988ac273497783927469f7fb556b",
+        "width": 1024,
+        "height": 576,
+        "size": 241539,
+        "url": "https://media.sketchfab.com/models/1a68da7955b2404da56847ee18751eda/thumbnails/fa3b3e886c8049069fd6c3d07d1a0361/2b0ff463dee8463cbe5f173a7cea96dd.jpeg"
+      },
+      {
+        "uid": "4b66305bd26d4431937f338cfddf02bd",
+        "width": 1920,
+        "height": 1080,
+        "size": 720864,
+        "url": "https://media.sketchfab.com/models/1a68da7955b2404da56847ee18751eda/thumbnails/fa3b3e886c8049069fd6c3d07d1a0361/529f39e44de3413884ed88ad1b8005d1.jpeg"
+      }
+    ]
+  },
+  "uid": "1a68da7955b2404da56847ee18751eda",
+  "uri": "https://api.sketchfab.com/v3/models/1a68da7955b2404da56847ee18751eda",
+  "user": {
+    "uid": "0665091bbad044fe8db6ebe72c206682",
+    "username": "ostroff",
+    "displayName": "ostroff",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/ostroff",
+    "avatar": {
+      "uid": "971e3da036874e45a407fa2004f3535e",
+      "uri": "https://api.sketchfab.com/v3/avatars/971e3da036874e45a407fa2004f3535e",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2246,
+          "url": "https://media.sketchfab.com/avatars/971e3da036874e45a407fa2004f3535e/af64aa9c32834f50872391402cb69877.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 1963,
+          "url": "https://media.sketchfab.com/avatars/971e3da036874e45a407fa2004f3535e/63902ab5acfd4125ad167202bb4c57ba.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 869,
+          "url": "https://media.sketchfab.com/avatars/971e3da036874e45a407fa2004f3535e/885ac084973e4cd3b4134e5ef49c7ef7.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 601,
+          "url": "https://media.sketchfab.com/avatars/971e3da036874e45a407fa2004f3535e/98094365747442f982190c93853d27ff.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/0665091bbad044fe8db6ebe72c206682"
+  },
+  "vertexCount": 45628,
+  "viewCount": 701,
+  "viewerUrl": "https://sketchfab.com/3d-models/belco-ruins-1-1a68da7955b2404da56847ee18751eda",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Ruins at the Atlantic County Park at Estell Manor, NJ.  LIDAR scan with an iPhone 12 Pro Max\n\nCreated with Polycam.ai",
+  "price": null,
+  "downloadCount": 47,
+  "editorUrl": "https://sketchfab.com/models/1a68da7955b2404da56847ee18751eda/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "polycam",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-06-15T09:35:15.984615",
+  "pbrType": null,
+  "textureCount": 8,
+  "materialCount": 8
+}

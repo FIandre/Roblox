@@ -1,0 +1,978 @@
+{
+  "schema": 1,
+  "game": "Genshin Impact",
+  "platform": "PC / Computer",
+  "provider": "The Models Resource",
+  "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "scope": "Local review, no automatic production substitution",
+  "paths_relative_to": "manifest.json parent",
+  "totals": {
+    "fbx": 24,
+    "dae": 24,
+    "png": 510,
+    "listings": 15,
+    "collections": 24,
+    "rig_checks": 11,
+    "packed_images": 208
+  },
+  "assets": [
+    {
+      "id": "606769",
+      "name": "Cat",
+      "section": "Animals",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/606769/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "kitten"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Animals/606769",
+      "intake": "Intake/606769.json",
+      "report": "Reports/606769.json",
+      "counts": {
+        "png": 16,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "42c7383c0b52ab82110cd2933f2243a615e3002ddd5b11360021d7c9bdbc4ad3",
+      "fbx": [
+        "Sources/Animals/606769/Cat/Cat.fbx"
+      ],
+      "dae": [
+        "Sources/Animals/606769/Cat/Cat.dae"
+      ],
+      "preview": "Previews/606769.png",
+      "variants": [
+        {
+          "collection": "Cat",
+          "fbx": "Sources/Animals/606769/Cat/Cat.fbx",
+          "dae": "Sources/Animals/606769/Cat/Cat.dae",
+          "preview": "Previews/606769.png",
+          "bones": 42,
+          "triangles": 4046,
+          "meshes": 1
+        }
+      ],
+      "rig_checks": 1,
+      "catalog": "Genshin Impact/Animals",
+      "catalog_id": "802bee6f-c367-4407-9bee-296b3f326b30",
+      "collections": [
+        "Cat"
+      ],
+      "verified": true,
+      "blend": "Blender/Animals/606769 Cat.blend",
+      "blend_sha256": "ea63c3261a7fde12ae68cffa3db84c7d49de2af47a109078e003a0f3b9711874",
+      "packed_images": 2,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "588322",
+      "name": "All-Devouring Narwhal",
+      "section": "Bosses",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/588322/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "whale",
+        "sea monster"
+      ],
+      "parts": [
+        "Consecrated Fanged Beast",
+        "Dark Shadow",
+        "Devourer",
+        "Geovishap",
+        "Hat Jellyfish"
+      ],
+      "status": "review-only",
+      "source_dir": "Sources/Bosses/588322",
+      "intake": "Intake/588322.json",
+      "report": "Reports/588322.json",
+      "counts": {
+        "dae": 6,
+        "fbx": 6,
+        "png": 88
+      },
+      "archive_sha256": "e1e16e33551d8f0d469b367d5e5192dd26be4abc8ce89b77d7140345d060a08e",
+      "fbx": [
+        "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.fbx",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.fbx",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.fbx",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.fbx",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.fbx",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.fbx"
+      ],
+      "dae": [
+        "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.dae",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.dae",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.dae",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.dae",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.dae",
+        "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.dae"
+      ],
+      "preview": "Previews/588322.png",
+      "variants": [
+        {
+          "collection": "All-Devouring Narwhal",
+          "fbx": "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.fbx",
+          "dae": "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.dae",
+          "preview": "Previews/588322.png",
+          "bones": 50,
+          "triangles": 47444,
+          "meshes": 4
+        },
+        {
+          "collection": "All-Devouring Narwhal - Consecrated Fanged Beast",
+          "fbx": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.fbx",
+          "dae": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.dae",
+          "preview": "Previews/Variants/588322-ConsecratedFangedBeast.png",
+          "bones": 75,
+          "triangles": 18110,
+          "meshes": 2
+        },
+        {
+          "collection": "All-Devouring Narwhal - Dark Shadow",
+          "fbx": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.fbx",
+          "dae": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.dae",
+          "preview": "Previews/Variants/588322-DarkShadow.png",
+          "bones": 67,
+          "triangles": 27433,
+          "meshes": 2
+        },
+        {
+          "collection": "All-Devouring Narwhal - Devourer",
+          "fbx": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.fbx",
+          "dae": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.dae",
+          "preview": "Previews/Variants/588322-Devourer.png",
+          "bones": 39,
+          "triangles": 32412,
+          "meshes": 2
+        },
+        {
+          "collection": "All-Devouring Narwhal - Geovishap",
+          "fbx": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.fbx",
+          "dae": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.dae",
+          "preview": "Previews/Variants/588322-Geovishap.png",
+          "bones": 67,
+          "triangles": 17110,
+          "meshes": 2
+        },
+        {
+          "collection": "All-Devouring Narwhal - Hat Jellyfish",
+          "fbx": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.fbx",
+          "dae": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.dae",
+          "preview": "Previews/Variants/588322-HatJellyfish.png",
+          "bones": 40,
+          "triangles": 5100,
+          "meshes": 2
+        }
+      ],
+      "rig_checks": 6,
+      "catalog": "Genshin Impact/Bosses",
+      "catalog_id": "10ac6e59-e042-43ee-86a2-314688998bec",
+      "collections": [
+        "All-Devouring Narwhal",
+        "All-Devouring Narwhal - Consecrated Fanged Beast",
+        "All-Devouring Narwhal - Dark Shadow",
+        "All-Devouring Narwhal - Devourer",
+        "All-Devouring Narwhal - Geovishap",
+        "All-Devouring Narwhal - Hat Jellyfish"
+      ],
+      "verified": true,
+      "blend": "Blender/Bosses/588322 All-Devouring Narwhal.blend",
+      "blend_sha256": "5db303c474af1d00147ed281d5b513bdbea4d9c91797d6b6fe8de867dd1de092",
+      "packed_images": 35,
+      "warnings": [
+        "Coincident alternate UV meshes retained with viewport and render visibility off. See hidden_uv_copies."
+      ],
+      "hidden_proxies": [],
+      "hidden_uv_copies": [
+        "Body_UV1",
+        "Body_UV2",
+        "Body_UV3",
+        "Body_UV1.001",
+        "Body_UV1.002",
+        "Body_UV1.003",
+        "Body_UV1.004"
+      ]
+    },
+    {
+      "id": "519628",
+      "name": "Azhdaha",
+      "section": "Bosses",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/519628/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "dahaka",
+        "monster dahaka",
+        "geo dragon",
+        "dragon"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Bosses/519628",
+      "intake": "Intake/519628.json",
+      "report": "Reports/519628.json",
+      "counts": {
+        "dae": 1,
+        "fbx": 1,
+        "png": 30
+      },
+      "archive_sha256": "52fbca385db22e8dbf6be186590e331f806f8ee14bf0e1ff22a5d89b85d09854",
+      "fbx": [
+        "Sources/Bosses/519628/Azhdaha/Azhdaha.fbx"
+      ],
+      "dae": [
+        "Sources/Bosses/519628/Azhdaha/Azhdaha.dae"
+      ],
+      "preview": "Previews/519628.png",
+      "variants": [
+        {
+          "collection": "Azhdaha",
+          "fbx": "Sources/Bosses/519628/Azhdaha/Azhdaha.fbx",
+          "dae": "Sources/Bosses/519628/Azhdaha/Azhdaha.dae",
+          "preview": "Previews/519628.png",
+          "bones": 125,
+          "triangles": 55174,
+          "meshes": 4
+        }
+      ],
+      "rig_checks": 1,
+      "catalog": "Genshin Impact/Bosses",
+      "catalog_id": "10ac6e59-e042-43ee-86a2-314688998bec",
+      "collections": [
+        "Azhdaha"
+      ],
+      "verified": true,
+      "blend": "Blender/Bosses/519628 Azhdaha.blend",
+      "blend_sha256": "9a87d681ff38dfa3333db6c2358c5927190d1cfa48696218d32a3e1efe36171c",
+      "packed_images": 10,
+      "warnings": [
+        "Coincident alternate UV meshes retained with viewport and render visibility off. See hidden_uv_copies."
+      ],
+      "hidden_proxies": [],
+      "hidden_uv_copies": [
+        "Body_UV1",
+        "Foot_UV1"
+      ]
+    },
+    {
+      "id": "328740",
+      "name": "Stormterror Dvalin",
+      "section": "Bosses",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/328740/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "wind dragon",
+        "dragon"
+      ],
+      "parts": [
+        "Abyssal Stormterror",
+        "Dvalin",
+        "Stormterror"
+      ],
+      "status": "review-only",
+      "source_dir": "Sources/Bosses/328740",
+      "intake": "Intake/328740.json",
+      "report": "Reports/328740.json",
+      "counts": {
+        "dae": 3,
+        "fbx": 3,
+        "png": 59
+      },
+      "archive_sha256": "c8a548799d1b9ea55d3b7bdb09c09373c824fd3d370fa4e3dc577270b581e142",
+      "fbx": [
+        "Sources/Bosses/328740/Stormterror.fbx",
+        "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.fbx",
+        "Sources/Bosses/328740/Dvalin/Dvalin.fbx"
+      ],
+      "dae": [
+        "Sources/Bosses/328740/Stormterror.dae",
+        "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.dae",
+        "Sources/Bosses/328740/Dvalin/Dvalin.dae"
+      ],
+      "preview": "Previews/328740.png",
+      "variants": [
+        {
+          "collection": "Stormterror Dvalin",
+          "fbx": "Sources/Bosses/328740/Stormterror.fbx",
+          "dae": "Sources/Bosses/328740/Stormterror.dae",
+          "preview": "Previews/328740.png",
+          "bones": 195,
+          "triangles": 81639,
+          "meshes": 4
+        },
+        {
+          "collection": "Stormterror Dvalin - Abyssal Stormterror",
+          "fbx": "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.fbx",
+          "dae": "Sources/Bosses/328740/Abyssal Stormterror/AbyssalStormterror.dae",
+          "preview": "Previews/Variants/328740-AbyssalStormterror.png",
+          "bones": 195,
+          "triangles": 77935,
+          "meshes": 4
+        },
+        {
+          "collection": "Stormterror Dvalin - Dvalin",
+          "fbx": "Sources/Bosses/328740/Dvalin/Dvalin.fbx",
+          "dae": "Sources/Bosses/328740/Dvalin/Dvalin.dae",
+          "preview": "Previews/Variants/328740-Dvalin.png",
+          "bones": 195,
+          "triangles": 77487,
+          "meshes": 2
+        }
+      ],
+      "rig_checks": 3,
+      "catalog": "Genshin Impact/Bosses",
+      "catalog_id": "10ac6e59-e042-43ee-86a2-314688998bec",
+      "collections": [
+        "Stormterror Dvalin",
+        "Stormterror Dvalin - Abyssal Stormterror",
+        "Stormterror Dvalin - Dvalin"
+      ],
+      "verified": true,
+      "blend": "Blender/Bosses/328740 Stormterror Dvalin.blend",
+      "blend_sha256": "7affbdbf66e18169192c493b6ff47dcb1ca033004043df10485ad24c734d8133",
+      "packed_images": 24,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "612947",
+      "name": "Bamboo Outdoor Tea Table",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/612947/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "tea table"
+      ],
+      "parts": [
+        "Stool",
+        "Teapot and cups",
+        "Tea service"
+      ],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/612947",
+      "intake": "Intake/612947.json",
+      "report": "Reports/612947.json",
+      "counts": {
+        "png": 13,
+        "dae": 3,
+        "fbx": 3
+      },
+      "archive_sha256": "fa25fbbd73d22ac54b315ad450bde1471b5bf8742b9e3644a90ecda90111711d",
+      "fbx": [
+        "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx",
+        "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx",
+        "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.dae",
+        "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.dae",
+        "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.dae"
+      ],
+      "preview": "Previews/612947.png",
+      "variants": [
+        {
+          "collection": "Bamboo Outdoor Tea Table",
+          "fbx": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx",
+          "dae": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.dae",
+          "preview": "Previews/612947.png",
+          "bones": 0,
+          "triangles": 348,
+          "meshes": 1
+        },
+        {
+          "collection": "Bamboo Outdoor Tea Table - Stool",
+          "fbx": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx",
+          "dae": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.dae",
+          "preview": "Previews/Variants/612947-BambooOutdoorTeaTable2.png",
+          "bones": 0,
+          "triangles": 252,
+          "meshes": 1
+        },
+        {
+          "collection": "Bamboo Outdoor Tea Table - Teapot and cups",
+          "fbx": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx",
+          "dae": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.dae",
+          "preview": "Previews/Variants/612947-BambooOutdoorTeaTable3.png",
+          "bones": 0,
+          "triangles": 406,
+          "meshes": 1
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Bamboo Outdoor Tea Table",
+        "Bamboo Outdoor Tea Table - Stool",
+        "Bamboo Outdoor Tea Table - Teapot and cups"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/612947 Bamboo Outdoor Tea Table.blend",
+      "blend_sha256": "19a1aa715ba8d1d9799bf0fde2955b3a577c770d0bcd8c8718e72aaa6dbac60a",
+      "packed_images": 9,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "614341",
+      "name": "Birch Main Courtyard Gate",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614341/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "wooden gate"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/614341",
+      "intake": "Intake/614341.json",
+      "report": "Reports/614341.json",
+      "counts": {
+        "dae": 1,
+        "fbx": 1,
+        "png": 6
+      },
+      "archive_sha256": "aeeb5f385485acb0fa7ab559f64ec0561da1b9bb07b6df8f208e365a9ef5154a",
+      "fbx": [
+        "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.dae"
+      ],
+      "preview": "Previews/614341.png",
+      "variants": [
+        {
+          "collection": "Birch Main Courtyard Gate",
+          "fbx": "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.fbx",
+          "dae": "Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.dae",
+          "preview": "Previews/614341.png",
+          "bones": 0,
+          "triangles": 1760,
+          "meshes": 1
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Birch Main Courtyard Gate"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/614341 Birch Main Courtyard Gate.blend",
+      "blend_sha256": "6ef227ed795607d33282dd363a49d4c03e81566cb51aa2e1e0953c275da60009",
+      "packed_images": 3,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "611671",
+      "name": "Bountiful Harvest Fruit Cart",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/611671/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "market cart"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/611671",
+      "intake": "Intake/611671.json",
+      "report": "Reports/611671.json",
+      "counts": {
+        "png": 13,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "a114a046c362b1d08f4319d72430b0aee1bfaafe9501366f2ae584549ec3e890",
+      "fbx": [
+        "Sources/Furniture/611671/Bountiful Harvest Fruit Cart/BountifulHarvestFruitCart.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/611671/Bountiful Harvest Fruit Cart/BountifulHarvestFruitCart.dae"
+      ],
+      "preview": "Previews/611671.png",
+      "variants": [
+        {
+          "collection": "Bountiful Harvest Fruit Cart",
+          "fbx": "Sources/Furniture/611671/Bountiful Harvest Fruit Cart/BountifulHarvestFruitCart.fbx",
+          "dae": "Sources/Furniture/611671/Bountiful Harvest Fruit Cart/BountifulHarvestFruitCart.dae",
+          "preview": "Previews/611671.png",
+          "bones": 0,
+          "triangles": 4299,
+          "meshes": 1
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Bountiful Harvest Fruit Cart"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/611671 Bountiful Harvest Fruit Cart.blend",
+      "blend_sha256": "722bd4a0dfeb5f7325581c8da9c06d6466c7d0f91508f1515fcff266ef3ed51c",
+      "packed_images": 3,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "615914",
+      "name": "Four Corners Lantern: Amity From Afar",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615914/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "lantern"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/615914",
+      "intake": "Intake/615914.json",
+      "report": "Reports/615914.json",
+      "counts": {
+        "png": 7,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "85a02a18bee1eabf6232699da52ffc13f835500141ffd594ed4836278b7bb0a1",
+      "fbx": [
+        "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.dae"
+      ],
+      "preview": "Previews/615914.png",
+      "variants": [
+        {
+          "collection": "Four Corners Lantern: Amity From Afar",
+          "fbx": "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.fbx",
+          "dae": "Sources/Furniture/615914/Four Corners Lantern Amity From Afar/FourCornersLanternAmityFromAfar.dae",
+          "preview": "Previews/615914.png",
+          "bones": 0,
+          "triangles": 302,
+          "meshes": 1
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Four Corners Lantern: Amity From Afar"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/615914 Four Corners Lantern- Amity From Afar.blend",
+      "blend_sha256": "d737b78d30fc8538250b373369bdf1e1d259694b8b8d463ba71ee7f71232c9c0",
+      "packed_images": 3,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "611749",
+      "name": "Hardened Glazed Vase",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/611749/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "vase"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/611749",
+      "intake": "Intake/611749.json",
+      "report": "Reports/611749.json",
+      "counts": {
+        "png": 13,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "ed1df6933c28a31cf49248ba1e3543a6dfdc8cca643cbb6a0e68cc98ad305bf5",
+      "fbx": [
+        "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.dae"
+      ],
+      "preview": "Previews/611749.png",
+      "variants": [
+        {
+          "collection": "Hardened Glazed Vase",
+          "fbx": "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.fbx",
+          "dae": "Sources/Furniture/611749/Hardened Glazed Vase/HardenedGlazedVase.dae",
+          "preview": "Previews/611749.png",
+          "bones": 0,
+          "triangles": 1260,
+          "meshes": 1
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Hardened Glazed Vase"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/611749 Hardened Glazed Vase.blend",
+      "blend_sha256": "a5a42445148e3df7f9f11255ba1abca9d01f3f9bc598c2b78c2ad0a76616648b",
+      "packed_images": 3,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "614345",
+      "name": "Qingce Heronleaf Bamboo",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614345/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "bamboo plant"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/614345",
+      "intake": "Intake/614345.json",
+      "report": "Reports/614345.json",
+      "counts": {
+        "png": 9,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "892ecb7f4abb14c74b9f4c5c3c15b62ea399b8df337c31be3ff85ca84775c788",
+      "fbx": [
+        "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.dae"
+      ],
+      "preview": "Previews/614345.png",
+      "variants": [
+        {
+          "collection": "Qingce Heronleaf Bamboo",
+          "fbx": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.fbx",
+          "dae": "Sources/Furniture/614345/Qingce Heronleaf Bamboo/QingceHeronleafBamboo.dae",
+          "preview": "Previews/614345.png",
+          "bones": 0,
+          "triangles": 1258,
+          "meshes": 2
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Qingce Heronleaf Bamboo"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/614345 Qingce Heronleaf Bamboo.blend",
+      "blend_sha256": "5c5397184faa74d826f44d651b08887a7e870c2d79197d6ca0cfecd0c9f143af",
+      "packed_images": 5,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "615915",
+      "name": "Stone Lantern: Fudoumyou's Light",
+      "section": "Furniture",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615915/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "stone lamp"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Furniture/615915",
+      "intake": "Intake/615915.json",
+      "report": "Reports/615915.json",
+      "counts": {
+        "png": 6,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "12d82c793b1c26e89dadcad444f9002473b067e8dc33087de6ea3cfae07232e0",
+      "fbx": [
+        "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx"
+      ],
+      "dae": [
+        "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.dae"
+      ],
+      "preview": "Previews/615915.png",
+      "variants": [
+        {
+          "collection": "Stone Lantern: Fudoumyou's Light",
+          "fbx": "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.fbx",
+          "dae": "Sources/Furniture/615915/Stone Lantern Fudoumyou's Light/StoneLanternFudoumyousLight.dae",
+          "preview": "Previews/615915.png",
+          "bones": 0,
+          "triangles": 448,
+          "meshes": 2
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Furniture",
+      "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+      "collections": [
+        "Stone Lantern: Fudoumyou's Light"
+      ],
+      "verified": true,
+      "blend": "Blender/Furniture/615915 Stone Lantern- Fudoumyou's Light.blend",
+      "blend_sha256": "c488912fcb9458200db944d3ae695a4b9af7dce6297547c882149c981c51e783",
+      "packed_images": 3,
+      "warnings": [],
+      "hidden_proxies": [],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "609610",
+      "name": "Alcor",
+      "section": "Points of Interest",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609610/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "boat",
+        "ship",
+        "sailing ship"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Points of Interest/609610",
+      "intake": "Intake/609610.json",
+      "report": "Reports/609610.json",
+      "counts": {
+        "dae": 1,
+        "fbx": 1,
+        "png": 91
+      },
+      "archive_sha256": "67c31c6bae660e871880bb97c387f1613f653e5c31f2dd6a99c1bbc27e10df3d",
+      "fbx": [
+        "Sources/Points of Interest/609610/Alcor/Alcor.fbx"
+      ],
+      "dae": [
+        "Sources/Points of Interest/609610/Alcor/Alcor.dae"
+      ],
+      "preview": "Previews/609610.png",
+      "variants": [
+        {
+          "collection": "Alcor",
+          "fbx": "Sources/Points of Interest/609610/Alcor/Alcor.fbx",
+          "dae": "Sources/Points of Interest/609610/Alcor/Alcor.dae",
+          "preview": "Previews/609610.png",
+          "bones": 0,
+          "triangles": 64850,
+          "meshes": 44
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Points of Interest",
+      "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+      "collections": [
+        "Alcor"
+      ],
+      "verified": true,
+      "blend": "Blender/Points of Interest/609610 Alcor.blend",
+      "blend_sha256": "5b2eba41d3214389e4f01e8b63b4ea75b203f8cedfa992262e9895db7fee1328",
+      "packed_images": 33,
+      "warnings": [
+        "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+      ],
+      "hidden_proxies": [
+        "Area_Ly_Build_LYG_ZCC_Boat_D_01_Ocl",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_01_ShadowMesh",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_Ocl",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_Ocl.001",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_ShadowMesh",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_04_ShadowMesh.001",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_Ocl",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_Ocl.001",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_ShadowMesh",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_05_ShadowMesh.001",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_06_Ocl",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_06_ShadowMesh",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_07_ShadowMesh",
+        "Area_Ly_Build_LYG_ZCC_Boat_D_07_ShadowMesh.001"
+      ],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "615080",
+      "name": "Angel's Share (Exterior)",
+      "section": "Points of Interest",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615080/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "tavern",
+        "pub"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Points of Interest/615080",
+      "intake": "Intake/615080.json",
+      "report": "Reports/615080.json",
+      "counts": {
+        "dae": 1,
+        "fbx": 1,
+        "png": 39
+      },
+      "archive_sha256": "a6d7900b26f0d91341fc11c200d0a4cb43380d61c5e03f841776b437aeb66e9b",
+      "fbx": [
+        "Sources/Points of Interest/615080/Angel's Share (Exterior)/AngelsShare.fbx"
+      ],
+      "dae": [
+        "Sources/Points of Interest/615080/Angel's Share (Exterior)/AngelsShare.dae"
+      ],
+      "preview": "Previews/615080.png",
+      "variants": [
+        {
+          "collection": "Angel's Share (Exterior)",
+          "fbx": "Sources/Points of Interest/615080/Angel's Share (Exterior)/AngelsShare.fbx",
+          "dae": "Sources/Points of Interest/615080/Angel's Share (Exterior)/AngelsShare.dae",
+          "preview": "Previews/615080.png",
+          "bones": 0,
+          "triangles": 11400,
+          "meshes": 2
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Points of Interest",
+      "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+      "collections": [
+        "Angel's Share (Exterior)"
+      ],
+      "verified": true,
+      "blend": "Blender/Points of Interest/615080 Angel's Share (Exterior).blend",
+      "blend_sha256": "66a43045be595aa078bdafdfde5cbf4367605e5a391f5f0be1e228cd231df8ca",
+      "packed_images": 17,
+      "warnings": [
+        "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+      ],
+      "hidden_proxies": [
+        "Area_MdBuild_AngelShare_ShadowMesh"
+      ],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "609576",
+      "name": "Dawn Winery Manor (Exterior)",
+      "section": "Points of Interest",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "mansion",
+        "winery"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Points of Interest/609576",
+      "intake": "Intake/609576.json",
+      "report": "Reports/609576.json",
+      "counts": {
+        "png": 72,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "bc675ef2614dfbfcded7321a36e67d6301d1919402f06fdabcdce447ab8fb42f",
+      "fbx": [
+        "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx"
+      ],
+      "dae": [
+        "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.dae"
+      ],
+      "preview": "Previews/609576.png",
+      "variants": [
+        {
+          "collection": "Dawn Winery Manor (Exterior)",
+          "fbx": "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx",
+          "dae": "Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.dae",
+          "preview": "Previews/609576.png",
+          "bones": 0,
+          "triangles": 34131,
+          "meshes": 46
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Points of Interest",
+      "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+      "collections": [
+        "Dawn Winery Manor (Exterior)"
+      ],
+      "verified": true,
+      "blend": "Blender/Points of Interest/609576 Dawn Winery Manor (Exterior).blend",
+      "blend_sha256": "d64bc66c368c88dd33a872eac7870e64c3053a4837e66f07d1fe86cfb0c231d9",
+      "packed_images": 34,
+      "warnings": [
+        "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+      ],
+      "hidden_proxies": [
+        "Area_Mdbuild_ManorHouse01_ShadowMesh",
+        "Area_Mdbuild_ManorWall01_ShadowMesh"
+      ],
+      "hidden_uv_copies": []
+    },
+    {
+      "id": "615256",
+      "name": "Favonius Cathedral (Exterior)",
+      "section": "Points of Interest",
+      "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/615256/",
+      "submitter": "Adverse56",
+      "aliases": [
+        "church",
+        "cathedral"
+      ],
+      "parts": [],
+      "status": "review-only",
+      "source_dir": "Sources/Points of Interest/615256",
+      "intake": "Intake/615256.json",
+      "report": "Reports/615256.json",
+      "counts": {
+        "png": 48,
+        "dae": 1,
+        "fbx": 1
+      },
+      "archive_sha256": "f3981414a14f1b5dd34ed5399919d5aa0078e8767ba3d0aa038d2fc6f734af21",
+      "fbx": [
+        "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.fbx"
+      ],
+      "dae": [
+        "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.dae"
+      ],
+      "preview": "Previews/615256.png",
+      "variants": [
+        {
+          "collection": "Favonius Cathedral (Exterior)",
+          "fbx": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.fbx",
+          "dae": "Sources/Points of Interest/615256/Favonius Cathedral (Exterior)/FavoniusCathedralExterior.dae",
+          "preview": "Previews/615256.png",
+          "bones": 0,
+          "triangles": 73609,
+          "meshes": 91
+        }
+      ],
+      "rig_checks": 0,
+      "catalog": "Genshin Impact/Points of Interest",
+      "catalog_id": "1a364486-71d6-4efc-b7da-00ab18536ecd",
+      "collections": [
+        "Favonius Cathedral (Exterior)"
+      ],
+      "verified": true,
+      "blend": "Blender/Points of Interest/615256 Favonius Cathedral (Exterior).blend",
+      "blend_sha256": "1d54978183a21e27945f8170842bb3e314a94c6496e63f0a67bf8fa1d12ee143",
+      "packed_images": 24,
+      "warnings": [
+        "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+      ],
+      "hidden_proxies": [
+        "Area_MdBuild_Church01_ShadowMesh"
+      ],
+      "hidden_uv_copies": []
+    }
+  ]
+}

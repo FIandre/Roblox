@@ -1,0 +1,167 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2019-11-02T22:46:22.607366",
+  "embedUrl": "https://sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/embed",
+  "faceCount": 9809,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 12,
+  "name": "Water Domes",
+  "publishedAt": "2019-11-02T23:06:48.717439",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "retro",
+      "slug": "retro",
+      "uri": "https://api.sketchfab.com/v3/tags/retro"
+    },
+    {
+      "name": "dome",
+      "slug": "dome",
+      "uri": "https://api.sketchfab.com/v3/tags/dome"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "retrofuturism",
+      "slug": "retrofuturism",
+      "uri": "https://api.sketchfab.com/v3/tags/retrofuturism"
+    },
+    {
+      "name": "building",
+      "slug": "building",
+      "uri": "https://api.sketchfab.com/v3/tags/building"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "88c59770edb845789afba3f1a32ec5d7",
+        "width": 64,
+        "height": 36,
+        "size": 1065,
+        "url": "https://media.sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/thumbnails/5b662e9202d64fc6b8fc43c8cd0c4e1a/9b625e8aac2941f69e42861c676c9813.jpeg"
+      },
+      {
+        "uid": "e108d940ba854e25af024151a96b5938",
+        "width": 256,
+        "height": 144,
+        "size": 7253,
+        "url": "https://media.sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/thumbnails/5b662e9202d64fc6b8fc43c8cd0c4e1a/2604b2a48e264bc5b592905a05fb0626.jpeg"
+      },
+      {
+        "uid": "3c82fbb03f2b477c959a7525c2f83e15",
+        "width": 720,
+        "height": 405,
+        "size": 35097,
+        "url": "https://media.sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/thumbnails/5b662e9202d64fc6b8fc43c8cd0c4e1a/ab28777bab3e4dfd83bf7d6e7c13df8a.jpeg"
+      },
+      {
+        "uid": "b8b27aa1e6f74cfd8eb08b4540774f97",
+        "width": 1024,
+        "height": 576,
+        "size": 59639,
+        "url": "https://media.sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/thumbnails/5b662e9202d64fc6b8fc43c8cd0c4e1a/7a7d02940ca947ccb01b0bf8f5be0efb.jpeg"
+      },
+      {
+        "uid": "165c4ab84a3b4416b5e49e6f42ba1467",
+        "width": 1920,
+        "height": 1080,
+        "size": 156210,
+        "url": "https://media.sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/thumbnails/5b662e9202d64fc6b8fc43c8cd0c4e1a/18a6d8f6e7914f0ea7674ad1d9a7acec.jpeg"
+      }
+    ]
+  },
+  "uid": "097c2f404b6c45c98da55ed95cc24f72",
+  "uri": "https://api.sketchfab.com/v3/models/097c2f404b6c45c98da55ed95cc24f72",
+  "user": {
+    "uid": "c2ed33e8b3e74331847eb78b1f4fe909",
+    "username": "Jake_26_26",
+    "displayName": "Jake_26_26",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/Jake_26_26",
+    "avatar": {
+      "uid": "3ef1bd11d3eb4b57a0b353e8f2e5fc3e",
+      "uri": "https://api.sketchfab.com/v3/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e",
+      "images": [
+        {
+          "width": 32,
+          "height": 32,
+          "size": 680,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/116042a0854e40538adab302b593683d.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1253,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/efea16be51d04eb7a00cb9ea0b43b87f.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2797,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/ac9b469ccec74caf923a81fb2f0be3ed.jpeg"
+        },
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3215,
+          "url": "https://media.sketchfab.com/avatars/3ef1bd11d3eb4b57a0b353e8f2e5fc3e/a075e1d43d2f446c949b5967b470c757.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/c2ed33e8b3e74331847eb78b1f4fe909"
+  },
+  "vertexCount": 5318,
+  "viewCount": 406,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-domes-097c2f404b6c45c98da55ed95cc24f72",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Water Domes created for a Retro Space Environment.",
+  "price": null,
+  "downloadCount": 103,
+  "editorUrl": "https://sketchfab.com/models/097c2f404b6c45c98da55ed95cc24f72/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-06-28T16:25:20.584993",
+  "pbrType": null,
+  "textureCount": 16,
+  "materialCount": 7
+}

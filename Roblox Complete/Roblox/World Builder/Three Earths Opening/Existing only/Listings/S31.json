@@ -1,0 +1,206 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "ed9e048550b2478eb1ab2faaba192832",
+      "name": "Animals & Pets",
+      "slug": "animals-pets",
+      "uri": "https://api.sketchfab.com/v3/categories/ed9e048550b2478eb1ab2faaba192832",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/926733e187aa5a479aedd2581bffb3ea-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/ed9e048550b2478eb1ab2faaba192832/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 2,
+  "createdAt": "2018-03-27T11:01:04.643129",
+  "embedUrl": "https://sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/embed",
+  "faceCount": 107000,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 457,
+  "name": "Sea Wave- Deniz dalgası",
+  "publishedAt": "2018-03-27T11:19:41.249819",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "3D Model,",
+      "slug": "3d-model",
+      "uri": "https://api.sketchfab.com/v3/tags/3d-model"
+    },
+    {
+      "name": "water-animation",
+      "slug": "water-animation",
+      "uri": "https://api.sketchfab.com/v3/tags/water-animation"
+    },
+    {
+      "name": "wawe-animation",
+      "slug": "wawe-animation",
+      "uri": "https://api.sketchfab.com/v3/tags/wawe-animation"
+    },
+    {
+      "name": "wawe",
+      "slug": "wawe",
+      "uri": "https://api.sketchfab.com/v3/tags/wawe"
+    },
+    {
+      "name": "3d",
+      "slug": "3d",
+      "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+      "name": "animation",
+      "slug": "animation",
+      "uri": "https://api.sketchfab.com/v3/tags/animation"
+    },
+    {
+      "name": "3dmodel",
+      "slug": "3dmodel",
+      "uri": "https://api.sketchfab.com/v3/tags/3dmodel"
+    },
+    {
+      "name": "sea",
+      "slug": "sea",
+      "uri": "https://api.sketchfab.com/v3/tags/sea"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "bc4fb7f99c4d450f8a25882bd70f5901",
+        "width": 64,
+        "height": 36,
+        "size": 759,
+        "url": "https://media.sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/thumbnails/27fe68a4271a4594a5083a954dab09e7/e71cc05fb05d4f2abf3fe0d64cab6000.jpeg"
+      },
+      {
+        "uid": "2809b645928f47ad9dcb994542fa6b5e",
+        "width": 256,
+        "height": 144,
+        "size": 4797,
+        "url": "https://media.sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/thumbnails/27fe68a4271a4594a5083a954dab09e7/f1ae665295cb40668fc4e7a982d10d8b.jpeg"
+      },
+      {
+        "uid": "6147fcd24f6d4b52a3d2a7c99fa1a5c0",
+        "width": 720,
+        "height": 405,
+        "size": 31543,
+        "url": "https://media.sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/thumbnails/27fe68a4271a4594a5083a954dab09e7/9f38894da00b479dab89ea0848458277.jpeg"
+      },
+      {
+        "uid": "b98bc3f6062140be88cf0a10710bf6dd",
+        "width": 1024,
+        "height": 576,
+        "size": 61424,
+        "url": "https://media.sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/thumbnails/27fe68a4271a4594a5083a954dab09e7/af275ae59d9042c784a03bd9c12e2d50.jpeg"
+      },
+      {
+        "uid": "08fa9e46926d4714af83d1b3d13c7387",
+        "width": 1920,
+        "height": 1080,
+        "size": 229223,
+        "url": "https://media.sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/thumbnails/27fe68a4271a4594a5083a954dab09e7/d63ad09153a44a97bcf8c65c9ce7abd1.jpeg"
+      }
+    ]
+  },
+  "uid": "d7788fcb55c64c7d9733fa44607aab93",
+  "uri": "https://api.sketchfab.com/v3/models/d7788fcb55c64c7d9733fa44607aab93",
+  "user": {
+    "uid": "7e8df97a310840c5bb0c0ad2ea6776de",
+    "username": "ss3dstudio",
+    "displayName": "SS3D",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/ss3dstudio",
+    "avatar": {
+      "uid": "00a1cc6fd76a4e828b9ecff04a396b9e",
+      "uri": "https://api.sketchfab.com/v3/avatars/00a1cc6fd76a4e828b9ecff04a396b9e",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2356,
+          "url": "https://media.sketchfab.com/avatars/00a1cc6fd76a4e828b9ecff04a396b9e/99680f78a8f24f8a89f187d232b01b0f.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2094,
+          "url": "https://media.sketchfab.com/avatars/00a1cc6fd76a4e828b9ecff04a396b9e/2770f400ed604c8eaeec877272a3520f.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1277,
+          "url": "https://media.sketchfab.com/avatars/00a1cc6fd76a4e828b9ecff04a396b9e/a7e2f021cc124308b4906ee86f198aba.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 980,
+          "url": "https://media.sketchfab.com/avatars/00a1cc6fd76a4e828b9ecff04a396b9e/1f56f78a436e407a9ed8cd8a8c643259.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/7e8df97a310840c5bb0c0ad2ea6776de"
+  },
+  "vertexCount": 53965,
+  "viewCount": 30654,
+  "viewerUrl": "https://sketchfab.com/3d-models/sea-wave-deniz-dalgas-d7788fcb55c64c7d9733fa44607aab93",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "https://dayprojection.blogspot.com/",
+  "price": null,
+  "downloadCount": 11952,
+  "editorUrl": "https://sketchfab.com/models/d7788fcb55c64c7d9733fa44607aab93/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-20T21:53:47.540722",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

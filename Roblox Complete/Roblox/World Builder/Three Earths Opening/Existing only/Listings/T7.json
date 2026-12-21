@@ -1,0 +1,232 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2024-02-27T07:22:32.313696",
+  "embedUrl": "https://sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/embed",
+  "faceCount": 259767,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 5,
+  "name": "Manhattan Fully Textured 3D Model",
+  "publishedAt": "2024-02-27T07:28:51.140311",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "tower",
+      "slug": "tower",
+      "uri": "https://api.sketchfab.com/v3/tags/tower"
+    },
+    {
+      "name": "skyline",
+      "slug": "skyline",
+      "uri": "https://api.sketchfab.com/v3/tags/skyline"
+    },
+    {
+      "name": "plaza",
+      "slug": "plaza",
+      "uri": "https://api.sketchfab.com/v3/tags/plaza"
+    },
+    {
+      "name": "exterior",
+      "slug": "exterior",
+      "uri": "https://api.sketchfab.com/v3/tags/exterior"
+    },
+    {
+      "name": "monument",
+      "slug": "monument",
+      "uri": "https://api.sketchfab.com/v3/tags/monument"
+    },
+    {
+      "name": "buildings",
+      "slug": "buildings",
+      "uri": "https://api.sketchfab.com/v3/tags/buildings"
+    },
+    {
+      "name": "metro",
+      "slug": "metro",
+      "uri": "https://api.sketchfab.com/v3/tags/metro"
+    },
+    {
+      "name": "landmark",
+      "slug": "landmark",
+      "uri": "https://api.sketchfab.com/v3/tags/landmark"
+    },
+    {
+      "name": "manhattan",
+      "slug": "manhattan",
+      "uri": "https://api.sketchfab.com/v3/tags/manhattan"
+    },
+    {
+      "name": "skyscraper",
+      "slug": "skyscraper",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscraper"
+    },
+    {
+      "name": "newyork",
+      "slug": "newyork",
+      "uri": "https://api.sketchfab.com/v3/tags/newyork"
+    },
+    {
+      "name": "downtown",
+      "slug": "downtown",
+      "uri": "https://api.sketchfab.com/v3/tags/downtown"
+    },
+    {
+      "name": "metropolis",
+      "slug": "metropolis",
+      "uri": "https://api.sketchfab.com/v3/tags/metropolis"
+    },
+    {
+      "name": "bigcity",
+      "slug": "bigcity",
+      "uri": "https://api.sketchfab.com/v3/tags/bigcity"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "city",
+      "slug": "city",
+      "uri": "https://api.sketchfab.com/v3/tags/city"
+    },
+    {
+      "name": "citigroup",
+      "slug": "citigroup",
+      "uri": "https://api.sketchfab.com/v3/tags/citigroup"
+    },
+    {
+      "name": "hugecity",
+      "slug": "hugecity",
+      "uri": "https://api.sketchfab.com/v3/tags/hugecity"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "7db56edcb5db4123ab00815aacfcd428",
+        "width": 64,
+        "height": 36,
+        "size": 852,
+        "url": "https://media.sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/thumbnails/0106df89ed9440b7abf0e4466ba3e817/3e3ced836aa64de2b9e67544a6181bd0.jpeg"
+      },
+      {
+        "uid": "6c6fd74cda2f4a1da856ac518ce4cfad",
+        "width": 256,
+        "height": 144,
+        "size": 3091,
+        "url": "https://media.sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/thumbnails/0106df89ed9440b7abf0e4466ba3e817/3993535c5f1c4f339b475e282eadd579.jpeg"
+      },
+      {
+        "uid": "e2ae63b8bb10423e8bf0ad1b27a1369f",
+        "width": 720,
+        "height": 405,
+        "size": 16349,
+        "url": "https://media.sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/thumbnails/0106df89ed9440b7abf0e4466ba3e817/b865a53379a6497496f9a7d9b1d40605.jpeg"
+      },
+      {
+        "uid": "43fad9615ae6496faab8ec25905833e9",
+        "width": 1024,
+        "height": 576,
+        "size": 28486,
+        "url": "https://media.sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/thumbnails/0106df89ed9440b7abf0e4466ba3e817/b79de3b7643448f294825fd26d7e49f5.jpeg"
+      },
+      {
+        "uid": "6e90644b50724dfe8d6d3cf0ca07a0ba",
+        "width": 1920,
+        "height": 1080,
+        "size": 88003,
+        "url": "https://media.sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/thumbnails/0106df89ed9440b7abf0e4466ba3e817/117e5d081e9c4f2d88c1bc4c7506e7da.jpeg"
+      }
+    ]
+  },
+  "uid": "b4078f1b21ca4fe0b28e551db67b068a",
+  "uri": "https://api.sketchfab.com/v3/models/b4078f1b21ca4fe0b28e551db67b068a",
+  "user": {
+    "uid": "8f9ff61b683e445ea506f13389fd694a",
+    "username": "divyans631",
+    "displayName": "divyans631",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/divyans631",
+    "avatar": {
+      "uid": "51af6a870cce449eb75b0345feebaebb",
+      "uri": "https://api.sketchfab.com/v3/avatars/51af6a870cce449eb75b0345feebaebb",
+      "images": [
+        {
+          "width": 90,
+          "height": 90,
+          "size": 5719,
+          "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/2ef0f894055b4bb69123b2a27fa2d379.jpeg"
+        },
+        {
+          "width": 100,
+          "height": 100,
+          "size": 6496,
+          "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/ab11eedf96374486acb544f71a23b165.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1359,
+          "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/35f6f9b6c9a14a548ce472582d8a9bb5.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2584,
+          "url": "https://media.sketchfab.com/avatars/51af6a870cce449eb75b0345feebaebb/a8072a51447c4d41ab177b357111b420.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/8f9ff61b683e445ea506f13389fd694a"
+  },
+  "vertexCount": 264669,
+  "viewCount": 903,
+  "viewerUrl": "https://sketchfab.com/3d-models/manhattan-fully-textured-3d-model-b4078f1b21ca4fe0b28e551db67b068a",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "This is a model of Manhattan in New York. It is a 1:1 scale filled with buildings all are accurate in size as well. Textures are from various sites such as textures.com and CGtrader.",
+  "price": null,
+  "downloadCount": 126,
+  "editorUrl": "https://sketchfab.com/models/b4078f1b21ca4fe0b28e551db67b068a/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-04-07T12:52:33.580543",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 12
+}

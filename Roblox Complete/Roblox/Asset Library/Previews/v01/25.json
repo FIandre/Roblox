@@ -1,0 +1,29 @@
+{
+  "i": 25,
+  "profile": "campus",
+  "name": "ZIBS door landing",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/zibs_door_landing.glb",
+  "status": "unknown",
+  "source_sha256": "50d00909132072a8c3b263c5cfbb417d65507ce5a4774ecb9de4286f74915575",
+  "preview_sha256": "5d2c806db64108aeb48d81e7be8da4eb196d13516f135eb44c83599fe3cc32e8",
+  "meshes": 103,
+  "triangles": 5614,
+  "materials": 9,
+  "images": [],
+  "hidden": [],
+  "view": [
+    [
+      -3,
+      8,
+      5
+    ],
+    [
+      0,
+      -3,
+      4
+    ],
+    20
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

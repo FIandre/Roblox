@@ -1,0 +1,505 @@
+[
+  {
+    "asset": {
+      "id": 95385761076476,
+      "name": "Horror Pur Beast Monster R15 - NPC No Scripted",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Horror Pur Beast Monster R15 \n- NPC No Scripted just model",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-06-03T03:11:50.006Z",
+      "updatedUtc": "2026-09-01T01:34:32.669Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 7634,
+          "vertices": 8787
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 15,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Monster",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 9576488033,
+      "name": "daku_okarun",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 3990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 94983892178819,
+      "name": "Chimera - Rigged & Animated",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Four-legged three-headed chimera for fantasy RPGs and boss fights. A lion chimera with goat and dragon heads and a snake tail; every head and the tail are rigged.\n\n- One skinned MeshPart, 8,023 triangles, 24 bones\n- 6 seamless animations: idle, walk, run, eat, caught, happy\n- 6 colour variants (Normal, Shiny crystal, Golden, Rainbow, Shadow, Cosmic), SurfaceAppearance with normal + roughness maps\n- No scripts\n\nSetup:\n1. Insert the model and place it.\n2. Publish each KeyframeSequence in its Animations folder to your account (right-click > Save to Roblox) to get animation IDs.\n3. Play them from a script with AnimationController > Animator:LoadAnimation().\n4. Change colour: copy a SurfaceAppearance from the Looks folder onto the MeshPart.\n\nAlso in the 7 Mythical Creatures Pack 2 with Celestial Dragon, Frost Lich Wyrm, Wyvern, Sea Serpent, Gremlin and Stone Golem.\n\nUse in your own Roblox experiences. Do not resell or redistribute.",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-11-05T00:28:42.765Z",
+      "updatedUtc": "2026-11-10T20:13:05.921Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 8023,
+          "vertices": 10837
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 1,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 10783205314,
+      "name": "Apriix5",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 5990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 3008005235,
+      "name": "Chimera boss",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "## ## version of the chimera that attacks everything.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 7,
+      "createdUtc": "2019-03-26T16:22:27.74Z",
+      "updatedUtc": "2019-03-26T20:28:27.29Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 2206,
+          "vertices": 1525
+        },
+        "instanceCounts": {
+          "script": 7,
+          "meshPart": 0,
+          "animation": 2,
+          "decal": 0,
+          "audio": 7,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 17774670,
+      "name": "faloutnewvegas",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 87350670,
+      "name": "Chimera",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Watch out for the teeth... and the fangs... and the teeth!",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 2,
+      "createdUtc": "2012-07-20T20:06:37.987Z",
+      "updatedUtc": "2012-07-20T20:17:38.477Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 2206,
+          "vertices": 1525
+        },
+        "instanceCounts": {
+          "script": 2,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 4,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": false
+      },
+      "objectTypes": [
+        "Chimera",
+        "Creature"
+      ]
+    },
+    "creator": {
+      "id": 1,
+      "name": "Roblox",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 9,
+      "downVotes": 1,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 10,
+      "upVotePercent": 90
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 135815882,
+      "name": "Am I Cool?",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 2,
+      "createdUtc": "2013-11-17T21:48:00.007Z",
+      "updatedUtc": "2013-11-17T21:48:00.397Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 2206,
+          "vertices": 1525
+        },
+        "instanceCounts": {
+          "script": 2,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 4,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Creature",
+        "Animal"
+      ]
+    },
+    "creator": {
+      "id": 32620095,
+      "name": "coollol567",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 95216615,
+      "name": "Giant Chimera",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2012-10-16T02:37:34.48Z",
+      "updatedUtc": "2012-10-16T02:37:34.48Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 2206,
+          "vertices": 1525
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 1324722,
+      "name": "Foxiroe",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 102490156,
+      "name": "Chimera",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 11,
+      "createdUtc": "2013-01-02T18:22:26.523Z",
+      "updatedUtc": "2013-01-02T18:22:26.54Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 5827,
+          "vertices": 3922
+        },
+        "instanceCounts": {
+          "script": 11,
+          "meshPart": 0,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Chimera",
+        "Creature"
+      ]
+    },
+    "creator": {
+      "id": 8145659,
+      "name": "Halodrake1",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 100
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  }
+]

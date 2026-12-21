@@ -1,0 +1,196 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "17d20ca7b35243d4a45171838b50704c",
+      "name": "Science & Technology",
+      "slug": "science-technology",
+      "uri": "https://api.sketchfab.com/v3/categories/17d20ca7b35243d4a45171838b50704c",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/86b1bae49e0ed3f43b2d59b26700234e-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-06-05T14:52:49.009217",
+  "embedUrl": "https://sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/embed",
+  "faceCount": 205152,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/72eb2b1960364637901eacce19283624",
+    "label": "Free Standard",
+    "fullName": "Free Standard",
+    "requirements": "Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works",
+    "url": "https://sketchfab.com/licenses",
+    "slug": "free-st"
+  },
+  "likeCount": 1,
+  "name": "su-57 modern fighter jet",
+  "publishedAt": "2026-06-05T14:57:16.710814",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "modern",
+      "slug": "modern",
+      "uri": "https://api.sketchfab.com/v3/tags/modern"
+    },
+    {
+      "name": "airplane",
+      "slug": "airplane",
+      "uri": "https://api.sketchfab.com/v3/tags/airplane"
+    },
+    {
+      "name": "soviet",
+      "slug": "soviet",
+      "uri": "https://api.sketchfab.com/v3/tags/soviet"
+    },
+    {
+      "name": "russian",
+      "slug": "russian",
+      "uri": "https://api.sketchfab.com/v3/tags/russian"
+    },
+    {
+      "name": "jet",
+      "slug": "jet",
+      "uri": "https://api.sketchfab.com/v3/tags/jet"
+    },
+    {
+      "name": "russian-army",
+      "slug": "russian-army",
+      "uri": "https://api.sketchfab.com/v3/tags/russian-army"
+    },
+    {
+      "name": "war",
+      "slug": "war",
+      "uri": "https://api.sketchfab.com/v3/tags/war"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "9dc0949c9c1f46c29b6f8ad94c7bf665",
+        "width": 64,
+        "height": 36,
+        "size": 752,
+        "url": "https://media.sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/thumbnails/28600a8a81fe4640805afb429d6c45d1/67adaffd6eef44ec902b2265893868b8.jpeg"
+      },
+      {
+        "uid": "cab446c0f336456b9dee29e78b3f6803",
+        "width": 256,
+        "height": 144,
+        "size": 1685,
+        "url": "https://media.sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/thumbnails/28600a8a81fe4640805afb429d6c45d1/aac4de6158db46c1ae70d47b1ccb7726.jpeg"
+      },
+      {
+        "uid": "ff8c31b3e5d74af68e2b096b709fb804",
+        "width": 720,
+        "height": 405,
+        "size": 7322,
+        "url": "https://media.sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/thumbnails/28600a8a81fe4640805afb429d6c45d1/882b2df3936247aaa5214faf0ba5cece.jpeg"
+      },
+      {
+        "uid": "a5d713ee5f504521a9d3ef2d01822e3b",
+        "width": 1024,
+        "height": 576,
+        "size": 12882,
+        "url": "https://media.sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/thumbnails/28600a8a81fe4640805afb429d6c45d1/9f180895d0ca4357a7bc96e962162c21.jpeg"
+      },
+      {
+        "uid": "6f3a05ade7d940019e2b1be88dd4cf74",
+        "width": 1920,
+        "height": 1080,
+        "size": 40471,
+        "url": "https://media.sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/thumbnails/28600a8a81fe4640805afb429d6c45d1/242d6bd03a4c41a7b554618812b7ad5f.jpeg"
+      }
+    ]
+  },
+  "uid": "3a1271c2746f4c9795743608e9681e11",
+  "uri": "https://api.sketchfab.com/v3/models/3a1271c2746f4c9795743608e9681e11",
+  "user": {
+    "uid": "0cbd5e7c2ee64987a92f94ed0e2f397f",
+    "username": "parsnedensen321",
+    "displayName": "pars",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/parsnedensen321",
+    "avatar": {
+      "uid": "f7c24fe646ed48eea9a7e6eb89219921",
+      "uri": "https://api.sketchfab.com/v3/avatars/f7c24fe646ed48eea9a7e6eb89219921",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 19077,
+          "url": "https://media.sketchfab.com/avatars/f7c24fe646ed48eea9a7e6eb89219921/96689809133d46e5a38feff227fff5cf.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 15716,
+          "url": "https://media.sketchfab.com/avatars/f7c24fe646ed48eea9a7e6eb89219921/a2b609377feb4aefbf320969502ff994.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 5022,
+          "url": "https://media.sketchfab.com/avatars/f7c24fe646ed48eea9a7e6eb89219921/5e96b6844cd248a88440da12ef713238.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2496,
+          "url": "https://media.sketchfab.com/avatars/f7c24fe646ed48eea9a7e6eb89219921/736c75c2fb8e49169b02e99c0f7e0c58.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/0cbd5e7c2ee64987a92f94ed0e2f397f"
+  },
+  "vertexCount": 102543,
+  "viewCount": 273,
+  "viewerUrl": "https://sketchfab.com/3d-models/su-57-modern-fighter-jet-3a1271c2746f4c9795743608e9681e11",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Presenting a detailed 3D model of the Sukhoi Su-57 Felon, Russia's cutting-edge 5th generation stealth fighter jet! This modern multirole fighter is designed for air superiority, precision strikes, and electronic warfare, featuring advanced stealth technology, supermaneuverability, and next-gen avionics.\nModel Features:\n\nHighly detailed exterior with accurate geometry based on real-world references\nRealistic textures and materials (including radar-absorbent coatings)\nFully rigged control surfaces (canards, thrust vectoring nozzles, landing gear)\nHigh-poly and optimized low-poly versions available\nClean topology, ready for animation, rendering, and game engines (Unity/Unreal)\nBonus: cockpit interior and weapon loadouts\n\nPerfect for flight simulators, military visualizations, games, or cinematic projects.\nIf you like it, drop a like/comment and support more free military aircraft models coming soon.\n#SU57 #Felon #StealthFighter #3DModel #FreeAsset",
+  "price": null,
+  "downloadCount": 31,
+  "editorUrl": "https://sketchfab.com/models/3a1271c2746f4c9795743608e9681e11/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-06-05T14:57:17.046906",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

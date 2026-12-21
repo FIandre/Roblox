@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 155204472,
+    "name": "Sonic Heroes- City Top Skybox",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "City Top is a multiplayer battle stage in Sonic Heroes. It takes place in Grand Metropolis but at night.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2014-04-27T22:50:12.083Z",
+    "updatedUtc": "2014-04-27T22:50:12.113Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Skybox",
+      "Background Image"
+    ]
+  },
+  "creator": {
+    "id": 14599883,
+    "name": "JellyAndPeanutButter",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 24,
+    "downVotes": 6,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 30,
+    "upVotePercent": 82
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

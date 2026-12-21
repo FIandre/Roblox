@@ -1,0 +1,109 @@
+{
+  "id": "606769",
+  "name": "Cat",
+  "blend": "Blender/Animals/606769 Cat.blend",
+  "collections": [
+    "Cat"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Animals",
+  "catalog_id": "802bee6f-c367-4407-9bee-296b3f326b30",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/606769/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Animals",
+    "606769",
+    "The Models Resource",
+    "kitten"
+  ],
+  "inputs": {
+    "Sources/Animals/606769/Cat/Alt 1/Animal_Cat_01_02_Tex_Diffuse.png": "4a103cee8c4b3dcd419cfb9f5071c836f3f517db89073425a545c40e9e08e818",
+    "Sources/Animals/606769/Cat/Alt 1/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Alt 2/Animal_Cat_01_02_Ghost_Tex_Diffuse.png": "8c4ea880e5f26eba70434515a04f3810e57f7689b7c3cf6b0be92441f61a9b3b",
+    "Sources/Animals/606769/Cat/Alt 2/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Alt 3/Animal_Cat_01_03_Tex_Diffuse.png": "0c4dbab6a76dd4ff528b11e65a07bb8f07fce0edac756ed13422f58027bc7bdd",
+    "Sources/Animals/606769/Cat/Alt 3/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Alt 4/Animal_Cat_01_04_Tex_Diffuse.png": "63bf68634672f0eb401ccd229b08ce2e451961e389d7131da95f8ead644505ae",
+    "Sources/Animals/606769/Cat/Alt 4/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Alt 5/Animal_Cat_01_05_Tex_Diffuse.png": "cfddd00bea75508a78c4cb2844ede2ffc802c37eac7b68f99929bf3aa34c13d9",
+    "Sources/Animals/606769/Cat/Alt 5/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Alt 6/Animal_Cat_01_06_Tex_Diffuse.png": "b87e966c9046acd79b8d8d479c692124e6a3fdf4b0c78860d7f3a19de19aae77",
+    "Sources/Animals/606769/Cat/Alt 6/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Alt 7/Animal_Cat_01_07_Tex_Diffuse.png": "638c0c20547541fca53bca3564b7c2bc1cd0ca8ba326ed9efc84a208a47cd291",
+    "Sources/Animals/606769/Cat/Alt 7/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Animal_Cat_01_01_Tex_Diffuse.png": "2349ceb21377dbb74864c3c53beaa0c62792cf81e6201188ab21f2f982ccd0fd",
+    "Sources/Animals/606769/Cat/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Animals/606769/Cat/Cat.dae": "405ad8cf187d6434a345d4e4ffca39d87d0bea0966a39140d7c990870a10a771",
+    "Sources/Animals/606769/Cat/Cat.fbx": "4f435c404d051bc115b0a600590eac9dee908feac5a3a9aed0e0516d0513e9e7",
+    "Previews/606769.png": "3ccdb77d6e5568c7503e3651c6abb07f51b0a6bcc9f6f73b87a8fad8daee66b7"
+  },
+  "models": {
+    "Cat": "Sources/Animals/606769/Cat/Cat.fbx"
+  },
+  "previews": {
+    "Cat": "Previews/606769.png"
+  },
+  "image_sources": {
+    "Animal_Cat_01_01_Tex_Diffuse.png": "Sources/Animals/606769/Cat/Animal_Cat_01_01_Tex_Diffuse.png",
+    "Animal_Cat_01_01_Tex_Diffuse.png.002": "Sources/Animals/606769/Cat/Animal_Cat_01_01_Tex_Diffuse.png"
+  },
+  "stats": {
+    "Cat": {
+      "objects": 2,
+      "meshes": 1,
+      "bones": 42,
+      "skinned": 1,
+      "parent_links": 1,
+      "geometry": {
+        "Body": {
+          "geometry": "053c3983643f78f785cdcc7e14175194e9029ce69a48b018ff3b249d8d395a2f",
+          "vertices": 2746,
+          "triangles": 4046,
+          "uv": {
+            "UV0": "ab6fc37115f350c94e266185b1b8540ad47d9fc08585b9a63777958f78efd1f3"
+          },
+          "materials": [
+            "Animal_Cat_01_Mat"
+          ],
+          "vertex_groups": 41,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 4046,
+      "visible_triangles": 4046
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [
+    {
+      "armature": "Animal_Cat_01_01",
+      "moved": true,
+      "bone": "Bone011",
+      "mesh": "Body",
+      "vertex": 0,
+      "restored": true
+    }
+  ],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 1,
+  "bounds": {
+    "min": [
+      -0.08335205912590027,
+      -0.2791161835193634,
+      0.001033410313539207
+    ],
+    "max": [
+      0.08335186541080475,
+      0.5807757377624512,
+      0.4068097174167633
+    ]
+  },
+  "packed_images": 2,
+  "blend_sha256": "ea63c3261a7fde12ae68cffa3db84c7d49de2af47a109078e003a0f3b9711874"
+}

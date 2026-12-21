@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 11900728265,
+    "name": "Fiddle-leaf fig potted plant",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "[CREDIT HARHT <3]",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2022-12-23T18:40:52.763Z",
+    "updatedUtc": "2022-12-23T18:40:52.767Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 21612,
+        "vertices": 24900
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 6,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__nature",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Plant",
+      "Furniture"
+    ]
+  },
+  "creator": {
+    "id": 366613818,
+    "name": "harht",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 9,
+    "downVotes": 1,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 10,
+    "upVotePercent": 92
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

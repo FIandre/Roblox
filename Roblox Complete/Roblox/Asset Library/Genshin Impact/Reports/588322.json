@@ -1,0 +1,561 @@
+{
+  "id": "588322",
+  "name": "All-Devouring Narwhal",
+  "blend": "Blender/Bosses/588322 All-Devouring Narwhal.blend",
+  "collections": [
+    "All-Devouring Narwhal",
+    "All-Devouring Narwhal - Consecrated Fanged Beast",
+    "All-Devouring Narwhal - Dark Shadow",
+    "All-Devouring Narwhal - Devourer",
+    "All-Devouring Narwhal - Geovishap",
+    "All-Devouring Narwhal - Hat Jellyfish"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Bosses",
+  "catalog_id": "10ac6e59-e042-43ee-86a2-314688998bec",
+  "warnings": [
+    "Coincident alternate UV meshes retained with viewport and render visibility off. See hidden_uv_copies."
+  ],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/588322/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Bosses",
+    "588322",
+    "The Models Resource",
+    "whale",
+    "sea monster"
+  ],
+  "inputs": {
+    "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.dae": "cf4d6fdbf1880ce1a4db2613f2412cb2f6fec91eac300800a391c864ec9f34d0",
+    "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.fbx": "f9584a3dfd4068b1ef1366bc07a5528d448d0c0577f9baaf60f98958e50e8dff",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Area_Cyjy_Stone_DOWN_Full_Chasmnoise_S_01_Mask.png": "44e5cfdffb84101eca9ac69b34732d34b525df4c2155098b651ccdd02b4e76b2",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.dae": "0e3b670e9d48eba9a238b0214055e5b0d54624e71c4bd222f5c586ef87d37100",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.fbx": "d08bc1bc83525ce4a0a5e2a675405f2a2cb4c9a16943171658b130667e43c347",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Diffuse.png": "714f19d0cb8ce042e50cf2c897067349757fb8bd55c589f8daa79c851ab610c1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Diffuse_A.png": "2b8f39cdb0f8cfe67f157bd3db9f5ff723a9e2fbbd45f46f259ac886c3be39ff",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Lightmap_A.png": "91ae9bd7cc9a345780766814311b89e38af6aab60eedb5dec8eb79593653e230",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Lightmap_B.png": "9817a8819d7782882776b119050992a12138a3c16c4d5776b8ee4b9fe6e1f259",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Lightmap_G.png": "0121e160b52ce8f5abdd6c78affa44929a828622793cefff031c503d6e251f8e",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Lightmap_R.png": "ccb34d04e1460df364348253169dcf94ade7b695fae9f4bc72746dfb231d3a43",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Mask.png": "cc3e6734f59d49a3fcdf73c460798344a75084d6f3a5c770c2a655f95448946a",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Phantom_01_Tex_Eff.png": "327aff2575ec352ca11c2f585b2cd59e638f2840d9fb10170f60a27fefcfb246",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Avatar_Tex_Specular_Ramp.png": "7ad56803d5604edd9962ea0e5acb5fe548a1c2beac3fc18e675982f4a3be74fb",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.dae": "5095f975e5d6c7c9becf4aa402120738283e3a46938d4d6ec67ecf7f7aac257b",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.fbx": "1f16c7910ce455bd47a6e4d76f8fa198aade370d35da295d71faf22881d79885",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Eff_Sky_04_B.png": "f97c780be006ea38aa8513c04bc025de5131be5561af29128e8919e16d51a9e0",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Eff_Sky_04_G.png": "142bc085ada19c8a8e366c83e003394bdc62db35a9ef6f743b4b8e0336623f9c",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Eff_Sky_04_R.png": "a02bd4e562f7ea3e8b5447379d7aaf7d7ccbae5bdbc7b48c7eaac43504f2363b",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Diffuse.png": "b3c4f53d450e3c1ddead1058415030885f5b8222f075c6a0daf67206803628aa",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Diffuse_A.png": "c6dd3960cc88d7857d2d1ff9d53629fe63034d4400756c0c3662ad83defd6d97",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_EffectMask.png": "dd60d58a99dec6c122f22c6f0d045ab946a28e04e267a77a6193cede1243694a",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Ligthmap_A.png": "4a2b3b92829c94c9e304e698fc70db15aa6706248c80a3e54e4469c600fbc34b",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Ligthmap_B.png": "0e12879a0b029d6167a542d2976b05a8fb0977b72cd8d35108235b96fd62e6bf",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Ligthmap_G.png": "b958a1eebcbb49f39ad5dcd5424eb22188b8e08f7772bbef6264062c73babd2a",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Ligthmap_R.png": "651dee8a0eaa95ffc4f323f134ee2eba8dd158052f02e38e3002e1cbe5ae1400",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Devourer_01_Body02_Tex_Eff_02.png": "7caac39f176471cec350cf24a2417792fc09783d54d6aecba5d97c9cd2c491e2",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Diffuse.png": "2db17ab152359c7aee13c07aa19f0fde1c62fbff8fcaa4be570d6cbb41435baf",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Diffuse_A.png": "163878815c9c87fdb175479dbb41e7b1175d9e6bee5a8e5c31af7581d0332f79",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Lightmap_A.png": "199f36200fcc829172d52961c8d2f5baa65b11a3c430733b6ff471db5aaa416f",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Lightmap_B.png": "b4827159b63861bed821eb0c0cb935864c1c92eb43fd9144e793a257d909f5b2",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Lightmap_G.png": "1bf9ac516f2c76209f16073bbce21bf992df5efb8bf50af71df251348d170cf5",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Lightmap_R.png": "7376047db2464ef8974f7ffb003e4c5bb90f6c8828940696f983373e0ee013f6",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Tex_Eff.png": "327aff2575ec352ca11c2f585b2cd59e638f2840d9fb10170f60a27fefcfb246",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Tex_Mask.png": "92c6199d995be1be836892b0605df7fbd08762621c5fcfcdf681778b0f0c70ef",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.dae": "adf1666c65f9937864ffc4a9ee8cd769ef8916574c41a4b9086be7f01c625a36",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.fbx": "9452b71784df654428b3e6dcda0237fece3b23c257415f9bbcb1480d823ad3e3",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Eff_Stages_POI_Fd_YSTH_02_Mask.png": "2d717c03673ce203d88cd1c69e48f1e9b8fd6b69a81ea5ed8aefd5deefaf6a90",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Eff_Stages_POI_Fd_YSTH_04_Diffuse.png": "e7b120d3ca628136b166b647d91e4f5ab26cffcb4e2910b189197949db021059",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Eff_Stages_POI_Fd_YSTH_04_Diffuse_A.png": "562bf4151190b296731ea3930a7a3a758d0cdc7e6816771b5d5a2b4d8d345a41",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Eff.png": "b5a479a0154f98db4c492ac4a09f14426185e78f822a9d07ecb3843e8c8053d8",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Glitter_Eff_A.png": "2ff0b85f7a58db4e3c4972914e88c33e6636a8ebe6a54f228e77290e227751ac",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Glitter_Eff_B.png": "7a1ae23434fb4f573a10ff39705bcca213c2f5bafc2618075248388c6d0a9b08",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Glitter_Eff_G.png": "14da9ef5d0bef9ecf8fb1280f79fa9e7ccd70f15e698bca804beb41311b72174",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Glitter_Eff_R.png": "3372db2e7d84f8c918897c5c309963f4a76c8c6ebc0076cee2eb56dcdd54541a",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask01_B.png": "6b8657b62138d814e2988dcf844a16c5015c0ab8c61b7969b019f630e74ea748",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask01_G.png": "1cf15fe36fc4d77fb6a9d28ee8992b607356eafba1995d3eb898905728dc6771",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask01_R.png": "1cf15fe36fc4d77fb6a9d28ee8992b607356eafba1995d3eb898905728dc6771",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask02_B.png": "96ee98065d58d9f07736feadf8f50785abf5993fab0faf02a0b82b581be8a53e",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask02_G.png": "a649a9db5f670817eeab2555ed1e0398386a6d2ffbdcb7808cb1127294bfe429",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask02_R.png": "8f6cb6cd7e76f9796f40efbbc6f9a5ef1ee6d02872165d4d5e45892e2128332d",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Wave_Eff.png": "6fe742eee1104d60e7b3e8d3d3dd0c9bb369922bf2cb167bdbbea3879c219f8e",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.dae": "444b002f48ae90be2569a17851b1c43f71d0f57b57a079b42ef41e30181c0abb",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.fbx": "3f7da0378cf81a15360eae3f303e4973e6ed2c94faf5ea17cbb12ed338ea51be",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png": "698ac8bf37f14c9555eb816088b05e7471483825a2c97ce8f11928be06f09e78",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Body_Tex_Diffuse_A.png": "a0d16ea7bab07fd55893e5406287c86f0960cc85ab6139a9852ed7261753ff85",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Body_Tex_Mask.png": "d3d307eeb2388f9f9303c300458738b1e2737faf4948bc68656395764171c6aa",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png": "df933c7ada13edf8687e8fa0abe1a33c8b84cce396d6a0d16206cb7771209f55",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Head_Tex_Diffuse_A.png": "f23beeadb3e1a32915c5eedf7c3f5c43725329103378f5e08c054a43618d9971",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Head_Tex_Mask.png": "7ee73ef4ffe50e13503abf7d710dacc502c0d24dce4111721de97b6ac87616bd",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Phantom_01_Tex_Eff.png": "327aff2575ec352ca11c2f585b2cd59e638f2840d9fb10170f60a27fefcfb246",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Avatar_Tex_MetalMap.png": "a361382e23b7ba0c9cdad3ffcde3274d76e3bf76824b83f103d322b360f2d2c1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.dae": "6bfcd5ca59157d99fd2564d7345b12607f219c3c28cd9a724ca7b78aecd1fdad",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.fbx": "1c499226dac0e6fb50752b4fadde3f4349dcfd256fb87ab1aef8eca057437d32",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Diffuse.png": "3b36d87dd1b1c5cf0ba5ce3493562733aaf6104a814710e2a8e95c1ea90da917",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Diffuse_A.png": "f88c4357ca0ab76b3924c806ab8e35b6da1d96e2a78d5bd90988827c8f49ab54",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Lightmap_B.png": "4779ace59d60fe8bd38ce164dc462913b1952950cba3d76a792993b8fa730527",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Lightmap_G.png": "2eca8a70c610baeb732b6dacbc7446e97230b221692c5c2ca5205fe54460577e",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Lightmap_R.png": "5218f5f7ddff5a994e23836fd8925e3a77a9833b9c06fc264878c7847e5b15db",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Mask.png": "032b5bce6122ec277b5130b69deb9d360fff0138e600d9504ce7030d378c22d1",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_Phantom_01_Tex_Eff.png": "327aff2575ec352ca11c2f585b2cd59e638f2840d9fb10170f60a27fefcfb246",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_01_Tex_Ramp.png": "4f36e1f7f9da4b1b50b6661fbc817d1670d80a496d9472fe58c3987676889f3f",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_02_Tex_Ramp.png": "04074c165373c1774ffc81c2be9d24b0737ccf72797b606ffb130cea8ba76195",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_03_Tex_Ramp.png": "99f501f792f4062d2c565bd438449528e29a159deadac1bb81a40a81779a01f6",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body01_Tex_Mask_B.png": "cc0c49e1e6898a4669b4e6661a98982f7bc2f5486f889c13bcf064465155c223",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body01_Tex_Mask_G.png": "476f75f6d861acd41b72b032bc88c4360e46af9f75681721a344b8023263e5b0",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body01_Tex_Mask_R.png": "ec532f9215c43352559e2e6512c9ad947ba8bdb4dd588964698ec390610e9a1c",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Eff_01_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Eff_01_G.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Eff_01_R.png": "93caeafa0e8d638a8dfa89bc0d8d3c4a62141f387046d00ef0be3100c87c7d1a",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Eff_02.png": "7caac39f176471cec350cf24a2417792fc09783d54d6aecba5d97c9cd2c491e2",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Mask_B.png": "190966c92a6cd193f7df5d14bd74594a4a7ec9bccdf7997eb9520300db817003",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Mask_G.png": "9cc9f515e904bdcc298329fe06d03bc481280e22ab1879499c0bcbe555bfcef0",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Mask_R.png": "fda7cc433b6fe4e85bc0139536b36d589f8795ec2197bc752db620e240f234a9",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head01_Tex_Diffuse.png": "9465c0baa1eac64462d8d9c4157facdb868dd239411013a701dbf957511edbb4",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head01_Tex_Lightmap_B.png": "8c997367505f041c903f1303f10fbd03099b6990e84f67f200c40e88e858483f",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head01_Tex_Lightmap_G.png": "a33b74641a31f0d3d1244fc22973d216b2ce5e719881c069d8109880a0e45878",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head01_Tex_Lightmap_R.png": "3934b41c9014c444880b570af45e0fa5b0520ca869f99f4b8874e25035cc5f59",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head02_Tex_Diffuse.png": "0825d252ddfee563ec96d63789fdb867e7eb0d62bd5ddc6fcd83db7049a6c4c4",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head02_Tex_Lightmap_B.png": "1b81f4c315f1e13e29ff1f62e691bd337110ea19658d161742a7fe46871e4b2b",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head02_Tex_Lightmap_G.png": "9b4ca6204c798c0eb33b4cd50dc41337b1cdd7101a480a0965f2ae099b161663",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head02_Tex_Lightmap_R.png": "e785a643529de7167d3402b74012e36909fcfef96fd77776529c62f753b6f5b6",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Mouth_Tex_Diffuse.png": "179e50766e7456d50e6368922c6d06e46efa0e05349b182c91e98e628e64294b",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Mouth_Tex_Diffuse_A.png": "e491707e0cd671c5c837b7bd21600cb3a92527a6c7704d3458dc759dac47183f",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Tex_Eff.png": "0ee8e3d7ac510bdb69b61e91f4b1e0b497fc03362f0293ae4378fc27f37e1de9",
+    "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Phantom_01_Tex_Eff.png": "327aff2575ec352ca11c2f585b2cd59e638f2840d9fb10170f60a27fefcfb246",
+    "Previews/588322.png": "1ba8c12e99e966bf1d0cc6dfdef4084d2738629116fdc6b1bcc2b4c3af5dc740",
+    "Previews/Variants/588322-ConsecratedFangedBeast.png": "61f695a73a381c48acf811e9c96718b43aee4b699e8d4aab1d68764a451e872a",
+    "Previews/Variants/588322-DarkShadow.png": "172e94d7c77c390ebeabf7a415e1ff025d093a7b2b08e70025121b605c3ae224",
+    "Previews/Variants/588322-Devourer.png": "e2ed4e9d32ff49ea5ba6b410f8d954daea7efac124f07aeb4f2aa78dbc4447f6",
+    "Previews/Variants/588322-Geovishap.png": "56840961990e21272da95a9cee54d16a675ac501d252971111997461c89d0cac",
+    "Previews/Variants/588322-HatJellyfish.png": "035496dca0fd9ed878de105ea64676c2e3d988bb9555db81d81ce69c67ee7153"
+  },
+  "models": {
+    "All-Devouring Narwhal": "Sources/Bosses/588322/All-Devouring Narwhal/AllDevouringNarwhal.fbx",
+    "All-Devouring Narwhal - Consecrated Fanged Beast": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/ConsecratedFangedBeast.fbx",
+    "All-Devouring Narwhal - Dark Shadow": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/DarkShadow.fbx",
+    "All-Devouring Narwhal - Devourer": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Devourer.fbx",
+    "All-Devouring Narwhal - Geovishap": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Geovishap.fbx",
+    "All-Devouring Narwhal - Hat Jellyfish": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/HatJellyfish.fbx"
+  },
+  "previews": {
+    "All-Devouring Narwhal": "Previews/588322.png",
+    "All-Devouring Narwhal - Consecrated Fanged Beast": "Previews/Variants/588322-ConsecratedFangedBeast.png",
+    "All-Devouring Narwhal - Dark Shadow": "Previews/Variants/588322-DarkShadow.png",
+    "All-Devouring Narwhal - Devourer": "Previews/Variants/588322-Devourer.png",
+    "All-Devouring Narwhal - Geovishap": "Previews/Variants/588322-Geovishap.png",
+    "All-Devouring Narwhal - Hat Jellyfish": "Previews/Variants/588322-HatJellyfish.png"
+  },
+  "image_sources": {
+    "Eff_Stages_POI_Fd_YSTH_04_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Eff_Stages_POI_Fd_YSTH_04_Diffuse.png",
+    "Eff_Stages_POI_Fd_YSTH_04_Diffuse.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Eff_Stages_POI_Fd_YSTH_04_Diffuse.png",
+    "MonEquip_Ptahur_Phantom_Sword_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Diffuse.png",
+    "MonEquip_Ptahur_Phantom_Sword_Tex_Diffuse.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/MonEquip_Ptahur_Phantom_Sword_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Body02_Tex_Eff_01_R.png": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Body02_Tex_Eff_01_R.png",
+    "Monster_Ptahur_Devourer_01_Head01_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head01_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Head01_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head01_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Head02_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head02_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Head02_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Head02_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Mouth_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Mouth_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Mouth_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Mouth_Tex_Diffuse.png",
+    "Monster_Ptahur_Devourer_01_Tex_Eff.png": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Tex_Eff.png",
+    "Monster_Ptahur_Devourer_01_Tex_Eff.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Tex_Eff.png",
+    "Monster_Ptahur_Devourer_01_Tex_Eff.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Monster_Ptahur_Devourer_01_Tex_Eff.png",
+    "Monster_Ptahur_Devourer_02_Tex_Eff.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Eff.png",
+    "Monster_Ptahur_Devourer_02_Tex_Eff.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Eff.png",
+    "Monster_Ptahur_Devourer_02_Tex_Mask01_B.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask01_B.png",
+    "Monster_Ptahur_Devourer_02_Tex_Mask02_B.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Devourer/Monster_Ptahur_Devourer_02_Tex_Mask02_B.png",
+    "Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png",
+    "Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png",
+    "Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png.003": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Body_Tex_Diffuse.png",
+    "Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png",
+    "Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png",
+    "Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png.003": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Geovishap/Monster_Ptahur_Drake_01_Head_Tex_Diffuse.png",
+    "Monster_Ptahur_JellyFish_01_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Diffuse.png",
+    "Monster_Ptahur_JellyFish_01_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Diffuse.png",
+    "Monster_Ptahur_JellyFish_01_Tex_Diffuse.png.003": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Hat Jellyfish/Monster_Ptahur_JellyFish_01_Tex_Diffuse.png",
+    "Monster_Ptahur_Panther_01_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Diffuse.png",
+    "Monster_Ptahur_Panther_01_Tex_Diffuse.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Diffuse.png",
+    "Monster_Ptahur_Panther_01_Tex_Diffuse.png.002": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Consecrated Fanged Beast/Monster_Ptahur_Panther_01_Tex_Diffuse.png",
+    "Monster_Ptahur_Phantom_01_Body_Tex_Diffuse.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Diffuse.png",
+    "Monster_Ptahur_Phantom_01_Body_Tex_Diffuse.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Body_Tex_Diffuse.png",
+    "Monster_Ptahur_Phantom_01_Tex_Eff.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Tex_Eff.png",
+    "Monster_Ptahur_Phantom_01_Tex_Eff.png.001": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Tex_Eff.png",
+    "Monster_Ptahur_Phantom_01_Tex_Mask.png": "Sources/Bosses/588322/All-Devouring Narwhal/Enemies/Dark Shadow/Monster_Ptahur_Phantom_01_Tex_Mask.png"
+  },
+  "stats": {
+    "All-Devouring Narwhal": {
+      "objects": 5,
+      "meshes": 4,
+      "bones": 50,
+      "skinned": 4,
+      "parent_links": 4,
+      "geometry": {
+        "Body": {
+          "geometry": "f9fdea982c976c4036f340f160cff534691281b4627a26487a371d22b99fef5f",
+          "vertices": 40724,
+          "triangles": 47444,
+          "uv": {
+            "UV0": "99d78136defe36acdd5506be52b72f3d88c7c3e7276ea9f5d2bffd23adbb2f0c"
+          },
+          "materials": [
+            "Monster_Ptahur_Devourer_01_Head02_Mat",
+            "Monster_Ptahur_Devourer_01_Head01_Mat",
+            "Monster_Ptahur_Devourer_01_Body02_Mat",
+            "Monster_Ptahur_Devourer_01_Body01_Mat",
+            "Monster_Ptahur_Devourer_01_Mouth_Mat"
+          ],
+          "vertex_groups": 40,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Body_UV1": {
+          "geometry": "f9fdea982c976c4036f340f160cff534691281b4627a26487a371d22b99fef5f",
+          "vertices": 40724,
+          "triangles": 47444,
+          "uv": {
+            "UV1": "3e62b9578a0976fdd918308d9be4af7750fb65927f9d851a0d132a5766236ba8"
+          },
+          "materials": [
+            "Monster_Ptahur_Devourer_01_Head02_Mat",
+            "Monster_Ptahur_Devourer_01_Head01_Mat",
+            "Monster_Ptahur_Devourer_01_Body02_Mat",
+            "Monster_Ptahur_Devourer_01_Body01_Mat",
+            "Monster_Ptahur_Devourer_01_Mouth_Mat"
+          ],
+          "vertex_groups": 40,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Body_UV2": {
+          "geometry": "f9fdea982c976c4036f340f160cff534691281b4627a26487a371d22b99fef5f",
+          "vertices": 40724,
+          "triangles": 47444,
+          "uv": {
+            "UV2": "f4d0ee953605b2c3c4b7d29f815e93a284b0a08f6b439e4f501d390d8e06e293"
+          },
+          "materials": [
+            "Monster_Ptahur_Devourer_01_Head02_Mat",
+            "Monster_Ptahur_Devourer_01_Head01_Mat",
+            "Monster_Ptahur_Devourer_01_Body02_Mat",
+            "Monster_Ptahur_Devourer_01_Body01_Mat",
+            "Monster_Ptahur_Devourer_01_Mouth_Mat"
+          ],
+          "vertex_groups": 40,
+          "shape_keys": 0,
+          "hidden": true
+        },
+        "Body_UV3": {
+          "geometry": "f9fdea982c976c4036f340f160cff534691281b4627a26487a371d22b99fef5f",
+          "vertices": 40724,
+          "triangles": 47444,
+          "uv": {
+            "UV3": "1a9c29a25e7d5fda5e4aae07e4678a10255287455b87cf5207d66adbe0ff1ad1"
+          },
+          "materials": [
+            "Monster_Ptahur_Devourer_01_Head02_Mat",
+            "Monster_Ptahur_Devourer_01_Head01_Mat",
+            "Monster_Ptahur_Devourer_01_Body02_Mat",
+            "Monster_Ptahur_Devourer_01_Body01_Mat",
+            "Monster_Ptahur_Devourer_01_Mouth_Mat"
+          ],
+          "vertex_groups": 40,
+          "shape_keys": 0,
+          "hidden": true
+        }
+      },
+      "triangles": 189776,
+      "visible_triangles": 47444
+    },
+    "All-Devouring Narwhal - Consecrated Fanged Beast": {
+      "objects": 3,
+      "meshes": 2,
+      "bones": 75,
+      "skinned": 2,
+      "parent_links": 2,
+      "geometry": {
+        "Body.001": {
+          "geometry": "187fb2ff2d6b2fb78f96fe1293bea6be8f5787a7bb1ce16ecf59af4825555776",
+          "vertices": 12608,
+          "triangles": 18110,
+          "uv": {
+            "UV0": "ef618089cdf8c00e1696d6f6278b6ba0c82e322794cbc16f4ecc533d26dbc624"
+          },
+          "materials": [
+            "Monster_Ptahur_Panther_01_Eff_Mat",
+            "Monster_Ptahur_Panther_01_Mat"
+          ],
+          "vertex_groups": 74,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Body_UV1.001": {
+          "geometry": "187fb2ff2d6b2fb78f96fe1293bea6be8f5787a7bb1ce16ecf59af4825555776",
+          "vertices": 12608,
+          "triangles": 18110,
+          "uv": {
+            "UV1": "52c9877afbea573057fe334d2d809391e9e7b56b4bf1e1131e0aef310c4bbaef"
+          },
+          "materials": [
+            "Monster_Ptahur_Panther_01_Eff_Mat",
+            "Monster_Ptahur_Panther_01_Mat"
+          ],
+          "vertex_groups": 74,
+          "shape_keys": 0,
+          "hidden": true
+        }
+      },
+      "triangles": 36220,
+      "visible_triangles": 18110
+    },
+    "All-Devouring Narwhal - Dark Shadow": {
+      "objects": 3,
+      "meshes": 2,
+      "bones": 67,
+      "skinned": 2,
+      "parent_links": 2,
+      "geometry": {
+        "Body.002": {
+          "geometry": "7b908e328afe45bc2dfbe0e0a7ff8fc3dcb19e064db8c8f06f436a0040c38ce9",
+          "vertices": 25713,
+          "triangles": 25435,
+          "uv": {
+            "UV0": "8af9cd8eaeeb1c89ac038abb632501a049fb72e9209ce809c60a135a6090292a"
+          },
+          "materials": [
+            "Monster_Ptahur_Phantom_01_Mat",
+            "Monster_Ptahur_Phantom_01_Eff_Mat"
+          ],
+          "vertex_groups": 62,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "MonEquip_Ptahur_Phantom_Sword_Model": {
+          "geometry": "399b1444db2c4093d1763d5a586a4a17cdd33eb8ae3f81296de71bc00e3fa3e9",
+          "vertices": 2396,
+          "triangles": 1998,
+          "uv": {
+            "UV0": "ab46e492e53c781cb8ea27494ea4d55b612ed7c4ead8be8d18f57f252f1fed44"
+          },
+          "materials": [
+            "MonEquip_Ptahur_Phantom_Sword_Mat"
+          ],
+          "vertex_groups": 1,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 27433,
+      "visible_triangles": 27433
+    },
+    "All-Devouring Narwhal - Devourer": {
+      "objects": 3,
+      "meshes": 2,
+      "bones": 39,
+      "skinned": 2,
+      "parent_links": 2,
+      "geometry": {
+        "Body.003": {
+          "geometry": "17c8952a48eef4c5da8d00c2a7353018804b0cdaac6f651513e3d5c22e513e5a",
+          "vertices": 20491,
+          "triangles": 32412,
+          "uv": {
+            "UV0": "ffe1e2458f64273a3d6797c854c84c8e496a6ca89ee40586e85c6fb106f284bb"
+          },
+          "materials": [
+            "Monster_Ptahur_Devourer_02_Body01_Mat",
+            "Monster_Ptahur_Devourer_02_Body02_Mat"
+          ],
+          "vertex_groups": 29,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Body_UV1.002": {
+          "geometry": "17c8952a48eef4c5da8d00c2a7353018804b0cdaac6f651513e3d5c22e513e5a",
+          "vertices": 20491,
+          "triangles": 32412,
+          "uv": {
+            "UV1": "38ecc7d2b8a4508c78c6a1c8f2ef05941427f94b8368f8e2360b43bfdae769b6"
+          },
+          "materials": [
+            "Monster_Ptahur_Devourer_02_Body01_Mat",
+            "Monster_Ptahur_Devourer_02_Body02_Mat"
+          ],
+          "vertex_groups": 29,
+          "shape_keys": 0,
+          "hidden": true
+        }
+      },
+      "triangles": 64824,
+      "visible_triangles": 32412
+    },
+    "All-Devouring Narwhal - Geovishap": {
+      "objects": 3,
+      "meshes": 2,
+      "bones": 67,
+      "skinned": 2,
+      "parent_links": 2,
+      "geometry": {
+        "Body.004": {
+          "geometry": "1848b00ce0849bec5e5ae6f1249e356daf9016ea67a8c6c6c2a5c299948bac21",
+          "vertices": 17238,
+          "triangles": 17110,
+          "uv": {
+            "UV0": "5b0afefc13fa874ef273d69c9413788c6b1e3a3e0d57af313273b22196c869cf"
+          },
+          "materials": [
+            "Monster_Ptahur_Drake_01_Head_Eff_Mat",
+            "Monster_Ptahur_Drake_01_Head_Mat",
+            "Monster_Ptahur_Drake_01_Body_Eff_Mat",
+            "Monster_Ptahur_Drake_01_Body_Mat"
+          ],
+          "vertex_groups": 64,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Body_UV1.003": {
+          "geometry": "1848b00ce0849bec5e5ae6f1249e356daf9016ea67a8c6c6c2a5c299948bac21",
+          "vertices": 17238,
+          "triangles": 17110,
+          "uv": {
+            "UV1": "7c00d618eebe3c07e260c5324c6ce172d38d7371f560c164df893b46d1dbe623"
+          },
+          "materials": [
+            "Monster_Ptahur_Drake_01_Head_Eff_Mat",
+            "Monster_Ptahur_Drake_01_Head_Mat",
+            "Monster_Ptahur_Drake_01_Body_Eff_Mat",
+            "Monster_Ptahur_Drake_01_Body_Mat"
+          ],
+          "vertex_groups": 64,
+          "shape_keys": 0,
+          "hidden": true
+        }
+      },
+      "triangles": 34220,
+      "visible_triangles": 17110
+    },
+    "All-Devouring Narwhal - Hat Jellyfish": {
+      "objects": 3,
+      "meshes": 2,
+      "bones": 40,
+      "skinned": 2,
+      "parent_links": 2,
+      "geometry": {
+        "Body.005": {
+          "geometry": "530c6a1f3472fb6bca6b38d619226f7489b1da3b530c9c356f364ff8f140a8dd",
+          "vertices": 3241,
+          "triangles": 5100,
+          "uv": {
+            "UV0": "140846f7cb0969b7a7985329c07484b028e0c6cd3617c5935ddefcdb4191bde3"
+          },
+          "materials": [
+            "Monster_Ptahur_JellyFish_01_Eff_Mat",
+            "Monster_Ptahur_JellyFish_01_Mat"
+          ],
+          "vertex_groups": 39,
+          "shape_keys": 0,
+          "hidden": false
+        },
+        "Body_UV1.004": {
+          "geometry": "530c6a1f3472fb6bca6b38d619226f7489b1da3b530c9c356f364ff8f140a8dd",
+          "vertices": 3241,
+          "triangles": 5100,
+          "uv": {
+            "UV1": "2a6182414b211b787ba651f6248989165176c52860a71109b1deb51f2cf857e3"
+          },
+          "materials": [
+            "Monster_Ptahur_JellyFish_01_Eff_Mat",
+            "Monster_Ptahur_JellyFish_01_Mat"
+          ],
+          "vertex_groups": 39,
+          "shape_keys": 0,
+          "hidden": true
+        }
+      },
+      "triangles": 10200,
+      "visible_triangles": 5100
+    }
+  },
+  "hidden_uv_copies": [
+    "Body_UV1",
+    "Body_UV2",
+    "Body_UV3",
+    "Body_UV1.001",
+    "Body_UV1.002",
+    "Body_UV1.003",
+    "Body_UV1.004"
+  ],
+  "hidden_proxies": [],
+  "rig_checks": [
+    {
+      "armature": "Monster_Ptahur_JellyFish_01_Model",
+      "moved": true,
+      "bone": "Bone_IKSpineLegB01_R",
+      "mesh": "Body.005",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "Monster_Ptahur_Drake_01_Model",
+      "moved": true,
+      "bone": "Bone_tail_03",
+      "mesh": "Body.004",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "NPC_Monster_Ptahur_Devourer_02",
+      "moved": true,
+      "bone": "Bone_SpineScale04_M",
+      "mesh": "Body.003",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "Monster_Ptahur_Phantom_01",
+      "moved": true,
+      "bone": "Bip001 Head",
+      "mesh": "Body.002",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "Monster_Ptahur_Panther_01_Model",
+      "moved": true,
+      "bone": "Bone_Tail07_M",
+      "mesh": "Body.001",
+      "vertex": 0,
+      "restored": true
+    },
+    {
+      "armature": "Monster_Ptahur_Devourer_01",
+      "moved": true,
+      "bone": "Bone_Head01_M",
+      "mesh": "Body",
+      "vertex": 0,
+      "restored": true
+    }
+  ],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 17,
+  "bounds": {
+    "min": [
+      -11.621583938598633,
+      -14.153096199035645,
+      -3.569335699081421
+    ],
+    "max": [
+      11.621583938598633,
+      28.846755981445312,
+      6.0922441482543945
+    ]
+  },
+  "packed_images": 35,
+  "blend_sha256": "5db303c474af1d00147ed281d5b513bdbea4d9c91797d6b6fe8de867dd1de092"
+}

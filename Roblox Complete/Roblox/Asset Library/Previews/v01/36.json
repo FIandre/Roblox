@@ -1,0 +1,22 @@
+{
+  "i": 36,
+  "profile": "campus",
+  "name": "Brooding Black Hair",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_brooding_black/part0.obj",
+  "status": "approved",
+  "source_sha256": "22143a2107832e3e2b32330fd527277140ebdefc2496e5195f357df56c78d430",
+  "preview_sha256": "aa64e16789ffceadbafe138a54dd2623c1ba8b259df4e25e2db7e315aa2056bb",
+  "meshes": 1,
+  "triangles": 650,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

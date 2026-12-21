@@ -1,0 +1,229 @@
+{
+  "obj_sha256": "1b861e70310f34787d1a124fa101932abfb1546dbf3f16e0efb87361036a9eba",
+  "groups": {
+    "Handle1": {
+      "faces": 3262,
+      "corners": 9786,
+      "uv_corners": 9786
+    },
+    "Handle2": {
+      "faces": 3792,
+      "corners": 11376,
+      "uv_corners": 11376
+    },
+    "Handle3": {
+      "faces": 3583,
+      "corners": 10749,
+      "uv_corners": 10749
+    },
+    "Handle4": {
+      "faces": 1124,
+      "corners": 3372,
+      "uv_corners": 3372
+    },
+    "Handle5": {
+      "faces": 846,
+      "corners": 2538,
+      "uv_corners": 2538
+    },
+    "Hutao31427182231": {
+      "faces": 254,
+      "corners": 762,
+      "uv_corners": 762
+    },
+    "Hutao31427182232": {
+      "faces": 148,
+      "corners": 444,
+      "uv_corners": 444
+    },
+    "Hutao31427182233": {
+      "faces": 148,
+      "corners": 444,
+      "uv_corners": 444
+    },
+    "Hutao31427182234": {
+      "faces": 720,
+      "corners": 2160,
+      "uv_corners": 2160
+    },
+    "Hutao31427182235": {
+      "faces": 254,
+      "corners": 762,
+      "uv_corners": 762
+    },
+    "Hutao31427182236": {
+      "faces": 148,
+      "corners": 444,
+      "uv_corners": 444
+    },
+    "Hutao31427182237": {
+      "faces": 148,
+      "corners": 444,
+      "uv_corners": 444
+    },
+    "Hutao31427182238": {
+      "faces": 252,
+      "corners": 756,
+      "uv_corners": 756
+    },
+    "Hutao31427182239": {
+      "faces": 598,
+      "corners": 1794,
+      "uv_corners": 1794
+    },
+    "Hutao314271822310": {
+      "faces": 344,
+      "corners": 1032,
+      "uv_corners": 1032
+    },
+    "Hutao314271822311": {
+      "faces": 332,
+      "corners": 996,
+      "uv_corners": 996
+    },
+    "Hutao314271822312": {
+      "faces": 112,
+      "corners": 336,
+      "uv_corners": 336
+    },
+    "Hutao314271822313": {
+      "faces": 344,
+      "corners": 1032,
+      "uv_corners": 1032
+    },
+    "Hutao314271822314": {
+      "faces": 332,
+      "corners": 996,
+      "uv_corners": 996
+    },
+    "Hutao314271822315": {
+      "faces": 112,
+      "corners": 336,
+      "uv_corners": 336
+    }
+  },
+  "materials": {
+    "Handle1Mtl": [
+      {
+        "slot": "map_ka",
+        "line": 11,
+        "file": "Handle1_diff.png"
+      },
+      {
+        "slot": "map_kd",
+        "line": 12,
+        "file": "Handle1_diff.png"
+      },
+      {
+        "slot": "map_d",
+        "line": 13,
+        "file": "Handle1_diff.png"
+      }
+    ],
+    "Handle2Mtl": [
+      {
+        "slot": "map_ka",
+        "line": 25,
+        "file": "Handle2_diff.png"
+      },
+      {
+        "slot": "map_kd",
+        "line": 26,
+        "file": "Handle2_diff.png"
+      },
+      {
+        "slot": "map_d",
+        "line": 27,
+        "file": "Handle2_diff.png"
+      }
+    ],
+    "Hutao31427182231Mtl": [
+      {
+        "slot": "map_ka",
+        "line": 39,
+        "file": "Hutao31427182231_diff.png"
+      },
+      {
+        "slot": "map_kd",
+        "line": 40,
+        "file": "Hutao31427182231_diff.png"
+      },
+      {
+        "slot": "map_d",
+        "line": 41,
+        "file": "Hutao31427182231_diff.png"
+      }
+    ],
+    "Handle3Mtl": [
+      {
+        "slot": "map_ka",
+        "line": 53,
+        "file": "Handle3_diff.png"
+      },
+      {
+        "slot": "map_kd",
+        "line": 54,
+        "file": "Handle3_diff.png"
+      },
+      {
+        "slot": "map_d",
+        "line": 55,
+        "file": "Handle3_diff.png"
+      }
+    ],
+    "Hutao31427182234Mtl": [],
+    "Handle4Mtl": [
+      {
+        "slot": "map_ka",
+        "line": 79,
+        "file": "Handle4_diff.png"
+      },
+      {
+        "slot": "map_kd",
+        "line": 80,
+        "file": "Handle4_diff.png"
+      },
+      {
+        "slot": "map_d",
+        "line": 81,
+        "file": "Handle4_diff.png"
+      }
+    ],
+    "Handle5Mtl": [
+      {
+        "slot": "map_ka",
+        "line": 93,
+        "file": "Handle5_diff.png"
+      },
+      {
+        "slot": "map_kd",
+        "line": 94,
+        "file": "Handle5_diff.png"
+      },
+      {
+        "slot": "map_d",
+        "line": 95,
+        "file": "Handle5_diff.png"
+      }
+    ]
+  },
+  "libraries": {
+    "Avatar.mtl": "b578e96613c21ddc91bf7c66055e327ec78e0982c2e06b4f3b9709a3f8803f79"
+  },
+  "maps": {
+    "Handle1_diff.png": "9fb40ef146f2408a36b1158aad6834a7ed760538ac9701bc54a2f7140a44f9f9",
+    "Handle2_diff.png": "accbad2d435b868fcbc63be945093c17a06367364bc2a925528eb68b0f5b72e0",
+    "Hutao31427182231_diff.png": "89255c8708a4a1fe3777b968e433e59cac787cb31d1f74402d79cd1476ab7e02",
+    "Handle3_diff.png": "9ca91e4ca482f75d15af649d2f7b7b7079ee78d898b0fb0765a27315c3c201ab",
+    "Handle4_diff.png": "560c158fd4975eebf3448e0c85097944d8326b2ccaefcb967d0a5967e547e9d2",
+    "Handle5_diff.png": "aa7e10bc5772d9504a67efafff07ae324ac0088dacc569023e07ef5b031fd83d"
+  },
+  "issues": {},
+  "vertices": 15646,
+  "normals": 15646,
+  "uv_points": 15646,
+  "faces": 16853,
+  "corners": 50559,
+  "uv_corners": 50559,
+  "status": "checked"
+}

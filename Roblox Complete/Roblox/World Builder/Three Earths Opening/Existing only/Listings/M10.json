@@ -1,0 +1,271 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-08-16T14:14:03.887841",
+  "embedUrl": "https://sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/embed",
+  "faceCount": 998429,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 12,
+  "name": "Ruined Temple Gate with Stairs",
+  "publishedAt": "2025-08-16T15:52:31.638337",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "stl",
+      "slug": "stl",
+      "uri": "https://api.sketchfab.com/v3/tags/stl"
+    },
+    {
+      "name": "tower",
+      "slug": "tower",
+      "uri": "https://api.sketchfab.com/v3/tags/tower"
+    },
+    {
+      "name": "base",
+      "slug": "base",
+      "uri": "https://api.sketchfab.com/v3/tags/base"
+    },
+    {
+      "name": "and",
+      "slug": "and",
+      "uri": "https://api.sketchfab.com/v3/tags/and"
+    },
+    {
+      "name": "cathedral",
+      "slug": "cathedral",
+      "uri": "https://api.sketchfab.com/v3/tags/cathedral"
+    },
+    {
+      "name": "printing",
+      "slug": "printing",
+      "uri": "https://api.sketchfab.com/v3/tags/printing"
+    },
+    {
+      "name": "architectural",
+      "slug": "architectural",
+      "uri": "https://api.sketchfab.com/v3/tags/architectural"
+    },
+    {
+      "name": "miniature",
+      "slug": "miniature",
+      "uri": "https://api.sketchfab.com/v3/tags/miniature"
+    },
+    {
+      "name": "on",
+      "slug": "on",
+      "uri": "https://api.sketchfab.com/v3/tags/on"
+    },
+    {
+      "name": "decorative",
+      "slug": "decorative",
+      "uri": "https://api.sketchfab.com/v3/tags/decorative"
+    },
+    {
+      "name": "gothic",
+      "slug": "gothic",
+      "uri": "https://api.sketchfab.com/v3/tags/gothic"
+    },
+    {
+      "name": "diorama",
+      "slug": "diorama",
+      "uri": "https://api.sketchfab.com/v3/tags/diorama"
+    },
+    {
+      "name": "print",
+      "slug": "print",
+      "uri": "https://api.sketchfab.com/v3/tags/print"
+    },
+    {
+      "name": "PRINTABLE",
+      "slug": "printable",
+      "uri": "https://api.sketchfab.com/v3/tags/printable"
+    },
+    {
+      "name": "arches",
+      "slug": "arches",
+      "uri": "https://api.sketchfab.com/v3/tags/arches"
+    },
+    {
+      "name": "spires",
+      "slug": "spires",
+      "uri": "https://api.sketchfab.com/v3/tags/spires"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "3d",
+      "slug": "3d",
+      "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+      "name": "model",
+      "slug": "model",
+      "uri": "https://api.sketchfab.com/v3/tags/model"
+    },
+    {
+      "name": "building",
+      "slug": "building",
+      "uri": "https://api.sketchfab.com/v3/tags/building"
+    },
+    {
+      "name": "fantasy",
+      "slug": "fantasy",
+      "uri": "https://api.sketchfab.com/v3/tags/fantasy"
+    },
+    {
+      "name": "rock",
+      "slug": "rock",
+      "uri": "https://api.sketchfab.com/v3/tags/rock"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "dacc8953ec14495788a694eb01f9d1e0",
+        "width": 64,
+        "height": 36,
+        "size": 999,
+        "url": "https://media.sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/thumbnails/9f4e5f9b7f0b4153b32a80a959416d4d/578631ecc2784cb5a2a81f012f81724d.jpeg"
+      },
+      {
+        "uid": "3b2412e128884bcda2f0520f27ac11f9",
+        "width": 256,
+        "height": 144,
+        "size": 3928,
+        "url": "https://media.sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/thumbnails/9f4e5f9b7f0b4153b32a80a959416d4d/00205d1f08a8493eb44563e599dd1ade.jpeg"
+      },
+      {
+        "uid": "e2ff8e21dcd94636a8825ff587fdf946",
+        "width": 720,
+        "height": 405,
+        "size": 20128,
+        "url": "https://media.sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/thumbnails/9f4e5f9b7f0b4153b32a80a959416d4d/a5384b55d2984da3b67179856b2aa1bc.jpeg"
+      },
+      {
+        "uid": "274a61d534dc41b89981e0f86da80852",
+        "width": 1024,
+        "height": 576,
+        "size": 36089,
+        "url": "https://media.sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/thumbnails/9f4e5f9b7f0b4153b32a80a959416d4d/525b7dd4692c49c494a21c7bd349c84a.jpeg"
+      },
+      {
+        "uid": "47b39fbb979145ccbaaac2a69ee3f47d",
+        "width": 1920,
+        "height": 1080,
+        "size": 117411,
+        "url": "https://media.sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/thumbnails/9f4e5f9b7f0b4153b32a80a959416d4d/9cf95e2361d14405ba38883ad3b3c4a0.jpeg"
+      }
+    ]
+  },
+  "uid": "4db30b46723c42dc877d15ce1426f535",
+  "uri": "https://api.sketchfab.com/v3/models/4db30b46723c42dc877d15ce1426f535",
+  "user": {
+    "uid": "29207436003f45bfb98103d28edd696c",
+    "username": "mohamedhussien",
+    "displayName": "mohamedhussien",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/mohamedhussien",
+    "avatar": {
+      "uid": "60a831f7a3014c2b870060d71ac8bf26",
+      "uri": "https://api.sketchfab.com/v3/avatars/60a831f7a3014c2b870060d71ac8bf26",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 1949,
+          "url": "https://media.sketchfab.com/avatars/60a831f7a3014c2b870060d71ac8bf26/e463338946ef4e68a8165d5e0deb7cb7.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 1683,
+          "url": "https://media.sketchfab.com/avatars/60a831f7a3014c2b870060d71ac8bf26/052c6b2d76454dcaa3a7b4ffab0d0b9a.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 699,
+          "url": "https://media.sketchfab.com/avatars/60a831f7a3014c2b870060d71ac8bf26/5bafd247ed3d4403919ae5a08de5ec11.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 487,
+          "url": "https://media.sketchfab.com/avatars/60a831f7a3014c2b870060d71ac8bf26/a07329f4cb1a44f3b960340ba774b056.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/29207436003f45bfb98103d28edd696c"
+  },
+  "vertexCount": 498563,
+  "viewCount": 203,
+  "viewerUrl": "https://sketchfab.com/3d-models/ruined-temple-gate-with-stairs-4db30b46723c42dc877d15ce1426f535",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Elevate your 3D printing collection with this Fantasy Cathedral on Rock Base STL model. Blending natural rock formations with towering spires and a grand arched bridge, this piece captures the harmony of architecture and nature. The design combines Gothic-inspired towers with a carved cliffside foundation, making it a stunning display model for collectors, architects, and 3D printing enthusiasts.\n\nWhether you want a centerpiece for your collection, a unique architectural study, or a decorative model, this cathedral design offers both detail and character. The elevated archway and organic rock-like textures give the print a dynamic, sculptural quality that stands out on any desk or shelf.\n\n✨ File Format: STL (ready to print)\n✨ Recommended Use: Display, architecture collection, diorama builds, fantasy decor",
+  "price": null,
+  "downloadCount": 54,
+  "editorUrl": "https://sketchfab.com/models/4db30b46723c42dc877d15ce1426f535/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-08-24T14:12:50.094360",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

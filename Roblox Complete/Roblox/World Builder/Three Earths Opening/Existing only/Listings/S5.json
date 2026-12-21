@@ -1,0 +1,172 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "2d643ff5ed03405b9c34ecdffff9d8d8",
+      "name": "Characters & Creatures",
+      "slug": "characters-creatures",
+      "uri": "https://api.sketchfab.com/v3/categories/2d643ff5ed03405b9c34ecdffff9d8d8",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/f778c3dbe6efa00a06c257762c0e27ef-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/2d643ff5ed03405b9c34ecdffff9d8d8/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/2d643ff5ed03405b9c34ecdffff9d8d8/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2020-01-09T22:19:46.046497",
+  "embedUrl": "https://sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/embed",
+  "faceCount": 1330,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/bbfe3f7dbcdd4122b966b85b9786a989",
+    "label": "CC Attribution-NonCommercial",
+    "fullName": "Creative Commons Attribution-NonCommercial",
+    "requirements": "Author must be credited. No commercial use.",
+    "url": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "slug": "by-nc"
+  },
+  "likeCount": 1,
+  "name": "Water Whirl (Rigged)",
+  "publishedAt": "2020-01-09T22:27:36.356119",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "wii",
+      "slug": "wii",
+      "uri": "https://api.sketchfab.com/v3/tags/wii"
+    },
+    {
+      "name": "konami",
+      "slug": "konami",
+      "uri": "https://api.sketchfab.com/v3/tags/konami"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "Elemental",
+      "slug": "elemental",
+      "uri": "https://api.sketchfab.com/v3/tags/elemental"
+    },
+    {
+      "name": "whirlpool",
+      "slug": "whirlpool",
+      "uri": "https://api.sketchfab.com/v3/tags/whirlpool"
+    },
+    {
+      "name": "tornadooutbreak",
+      "slug": "tornadooutbreak",
+      "uri": "https://api.sketchfab.com/v3/tags/tornadooutbreak"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "26b9ce14998e4c6c8d23989ebe50bc22",
+        "width": 64,
+        "height": 36,
+        "size": 514,
+        "url": "https://media.sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/thumbnails/3701f732cd5d4e7b919516ca07f1b610/9a689db65db54138bb5ec06dcd8887a5.jpeg"
+      },
+      {
+        "uid": "bf33bd8e640d40cda7de366054bfca5d",
+        "width": 256,
+        "height": 144,
+        "size": 2036,
+        "url": "https://media.sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/thumbnails/3701f732cd5d4e7b919516ca07f1b610/1534dd674b6147d286b33cc9572d2947.jpeg"
+      },
+      {
+        "uid": "8c29bac5ac754ae0a6b0dc3c952a3004",
+        "width": 720,
+        "height": 405,
+        "size": 8289,
+        "url": "https://media.sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/thumbnails/3701f732cd5d4e7b919516ca07f1b610/3ef99aa94e2b468eb6a02b6b7c0f518c.jpeg"
+      },
+      {
+        "uid": "97fe4bc1e4cb49b9aabecf07a031ebdd",
+        "width": 1024,
+        "height": 576,
+        "size": 13785,
+        "url": "https://media.sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/thumbnails/3701f732cd5d4e7b919516ca07f1b610/a369cd1348c844f385c0cc8a3121074c.jpeg"
+      },
+      {
+        "uid": "dab059889fa24df6af2eb19ba6db710d",
+        "width": 1920,
+        "height": 1080,
+        "size": 37451,
+        "url": "https://media.sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/thumbnails/3701f732cd5d4e7b919516ca07f1b610/ff0c8f130e384a31ada72f093ac76e38.jpeg"
+      }
+    ]
+  },
+  "uid": "c734419cd7434020abfc7ec4dcaf4bc2",
+  "uri": "https://api.sketchfab.com/v3/models/c734419cd7434020abfc7ec4dcaf4bc2",
+  "user": {
+    "uid": "049f3ec698b147d8a37513bc7947c81a",
+    "username": "tornadooutbreak",
+    "displayName": "Tornado Outbreak",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/tornadooutbreak",
+    "avatar": {
+      "uid": "4ca7e401efa04ec3b62fd52448f81f02",
+      "uri": "https://api.sketchfab.com/v3/avatars/4ca7e401efa04ec3b62fd52448f81f02",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 22371,
+          "url": "https://media.sketchfab.com/avatars/4ca7e401efa04ec3b62fd52448f81f02/62e4b4961f96469290156edf9e75ca75.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 18847,
+          "url": "https://media.sketchfab.com/avatars/4ca7e401efa04ec3b62fd52448f81f02/c2de392dd190476a8932e407f3a54dfe.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 6613,
+          "url": "https://media.sketchfab.com/avatars/4ca7e401efa04ec3b62fd52448f81f02/364830a276664b42b14b458eb163aafc.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 3321,
+          "url": "https://media.sketchfab.com/avatars/4ca7e401efa04ec3b62fd52448f81f02/0756588b420944fe9e6654153e07d760.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/049f3ec698b147d8a37513bc7947c81a"
+  },
+  "vertexCount": 721,
+  "viewCount": 315,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-whirl-rigged-c734419cd7434020abfc7ec4dcaf4bc2",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "My custom rig of the Water Whirl from the 2009 video game, Tornado Outbreak.Gene Blakefield was responcible for modeling the character.",
+  "price": null,
+  "downloadCount": 45,
+  "editorUrl": "https://sketchfab.com/models/c734419cd7434020abfc7ec4dcaf4bc2/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-13T03:50:39.438373",
+  "pbrType": null,
+  "textureCount": 3,
+  "materialCount": 4
+}

@@ -1,0 +1,47 @@
+{
+ "TargetId": 18165285966,
+ "ProductType": "Collectible Item",
+ "AssetId": 18165285966,
+ "ProductId": 1856017406,
+ "Name": "King of Curses Meguna Face",
+ "Description": "\"Brat.\"\n\nColored Version: https://www.roblox.com/catalog/18165285966\nManga Version: https://www.roblox.com/catalog/18165736873\n\nmade by noobified",
+ "AssetTypeId": 42,
+ "Creator": {
+  "Id": 3004346916,
+  "Name": "envelop",
+  "CreatorType": "Group",
+  "CreatorTargetId": 12700503,
+  "HasVerifiedBadge": false
+ },
+ "IconImageAssetId": 0,
+ "Created": "2024-06-22T20:14:46.69Z",
+ "Updated": "2024-06-22T21:04:31.233Z",
+ "PriceInRobux": 90,
+ "PriceInTickets": null,
+ "Sales": 0,
+ "IsNew": false,
+ "IsForSale": true,
+ "IsPublicDomain": false,
+ "IsLimited": false,
+ "IsLimitedUnique": false,
+ "Remaining": 0,
+ "MinimumMembershipLevel": 0,
+ "ContentRatingTypeId": 0,
+ "SaleAvailabilityLocations": null,
+ "SaleLocation": {
+  "SaleLocationType": 5,
+  "UniverseIds": []
+ },
+ "CollectibleItemId": "8da12bed-1cfb-455e-a7e5-cb19e4621d3a",
+ "CollectibleProductId": "79208a19-21e1-465d-8e95-cf894c50cc46",
+ "CollectiblesItemDetails": {
+  "CollectibleLowestResalePrice": null,
+  "CollectibleLowestAvailableResaleProductId": null,
+  "CollectibleLowestAvailableResaleItemInstanceId": null,
+  "CollectibleQuantityLimitPerUser": null,
+  "IsForSale": true,
+  "TotalQuantity": 0,
+  "IsLimited": false
+ },
+ "TimedOptions": null
+}

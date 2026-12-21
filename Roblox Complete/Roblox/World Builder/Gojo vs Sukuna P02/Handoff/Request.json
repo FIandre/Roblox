@@ -1,0 +1,188 @@
+{
+  "map": "Gojo vs Sukuna P02",
+  "brief": "# Gojo vs Sukuna · Shinjuku route · P02\n\n**Director review · 18 December 2026**  \nUse [the image board](Handoff/Board.html) and [placement sheet](Items.csv) together. The crew should be able to tell which structure was hit by a falling span and which was intentionally cut behind Gojo.\n\n## One chase, two kinds of damage\n\n| ID | Reader images | What to track | Test for the Director |\n|---|---|---|---|\n| WB01 · elevated bridge | [07](Views/224.07.webp) · [08](Views/224.08.webp) · [09](Views/224.09.webp) · [10](Views/224.10.webp) · [11](Views/224.11.webp) | Follow the dark strip running down the paving. Its broken ends and thin rails identify the same deck through the fall. | In A06–07, can the eye tell when the deck changes from dropping to moving sideways? Keep the approach stairs visible until the rail takes over. |\n| WB02 · escape roof | [11](Views/224.11.webp) · [12](Views/224.12.webp) · [13](Views/224.13.webp) | In 11, Sukuna runs across a clear low roof while debris strikes the wall behind him. The next angle exposes cross-bracing below him. | In A07–08, widen early to reveal the supporting surface. Preserve one clear stride before the new launch. The gap between roof and braces still needs a surveyed view. |\n| WB03 · tower | [12](Views/224.12.webp) · [13](Views/224.13.webp) · [14](Views/224.14.webp) · [15](Views/224.15.webp) | A row of projecting bays breaks behind Gojo. Compare the upper block’s changing angle to a neighboring vertical edge. Glass gives way along one band after the catch. | In A08–09, keep the facing wall readable past Gojo. Delay loose glass until after the pair join. Can a viewer pick the entry window before the interior view? |\n| WB04 · corridor and lever door | [15](Views/224.15.webp) · [16](Views/224.16.webp) · [17](Views/224.17.webp) · [18](Views/224.18.webp) · [19](Views/224.19.webp) | Follow one jamb as the corridor tilts. Pick up the short lever as the released leaf passes over Gojo. The exterior returns under dust. | In A10–11, check the sweep against hair and camera. Keep the two windups clear. Recover the street horizon before their shared walk. |\n\n## Scope and provenance\n\n[Chapter 224 by Gege Akutami](https://jujutsukisenmanga.com/jujutsu-kaisen-manga-chapter-224/) supplies the 13 unmodified images in Views. The final two digits give the one-based reading position on the chapter page. The adjoining panels establish screen relationships. Compass directions, street dimensions, the floor plan and whether the two damaged walls belong to one building remain unresolved.\n\nThis request is for pre-production reference review. No replacement or construction is proposed. The initial estimates in Items.csv are tests in standing fighter heights. Confirm each against an owner-selected location and actual rig before layout. Only the chapter 224 chase is under review here. Keep the Shibuya launch, the later Shinjuku intersection, the domain crater and the airport separate from these four items.\n",
+  "items": [
+    {
+      "proposal": {
+        "Item_ID": "WB01",
+        "Item_name": "Elevated pedestrian bridge",
+        "Area": "Shinjuku • approach",
+        "Reference_URL_and_time": "https://jujutsukisenmanga.com/jujutsu-kaisen-manga-chapter-224/ • reader 224.09",
+        "Screen_position": "Lower panel, centre left beyond Gojo",
+        "Other_views": "World Builder/Gojo vs Sukuna P02/Views/224.07.webp|World Builder/Gojo vs Sukuna P02/Views/224.08.webp|World Builder/Gojo vs Sukuna P02/Views/224.10.webp|World Builder/Gojo vs Sukuna P02/Views/224.11.webp",
+        "Visible_design": "Narrow stripe along the paved deck, slim guard rails, torn ends and exposed reinforcing bars. The underside has a rectangular grid.",
+        "Unknowns": "Span supports and exact deck material are obscured.",
+        "Distinct_placements": "One displaced section and two torn ends.",
+        "Landmark_and_facing": "Use the stripe to track the slab as it falls and turns toward the window grid. Keep the camera outside the rail.",
+        "Scale_estimate_and_basis": "Test a clear width of 3–4 fighter heights from the crouching figure between rails on 09. Perspective limits accuracy.",
+        "Intended_use": "A06–07 • See the step break the path, then distinguish the drop from the lateral pull.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "",
+        "Differences": "Nature-kit wood and stone bridge filenames give no evidence of an urban breakaway deck.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "No verified production source",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which Shinjuku source includes the detachable deck and both rails?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna P02/Views/224.09.webp",
+        "Search_terms": "pedestrian bridge|footbridge|bridge|overpass|Shinjuku"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna P02/Views/224.09.webp": "fe96edcbb089875749f09fe09e4a667919cd28c152409fdde9a593754fbed9b7",
+        "World Builder/Gojo vs Sukuna P02/Views/224.07.webp": "35c6ce5a028d1fd55929cfd37c00ecb8585c9c991cb6b76069cb86c6d94c6a9b",
+        "World Builder/Gojo vs Sukuna P02/Views/224.08.webp": "6e85ea80b129301e600b6a6f8c9099911470d61ef1c5aa1a98b6a5575d063d90",
+        "World Builder/Gojo vs Sukuna P02/Views/224.10.webp": "f9cdab6bd51bebf575472addb0409ec366fc7a8f91adfd8eb6f880711e84fc6d",
+        "World Builder/Gojo vs Sukuna P02/Views/224.11.webp": "8fa65cfc4a9cd57d7c70211ede2ff77890467452ddf97ec0ca30489a22a05f13"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Match",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "a156984e4bfdbe4823d0"
+    },
+    {
+      "proposal": {
+        "Item_ID": "WB02",
+        "Item_name": "Escape rooftop",
+        "Area": "Shinjuku • running surface",
+        "Reference_URL_and_time": "https://jujutsukisenmanga.com/jujutsu-kaisen-manga-chapter-224/ • reader 224.11",
+        "Screen_position": "Bottom right foreground below the collision",
+        "Other_views": "World Builder/Gojo vs Sukuna P02/Views/224.12.webp|World Builder/Gojo vs Sukuna P02/Views/224.13.webp",
+        "Visible_design": "Low tiled parapet, clear roof strip, small utility housings and an open cross-braced framework in the next view.",
+        "Unknowns": "The link from the flat deck to the bracing and the exact launch contact are obscured.",
+        "Distinct_placements": "One landing and a separate takeoff mark.",
+        "Landmark_and_facing": "Face from the roof toward suspended Gojo. Keep the crash behind Sukuna and the launch path above the braces.",
+        "Scale_estimate_and_basis": "Reserve at least 3 fighter heights of runout as a first test. The lower view shows several body lengths of roof.",
+        "Intended_use": "A07–08 • Reveal the landing surface before the foot plant, then follow the relaunch.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "",
+        "Differences": "The campus roof material supplies no landing or launch geometry.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "No verified production source",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which roof export includes the open strip, parapet and brace layout?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna P02/Views/224.11.webp",
+        "Search_terms": "rooftop|roof|roof truss|truss|Shinjuku"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna P02/Views/224.11.webp": "8fa65cfc4a9cd57d7c70211ede2ff77890467452ddf97ec0ca30489a22a05f13",
+        "World Builder/Gojo vs Sukuna P02/Views/224.12.webp": "b91a4fcc4c7f977ade282aca972e43ae898811d226df5fa1274af23bd4da3068",
+        "World Builder/Gojo vs Sukuna P02/Views/224.13.webp": "9b58a42832a69491cf4ab79497418d2f12fbac04534eb3ebc030be5fb349226c"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Match",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "70d98988e51e1803d898"
+    },
+    {
+      "proposal": {
+        "Item_ID": "WB03",
+        "Item_name": "Split office tower",
+        "Area": "Shinjuku • tower exterior",
+        "Reference_URL_and_time": "https://jujutsukisenmanga.com/jujutsu-kaisen-manga-chapter-224/ • reader 224.14",
+        "Screen_position": "Lower panel, large tilted mass behind the pair",
+        "Other_views": "World Builder/Gojo vs Sukuna P02/Views/224.12.webp|World Builder/Gojo vs Sukuna P02/Views/224.13.webp|World Builder/Gojo vs Sukuna P02/Views/224.15.webp|World Builder/Gojo vs Sukuna P02/Views/224.16.webp",
+        "Visible_design": "A cladding grid with projecting bays gives way to a detached upper block. A window band breaks open.",
+        "Unknowns": "The slab impact wall and the split tower may belong to different buildings. The precise floor count is unknown.",
+        "Distinct_placements": "One separation, one moving upper section and one entry breach. Keep the earlier collision distinct.",
+        "Landmark_and_facing": "Look past the fighters toward the breaking facade. Compare moving mullions against a still neighboring corner.",
+        "Scale_estimate_and_basis": "Check one floor at about two standing fighter heights, then test both silhouettes through the breach. No measured scale.",
+        "Intended_use": "A08–09 • Establish a deliberate architectural cut, the suspended fist and the chosen catch before the window breaks.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "",
+        "Differences": "The Lakeside Lawn preview shows arches and a lawn, with no matching window grid or split plane.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "No verified production source",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which office tower source has an upper section and an interior matching its window band?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna P02/Views/224.14.webp",
+        "Search_terms": "office tower|skyscraper|office block|facade|Shinjuku"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna P02/Views/224.14.webp": "9e3dfd877fb7c5013fffcd75c7f22f0582bea040612d11aff7d2ea5c262e8827",
+        "World Builder/Gojo vs Sukuna P02/Views/224.12.webp": "b91a4fcc4c7f977ade282aca972e43ae898811d226df5fa1274af23bd4da3068",
+        "World Builder/Gojo vs Sukuna P02/Views/224.13.webp": "9b58a42832a69491cf4ab79497418d2f12fbac04534eb3ebc030be5fb349226c",
+        "World Builder/Gojo vs Sukuna P02/Views/224.15.webp": "99df42b625a50ab71ae0c6311aeca9a7801efb1975ba385856ddd074db578a38",
+        "World Builder/Gojo vs Sukuna P02/Views/224.16.webp": "aae6a34356e39fe322f057c7fedb7a62dfccfdd3cb7391e366c056094389654d"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Match",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "880b209443f6d55299d4"
+    },
+    {
+      "proposal": {
+        "Item_ID": "WB04",
+        "Item_name": "Falling corridor and door",
+        "Area": "Shinjuku • interior to street",
+        "Reference_URL_and_time": "https://jujutsukisenmanga.com/jujutsu-kaisen-manga-chapter-224/ • reader 224.17",
+        "Screen_position": "Lever along the bottom edge of the loose door above Gojo",
+        "Other_views": "World Builder/Gojo vs Sukuna P02/Views/224.15.webp|World Builder/Gojo vs Sukuna P02/Views/224.16.webp|World Builder/Gojo vs Sukuna P02/Views/224.18.webp|World Builder/Gojo vs Sukuna P02/Views/224.19.webp",
+        "Visible_design": "A compressed hall of repeated door frames, a plain loose leaf with a short lever and backplate, then a low wall of dust.",
+        "Unknowns": "Hinge side, dimensions, entry side and direction of final street exit are uncertain.",
+        "Distinct_placements": "One traversed corridor, one detached door and one walkout.",
+        "Landmark_and_facing": "Carry the same jamb from grab through release. Keep the free edge and lever above the ducking head as the hall tilts.",
+        "Scale_estimate_and_basis": "Test a leaf slightly taller than a standing fighter, with one full leaf length clear of the actor and camera on release.",
+        "Intended_use": "A10–11 • Separate both windups in silhouette and find two distinct walking figures beyond the dust.",
+        "Candidate": "",
+        "Source_path_or_listing": "",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "",
+        "Differences": "RC4 has a broad glazed vestibule. The classroom doors and room handle do not establish the required lever, leaf or sweep.",
+        "Creator_and_uploader": "",
+        "Usage_terms_and_link": "",
+        "Availability": "No verified production source",
+        "Engine_test": "Untested",
+        "Reason_or_owner_question": "Which corridor and removable lever door should be checked together?",
+        "Reference_frame": "World Builder/Gojo vs Sukuna P02/Views/224.17.webp",
+        "Search_terms": "corridor|hallway|door|lever handle|Shinjuku"
+      },
+      "sha256": {
+        "World Builder/Gojo vs Sukuna P02/Views/224.17.webp": "b3ad3270f3a7a1e4f5a0355e6b48b92cafc2220556e46b62e5158a9122746d21",
+        "World Builder/Gojo vs Sukuna P02/Views/224.15.webp": "99df42b625a50ab71ae0c6311aeca9a7801efb1975ba385856ddd074db578a38",
+        "World Builder/Gojo vs Sukuna P02/Views/224.16.webp": "aae6a34356e39fe322f057c7fedb7a62dfccfdd3cb7391e366c056094389654d",
+        "World Builder/Gojo vs Sukuna P02/Views/224.18.webp": "f6265b1ac5e5b0344d213aab065a550d565794b0ffc49ff22e1a1c5971471d1c",
+        "World Builder/Gojo vs Sukuna P02/Views/224.19.webp": "e6f05d17ae878ce41537199e98f3ac4f05b624e9c09bc81bb8b35fd5f059f2e4"
+      },
+      "blockers": [
+        "Missing Candidate",
+        "Missing Match",
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "e179460baecbb009dee7"
+    }
+  ]
+}

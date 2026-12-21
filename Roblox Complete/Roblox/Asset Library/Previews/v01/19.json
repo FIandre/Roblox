@@ -1,0 +1,22 @@
+{
+  "i": 19,
+  "profile": "campus",
+  "name": "Energy can",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/energy_can.glb",
+  "status": "in-use",
+  "source_sha256": "a02357985e6eef223d418a9450393f1d3f33a57ca1d4e164ff13321f39352e4e",
+  "preview_sha256": "1e602298325f81a90cc2a52ba5f02ac1131bd346cd6f36b84831d06d803c090d",
+  "meshes": 11,
+  "triangles": 5457,
+  "materials": 5,
+  "images": [],
+  "hidden": [
+    "Cube"
+  ],
+  "view": [
+    12,
+    13
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

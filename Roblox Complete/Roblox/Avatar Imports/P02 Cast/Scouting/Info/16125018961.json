@@ -1,0 +1,72 @@
+{
+  "asset": {
+    "id": 16125018961,
+    "name": "geto",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 11,
+    "createdUtc": "2024-01-26T20:55:38.61Z",
+    "updatedUtc": "2024-01-26T20:57:52.973Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 2200,
+        "vertices": 2200
+      },
+      "instanceCounts": {
+        "script": 11,
+        "meshPart": 1,
+        "animation": 6,
+        "decal": 0,
+        "audio": 7,
+        "tool": 3
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 7463299,
+    "name": "Pupyies",
+    "type": 2,
+    "isVerifiedCreator": true,
+    "latestGroupUpdaterUserId": 1611090400,
+    "latestGroupUpdaterUserName": "mahowaga7"
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 100
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

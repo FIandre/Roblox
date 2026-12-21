@@ -1,0 +1,792 @@
+{
+  "input": "C:\\Users\\janss\\Downloads\\Roblox\\Avatar Imports\\10149751091\\Avatar.blend",
+  "blender": "4.2.3 LTS",
+  "scene": "SUKUNA | R15",
+  "collection": null,
+  "frame": 1,
+  "unit_scale": 1.0,
+  "grid": null,
+  "axes": null,
+  "pivot": null,
+  "mesh_objects": 16,
+  "mesh_datablocks": 16,
+  "triangles": 9002,
+  "objects": [
+    {
+      "object": "Head",
+      "mesh": "Head",
+      "vertices": 1161,
+      "faces": 1802,
+      "triangles": 1802,
+      "geometry_sha256": "0b9e9502811d9d4506f8106bd88697ceea3d4b8cf23cb25deb304bba1267a6b9",
+      "bounds": {
+        "min": [
+          -0.5980997085571289,
+          -0.5989553332310322,
+          3.984529972076416
+        ],
+        "max": [
+          0.5980997085571289,
+          0.5989537239093181,
+          5.187469959259033
+        ],
+        "dimensions": [
+          1.1961994171142578,
+          1.1979090571403503,
+          1.2029399871826172
+        ],
+        "origin": [
+          0.0,
+          -3.576260212412308e-07,
+          3.999999523162842
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "b82eb97db1d13118b799da33979715798de6d8ee7ed14b2639d0b5a097ffc9d6",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftFoot",
+      "mesh": "LeftFoot",
+      "vertices": 174,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "7005a38818a935350957dc30bd97d2de4a50d9bca53e42db809b9dc90af1dddc",
+      "bounds": {
+        "min": [
+          0.0,
+          -0.5000010077178558,
+          8.940696716308594e-08
+        ],
+        "max": [
+          1.0,
+          0.49999997575878297,
+          0.30000004172325134
+        ],
+        "dimensions": [
+          1.0,
+          1.0000009834766388,
+          0.2999999523162842
+        ],
+        "origin": [
+          0.5,
+          -2.050799139396986e-06,
+          0.2519397735595703
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "e5e8dff135e0322dbcde9c5f5016a4302535abaa9d02e1ec25f92acdb3c2c2a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftHand",
+      "mesh": "LeftHand",
+      "vertices": 193,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "ffa22c283084ec78002e7a63b70d975b02d1643403e87599f91ffe2dfe067a9b",
+      "bounds": {
+        "min": [
+          1.0,
+          -0.5000031374925129,
+          1.999899983406067
+        ],
+        "max": [
+          2.0,
+          0.4999988294607647,
+          2.3000099658966064
+        ],
+        "dimensions": [
+          1.0,
+          1.0000019669532776,
+          0.30010998249053955
+        ],
+        "origin": [
+          1.4995222091674805,
+          -1.8857949726225343e-06,
+          2.2750000953674316
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "060ba69b802594b70639187e2d2ef587a9676881ada2e468abd0cd50e79f905c",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftLowerArm",
+      "mesh": "LeftLowerArm",
+      "vertices": 394,
+      "faces": 306,
+      "triangles": 306,
+      "geometry_sha256": "72b6537079ae516659296c06dd6c42d8023eefe145425b1184e91de328c15e90",
+      "bounds": {
+        "min": [
+          1.0,
+          -0.50000323033737,
+          2.2499799728393555
+        ],
+        "max": [
+          2.0,
+          0.4999987962205523,
+          3.3018798828125
+        ],
+        "dimensions": [
+          1.0,
+          1.0000020265579224,
+          1.0518999099731445
+        ],
+        "origin": [
+          1.499521255493164,
+          -2.1574537640844937e-06,
+          3.0346171855926514
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "7462bcc004156f46743d1b059d71ab2d8cd5802bacd489d30904d2583583637a",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 4
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftLowerLeg",
+      "mesh": "LeftLowerLeg",
+      "vertices": 501,
+      "faces": 332,
+      "triangles": 332,
+      "geometry_sha256": "f8ec34e74acbce14d21cdc730c0f3e60619543e1ee50ba8e0e9c52fdac09ac9a",
+      "bounds": {
+        "min": [
+          0.0,
+          -0.500000001042622,
+          0.20254695415496826
+        ],
+        "max": [
+          1.0,
+          0.49999990955041085,
+          1.395650029182434
+        ],
+        "dimensions": [
+          1.0,
+          0.9999999105930328,
+          1.1931030750274658
+        ],
+        "origin": [
+          0.5,
+          -3.288681682533934e-07,
+          1.1781154870986938
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "1ff1a7bc6e8af9a228d39c37a41237c674faac405b88e6b867547af775e877fe",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftUpperArm",
+      "mesh": "LeftUpperArm",
+      "vertices": 377,
+      "faces": 306,
+      "triangles": 306,
+      "geometry_sha256": "f6dd7cb68085b0ee7d2f53b0ed914193ba798989ce5ba8f82b85fb63e7aa7b13",
+      "bounds": {
+        "min": [
+          1.0,
+          -0.5000032530954286,
+          2.784320116043091
+        ],
+        "max": [
+          2.0,
+          0.4999977601835326,
+          3.9530200958251953
+        ],
+        "dimensions": [
+          1.0,
+          1.0000010132789612,
+          1.1686999797821045
+        ],
+        "origin": [
+          1.0,
+          -1.7033746644301573e-06,
+          3.763000011444092
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "2692a461b94cbdfba7ad6e768e53db0838d3510f37be166c123c83b41d538e23",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftUpperLeg",
+      "mesh": "LeftUpperLeg",
+      "vertices": 371,
+      "faces": 344,
+      "triangles": 344,
+      "geometry_sha256": "26c5ba83f8e13434c3ed305f13179f5c41afa94334d168f78c20e26df782ac78",
+      "bounds": {
+        "min": [
+          0.0,
+          -0.4999501407136222,
+          0.9709179401397705
+        ],
+        "max": [
+          1.0,
+          0.49994990229708947,
+          2.1875200271606445
+        ],
+        "dimensions": [
+          1.0,
+          0.9999000430107117,
+          1.216602087020874
+        ],
+        "origin": [
+          0.5,
+          -3.5762684547080426e-07,
+          2.0
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "321e5b17db9ebea6114ef8be78ee55efad0331d77ef27c82791dd524814a4a7f",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LowerTorso",
+      "mesh": "LowerTorso",
+      "vertices": 172,
+      "faces": 108,
+      "triangles": 108,
+      "geometry_sha256": "068a25c3a45d8a9d58d2b18b1263c6c41cc646846d0529981312104bff83292d",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.5000011920947145,
+          1.9999200105667114
+        ],
+        "max": [
+          1.0,
+          0.500001847742169,
+          2.400019884109497
+        ],
+        "dimensions": [
+          2.0,
+          1.0000030398368835,
+          0.40009987354278564
+        ],
+        "origin": [
+          0.0,
+          3.576260496629402e-07,
+          1.9999998807907104
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "d6b8587cffb28fafd615df875a921483938ee356f1fa2572cb2d1f649052a54c",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightFoot",
+      "mesh": "RightFoot",
+      "vertices": 169,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "7b68a317e162dcd450b8339a6f5125eed6073086750312c30901ed73786bebff",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.4999989825882949,
+          -8.940696716308594e-08
+        ],
+        "max": [
+          0.0,
+          0.5000020306906663,
+          0.30000004172325134
+        ],
+        "dimensions": [
+          1.0,
+          1.0000010132789612,
+          0.3000001311302185
+        ],
+        "origin": [
+          -0.5,
+          7.814582204446197e-05,
+          0.25193947553634644
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "3c92c7864677befa56158d362a324a212c3f0ebe443bcc03311df62c26ae21f0",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightHand",
+      "mesh": "RightHand",
+      "vertices": 193,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "396a5dbaca6170faeec3da0715b222561355658364b14abebe706f1dd01faadd",
+      "bounds": {
+        "min": [
+          -2.0,
+          -0.4999981910086717,
+          1.999899983406067
+        ],
+        "max": [
+          -1.0,
+          0.5000028222702895,
+          2.299999952316284
+        ],
+        "dimensions": [
+          1.0,
+          1.0000010132789612,
+          0.3000999689102173
+        ],
+        "origin": [
+          -1.5,
+          2.405037776043173e-06,
+          2.2749991416931152
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "6d98424027786195bfa28583efde512ac036f0768cd736d0718f60bde01d8641",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightLowerArm",
+      "mesh": "RightLowerArm",
+      "vertices": 397,
+      "faces": 306,
+      "triangles": 306,
+      "geometry_sha256": "69c6d01ff36084665d50bf8bd973497138e2cbc8f9927eddf6f95fb83fa970af",
+      "bounds": {
+        "min": [
+          -2.0,
+          -0.49999822421023055,
+          2.2499799728393555
+        ],
+        "max": [
+          -1.0,
+          0.5000027890687306,
+          3.3018798828125
+        ],
+        "dimensions": [
+          1.0,
+          1.0000010132789612,
+          1.0518999099731445
+        ],
+        "origin": [
+          -1.5,
+          2.133417638106039e-06,
+          3.0345075130462646
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "14b369b1e5d7ef9e79ef61a7f90a7d8a66b20a29218274966bfb67357b53f98c",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 4
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightLowerLeg",
+      "mesh": "RightLowerLeg",
+      "vertices": 503,
+      "faces": 332,
+      "triangles": 332,
+      "geometry_sha256": "6328f0b9d98895269998acb05195528db5f967622bc865faff609179e30a99ba",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.49999900766124483,
+          0.20254600048065186
+        ],
+        "max": [
+          0.0,
+          0.500001975815394,
+          1.395650029182434
+        ],
+        "dimensions": [
+          1.0,
+          1.0000009834766388,
+          1.1931040287017822
+        ],
+        "origin": [
+          -0.5,
+          2.7099173166789114e-05,
+          1.178270936012268
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "2aa3fe7cc211f0e0c3eb212142b891f47e9be26e6a60be46b83ccb10ea36345e",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightUpperArm",
+      "mesh": "RightUpperArm",
+      "vertices": 383,
+      "faces": 306,
+      "triangles": 306,
+      "geometry_sha256": "62d899040b5e86dbbf043c430b693f1aa63a08cc854cad900851c4e0f6dae195",
+      "bounds": {
+        "min": [
+          -2.0,
+          -0.49999925959536995,
+          2.784320116043091
+        ],
+        "max": [
+          -1.0,
+          0.5000027669625524,
+          3.9530200958251953
+        ],
+        "dimensions": [
+          1.0,
+          1.0000020265579224,
+          1.1686999797821045
+        ],
+        "origin": [
+          -1.0,
+          1.157637143478496e-06,
+          3.7629995346069336
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "33e3dcd5bd671f9fd215df3454d0515ba4ea97c85aadec1fd29b1570bbd724db",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightUpperLeg",
+      "mesh": "RightUpperLeg",
+      "vertices": 374,
+      "faces": 344,
+      "triangles": 344,
+      "geometry_sha256": "26252b8b8f3df7d9a34545c3cabedb173ebddc87dad0ee7c427a11d6563a454e",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.4999011334621173,
+          0.9709169864654541
+        ],
+        "max": [
+          0.0,
+          0.499998879746272,
+          2.1875200271606445
+        ],
+        "dimensions": [
+          1.0,
+          0.9999000132083893,
+          1.2166030406951904
+        ],
+        "origin": [
+          -0.5,
+          -1.804797284421511e-05,
+          1.999999761581421
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "38bde96bfc283b79bd8c3f764301fa27e505d4f18b5bb8482cd642f7504521a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Sukuna | hair, face and scarf",
+      "mesh": "Sukuna | hair, face and scarf",
+      "vertices": 9550,
+      "faces": 3772,
+      "triangles": 3772,
+      "geometry_sha256": "e79d21fc04d023297fc9af37cc65ee9247db18fad415cfd19b20f16b2157cc20",
+      "bounds": {
+        "min": [
+          -0.8950996398925781,
+          -0.8025394231081009,
+          3.7497799396514893
+        ],
+        "max": [
+          0.8975000381469727,
+          1.1039795726537704,
+          5.8453497886657715
+        ],
+        "dimensions": [
+          1.7925996780395508,
+          1.9065189957618713,
+          2.0955698490142822
+        ],
+        "origin": [
+          0.001201629638671875,
+          0.15072010457515717,
+          4.79756498336792
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "2ae72db976d9ee84f3802552f646b8cbc8e12cbe39aecbd0a36a165599b6aacb",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 82
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Sukuna | hair, face and scarf"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "UpperTorso",
+      "mesh": "UpperTorso",
+      "vertices": 312,
+      "faces": 296,
+      "triangles": 296,
+      "geometry_sha256": "2d50a41dde6d56b5cc8fec759b75439ea34bdff83912354917231f4a3dc1b70a",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.5000023484230667,
+          2.399980068206787
+        ],
+        "max": [
+          1.0,
+          0.5000008106231064,
+          3.9999799728393555
+        ],
+        "dimensions": [
+          2.0,
+          1.000003159046173,
+          1.5999999046325684
+        ],
+        "origin": [
+          0.0,
+          2.145766586636455e-07,
+          2.3999969959259033
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "fc98d241a59d5b35a4d564b30ae753d360a646b1235c8e00b05ea50180ab9f51",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "SUKUNA | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    }
+  ],
+  "materials": {
+    "SUKUNA | Outfit and skin": [
+      {
+        "image": "Sukuna101497510911_diff.png",
+        "path": "//Source\\OBJ\\Sukuna101497510911_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "SUKUNA | Sukuna | hair, face and scarf": [
+      {
+        "image": "Handle1_diff.png",
+        "path": "//Source\\OBJ\\Handle1_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ]
+  },
+  "armatures": {},
+  "file_actions": [],
+  "duplicate_candidates": [],
+  "high_low_pairs": {}
+}

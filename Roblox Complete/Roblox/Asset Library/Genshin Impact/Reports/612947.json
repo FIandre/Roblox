@@ -1,0 +1,166 @@
+{
+  "id": "612947",
+  "name": "Bamboo Outdoor Tea Table",
+  "blend": "Blender/Furniture/612947 Bamboo Outdoor Tea Table.blend",
+  "collections": [
+    "Bamboo Outdoor Tea Table",
+    "Bamboo Outdoor Tea Table - Stool",
+    "Bamboo Outdoor Tea Table - Teapot and cups"
+  ],
+  "verified": true,
+  "catalog": "Genshin Impact/Furniture",
+  "catalog_id": "d1156152-b5eb-42c3-b86e-3f5645962db0",
+  "warnings": [],
+  "source": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/612947/",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "author": "Adverse56 (uploader) | The Models Resource",
+  "tags": [
+    "Genshin Impact",
+    "Furniture",
+    "612947",
+    "The Models Resource",
+    "tea table"
+  ],
+  "inputs": {
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png": "3dd2a75a44c3b7953a6538b79f87644350aad2617d9462a17a2a4bda2fbcba41",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Normal.png": "8ff6ce565042c4ce18ad1bc25904e378f72dd737c27342d23ca03843906723be",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Normal_B.png": "68c6eeefebc69f0352fa1155be66ffbe38daca6922860d1372d12610c3b550ba",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_A.png": "e43d392ebed7dfc94200d27568f4953ffdb9e87956ce71917e9f899a2bfabeac",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_G.png": "68ddb1d5271d9397c7b0f26cca31c7d7caa170c3dd14af8743d63f63b9b3f695",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_SMBE_R.png": "99788a05f7295eadf075f9c2e210a08cc7a8456954264addc2466f5000c246ed",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Diffuse.png": "77dafe1505a7349b1dd5da1b4680ee32fd54f1411a652bf8256e6ac5afbc7b83",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Normal.png": "6a9c8ce5d363ea833ea0859a7efdc763fb1e90215af2a33cd6ea6b9e5aae5ad5",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Normal_B.png": "948e560e360bf2c3bb8684d4f7c0c4a05702dddb700d9508e6ae96407cbae52b",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_SMBE_B.png": "fb1be572e368ef9e6f2dbcb020606f208cc2e6353054f26d6e2e32b4588f3e3e",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_SMBE_G.png": "872dc514d1eb4aa6f2a0214f75a4c57d3b992e24629d63cad5b61ab859f4f212",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_SMBE_R.png": "7dc8c1da7010f44d53a5e0df8ee7348e93a3fb6b09b92363b4ef9a9f003302a7",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.dae": "1131215d35e47f5fd356257cf4cac93f67611cb3e694b21270e1caba5437bdb5",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx": "c7cf0bc61e290affd0098395a2f2b845d1982e765bdc9a646613dbe2d85f4591",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.dae": "ba7f67144d2e24c04119b72d9188d077d05bb9fbfc6e7ad95c32e74bd897e8c1",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx": "d5525c4e8705fc76a12945357a3a4d4161f065501b4b394c33480f885f607879",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.dae": "45e805dccf44b2194b0367d17ba4e8be3131ea9a656ac73aac83b892b6712f0b",
+    "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx": "9ddeb4066d6c073d647c2e0689df0d7723fefdcd77b1c5ce5cae2bf7a0aadfa1",
+    "Previews/612947.png": "de2122d6c4d87e82b5fb4de815e8d9927e5be77b6fbf4b49d038b2b4b098db3b",
+    "Previews/Variants/612947-BambooOutdoorTeaTable2.png": "8f7c9557812dfdefc15cdeb9d7e71da71b2e0b2a870358a1ffdfe0dbe4cdaab7",
+    "Previews/Variants/612947-BambooOutdoorTeaTable3.png": "db7b93881c80f5fc326627b0c4008d6bd04d677be888bc75bc4d422fdce5d569"
+  },
+  "models": {
+    "Bamboo Outdoor Tea Table": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable1.fbx",
+    "Bamboo Outdoor Tea Table - Stool": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable2.fbx",
+    "Bamboo Outdoor Tea Table - Teapot and cups": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/BambooOutdoorTeaTable3.fbx"
+  },
+  "previews": {
+    "Bamboo Outdoor Tea Table": "Previews/612947.png",
+    "Bamboo Outdoor Tea Table - Stool": "Previews/Variants/612947-BambooOutdoorTeaTable2.png",
+    "Bamboo Outdoor Tea Table - Teapot and cups": "Previews/Variants/612947-BambooOutdoorTeaTable3.png"
+  },
+  "image_sources": {
+    "Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png",
+    "Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png.002": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png",
+    "Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png.003": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png",
+    "Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png.004": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Diffuse_NoStream.png",
+    "Area_Ly_Prop_Common_Varia_02_Normal.png": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Normal.png",
+    "Area_Ly_Prop_Common_Varia_02_Normal.png.001": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_02_Normal.png",
+    "Area_Ly_Prop_Common_Varia_03_Diffuse.png": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Diffuse.png",
+    "Area_Ly_Prop_Common_Varia_03_Diffuse.png.002": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Diffuse.png",
+    "Area_Ly_Prop_Common_Varia_03_Normal.png": "Sources/Furniture/612947/Bamboo Outdoor Tea Table/Area_Ly_Prop_Common_Varia_03_Normal.png"
+  },
+  "stats": {
+    "Bamboo Outdoor Tea Table": {
+      "objects": 1,
+      "meshes": 1,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Ly_Prop_Common_Table_C_01_Vo": {
+          "geometry": "4e38e0d6ef3468046ee032906d5bb8db8157ebc0c54bb7f5858f312422e4d40f",
+          "vertices": 344,
+          "triangles": 348,
+          "uv": {
+            "UV0": "4ae3a7439ec7863fbe353830dd23a2217c7da7934e1a368f10efff437224fec0"
+          },
+          "materials": [
+            "Area_Ly_Prop_Common_Varia_02"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 348,
+      "visible_triangles": 348
+    },
+    "Bamboo Outdoor Tea Table - Stool": {
+      "objects": 1,
+      "meshes": 1,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Ly_Prop_Common_Chair_C_01_Vo": {
+          "geometry": "4a01c4453424a726008e4dba2aadec2f9c5a866971ec91eec1a30c512cd33d17",
+          "vertices": 248,
+          "triangles": 252,
+          "uv": {
+            "UVMap": "9fd2acde8f869f1631d398114c1ff9916b9a2daedec3a200b3b76be9277dcd02"
+          },
+          "materials": [
+            "Area_Ly_Prop_Common_Chair_C_01"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 252,
+      "visible_triangles": 252
+    },
+    "Bamboo Outdoor Tea Table - Teapot and cups": {
+      "objects": 1,
+      "meshes": 1,
+      "bones": 0,
+      "skinned": 0,
+      "parent_links": 0,
+      "geometry": {
+        "Area_Ly_Prop_Common_Teapot_01_Vo": {
+          "geometry": "86a4ff520b3a6acc546b65f1fd6c3cbe3131b4604432ab1e487f1c6d0c9e5ee1",
+          "vertices": 400,
+          "triangles": 406,
+          "uv": {
+            "UV0": "6849547d19603c08e5cb927989f36779ef0f195a80134bd28a52a578badd0a34"
+          },
+          "materials": [
+            "Area_Ly_Prop_Common_Varia_03"
+          ],
+          "vertex_groups": 0,
+          "shape_keys": 0,
+          "hidden": false
+        }
+      },
+      "triangles": 406,
+      "visible_triangles": 406
+    }
+  },
+  "hidden_uv_copies": [],
+  "hidden_proxies": [],
+  "rig_checks": [],
+  "blender": "4.2.3 LTS",
+  "pipeline": "56567001cf110d9ec9ba014ce3144736362ad5a53e8bc83d574d9191f4002acd",
+  "unique_png_files": 4,
+  "bounds": {
+    "min": [
+      -0.6281730532646179,
+      -0.6129317879676819,
+      -0.01925169676542282
+    ],
+    "max": [
+      0.6281730532646179,
+      0.6129317283630371,
+      0.7945614457130432
+    ]
+  },
+  "packed_images": 9,
+  "blend_sha256": "19a1aa715ba8d1d9799bf0fde2955b3a577c770d0bcd8c8718e72aaa6dbac60a"
+}

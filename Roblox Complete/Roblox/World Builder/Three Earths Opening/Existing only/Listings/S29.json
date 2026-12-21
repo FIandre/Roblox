@@ -1,0 +1,206 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2018-04-02T22:55:59.430279",
+  "embedUrl": "https://sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/embed",
+  "faceCount": 2491200,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 137,
+  "name": "Water Wave Ripple Effect Animation w/ OBJ Seq",
+  "publishedAt": "2018-04-02T23:28:52.556617",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "obj",
+      "slug": "obj",
+      "uri": "https://api.sketchfab.com/v3/tags/obj"
+    },
+    {
+      "name": "ripple",
+      "slug": "ripple",
+      "uri": "https://api.sketchfab.com/v3/tags/ripple"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "Wave",
+      "slug": "wave",
+      "uri": "https://api.sketchfab.com/v3/tags/wave"
+    },
+    {
+      "name": "sequence",
+      "slug": "sequence",
+      "uri": "https://api.sketchfab.com/v3/tags/sequence"
+    },
+    {
+      "name": "timeline",
+      "slug": "timeline",
+      "uri": "https://api.sketchfab.com/v3/tags/timeline"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    },
+    {
+      "name": "download",
+      "slug": "download",
+      "uri": "https://api.sketchfab.com/v3/tags/download"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "a0debefaccec44bdae31b8c14b2eca61",
+        "width": 64,
+        "height": 36,
+        "size": 727,
+        "url": "https://media.sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/thumbnails/8fdf2cb61f164dfba6fff3cb07bd151a/f18e224138cb42c98bc9be0535caa27d.jpeg"
+      },
+      {
+        "uid": "8ee0a03ffdc84514817ef576a76d40fe",
+        "width": 256,
+        "height": 144,
+        "size": 4090,
+        "url": "https://media.sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/thumbnails/8fdf2cb61f164dfba6fff3cb07bd151a/e91f6d68a7384436a74c02e581c70cef.jpeg"
+      },
+      {
+        "uid": "701f275837af45948b42463084792f6d",
+        "width": 720,
+        "height": 405,
+        "size": 19601,
+        "url": "https://media.sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/thumbnails/8fdf2cb61f164dfba6fff3cb07bd151a/2871336377c342c1980698501a8592ba.jpeg"
+      },
+      {
+        "uid": "0517e120021a4121aa4ffa8e565f8f2b",
+        "width": 1024,
+        "height": 576,
+        "size": 33263,
+        "url": "https://media.sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/thumbnails/8fdf2cb61f164dfba6fff3cb07bd151a/7dd5c769225d40f6be1b1deb8d6b619f.jpeg"
+      },
+      {
+        "uid": "4405958e00ee4bffa8f7596af9d30074",
+        "width": 1920,
+        "height": 1080,
+        "size": 95751,
+        "url": "https://media.sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/thumbnails/8fdf2cb61f164dfba6fff3cb07bd151a/b9f4627febfc4da984967a1b788af12b.jpeg"
+      }
+    ]
+  },
+  "uid": "7d5a3b386e25447f9a1e89c437fa6978",
+  "uri": "https://api.sketchfab.com/v3/models/7d5a3b386e25447f9a1e89c437fa6978",
+  "user": {
+    "uid": "065e39e5331a45d381be9612ac064e5f",
+    "username": "RickyPaulClub",
+    "displayName": "Ricky Paul Club",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/RickyPaulClub",
+    "avatar": {
+      "uid": "07c70cd36b164075b1563168bd3bcb51",
+      "uri": "https://api.sketchfab.com/v3/avatars/07c70cd36b164075b1563168bd3bcb51",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4376,
+          "url": "https://media.sketchfab.com/avatars/07c70cd36b164075b1563168bd3bcb51/f43f41ba58004a1683f64ae4c9382eb7.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3812,
+          "url": "https://media.sketchfab.com/avatars/07c70cd36b164075b1563168bd3bcb51/6e4b27f879c24230834812e660044f7a.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1669,
+          "url": "https://media.sketchfab.com/avatars/07c70cd36b164075b1563168bd3bcb51/c41740b14a9c4f49bbab228e36053bab.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1134,
+          "url": "https://media.sketchfab.com/avatars/07c70cd36b164075b1563168bd3bcb51/cb4e0ab7bff348a695f6303e65b7ed92.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/065e39e5331a45d381be9612ac064e5f"
+  },
+  "vertexCount": 1269960,
+  "viewCount": 18106,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-wave-ripple-effect-animation-w-obj-seq-7d5a3b386e25447f9a1e89c437fa6978",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "This technique was the result of me being unable to export certain types of animations as .fbx files. 3DS Max formats are an easy solution for something like water effects but the possibilities with sequencing .obj files are endless!",
+  "price": null,
+  "downloadCount": 2220,
+  "editorUrl": "https://sketchfab.com/models/7d5a3b386e25447f9a1e89c437fa6978/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-19T04:23:24.102416",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

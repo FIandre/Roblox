@@ -1,0 +1,51 @@
+{
+  "map": "The Glass Hero",
+  "brief": "# The Glass Hero · terrain request\n\nOn 16 December 2026 the owner asked for a fresh animation from Kuru’s [six-scene script](<C:/Users/janss/Downloads/The Glass Hero.md>) with terrain similar to Animator 2's. The only existing landscape under review is the linked Animator 2 (2) Red Eclipse arena. The owner commissioned a new hillside settlement. Keep that build separate and leave the old neighborhood out.\n\nCompare the engraved floor, the ridge layers and the red eclipse against [the original skill study](<../../New Animation Sample/outputs/Red Eclipse - Void Rift.mp4>). These elements operate together as one terrain package. The floor supplies the geometry and UVs, stage.js supplies the sky and its reflection, and ridges.js supplies the distant geometric relief. No actor, timeline, old shot or cut effect is part of the request.\n\n[Comparison](Handoff/Board.html) · [Placement details](Map%20memory.md). The images are for visual comparison only.\n",
+  "items": [
+    {
+      "proposal": {
+        "Item_ID": "GH01",
+        "Item_name": "Reflective summoning court and layered mountains",
+        "Area": "Summoning and confrontation",
+        "Reference_URL_and_time": "New Animation Sample/outputs/Red Eclipse - Void Rift.mp4 · f4, 66, 257 at 30 fps",
+        "Screen_position": "Dark etched surface below the lead, mountains framing a red eclipse",
+        "Other_views": "World Builder/The Glass Hero/Views/Eclipse-66.jpg",
+        "Visible_design": "Violet-black terrain, fine ring inlays, jagged receding horizons, eclipse rim reflected across the floor.",
+        "Unknowns": "New story radius and position of the village are undetermined.",
+        "Distinct_placements": "One court, reused as a visual landmark",
+        "Landmark_and_facing": "Keep the horizon behind the King. Ground at 0.005 stud. Heel and reflected-light contact need checking.",
+        "Scale_estimate_and_basis": "Baseplate2 covers 2048 × 2048 studs. Old 128-stud effect radius is a visual reference only.",
+        "Intended_use": "Terrain for the summoning. If used near the houses, isolate the plane and let the visible floor define the playing area.",
+        "Candidate": "Red Eclipse · source3 terrain",
+        "Source_path_or_listing": "New Animation Sample/source3/plate.json",
+        "Selector": "Baseplate2 triangle positions and UVs only. stage.js stage() ground and sky, ridges.js ridges(). Use timing.js seed only. No original clock, actor or cuts.",
+        "Companion_files": "New Animation Sample/source3/Baseplate2_diff.png|New Animation Sample/source3/Spawnlocation1_diff.png|New Animation Sample/source3/Spawnlocation1_nmap.png|New Animation Sample/source3/stage.js|New Animation Sample/source3/ridges.js|New Animation Sample/source3/timing.js|Campus Animation/_Packages/jr_studio/engine/vendor/three/build/three.module.js",
+        "Preview_inspected": "World Builder/The Glass Hero/Views/Eclipse-257.jpg",
+        "Match": "The source3 floor and ridge profile match the aerial rings and reflective ground in the linked animator reference.",
+        "Differences": "The previous red trails, radius and eclipse timing belong to the prior skill test.",
+        "Creator_and_uploader": "Roblox baseplate export and local Red Eclipse production",
+        "Usage_terms_and_link": "Local review only. No external publication rights verified.",
+        "Availability": "Local plate and shader modules",
+        "Engine_test": "Earlier Three.js render inspected. No new build.",
+        "Reason_or_owner_question": "Use only the surface and terrain motifs. Old action uniforms are time-dependent.",
+        "Reference_frame": "World Builder/The Glass Hero/Views/Eclipse-4.jpg",
+        "Search_terms": "arena|baseplate"
+      },
+      "sha256": {
+        "World Builder/The Glass Hero/Views/Eclipse-4.jpg": "a0b89b05803dc776f9c406ca58b7610ad7e6ac5930a6dcb8dc331d20d33eff82",
+        "World Builder/The Glass Hero/Views/Eclipse-257.jpg": "c021bcf1f58995b1fed2cdcfbb7cb5515daadbdde92f1f8075a48261ee62a638",
+        "New Animation Sample/source3/plate.json": "90318746f6f85f33bbdbe5f3ef4ddda115af7c11a5ebd0a07d8cc0882a65af89",
+        "New Animation Sample/source3/Baseplate2_diff.png": "0cc6fb5a5ac9a627c21b0b186629bbd8c7b90d6051c049aa8a095dc8d5a916b8",
+        "New Animation Sample/source3/Spawnlocation1_diff.png": "a4fc6b399a94f84ad6beca494d4f410b08f1caa66432bb48c112594fef309e18",
+        "New Animation Sample/source3/Spawnlocation1_nmap.png": "673c622f4b0cb697c81eedf54874454b29e2dcbfac1414d82b5dc7fc64e41a04",
+        "New Animation Sample/source3/stage.js": "9311b3fca5a0b32b982631eb7f6b7d0fc1492dc81c1d632d1f36f21b2c63e4cf",
+        "New Animation Sample/source3/ridges.js": "980157d287598f28cc3630c9a399e20626b583a5ffceac8436173ca567eae2f3",
+        "New Animation Sample/source3/timing.js": "6e48a7fd204be1e9ce3372d0eb7dc8415198162d0a3c9d00a800ca86ab3dff3a",
+        "Campus Animation/_Packages/jr_studio/engine/vendor/three/build/three.module.js": "ce1fa418de16a19495a9f72495580e3015d7745c296d3ce0485897f902ddedfb",
+        "World Builder/The Glass Hero/Views/Eclipse-66.jpg": "c2adbb31ffefa34135681cce13d6e84a6fe6b0f6df6edb431cc8b93cf3fd3de4"
+      },
+      "blockers": [],
+      "review_key": "20308bb20d5e3ea5238b"
+    }
+  ]
+}

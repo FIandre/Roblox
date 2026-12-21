@@ -1,0 +1,26 @@
+{
+  "map": "Gojo vs Sukuna",
+  "reviewer": "asset-manager",
+  "items": [
+    {
+      "review_key": "77edc674456c2e39ef8f",
+      "decision": "HOLD",
+      "reason": "WB01 • Pages 24–27 show a striped tiled span with fine rails, torn ends and a ribbed underside. No verified local model or selector provides that detachable span."
+    },
+    {
+      "review_key": "d709d5c54303e3a0cbc7",
+      "decision": "HOLD",
+      "reason": "WB02 • Pages 27–28 show a clear landing strip below the collision and a cross-braced launch area. The campus roof search yielded a tile texture only. Roof geometry and clearance remain unverified."
+    },
+    {
+      "review_key": "7ddf4d272a389793e1c6",
+      "decision": "HOLD",
+      "reason": "WB03 • Pages 29–31 show a gridded facade, a separated upper section and a breach through a window band. Lakeside Lawn has arched openings. No matching tower or interior connection was verified."
+    },
+    {
+      "review_key": "3aa0f3e4ee19e88150ba",
+      "decision": "HOLD",
+      "reason": "WB04 • Pages 32–33 show a narrow corridor and a lever door sweeping over Gojo. RC4 is a broad glass vestibule. The ZIBS classroom door nodes do not establish the lever, release or sweep clearance."
+    }
+  ]
+}

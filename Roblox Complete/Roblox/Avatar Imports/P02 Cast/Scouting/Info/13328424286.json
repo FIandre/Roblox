@@ -1,0 +1,71 @@
+{
+  "asset": {
+    "id": 13328424286,
+    "name": "ZOTE Shoulder Pal",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Buy this if your a fan of ZOTERABLAX!",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-05-02T23:14:46.333Z",
+    "updatedUtc": "2023-05-02T23:14:46.337Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 9922,
+        "vertices": 14030
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 1,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 17246640,
+    "name": "ZOTE's Hangout",
+    "type": 2,
+    "isVerifiedCreator": true,
+    "latestGroupUpdaterUserId": 1268022065,
+    "latestGroupUpdaterUserName": "z_9xlvr"
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

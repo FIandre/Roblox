@@ -1,0 +1,141 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 3,
+  "createdAt": "2021-03-03T11:33:52.123953",
+  "embedUrl": "https://sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/embed",
+  "faceCount": 600,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 268,
+  "name": "looping Waterfall (bones animation)",
+  "publishedAt": "2021-03-03T11:34:40.687529",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "9c4ab02f02984c5397e18a3d37d106b2",
+        "width": 64,
+        "height": 36,
+        "size": 493,
+        "url": "https://media.sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/thumbnails/72751d17f9ce4f02b1f08a1b7704a4c9/cb103b7ca6734ed39ac26b5c68d81271.jpeg"
+      },
+      {
+        "uid": "bde98bff496c425dabeeb9947b22490c",
+        "width": 256,
+        "height": 144,
+        "size": 2059,
+        "url": "https://media.sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/thumbnails/72751d17f9ce4f02b1f08a1b7704a4c9/046b6182ee164cf19807cefc2855709f.jpeg"
+      },
+      {
+        "uid": "d5653de5225d43c3b166df762daf79d7",
+        "width": 720,
+        "height": 405,
+        "size": 12373,
+        "url": "https://media.sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/thumbnails/72751d17f9ce4f02b1f08a1b7704a4c9/415020980fda4ec086ab1cb313488be8.jpeg"
+      },
+      {
+        "uid": "78ff5575ff9c44de96138a1d0fee05ca",
+        "width": 1024,
+        "height": 576,
+        "size": 24330,
+        "url": "https://media.sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/thumbnails/72751d17f9ce4f02b1f08a1b7704a4c9/fc9c3f95d48b47428dc7281851f4aebe.jpeg"
+      },
+      {
+        "uid": "75ef6d37181240e8bd2bed5f90a21c16",
+        "width": 1920,
+        "height": 1080,
+        "size": 91626,
+        "url": "https://media.sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/thumbnails/72751d17f9ce4f02b1f08a1b7704a4c9/09ccf2065a11410da8ddd7821e6afb6d.jpeg"
+      }
+    ]
+  },
+  "uid": "3448062a80364a57b8d16614b7de8c68",
+  "uri": "https://api.sketchfab.com/v3/models/3448062a80364a57b8d16614b7de8c68",
+  "user": {
+    "uid": "b8ff410b3d2c43c4848dd765a7b48468",
+    "username": "ElinHohler",
+    "displayName": "Elin",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/ElinHohler",
+    "avatar": {
+      "uid": "a3ea44de61724fe0824fa70b684bf090",
+      "uri": "https://api.sketchfab.com/v3/avatars/a3ea44de61724fe0824fa70b684bf090",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 14159,
+          "url": "https://media.sketchfab.com/avatars/a3ea44de61724fe0824fa70b684bf090/166b10b8b056471eb4ba59cf1e01b78b.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 11884,
+          "url": "https://media.sketchfab.com/avatars/a3ea44de61724fe0824fa70b684bf090/ba1f7093641543c489c2759c6de9b537.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 4429,
+          "url": "https://media.sketchfab.com/avatars/a3ea44de61724fe0824fa70b684bf090/c78c3343ef8742e8b1cf73fbd3ee3be6.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2455,
+          "url": "https://media.sketchfab.com/avatars/a3ea44de61724fe0824fa70b684bf090/4e2597ef515844e88f25cd7cf08aab4d.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/b8ff410b3d2c43c4848dd765a7b48468"
+  },
+  "vertexCount": 1200,
+  "viewCount": 11008,
+  "viewerUrl": "https://sketchfab.com/3d-models/looping-waterfall-bones-animation-3448062a80364a57b8d16614b7de8c68",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Just a test with the addon ossim to see if this improves performance.\n\nThe looped animateion is made with my little addon you can download here:\nhttps://github.com/Ladypoly/Blender_RandomizeAnimationLoop",
+  "price": null,
+  "downloadCount": 5182,
+  "editorUrl": "https://sketchfab.com/models/3448062a80364a57b8d16614b7de8c68/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-21T09:50:26.133534",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

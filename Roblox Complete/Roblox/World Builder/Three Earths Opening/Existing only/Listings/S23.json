@@ -1,0 +1,256 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "17d20ca7b35243d4a45171838b50704c",
+      "name": "Science & Technology",
+      "slug": "science-technology",
+      "uri": "https://api.sketchfab.com/v3/categories/17d20ca7b35243d4a45171838b50704c",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/86b1bae49e0ed3f43b2d59b26700234e-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 1,
+  "createdAt": "2021-11-27T19:35:05.119578",
+  "embedUrl": "https://sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/embed",
+  "faceCount": 1786610,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 273,
+  "name": "Water Splash 2021",
+  "publishedAt": "2021-11-27T20:03:12.286988",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ocean",
+      "slug": "ocean",
+      "uri": "https://api.sketchfab.com/v3/tags/ocean"
+    },
+    {
+      "name": "collection",
+      "slug": "collection",
+      "uri": "https://api.sketchfab.com/v3/tags/collection"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "blast",
+      "slug": "blast",
+      "uri": "https://api.sketchfab.com/v3/tags/blast"
+    },
+    {
+      "name": "realflow",
+      "slug": "realflow",
+      "uri": "https://api.sketchfab.com/v3/tags/realflow"
+    },
+    {
+      "name": "seamless",
+      "slug": "seamless",
+      "uri": "https://api.sketchfab.com/v3/tags/seamless"
+    },
+    {
+      "name": "freemodel",
+      "slug": "freemodel",
+      "uri": "https://api.sketchfab.com/v3/tags/freemodel"
+    },
+    {
+      "name": "free3d",
+      "slug": "free3d",
+      "uri": "https://api.sketchfab.com/v3/tags/free3d"
+    },
+    {
+      "name": "glassy",
+      "slug": "glassy",
+      "uri": "https://api.sketchfab.com/v3/tags/glassy"
+    },
+    {
+      "name": "motiongrarphics",
+      "slug": "motiongrarphics",
+      "uri": "https://api.sketchfab.com/v3/tags/motiongrarphics"
+    },
+    {
+      "name": "glass",
+      "slug": "glass",
+      "uri": "https://api.sketchfab.com/v3/tags/glass"
+    },
+    {
+      "name": "3d",
+      "slug": "3d",
+      "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+      "name": "model",
+      "slug": "model",
+      "uri": "https://api.sketchfab.com/v3/tags/model"
+    },
+    {
+      "name": "design",
+      "slug": "design",
+      "uri": "https://api.sketchfab.com/v3/tags/design"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    },
+    {
+      "name": "download",
+      "slug": "download",
+      "uri": "https://api.sketchfab.com/v3/tags/download"
+    },
+    {
+      "name": "sea",
+      "slug": "sea",
+      "uri": "https://api.sketchfab.com/v3/tags/sea"
+    },
+    {
+      "name": "nocopyright",
+      "slug": "nocopyright",
+      "uri": "https://api.sketchfab.com/v3/tags/nocopyright"
+    },
+    {
+      "name": "greatdesgin",
+      "slug": "greatdesgin",
+      "uri": "https://api.sketchfab.com/v3/tags/greatdesgin"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "9cd93f2a33b74b23991d08d745c6b6d5",
+        "width": 64,
+        "height": 36,
+        "size": 1202,
+        "url": "https://media.sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/thumbnails/421a366b9ecb4e2a8ca0f44e82f4411c/05f0465d708b4ed8b01ef0601cf529ed.jpeg"
+      },
+      {
+        "uid": "4bc9e5779bd34a0a89d4e1ba374434a5",
+        "width": 256,
+        "height": 144,
+        "size": 6828,
+        "url": "https://media.sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/thumbnails/421a366b9ecb4e2a8ca0f44e82f4411c/142eb3c3681e41918ea2f79c1379e723.jpeg"
+      },
+      {
+        "uid": "3f44aca5c40a4f028fb2941a104c585a",
+        "width": 720,
+        "height": 405,
+        "size": 37532,
+        "url": "https://media.sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/thumbnails/421a366b9ecb4e2a8ca0f44e82f4411c/90a0113b29b54677aea74f0fcf68f6b0.jpeg"
+      },
+      {
+        "uid": "762d7d6e5e3e4db491ebf9196f6eaa62",
+        "width": 1024,
+        "height": 576,
+        "size": 68639,
+        "url": "https://media.sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/thumbnails/421a366b9ecb4e2a8ca0f44e82f4411c/cf90e3edd56c4843ad00f2b217bb71d5.jpeg"
+      },
+      {
+        "uid": "715e0ad7af75400a88a5c7c10f94d054",
+        "width": 1920,
+        "height": 1080,
+        "size": 432801,
+        "url": "https://media.sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/thumbnails/421a366b9ecb4e2a8ca0f44e82f4411c/598fd41d9c404d2e91cb3b8439ec1c13.jpeg"
+      }
+    ]
+  },
+  "uid": "7e40f6c7213744cabd88b72c63d25feb",
+  "uri": "https://api.sketchfab.com/v3/models/7e40f6c7213744cabd88b72c63d25feb",
+  "user": {
+    "uid": "643a70b1989345dfb03f09517749f89e",
+    "username": "allkhanan1",
+    "displayName": "Asfandyar Hesami",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/allkhanan1",
+    "avatar": {
+      "uid": "22f1bf6a6bc24f0fb1954b18d02e7f52",
+      "uri": "https://api.sketchfab.com/v3/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4349,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/d7966c6dd435412ca6ad2b394181e333.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3758,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/d6cba17b3256477d910394b15efac863.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1783,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/251796887fe54fbb810cf105d8a81f7d.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1210,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/c71fd44f350d41ac883a34ee65d9be8a.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/643a70b1989345dfb03f09517749f89e"
+  },
+  "vertexCount": 916386,
+  "viewCount": 15117,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-splash-2021-7e40f6c7213744cabd88b72c63d25feb",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "It is a 3d Water Splash, Created with Real Flow in 2015. While I was working at Shamshad TV (www.shamshadtv.tv).\n\nYou can also view the animation of this video in my demoreel 2015 on YouTube. (https://www.youtube.com/watch?v=o-MIV8_CxgU)\n\nYou can download and use it for any perpose. Just keep in mind to credit me :)\n\nDo you want to learn Graphic/Motion Graphics or 3D Animation?\n\nI can help you with Character Design, TTS (Text to Speech), Animation and Environment Design.\n\nYou should share images of your characters with me then you will have the same characters and after that we will be moving to the animation stage.\n\nRendering is not a big issue with me and you will have the animation ready soon.\n\nAll you need to have is a story and concept :)\n\nhttps://www.fiverr.com/allkhanan \n\nhttps://www.peopleperhour.com/freelancer/design/asfandyar-hesami-graphic-design-motion-graphics-ui-wqjvaay \n\nhttps://www.truelancer.com/freelancer/asfandyarhesami \n\nhttps://www.freelancer.com/u/AsfandyarHesami",
+  "price": null,
+  "downloadCount": 4149,
+  "editorUrl": "https://sketchfab.com/models/7e40f6c7213744cabd88b72c63d25feb/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-21T10:06:42.438207",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 2
+}

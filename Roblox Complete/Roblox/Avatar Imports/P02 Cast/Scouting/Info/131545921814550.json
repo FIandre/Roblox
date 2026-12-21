@@ -1,0 +1,69 @@
+{
+  "asset": {
+    "id": 131545921814550,
+    "name": "Neo Tokyo Battlegrounds Map | Anime City Fight",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "A full 260 x 260 neon Tokyo district for anime battlegrounds, PvP and roleplay games. \ud83d\uddfc\u26a1\ud83e\udd77\n\nCITY CENTER:\n\u2022 Giant scramble crossing with 4 traffic lights\n\u2022 NEO 99 round tower + 8 skyscrapers with lit windows and neon stripes\n\u2022 6 giant screens, 6 neon signs, 4 rooftop billboards\n\u2022 Elevated railway across the map with a 3-car train and NEO SHIBA station\n\nDISTRICTS:\n\u2022 SAKURA DORI street: 14 shops, lanterns, gacha machines\n\u2022 OMOIDE ALLEY: 16 food stalls under the tracks\n\u2022 Shrine hill with stone stairs, torii gates, lanterns and cherry trees\n\u2022 NEO HIGH school with rooftop fence and schoolyard\n\u2022 Impact crater zone with 3 ruined, smoking buildings\n\u2022 Dog statue plaza, bus stop, park, apartments\n\nROOFTOPS: helipad, basketball cage, water tanks, AC units\n\nLIFE: 11 cars, bus, 37 people, 5 anime fighters (beam clash, charging orb, rooftop swordsman)\n\nFEATURES:\n\u2022 4 spawn points + invisible map border\n\u2022 Every district is its own named model\n\u2022 No scripts\n\nThanks for your support! Leave a like \u2764\ufe0f",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-10-30T21:14:14.959Z",
+    "updatedUtc": "2026-10-30T21:19:21.346Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 195194,
+        "vertices": 210832
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__maps",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 11678429183,
+    "name": "Phantom25870",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 19990000000,
+        "exponent": -9
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": false
+  }
+}

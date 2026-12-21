@@ -1,0 +1,20 @@
+{
+  "i": 8,
+  "profile": "campus",
+  "name": "Campus windows",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_campus_windows.glb",
+  "status": "in-use",
+  "source_sha256": "dde85495f5be37486d267ad28839b0885ec00496b55d6321800e1c67d8a0a08c",
+  "preview_sha256": "e99fc82b7ffe21d4f31ca4fd1f8d6a4ff13faa6b4f02fca42bba4fb34782c7fd",
+  "meshes": 1,
+  "triangles": 1600,
+  "materials": 3,
+  "images": [],
+  "hidden": [],
+  "view": [
+    24,
+    22
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

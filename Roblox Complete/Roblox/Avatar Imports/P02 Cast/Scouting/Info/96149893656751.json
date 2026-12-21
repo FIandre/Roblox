@@ -1,0 +1,69 @@
+{
+  "asset": {
+    "id": 96149893656751,
+    "name": "\ud83d\uded2 ShopDisplay Shelving Retail Store Fixture Displ",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Trending Tags - [IGNORE] Couch Sofa Table Lounge Vibe, Chill Seating Furniture, Cozy Living Room Set, Comfortable Sectional, Recliner, Ottoman, Coffee Table, End Table, Relaxation, Leisure, Calm, Serene, Home Decor, Living Space, Lounge Chair, Sofa Bed, Sleeper, Conversation, Hangout Spot, Cyber Sushi, Digital Food, Restaurant, Japanese Cuisine, Tech Dining Experience, Futuristic Eats, Tasty Bites, Innovative, Delicious, Classic, Roblox Tower, Legendary, Iconic, Skyscraper, Building, Epic Obby, Adventure, Fun Play, Game Updated, Grow A Garden, Troll, Slap, Pinning, Chaps, Button, Brainrot, Steal A Brainrot, Survive 99 Nights In The Forest, Brookhaven, Rivals, Arsenal, Tycoon, Roleplay, RP, Military, Base, Bunker, Zombie Survival, Gun Fight, Racing, Parkour, City Life, Camping, Escape, Horror",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 5,
+    "createdUtc": "2026-04-02T18:21:07.274Z",
+    "updatedUtc": "2026-04-02T18:21:09.522Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 938,
+        "vertices": 1816
+      },
+      "instanceCounts": {
+        "script": 5,
+        "meshPart": 1,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 10405256369,
+    "name": "Runealix73",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

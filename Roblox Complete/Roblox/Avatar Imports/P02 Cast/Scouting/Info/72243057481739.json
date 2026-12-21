@@ -1,0 +1,72 @@
+{
+  "asset": {
+    "id": 72243057481739,
+    "name": "ShinjukuBuilding (breakable for battle grounds)",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "this is a good building if your trying to make a battle grounds game or just want a cool building i made this completely by myself",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-10-24T22:05:41.593Z",
+    "updatedUtc": "2026-10-24T22:05:41.652Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 171456,
+        "vertices": 152736
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [
+        89339590651255,
+        109053029205598
+      ],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__structures",
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 4975660241,
+    "name": "BossGamerJD",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

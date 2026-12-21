@@ -1,0 +1,196 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "c51b29706d4e4e93a82e5eea7cbe6f91",
+      "name": "Places & Travel",
+      "slug": "places-travel",
+      "uri": "https://api.sketchfab.com/v3/categories/c51b29706d4e4e93a82e5eea7cbe6f91",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/49547fe422db0fdef3c06c199f367b2a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2024-08-10T17:25:16.365090",
+  "embedUrl": "https://sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/embed",
+  "faceCount": 471,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/72eb2b1960364637901eacce19283624",
+    "label": "Free Standard",
+    "fullName": "Free Standard",
+    "requirements": "Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works",
+    "url": "https://sketchfab.com/licenses",
+    "slug": "free-st"
+  },
+  "likeCount": 1,
+  "name": "Sunset Buildings",
+  "publishedAt": "2024-08-10T17:25:24.359529",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "skyline",
+      "slug": "skyline",
+      "uri": "https://api.sketchfab.com/v3/tags/skyline"
+    },
+    {
+      "name": "buildings",
+      "slug": "buildings",
+      "uri": "https://api.sketchfab.com/v3/tags/buildings"
+    },
+    {
+      "name": "urban",
+      "slug": "urban",
+      "uri": "https://api.sketchfab.com/v3/tags/urban"
+    },
+    {
+      "name": "sunset",
+      "slug": "sunset",
+      "uri": "https://api.sketchfab.com/v3/tags/sunset"
+    },
+    {
+      "name": "cityscape",
+      "slug": "cityscape",
+      "uri": "https://api.sketchfab.com/v3/tags/cityscape"
+    },
+    {
+      "name": "evening",
+      "slug": "evening",
+      "uri": "https://api.sketchfab.com/v3/tags/evening"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "90ab4a4ba7c7403e90c136220263c660",
+        "width": 64,
+        "height": 36,
+        "size": 996,
+        "url": "https://media.sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/thumbnails/7985ffa46a994e9ca0ff1bbc977b9e50/c411b14bccbc45a7a91ef58e7221f942.jpeg"
+      },
+      {
+        "uid": "7833e201edfd4c7a84feec107236b8b8",
+        "width": 256,
+        "height": 144,
+        "size": 4212,
+        "url": "https://media.sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/thumbnails/7985ffa46a994e9ca0ff1bbc977b9e50/2f0da0924cf84a35a5163fd4c2311c96.jpeg"
+      },
+      {
+        "uid": "e86c02bc3f1842d7b015f16055f75d64",
+        "width": 720,
+        "height": 405,
+        "size": 18039,
+        "url": "https://media.sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/thumbnails/7985ffa46a994e9ca0ff1bbc977b9e50/76772bf4a7824561b4ef3b0d8224f8f7.jpeg"
+      },
+      {
+        "uid": "96354de1b0a34dc992f606afb3259e89",
+        "width": 1024,
+        "height": 576,
+        "size": 28083,
+        "url": "https://media.sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/thumbnails/7985ffa46a994e9ca0ff1bbc977b9e50/959712676d364a13b5401e31c391b4b6.jpeg"
+      },
+      {
+        "uid": "5d0b3dc7e1c94404a22d5836a05a047f",
+        "width": 1920,
+        "height": 1080,
+        "size": 71932,
+        "url": "https://media.sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/thumbnails/7985ffa46a994e9ca0ff1bbc977b9e50/4bb86a891c8f4c3d809b47fad7874a6d.jpeg"
+      }
+    ]
+  },
+  "uid": "fa5db06ff2cd4364835f0e3ed9d7d852",
+  "uri": "https://api.sketchfab.com/v3/models/fa5db06ff2cd4364835f0e3ed9d7d852",
+  "user": {
+    "uid": "2ba185885b0a48d1a20d49cc73b505ef",
+    "username": "saurabh.buradkar7",
+    "displayName": "saurabh.buradkar7",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/saurabh.buradkar7",
+    "avatar": {
+      "uid": "ed1b85a14bf44f38b82ae9a3e1f37224",
+      "uri": "https://api.sketchfab.com/v3/avatars/ed1b85a14bf44f38b82ae9a3e1f37224",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5176,
+          "url": "https://media.sketchfab.com/avatars/ed1b85a14bf44f38b82ae9a3e1f37224/f274fdc8be034868b9abccacf309e043.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4407,
+          "url": "https://media.sketchfab.com/avatars/ed1b85a14bf44f38b82ae9a3e1f37224/2f279508f8614588bfaa61554c88def5.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1806,
+          "url": "https://media.sketchfab.com/avatars/ed1b85a14bf44f38b82ae9a3e1f37224/ad47f50582894d179c04468446c6e960.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1162,
+          "url": "https://media.sketchfab.com/avatars/ed1b85a14bf44f38b82ae9a3e1f37224/a1e1817ecb4649f0a0cce8eca02c2214.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/2ba185885b0a48d1a20d49cc73b505ef"
+  },
+  "vertexCount": 546,
+  "viewCount": 24,
+  "viewerUrl": "https://sketchfab.com/3d-models/sunset-buildings-fa5db06ff2cd4364835f0e3ed9d7d852",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "A stunning 3D model capturing a beautiful sunset over urban buildings. Witness a serene evening with vibrant colors and silhouettes.",
+  "price": null,
+  "downloadCount": 29,
+  "editorUrl": "https://sketchfab.com/models/fa5db06ff2cd4364835f0e3ed9d7d852/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "unknown",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-08-10T17:25:24.342040",
+  "pbrType": null,
+  "textureCount": null,
+  "materialCount": 1
+}

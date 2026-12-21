@@ -1,0 +1,166 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "1a99e2b67fc84de0b3ea0d3925208a04",
+      "name": "Nature & Plants",
+      "slug": "nature-plants",
+      "uri": "https://api.sketchfab.com/v3/categories/1a99e2b67fc84de0b3ea0d3925208a04",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/98a605cec9718b6f02f1a5759039a5ad-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/1a99e2b67fc84de0b3ea0d3925208a04/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "17d20ca7b35243d4a45171838b50704c",
+      "name": "Science & Technology",
+      "slug": "science-technology",
+      "uri": "https://api.sketchfab.com/v3/categories/17d20ca7b35243d4a45171838b50704c",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/86b1bae49e0ed3f43b2d59b26700234e-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 4,
+  "createdAt": "2018-03-04T21:04:40.319473",
+  "embedUrl": "https://sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/embed",
+  "faceCount": 5000000,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 134,
+  "name": "Ocean Wave Sim",
+  "publishedAt": "2018-03-04T21:32:16.164853",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ucsd",
+      "slug": "ucsd",
+      "uri": "https://api.sketchfab.com/v3/tags/ucsd"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "7e3d6901358b431b90344475361f986e",
+        "width": 64,
+        "height": 36,
+        "size": 1164,
+        "url": "https://media.sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/thumbnails/f346b99457934b3baa2eacb981cd9e87/544c521fc26b49318a9939cf870c5587.jpeg"
+      },
+      {
+        "uid": "2e66f7e65c3b4b619bbfa78dc7db7091",
+        "width": 256,
+        "height": 144,
+        "size": 4335,
+        "url": "https://media.sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/thumbnails/f346b99457934b3baa2eacb981cd9e87/272dae81d30e486f91d965b018a5f60a.jpeg"
+      },
+      {
+        "uid": "dd33bba07dc347f1a22646e2103f395e",
+        "width": 720,
+        "height": 405,
+        "size": 16973,
+        "url": "https://media.sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/thumbnails/f346b99457934b3baa2eacb981cd9e87/e7fec612ec92480bbcc75ac61d85a547.jpeg"
+      },
+      {
+        "uid": "317bb538214544cb8271ae36f973b449",
+        "width": 1024,
+        "height": 576,
+        "size": 27728,
+        "url": "https://media.sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/thumbnails/f346b99457934b3baa2eacb981cd9e87/f238a88ac1094a25a392d20d2ed2777b.jpeg"
+      },
+      {
+        "uid": "2d32fa4566b64aec80912ddadde35ba5",
+        "width": 1920,
+        "height": 1080,
+        "size": 74797,
+        "url": "https://media.sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/thumbnails/f346b99457934b3baa2eacb981cd9e87/25f703950acf4e8dbe5de333af90d2f0.jpeg"
+      }
+    ]
+  },
+  "uid": "0e5033a2469e499d875f3a75ba54ae9b",
+  "uri": "https://api.sketchfab.com/v3/models/0e5033a2469e499d875f3a75ba54ae9b",
+  "user": {
+    "uid": "38192ab6511b4683ac733f9da719695f",
+    "username": "chei_ucsd",
+    "displayName": "CHEI - UC San Diego",
+    "account": "prem",
+    "profileUrl": "https://sketchfab.com/chei_ucsd",
+    "avatar": {
+      "uid": "9c98f24c91844227a431da0cc86f6a28",
+      "uri": "https://api.sketchfab.com/v3/avatars/9c98f24c91844227a431da0cc86f6a28",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5682,
+          "url": "https://media.sketchfab.com/avatars/9c98f24c91844227a431da0cc86f6a28/755c98e9014348e6883ae403f596856a.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4821,
+          "url": "https://media.sketchfab.com/avatars/9c98f24c91844227a431da0cc86f6a28/22181a230da444239727ab80dffbfad7.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 2391,
+          "url": "https://media.sketchfab.com/avatars/9c98f24c91844227a431da0cc86f6a28/12c0f4e3983040e0b7329ca27697f9cc.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1377,
+          "url": "https://media.sketchfab.com/avatars/9c98f24c91844227a431da0cc86f6a28/46af26eb86aa48c69dbe73c4e23b1044.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/38192ab6511b4683ac733f9da719695f"
+  },
+  "vertexCount": 2550250,
+  "viewCount": 13718,
+  "viewerUrl": "https://sketchfab.com/3d-models/ocean-wave-sim-0e5033a2469e499d875f3a75ba54ae9b",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Made in Blender using Ocean Modifier. Exported as OBJ sequence",
+  "price": null,
+  "downloadCount": 3493,
+  "editorUrl": "https://sketchfab.com/models/0e5033a2469e499d875f3a75ba54ae9b/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-20T01:16:43.720468",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

@@ -1,0 +1,439 @@
+[
+  {
+    "asset": {
+      "id": 115835583248075,
+      "name": "Armored Acaru Monster NPC | Rigged & Roblox Ready",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Professional monster NPC with a fully rigged (R15) character and integrated AI system, designed for seamless use in Roblox Studio. Built for performance and flexibility, this asset is ready to be implemented into various game genres.\n\nFeatures include player detection, territory-based behavior, automatic chase and attack mechanics, attack cooldown system, animation handling, and customizable parameters for different gameplay styles.\n\nClean, optimized, and well-structured code with no hidden scripts, ensuring safe and reliable use in production.\n\n\ud83c\udfae Ideal For :\n- enemy NPCs.\n- Horror games.\n- Boss fights & enemy encounters.\n- Survival gameplay.\n- Adventure & story-based experiences.\n\n\u2705 NOTE for Respawn : \n-- put this monster NPC in workspace > folder Monsters \n-- copy this monster NPC to Server Storage > folder MonsterTemplates\n\n\u2705 Bonus :\n- Weapon tool for right grip.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 3,
+      "createdUtc": "2026-04-01T07:30:24.108Z",
+      "updatedUtc": "2026-04-22T05:37:36.79Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 7838,
+          "vertices": 10278
+        },
+        "instanceCounts": {
+          "script": 3,
+          "meshPart": 15,
+          "animation": 27,
+          "decal": 0,
+          "audio": 0,
+          "tool": 1
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Monster",
+        "NPC"
+      ]
+    },
+    "creator": {
+      "id": 9576488033,
+      "name": "daku_okarun",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 5990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 95385761076476,
+      "name": "Horror Pur Beast Monster R15 - NPC No Scripted",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Horror Pur Beast Monster R15 \n- NPC No Scripted just model",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-06-03T03:11:50.006Z",
+      "updatedUtc": "2026-09-01T01:34:32.669Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 7634,
+          "vertices": 8787
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 15,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Monster",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 9576488033,
+      "name": "daku_okarun",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 3990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 1541828574,
+      "name": "Arkadimon Line",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2018-03-24T15:25:28.887Z",
+      "updatedUtc": "2019-01-27T17:28:35.737Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 15192,
+          "vertices": 10831
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 4,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Creature",
+        "Monster"
+      ]
+    },
+    "creator": {
+      "id": 74282984,
+      "name": "Orgonon",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 0,
+          "exponent": 0
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": true
+    }
+  },
+  {
+    "asset": {
+      "id": 134482024536253,
+      "name": "Ankylo Beastman Monster R15 - Player Chaser Script",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Monster NPC with a fully rigged (R15) character. Built for performance and flexibility, this asset is ready to be implemented into various game genres.\n\nFeatures include :\n\u2705 Player detection,\n\u2705 Territory-based behavior,\n\u2705 Automatic chase and attack mechanics,\n\u2705 Attack cooldown system,\n\u2705 Animation handling,\n\u2705 Sound Effect,\n\u2705 Return and targeting player,\n\u2705 Customizable parameters for different gameplay styles.\n\nClean, optimized, and well-structured code with no hidden scripts, ensuring safe and reliable use in production.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 2,
+      "createdUtc": "2026-07-06T07:14:07.296Z",
+      "updatedUtc": "2026-07-06T07:18:51.66Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 7982,
+          "vertices": 6906
+        },
+        "instanceCounts": {
+          "script": 2,
+          "meshPart": 15,
+          "animation": 27,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Monster",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 9576488033,
+      "name": "daku_okarun",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 4990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 78148230220698,
+      "name": "Horror Alien Evo v3 \u2013 Scripted AI NPC Monster R15",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "NPC Monster RIG R15 + AI script is guaranteed 100% safe.\n\n\ud83d\udee0 Features Scripted:\n\u2705 AI Sleep System (performance saving)\n\u2705 Territory + Return Home\n\u2705 Multi-target handling (nearest target)\n\u2705 Direct damage to players\n\u2705 Attack cooldown\n\u2705 Custom animation for Idle , Walk, and Attack.\n\u2705 Detect player with monster sound\n   \nthis NPC perfect for haunted houses, escape maps, survival horror, Tower Horror and etc.",
+      "duration": 0,
+      "hasScripts": true,
+      "scriptCount": 2,
+      "createdUtc": "2026-03-04T04:47:47.057Z",
+      "updatedUtc": "2026-03-28T10:59:12.541Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 10912,
+          "vertices": 13521
+        },
+        "instanceCounts": {
+          "script": 2,
+          "meshPart": 15,
+          "animation": 27,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "gameplay__mechanics",
+      "capabilities": {
+        "shouldSandbox": true
+      },
+      "objectTypes": [
+        "Monster",
+        "Character"
+      ]
+    },
+    "creator": {
+      "id": 9576488033,
+      "name": "daku_okarun",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 5990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  },
+  {
+    "asset": {
+      "id": 94983892178819,
+      "name": "Chimera - Rigged & Animated",
+      "typeId": 10,
+      "assetSubTypes": [],
+      "assetGenres": [
+        "All"
+      ],
+      "isEndorsed": false,
+      "description": "Four-legged three-headed chimera for fantasy RPGs and boss fights. A lion chimera with goat and dragon heads and a snake tail; every head and the tail are rigged.\n\n- One skinned MeshPart, 8,023 triangles, 24 bones\n- 6 seamless animations: idle, walk, run, eat, caught, happy\n- 6 colour variants (Normal, Shiny crystal, Golden, Rainbow, Shadow, Cosmic), SurfaceAppearance with normal + roughness maps\n- No scripts\n\nSetup:\n1. Insert the model and place it.\n2. Publish each KeyframeSequence in its Animations folder to your account (right-click > Save to Roblox) to get animation IDs.\n3. Play them from a script with AnimationController > Animator:LoadAnimation().\n4. Change colour: copy a SurfaceAppearance from the Looks folder onto the MeshPart.\n\nAlso in the 7 Mythical Creatures Pack 2 with Celestial Dragon, Frost Lich Wyrm, Wyvern, Sea Serpent, Gremlin and Stone Golem.\n\nUse in your own Roblox experiences. Do not resell or redistribute.",
+      "duration": 0,
+      "hasScripts": false,
+      "createdUtc": "2026-11-05T00:28:42.765Z",
+      "updatedUtc": "2026-11-10T20:13:05.921Z",
+      "isAssetHashApproved": true,
+      "visibilityStatus": 1,
+      "socialLinks": [],
+      "modelTechnicalDetails": {
+        "objectMeshSummary": {
+          "triangles": 8023,
+          "vertices": 10837
+        },
+        "instanceCounts": {
+          "script": 0,
+          "meshPart": 1,
+          "animation": 0,
+          "decal": 0,
+          "audio": 0,
+          "tool": 0
+        }
+      },
+      "previewAssets": {
+        "imagePreviewAssets": [],
+        "videoPreviewAssets": []
+      },
+      "categoryPath": "3d__characters",
+      "capabilities": {
+        "shouldSandbox": true
+      }
+    },
+    "creator": {
+      "id": 10783205314,
+      "name": "Apriix5",
+      "type": 1,
+      "isVerifiedCreator": true
+    },
+    "voting": {
+      "showVotes": true,
+      "upVotes": 0,
+      "downVotes": 0,
+      "canVote": false,
+      "hasVoted": false,
+      "voteCount": 0,
+      "upVotePercent": 0
+    },
+    "fiatProduct": {
+      "purchasePrice": {
+        "currencyCode": "USD",
+        "quantity": {
+          "significand": 5990000000,
+          "exponent": -9
+        }
+      },
+      "published": true,
+      "purchasable": true,
+      "isFree": false
+    }
+  }
+]

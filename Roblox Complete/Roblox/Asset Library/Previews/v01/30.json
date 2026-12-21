@@ -1,0 +1,20 @@
+{
+  "i": 30,
+  "profile": "campus",
+  "name": "Finals Week v5 stage",
+  "path": "Campus Animation/_Work/nixon_finals/blender/Finals Week - Nixon v5.blend",
+  "status": "in-use",
+  "frames": [
+    "Campus Animation/_Work/nixon_finals/retake_probes/stage-v5/0034.png",
+    "Campus Animation/_Work/nixon_finals/retake_probes/stage-v5/0078.png",
+    "Campus Animation/_Work/nixon_finals/retake_probes/stage-v5/0146.png"
+  ],
+  "camera": "NF_02v5_drone",
+  "source_sha256": "a8904b944d43756ff51450f0aaf40b9417b848ba7c3e266b3d94e0327a5c5472",
+  "preview_sha256": "2bf4d8d82853275619df5d5650a11968fd9ffcb7489b92f68d9fb8f2defaa634",
+  "frame_sha256": [
+    "64645877dbbcf099964ace4c365772cb66316ed07ec2ed841b182cd1129b2903",
+    "9b3f28825783f943527aef02254bdb2e631eeca14bb1c865c6da8f01a3e9902a",
+    "885c6c57f4918ad9ae2d79b08c9b41e903f15c4da957c8224260f995ba757b84"
+  ]
+}

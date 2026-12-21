@@ -1,0 +1,440 @@
+{
+  "root": [
+    12,
+    2.999999761581421,
+    0
+  ],
+  "accessories": [
+    {
+      "Rotation": null,
+      "AssetId": 140386239203240,
+      "Position": null,
+      "Scale": null,
+      "IsLayered": false,
+      "AccessoryType": null
+    }
+  ],
+  "colors": {
+    "RightArm": 125,
+    "Head": 125,
+    "RightLeg": 125,
+    "Torso": 125,
+    "LeftArm": 125,
+    "LeftLeg": 125
+  },
+  "rig": "R15",
+  "profile": "https://www.roblox.com/users/10149751091/profile",
+  "scales": {
+    "bodyType": 0,
+    "head": 1,
+    "height": 1,
+    "depth": 1,
+    "proportion": 0,
+    "width": 1
+  },
+  "name": "SUKUNA 10149751091",
+  "shirt": 14608526616,
+  "pants": 14919137077,
+  "joints": {
+    "LeftLowerArm": {
+      "joint": "LeftElbow",
+      "parent": "LeftUpperArm",
+      "position": [
+        10.500478744506836,
+        3.0346171855926514,
+        -0.0000021574535367108183
+      ]
+    },
+    "RightUpperArm": {
+      "joint": "RightShoulder",
+      "parent": "UpperTorso",
+      "position": [
+        13,
+        3.7629995346069336,
+        0.000001157637143478496
+      ]
+    },
+    "Head": {
+      "joint": "Neck",
+      "parent": "UpperTorso",
+      "position": [
+        12,
+        3.999999523162842,
+        -3.576260212412308e-7
+      ]
+    },
+    "RightUpperLeg": {
+      "joint": "RightHip",
+      "parent": "LowerTorso",
+      "position": [
+        12.5,
+        1.999999761581421,
+        -0.00001804797284421511
+      ]
+    },
+    "RightHand": {
+      "joint": "RightWrist",
+      "parent": "RightLowerArm",
+      "position": [
+        13.5,
+        2.2749991416931152,
+        0.000002405037776043173
+      ]
+    },
+    "LowerTorso": {
+      "joint": "Root",
+      "parent": "HumanoidRootPart",
+      "position": [
+        12,
+        1.9999998807907104,
+        3.576260496629402e-7
+      ]
+    },
+    "UpperTorso": {
+      "joint": "Waist",
+      "parent": "LowerTorso",
+      "position": [
+        12,
+        2.3999969959259033,
+        2.145766586636455e-7
+      ]
+    },
+    "LeftUpperArm": {
+      "joint": "LeftShoulder",
+      "parent": "UpperTorso",
+      "position": [
+        11,
+        3.763000011444092,
+        -0.0000017033745507433196
+      ]
+    },
+    "RightLowerArm": {
+      "joint": "RightElbow",
+      "parent": "RightUpperArm",
+      "position": [
+        13.5,
+        3.0345075130462646,
+        0.000002133417638106039
+      ]
+    },
+    "LeftHand": {
+      "joint": "LeftWrist",
+      "parent": "LeftLowerArm",
+      "position": [
+        10.50047779083252,
+        2.2750000953674316,
+        -0.0000018857947452488588
+      ]
+    },
+    "RightFoot": {
+      "joint": "RightAnkle",
+      "parent": "RightLowerLeg",
+      "position": [
+        12.5,
+        0.25193947553634644,
+        0.00007814582204446197
+      ]
+    },
+    "LeftFoot": {
+      "joint": "LeftAnkle",
+      "parent": "LeftLowerLeg",
+      "position": [
+        11.5,
+        0.2519397735595703,
+        -0.000002050799139396986
+      ]
+    },
+    "RightLowerLeg": {
+      "joint": "RightKnee",
+      "parent": "RightUpperLeg",
+      "position": [
+        12.5,
+        1.178270936012268,
+        0.000027099173166789114
+      ]
+    },
+    "LeftUpperLeg": {
+      "joint": "LeftHip",
+      "parent": "LowerTorso",
+      "position": [
+        11.5,
+        2,
+        -3.576268170490948e-7
+      ]
+    },
+    "LeftLowerLeg": {
+      "joint": "LeftKnee",
+      "parent": "LeftUpperLeg",
+      "position": [
+        11.5,
+        1.1781154870986938,
+        -3.2886813983168395e-7
+      ]
+    }
+  },
+  "attachments": {
+    "Accessory (Meshes/sukwina ultimate head VECTOR neww)": {
+      "parent": "Head",
+      "attachment": "HairAttachment",
+      "layered": false
+    }
+  },
+  "parts": {
+    "Accessory (Meshes/sukwina ultimate head VECTOR neww)": {
+      "transparency": 0,
+      "position": [
+        11.99880313873291,
+        4.7975616455078125,
+        0.15072189271450043
+      ],
+      "color": "a3a2a5",
+      "texture": "rbxassetid://84724548017998",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=130451685103466",
+      "size": [
+        1.7925599813461304,
+        2.0955698490142822,
+        1.9065210819244385
+      ]
+    },
+    "LeftLowerArm": {
+      "transparency": 0,
+      "position": [
+        10.5,
+        2.7759289741516113,
+        -0.000002065624585156911
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071005",
+      "size": [
+        1,
+        1.0518989562988281,
+        1
+      ]
+    },
+    "RightUpperArm": {
+      "transparency": 0,
+      "position": [
+        13.500000953674316,
+        3.3686726093292236,
+        0.00000192450556824042
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071041",
+      "size": [
+        1,
+        1.1686992645263672,
+        1
+      ]
+    },
+    "Head": {
+      "transparency": 0,
+      "position": [
+        12,
+        4.585999488830566,
+        -5.671948883900768e-7
+      ],
+      "color": "e8b995",
+      "texture": "https://assetdelivery.roblox.com/v1/asset/?id=111092388570647",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=123480233606534",
+      "size": [
+        1.196195125579834,
+        1.2029438018798828,
+        1.1979091167449951
+      ]
+    },
+    "RightUpperLeg": {
+      "transparency": 0,
+      "position": [
+        12.5,
+        1.5792174339294434,
+        0.00004883257133769803
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071119",
+      "size": [
+        1,
+        1.2166004180908203,
+        0.9998989105224609
+      ]
+    },
+    "RightHand": {
+      "transparency": 0,
+      "position": [
+        13.5,
+        2.149953842163086,
+        0.0000023901520762592554
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430070997",
+      "size": [
+        1,
+        0.30010032653808594,
+        1
+      ]
+    },
+    "LowerTorso": {
+      "transparency": 0,
+      "position": [
+        12,
+        2.199972152709961,
+        2.861109180685162e-7
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071109",
+      "size": [
+        2,
+        0.4001007080078125,
+        1
+      ]
+    },
+    "UpperTorso": {
+      "transparency": 0,
+      "position": [
+        12,
+        3.1999826431274414,
+        -1.907282864976878e-7
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071038",
+      "size": [
+        2,
+        1.6000003814697266,
+        1
+      ]
+    },
+    "LeftUpperArm": {
+      "transparency": 0,
+      "position": [
+        10.5,
+        3.36867356300354,
+        -0.000002367013394177775
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071044",
+      "size": [
+        1,
+        1.1686992645263672,
+        1
+      ]
+    },
+    "RightLowerArm": {
+      "transparency": 0,
+      "position": [
+        13.5,
+        2.775928020477295,
+        0.000002225892330898205
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071013",
+      "size": [
+        1,
+        1.0518989562988281,
+        1
+      ]
+    },
+    "LeftHand": {
+      "transparency": 0,
+      "position": [
+        10.499999046325684,
+        2.1499547958374023,
+        -0.000001901365067169536
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430070991",
+      "size": [
+        1,
+        0.30010032653808594,
+        1
+      ]
+    },
+    "RightFoot": {
+      "transparency": 0,
+      "position": [
+        12.5,
+        0.14999991655349731,
+        0.000001734488137117296
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071082",
+      "size": [
+        1,
+        0.2999992370605469,
+        1
+      ]
+    },
+    "LeftFoot": {
+      "transparency": 0,
+      "position": [
+        11.5,
+        0.15000009536743164,
+        -2.920649819770915e-7
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071039",
+      "size": [
+        1,
+        0.2999992370605469,
+        1
+      ]
+    },
+    "RightLowerLeg": {
+      "transparency": 0,
+      "position": [
+        12.5,
+        0.7990966439247131,
+        0.000001681168214417994
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071105",
+      "size": [
+        1,
+        1.1930999755859375,
+        1
+      ]
+    },
+    "LeftUpperLeg": {
+      "transparency": 0,
+      "position": [
+        11.5,
+        1.5792179107666016,
+        -4.3231437985014054e-8
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071065",
+      "size": [
+        1,
+        1.2166004180908203,
+        0.9998989105224609
+      ]
+    },
+    "LeftLowerLeg": {
+      "transparency": 0,
+      "position": [
+        11.5,
+        0.7990970015525818,
+        -3.246069013584929e-8
+      ],
+      "color": "e8b995",
+      "texture": "",
+      "mesh": "https://assetdelivery.roblox.com/v1/asset/?id=7430071049",
+      "size": [
+        1,
+        1.1930999755859375,
+        1
+      ]
+    }
+  }
+}

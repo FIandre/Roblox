@@ -1,0 +1,281 @@
+[
+  {
+    "path": "Workspace.StaticChecks.Item1.Reed",
+    "clothing": [
+      "Shirt",
+      "Pants"
+    ],
+    "joints": [],
+    "humanoids": [
+      {
+        "path": "Workspace.StaticChecks.Item1.Reed.Reed.flas.Morph[13.03.12]",
+        "directParts": [
+          "Head",
+          "Left Arm",
+          "Left Leg",
+          "MorphBase",
+          "Right Arm",
+          "Right Leg",
+          "Torso"
+        ],
+        "rig": "R6"
+      },
+      {
+        "path": "Workspace.StaticChecks.Item1.Reed.Reed.Template.Humanoid",
+        "directParts": [
+          "Button",
+          "Head",
+          "Smooth Block Model"
+        ],
+        "rig": "R6"
+      }
+    ],
+    "name": "Reed",
+    "constraints": [
+      "Snap Neck",
+      "Snap Neck",
+      "Snap Neck"
+    ],
+    "disabledScripts": 21,
+    "tools": [],
+    "enabledScripts": 0,
+    "anchoredParts": 22,
+    "basePartCount": 22,
+    "id": "4968472648"
+  },
+  {
+    "path": "Workspace.StaticChecks.Item2.X-Men Beast Action Figure",
+    "clothing": [],
+    "joints": [],
+    "humanoids": [],
+    "name": "X-Men Beast Action Figure",
+    "constraints": [],
+    "disabledScripts": 2,
+    "tools": [
+      "Beast Action Figure"
+    ],
+    "enabledScripts": 0,
+    "anchoredParts": 0,
+    "basePartCount": 19,
+    "id": "204539813"
+  },
+  {
+    "path": "Workspace.StaticChecks.Item3.namorig 2",
+    "clothing": [
+      "Pants",
+      "Shirt"
+    ],
+    "joints": [],
+    "humanoids": [
+      {
+        "path": "Workspace.StaticChecks.Item3.namorig 2.namor?.Suit.Humanoid",
+        "directParts": [
+          "Left Arm",
+          "Left Leg",
+          "Right Arm",
+          "Right Leg",
+          "Torso"
+        ],
+        "rig": "R6"
+      },
+      {
+        "path": "Workspace.StaticChecks.Item3.namorig 2.namor?.Hat Remover.Morph",
+        "directParts": [
+          "Head"
+        ],
+        "rig": "R6"
+      }
+    ],
+    "name": "namorig 2",
+    "constraints": [],
+    "disabledScripts": 31,
+    "tools": [],
+    "enabledScripts": 0,
+    "anchoredParts": 20,
+    "basePartCount": 20,
+    "id": "5010795072"
+  },
+  {
+    "path": "Workspace.StaticChecks.Item4.Antman | Avengers Endgame",
+    "clothing": [
+      "Shirt",
+      "Pants"
+    ],
+    "joints": [
+      {
+        "target": "Torso",
+        "enabled": true,
+        "name": "RootJoint",
+        "source": "HumanoidRootPart"
+      },
+      {
+        "target": "Head",
+        "enabled": true,
+        "name": "Neck",
+        "source": "Torso"
+      }
+    ],
+    "humanoids": [
+      {
+        "path": "Workspace.StaticChecks.Item4.Antman | Avengers Endgame.Antman | Avengers Endgame. .Humanoid",
+        "directParts": [
+          "Antman Helmet",
+          "Head",
+          "HumanoidRootPart",
+          "Left Arm",
+          "Left Leg",
+          "Right Arm",
+          "Right Leg",
+          "Torso"
+        ],
+        "rig": "R6"
+      }
+    ],
+    "name": "Antman | Avengers Endgame",
+    "constraints": [],
+    "disabledScripts": 0,
+    "tools": [],
+    "enabledScripts": 0,
+    "anchoredParts": 8,
+    "basePartCount": 8,
+    "id": "3024385221"
+  },
+  {
+    "path": "Workspace.StaticChecks.Item5.The Winter Soldier",
+    "clothing": [
+      "Pants",
+      "Shirt"
+    ],
+    "joints": [
+      {
+        "target": "LeftLowerArm",
+        "enabled": true,
+        "name": "LeftElbow",
+        "source": "LeftUpperArm"
+      },
+      {
+        "target": "LeftUpperArm",
+        "enabled": true,
+        "name": "LeftShoulder",
+        "source": "UpperTorso"
+      },
+      {
+        "target": "RightHand",
+        "enabled": true,
+        "name": "RightWrist",
+        "source": "RightLowerArm"
+      },
+      {
+        "target": "RightLowerArm",
+        "enabled": true,
+        "name": "RightElbow",
+        "source": "RightUpperArm"
+      },
+      {
+        "target": "RightUpperArm",
+        "enabled": true,
+        "name": "RightShoulder",
+        "source": "UpperTorso"
+      },
+      {
+        "target": "UpperTorso",
+        "enabled": true,
+        "name": "Waist",
+        "source": "LowerTorso"
+      },
+      {
+        "target": "LeftFoot",
+        "enabled": true,
+        "name": "LeftAnkle",
+        "source": "LeftLowerLeg"
+      },
+      {
+        "target": "LeftLowerLeg",
+        "enabled": true,
+        "name": "LeftKnee",
+        "source": "LeftUpperLeg"
+      },
+      {
+        "target": "LeftUpperLeg",
+        "enabled": true,
+        "name": "LeftHip",
+        "source": "LowerTorso"
+      },
+      {
+        "target": "RightFoot",
+        "enabled": true,
+        "name": "RightAnkle",
+        "source": "RightLowerLeg"
+      },
+      {
+        "target": "RightLowerLeg",
+        "enabled": true,
+        "name": "RightKnee",
+        "source": "RightUpperLeg"
+      },
+      {
+        "target": "RightUpperLeg",
+        "enabled": true,
+        "name": "RightHip",
+        "source": "LowerTorso"
+      },
+      {
+        "target": "LowerTorso",
+        "enabled": true,
+        "name": "Root",
+        "source": "HumanoidRootPart"
+      },
+      {
+        "target": "Head",
+        "enabled": true,
+        "name": "Neck",
+        "source": "UpperTorso"
+      },
+      {
+        "target": "LeftHand",
+        "enabled": true,
+        "name": "LeftWrist",
+        "source": "LeftLowerArm"
+      }
+    ],
+    "humanoids": [
+      {
+        "path": "Workspace.StaticChecks.Item5.The Winter Soldier.The Winter Soldier.Humanoid",
+        "directParts": [
+          "Head",
+          "HumanoidRootPart",
+          "LeftFoot",
+          "LeftHand",
+          "LeftLowerArm",
+          "LeftLowerLeg",
+          "LeftUpperArm",
+          "LeftUpperLeg",
+          "LowerTorso",
+          "RightFoot",
+          "RightHand",
+          "RightLowerArm",
+          "RightLowerLeg",
+          "RightUpperArm",
+          "RightUpperLeg",
+          "UpperTorso"
+        ],
+        "rig": "R15"
+      }
+    ],
+    "name": "The Winter Soldier",
+    "constraints": [
+      "RigidConstraint AccessoryRigidConstraint",
+      "RigidConstraint AccessoryRigidConstraint",
+      "RigidConstraint AccessoryRigidConstraint",
+      "RigidConstraint AccessoryRigidConstraint",
+      "RigidConstraint AccessoryRigidConstraint",
+      "RigidConstraint AccessoryRigidConstraint"
+    ],
+    "disabledScripts": 0,
+    "tools": [],
+    "enabledScripts": 0,
+    "anchoredParts": 1,
+    "basePartCount": 22,
+    "id": "98118596919181"
+  }
+]

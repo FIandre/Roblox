@@ -1,0 +1,152 @@
+{
+  "profile": "https://www.roblox.com/users/7600721691/profile",
+  "blender": "4.2.3 LTS",
+  "blend_sha256": "0f8bec9043cc7fec87c972be8f26faf086bbe32437709262671b651bfb715d4f",
+  "meshes": {
+    "Gojo76007216911": {
+      "name": "Head",
+      "parent": "UpperTorso",
+      "max_vertex_error": 4.172325134277344e-07,
+      "triangles": 1802,
+      "vertices": 1161,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 5406
+    },
+    "Gojo760072169110": {
+      "name": "RightLowerArm",
+      "parent": "RightUpperArm",
+      "max_vertex_error": 2.123415470123291e-07,
+      "triangles": 111,
+      "vertices": 170,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 333
+    },
+    "Gojo760072169111": {
+      "name": "LeftLowerArm",
+      "parent": "LeftUpperArm",
+      "max_vertex_error": 2.123415470123291e-07,
+      "triangles": 128,
+      "vertices": 187,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 384
+    },
+    "Gojo760072169112": {
+      "name": "RightHand",
+      "parent": "RightLowerArm",
+      "max_vertex_error": 1.8440186977386475e-07,
+      "triangles": 112,
+      "vertices": 193,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 336
+    },
+    "Gojo760072169113": {
+      "name": "LeftHand",
+      "parent": "LeftLowerArm",
+      "max_vertex_error": 1.8300488591194153e-07,
+      "triangles": 112,
+      "vertices": 193,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 336
+    },
+    "Gojo76007216912": {
+      "name": "RightUpperLeg",
+      "parent": "LowerTorso",
+      "max_vertex_error": 1.7943374184954607e-07,
+      "triangles": 344,
+      "vertices": 374,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 1032
+    },
+    "Gojo76007216913": {
+      "name": "LowerTorso",
+      "parent": "Avatar | GOJO",
+      "max_vertex_error": 1.7881393432617188e-07,
+      "triangles": 102,
+      "vertices": 160,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 306
+    },
+    "Gojo76007216914": {
+      "name": "RightLowerLeg",
+      "parent": "RightUpperLeg",
+      "max_vertex_error": 1.1944189326376765e-07,
+      "triangles": 332,
+      "vertices": 503,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 996
+    },
+    "Gojo76007216915": {
+      "name": "RightFoot",
+      "parent": "RightLowerLeg",
+      "max_vertex_error": 7.487740830422111e-08,
+      "triangles": 112,
+      "vertices": 169,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 336
+    },
+    "Gojo76007216916": {
+      "name": "LeftUpperLeg",
+      "parent": "LowerTorso",
+      "max_vertex_error": 1.7943374184954607e-07,
+      "triangles": 344,
+      "vertices": 371,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 1032
+    },
+    "Gojo76007216917": {
+      "name": "UpperTorso",
+      "parent": "LowerTorso",
+      "max_vertex_error": 3.2782554626464844e-07,
+      "triangles": 109,
+      "vertices": 126,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 327
+    },
+    "Gojo76007216918": {
+      "name": "LeftLowerLeg",
+      "parent": "LeftUpperLeg",
+      "max_vertex_error": 1.2013700229374393e-07,
+      "triangles": 332,
+      "vertices": 501,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 996
+    },
+    "Gojo76007216919": {
+      "name": "LeftFoot",
+      "parent": "LeftLowerLeg",
+      "max_vertex_error": 5.424106890867386e-08,
+      "triangles": 112,
+      "vertices": 174,
+      "material": "GOJO | Outfit and skin",
+      "UV corners": 336
+    },
+    "Handle1": {
+      "name": "Gojo | hair and face",
+      "parent": "Head",
+      "max_vertex_error": 4.805480091749757e-07,
+      "triangles": 3988,
+      "vertices": 3915,
+      "material": "GOJO | Gojo | hair and face",
+      "UV corners": 11964
+    },
+    "Handle2": {
+      "name": "Gojo Haori",
+      "parent": "UpperTorso",
+      "max_vertex_error": 3.8743019104003906e-07,
+      "triangles": 3926,
+      "vertices": 2848,
+      "material": "GOJO | Gojo Haori",
+      "UV corners": 11778
+    }
+  },
+  "packed_originals": {
+    "Gojo76007216911_diff.png": "e3cadaeb1e017d970d14315d22a6e15ad3cb9476cc76c216ee2b27cb4c6e4214",
+    "Handle1_diff.png": "360e9276c4dbd773014fec04ab44fd32ef0367275d2c54a067265cc39b68f20b",
+    "Handle2_diff.png": "a84e5e87395834602f50277eb6304750385038ea1b8bbabf2afe491f9dfe25ef",
+    "Handle2_emap.png": "045dfca7039058c8919859af53ec50975c9ec8d4e0aae62f90b20a75bdab9b59",
+    "Handle2_nmap.png": "9791b10f50f8c43a834a0393c2d4f15f7bccee74348d7a0f29019e44bbf5d0a4",
+    "Handle2_spec.png": "b0c63915bb2d40dfedd3f33dcdfcec594f5a226b6afd6b647cfa8aea3f5dddb7"
+  },
+  "max_error": 4.805480091749757e-07,
+  "UV corners checked against Studio OBJ": 35898
+}

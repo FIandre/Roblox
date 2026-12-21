@@ -1,0 +1,519 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-15 01:37:33)
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Meguna.blend"
+Fra:1 Mem:12.93M (Peak 12.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:12.93M (Peak 12.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:17.14M (Peak 19.25M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Initializing
+Fra:1 Mem:17.10M (Peak 19.25M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Waiting for render to start
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Scene
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Shaders
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Procedurals
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Background
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Camera
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Objects
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Particle Systems
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Meshes
+Fra:1 Mem:18.82M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.01M, Peak:2.01M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.61M, Peak:2.61M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.61M, Peak:2.61M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.93M, Peak:2.93M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:3.28M, Peak:3.60M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:3.28M, Peak:3.60M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:3.28M, Peak:3.60M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Objects Flags
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Images
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Camera Volume
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Lights
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Integrator
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Film
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.44M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Updating Baking
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.03 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:20.59M (Peak 23.11M) | Time:00:00.03 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:20.59M (Peak 23.11M) | Time:00:00.03 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Sample 0/5
+Fra:1 Mem:61.42M (Peak 61.42M) | Time:00:00.25 | Remaining:00:00.88 | Mem:45.31M, Peak:45.31M | Sukuna in Megumi’s body, ViewLayer | Sample 1/5
+Fra:1 Mem:78.59M (Peak 104.34M) | Time:00:03.93 | Mem:45.31M, Peak:45.31M | Sukuna in Megumi’s body, ViewLayer | Sample 5/5
+Fra:1 Mem:78.59M (Peak 104.34M) | Time:00:03.93 | Mem:45.31M, Peak:45.31M | Sukuna in Megumi’s body, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Review\Current.png'
+Time: 00:04.03 (Saving: 00:00.09)
+
+Fra:1 Mem:15.29M (Peak 15.29M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:15.29M (Peak 15.29M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:17.14M (Peak 19.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Initializing
+Fra:1 Mem:17.10M (Peak 19.26M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Sukuna in Megumi’s body, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Waiting for render to start
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Scene
+Fra:1 Mem:18.57M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Shaders
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Procedurals
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Background
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Camera
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Objects
+Fra:1 Mem:18.65M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Particle Systems
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:18.66M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Meshes
+Fra:1 Mem:18.82M (Peak 23.11M) | Time:00:00.03 | Mem:2.00M, Peak:2.00M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.01M, Peak:2.01M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.61M, Peak:2.61M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.61M, Peak:2.61M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:2.93M, Peak:2.93M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:3.28M, Peak:3.60M | Sukuna in Megumi’s body, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:19.42M (Peak 23.11M) | Time:00:00.03 | Mem:3.28M, Peak:3.60M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:3.28M, Peak:3.60M | Sukuna in Megumi’s body, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Objects Flags
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Images
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Camera Volume
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.44M, Peak:4.44M | Sukuna in Megumi’s body, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Lights
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Integrator
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.52M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Film
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.44M, Peak:4.52M | Sukuna in Megumi’s body, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Updating Baking
+Fra:1 Mem:20.58M (Peak 23.11M) | Time:00:00.04 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:20.59M (Peak 23.11M) | Time:00:00.04 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:20.59M (Peak 23.11M) | Time:00:00.04 | Mem:4.53M, Peak:4.53M | Sukuna in Megumi’s body, ViewLayer | Sample 0/5
+Fra:1 Mem:41.78M (Peak 41.78M) | Time:00:00.21 | Remaining:00:00.69 | Mem:25.67M, Peak:25.67M | Sukuna in Megumi’s body, ViewLayer | Sample 1/5
+Fra:1 Mem:50.69M (Peak 64.04M) | Time:00:02.32 | Mem:25.67M, Peak:25.67M | Sukuna in Megumi’s body, ViewLayer | Sample 5/5
+Fra:1 Mem:50.69M (Peak 64.04M) | Time:00:02.32 | Mem:25.67M, Peak:25.67M | Sukuna in Megumi’s body, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Checks\Work\Current 3q.png'
+Time: 00:02.36 (Saving: 00:00.04)
+
+REVIEWED Current
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Meguna.blend"
+Fra:1 Mem:19.27M (Peak 19.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:19.27M (Peak 19.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Right Leg
+Fra:1 Mem:19.28M (Peak 19.28M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:21.47M (Peak 23.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Initializing
+Fra:1 Mem:21.43M (Peak 23.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Updating Images | Loading 15543957823.png
+Fra:1 Mem:21.43M (Peak 23.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Waiting for render to start
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Scene
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Shaders
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Procedurals
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Background
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Camera
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Objects
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Particle Systems
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Meshes
+Fra:1 Mem:27.10M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:6.61M, Peak:6.61M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:6.61M, Peak:6.61M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:6.93M, Peak:6.93M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:7.28M, Peak:7.60M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:7.28M, Peak:7.60M | Meguna | Original HD, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:7.28M, Peak:7.60M | Meguna | Original HD, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Objects Flags
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Images
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Camera Volume
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Lights
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.02 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Integrator
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Film
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.44M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Updating Baking
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.02 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Sample 0/5
+Fra:1 Mem:69.70M (Peak 69.70M) | Time:00:00.32 | Remaining:00:01.17 | Mem:49.31M, Peak:49.31M | Meguna | Original HD, ViewLayer | Sample 1/5
+Fra:1 Mem:86.87M (Peak 112.62M) | Time:00:03.91 | Mem:49.31M, Peak:49.31M | Meguna | Original HD, ViewLayer | Sample 5/5
+Fra:1 Mem:86.87M (Peak 112.62M) | Time:00:03.91 | Mem:49.31M, Peak:49.31M | Meguna | Original HD, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Review\Original HD.png'
+Time: 00:04.00 (Saving: 00:00.08)
+
+Fra:1 Mem:19.62M (Peak 19.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:19.62M (Peak 19.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Torso
+Fra:1 Mem:19.62M (Peak 19.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Adaptation wheel
+Fra:1 Mem:19.63M (Peak 19.63M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Hair
+Fra:1 Mem:19.64M (Peak 19.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Right Leg
+Fra:1 Mem:19.68M (Peak 19.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:21.47M (Peak 23.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Initializing
+Fra:1 Mem:21.43M (Peak 23.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Updating Images | Loading 15543957823.png
+Fra:1 Mem:21.43M (Peak 23.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Original HD, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Waiting for render to start
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Scene
+Fra:1 Mem:26.85M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Shaders
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Procedurals
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Background
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Camera
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Objects
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.00M, Peak:6.00M | Meguna | Original HD, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Particle Systems
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:26.94M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Meshes
+Fra:1 Mem:27.10M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.02 | Mem:6.01M, Peak:6.01M | Meguna | Original HD, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.03 | Mem:6.61M, Peak:6.61M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.03 | Mem:6.61M, Peak:6.61M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.03 | Mem:6.93M, Peak:6.93M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.03 | Mem:7.28M, Peak:7.60M | Meguna | Original HD, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:27.70M (Peak 31.45M) | Time:00:00.03 | Mem:7.28M, Peak:7.60M | Meguna | Original HD, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:7.28M, Peak:7.60M | Meguna | Original HD, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Objects Flags
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Images
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Camera Volume
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.44M, Peak:8.44M | Meguna | Original HD, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Lights
+Fra:1 Mem:28.86M (Peak 31.45M) | Time:00:00.03 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Integrator
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.52M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Film
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.44M, Peak:8.52M | Meguna | Original HD, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Updating Baking
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:28.87M (Peak 31.45M) | Time:00:00.03 | Mem:8.53M, Peak:8.53M | Meguna | Original HD, ViewLayer | Sample 0/5
+Fra:1 Mem:50.07M (Peak 50.07M) | Time:00:00.18 | Remaining:00:00.60 | Mem:29.67M, Peak:29.67M | Meguna | Original HD, ViewLayer | Sample 1/5
+Fra:1 Mem:58.97M (Peak 72.32M) | Time:00:02.22 | Mem:29.67M, Peak:29.67M | Meguna | Original HD, ViewLayer | Sample 5/5
+Fra:1 Mem:58.97M (Peak 72.32M) | Time:00:02.22 | Mem:29.67M, Peak:29.67M | Meguna | Original HD, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Checks\Work\Original HD 3q.png'
+Time: 00:02.28 (Saving: 00:00.05)
+
+Info: Saved "Meguna - Original HD.blend"
+REVIEWED Original HD
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Meguna.blend"
+Fra:1 Mem:15.80M (Peak 15.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:15.80M (Peak 15.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:18.00M (Peak 20.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Initializing
+Fra:1 Mem:17.96M (Peak 20.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Updating Images | Loading 18629735636.png
+Fra:1 Mem:17.96M (Peak 20.22M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Scene
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Shaders
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Procedurals
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Background
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Camera
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Objects
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Particle Systems
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Meshes
+Fra:1 Mem:20.29M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.27M, Peak:3.27M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.27M, Peak:3.27M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.59M, Peak:3.59M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Objects Flags
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Images
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Camera Volume
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Lights
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Integrator
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Film
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Updating Baking
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Sample 0/5
+Fra:1 Mem:62.89M (Peak 62.89M) | Time:00:00.32 | Remaining:00:01.13 | Mem:45.97M, Peak:45.97M | Meguna | Blue smirk, ViewLayer | Sample 1/5
+Fra:1 Mem:80.06M (Peak 105.81M) | Time:00:04.21 | Mem:45.97M, Peak:45.97M | Meguna | Blue smirk, ViewLayer | Sample 5/5
+Fra:1 Mem:80.06M (Peak 105.81M) | Time:00:04.21 | Mem:45.97M, Peak:45.97M | Meguna | Blue smirk, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Review\Blue smirk.png'
+Time: 00:04.30 (Saving: 00:00.08)
+
+Fra:1 Mem:16.15M (Peak 16.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:16.15M (Peak 16.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Synchronizing object | Meguna | Head
+Fra:1 Mem:16.16M (Peak 16.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Synchronizing object | Meguna | Adaptation wheel
+Fra:1 Mem:16.28M (Peak 16.28M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:18.00M (Peak 19.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Initializing
+Fra:1 Mem:17.96M (Peak 19.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Updating Images | Loading 18629735636.png
+Fra:1 Mem:17.96M (Peak 19.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Blue smirk, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Scene
+Fra:1 Mem:20.04M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Shaders
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Procedurals
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Background
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Camera
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Objects
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.66M, Peak:2.66M | Meguna | Blue smirk, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Particle Systems
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:20.13M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Meshes
+Fra:1 Mem:20.29M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:2.67M, Peak:2.67M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.27M, Peak:3.27M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.27M, Peak:3.27M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.59M, Peak:3.59M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Blue smirk, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:20.89M (Peak 24.64M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Blue smirk, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Objects Flags
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Images
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Camera Volume
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Blue smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Lights
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Integrator
+Fra:1 Mem:22.05M (Peak 24.64M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Film
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.10M, Peak:5.18M | Meguna | Blue smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Updating Baking
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:22.06M (Peak 24.64M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Blue smirk, ViewLayer | Sample 0/5
+Fra:1 Mem:43.26M (Peak 43.26M) | Time:00:00.19 | Remaining:00:00.61 | Mem:26.33M, Peak:26.33M | Meguna | Blue smirk, ViewLayer | Sample 1/5
+Fra:1 Mem:52.16M (Peak 65.51M) | Time:00:02.19 | Mem:26.33M, Peak:26.33M | Meguna | Blue smirk, ViewLayer | Sample 5/5
+Fra:1 Mem:52.16M (Peak 65.51M) | Time:00:02.19 | Mem:26.33M, Peak:26.33M | Meguna | Blue smirk, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Checks\Work\Blue smirk 3q.png'
+Time: 00:02.24 (Saving: 00:00.04)
+
+Info: Saved "Meguna - Blue smirk.blend"
+REVIEWED Blue smirk
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Meguna.blend"
+Fra:1 Mem:15.83M (Peak 15.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:15.83M (Peak 15.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Head
+Fra:1 Mem:15.83M (Peak 15.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Torso
+Fra:1 Mem:15.87M (Peak 15.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Adaptation wheel
+Fra:1 Mem:16.15M (Peak 16.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Hair
+Fra:1 Mem:16.20M (Peak 16.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Right Leg
+Fra:1 Mem:16.56M (Peak 16.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Left Leg
+Fra:1 Mem:16.67M (Peak 16.67M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:16.68M (Peak 16.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Right Arm
+Fra:1 Mem:18.03M (Peak 20.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Initializing
+Fra:1 Mem:17.99M (Peak 20.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Updating Images | Loading 118145260045296.png
+Fra:1 Mem:17.99M (Peak 20.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Scene
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Shaders
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Procedurals
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Background
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Camera
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Objects
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Particle Systems
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.02 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Meshes
+Fra:1 Mem:20.32M (Peak 24.67M) | Time:00:00.02 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.02 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.02 | Mem:3.27M, Peak:3.27M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.02 | Mem:3.27M, Peak:3.27M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.02 | Mem:3.59M, Peak:3.59M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Red smirk, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:3.94M, Peak:4.26M | Meguna | Red smirk, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Objects Flags
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Images
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Camera Volume
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Lights
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Integrator
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.03 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Film
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.03 | Mem:5.10M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Updating Baking
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.03 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Sample 0/5
+Fra:1 Mem:62.92M (Peak 62.92M) | Time:00:00.29 | Remaining:00:01.05 | Mem:45.97M, Peak:45.97M | Meguna | Red smirk, ViewLayer | Sample 1/5
+Fra:1 Mem:80.09M (Peak 105.84M) | Time:00:04.39 | Mem:45.97M, Peak:45.97M | Meguna | Red smirk, ViewLayer | Sample 5/5
+Fra:1 Mem:80.09M (Peak 105.84M) | Time:00:04.39 | Mem:45.97M, Peak:45.97M | Meguna | Red smirk, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Review\Red smirk.png'
+Time: 00:04.57 (Saving: 00:00.17)
+
+Fra:1 Mem:16.18M (Peak 16.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:16.18M (Peak 16.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Head
+Fra:1 Mem:16.19M (Peak 16.19M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:16.75M (Peak 16.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Right Arm
+Fra:1 Mem:16.80M (Peak 16.80M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Left Leg
+Fra:1 Mem:16.83M (Peak 16.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Torso
+Fra:1 Mem:16.98M (Peak 16.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Adaptation wheel
+Fra:1 Mem:16.91M (Peak 16.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Synchronizing object | Meguna | Right Leg
+Fra:1 Mem:18.03M (Peak 19.93M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Initializing
+Fra:1 Mem:17.99M (Peak 19.93M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Updating Images | Loading 118145260045296.png
+Fra:1 Mem:17.99M (Peak 19.93M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red smirk, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Scene
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Shaders
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Procedurals
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Background
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Camera
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Objects
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.66M, Peak:2.66M | Meguna | Red smirk, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Particle Systems
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.06 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Meshes
+Fra:1 Mem:20.32M (Peak 24.67M) | Time:00:00.06 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.06 | Mem:2.67M, Peak:2.67M | Meguna | Red smirk, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.06 | Mem:3.27M, Peak:3.27M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.06 | Mem:3.27M, Peak:3.27M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.06 | Mem:3.59M, Peak:3.59M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.07 | Mem:3.94M, Peak:4.26M | Meguna | Red smirk, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.07 | Mem:3.94M, Peak:4.26M | Meguna | Red smirk, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:3.94M, Peak:4.26M | Meguna | Red smirk, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Objects Flags
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Images
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Camera Volume
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.10M, Peak:5.10M | Meguna | Red smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Lights
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Integrator
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.07 | Mem:5.18M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Film
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.07 | Mem:5.10M, Peak:5.18M | Meguna | Red smirk, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.07 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Updating Baking
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.07 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.07 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.07 | Mem:5.19M, Peak:5.19M | Meguna | Red smirk, ViewLayer | Sample 0/5
+Fra:1 Mem:43.29M (Peak 43.29M) | Time:00:00.24 | Remaining:00:00.69 | Mem:26.33M, Peak:26.33M | Meguna | Red smirk, ViewLayer | Sample 1/5
+Fra:1 Mem:52.19M (Peak 65.54M) | Time:00:02.67 | Mem:26.33M, Peak:26.33M | Meguna | Red smirk, ViewLayer | Sample 5/5
+Fra:1 Mem:52.19M (Peak 65.54M) | Time:00:02.67 | Mem:26.33M, Peak:26.33M | Meguna | Red smirk, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Checks\Work\Red smirk 3q.png'
+Time: 00:02.80 (Saving: 00:00.12)
+
+Info: Saved "Meguna - Red smirk.blend"
+REVIEWED Red smirk
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Meguna.blend"
+Fra:1 Mem:15.83M (Peak 15.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:15.83M (Peak 15.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Head
+Fra:1 Mem:15.83M (Peak 15.83M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Torso
+Fra:1 Mem:15.91M (Peak 15.91M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:16.13M (Peak 16.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Adaptation wheel
+Fra:1 Mem:16.14M (Peak 16.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Hair
+Fra:1 Mem:16.17M (Peak 16.17M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Left Leg
+Fra:1 Mem:16.20M (Peak 16.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Right Arm
+Fra:1 Mem:18.03M (Peak 20.08M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Initializing
+Fra:1 Mem:17.99M (Peak 20.08M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Updating Images | Loading 89095470452180.png
+Fra:1 Mem:18.65M (Peak 20.08M) | Time:00:00.05 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.09 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.09 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.09 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Scene
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.09 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Shaders
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Procedurals
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Background
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Camera
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Objects
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Particle Systems
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.10 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Meshes
+Fra:1 Mem:20.32M (Peak 24.67M) | Time:00:00.10 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.10 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.10 | Mem:3.27M, Peak:3.27M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.10 | Mem:3.27M, Peak:3.27M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.10 | Mem:3.59M, Peak:3.59M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.11 | Mem:3.94M, Peak:4.26M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.11 | Mem:3.94M, Peak:4.26M | Meguna | Red glare, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:3.94M, Peak:4.26M | Meguna | Red glare, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Objects Flags
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Images
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Camera Volume
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Lights
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Integrator
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.11 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Film
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.11 | Mem:5.10M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.11 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Updating Baking
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.11 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.11 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.11 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Sample 0/5
+Fra:1 Mem:62.92M (Peak 62.92M) | Time:00:00.53 | Remaining:00:01.66 | Mem:45.97M, Peak:45.97M | Meguna | Red glare, ViewLayer | Sample 1/5
+Fra:1 Mem:80.09M (Peak 105.84M) | Time:00:04.54 | Mem:45.97M, Peak:45.97M | Meguna | Red glare, ViewLayer | Sample 5/5
+Fra:1 Mem:80.09M (Peak 105.84M) | Time:00:04.54 | Mem:45.97M, Peak:45.97M | Meguna | Red glare, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Review\Red glare.png'
+Time: 00:04.71 (Saving: 00:00.15)
+
+Fra:1 Mem:16.18M (Peak 16.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Face
+Fra:1 Mem:16.18M (Peak 16.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Head
+Fra:1 Mem:16.32M (Peak 16.32M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Torso
+Fra:1 Mem:16.75M (Peak 16.75M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Left Arm
+Fra:1 Mem:16.80M (Peak 16.80M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Adaptation wheel
+Fra:1 Mem:16.83M (Peak 16.83M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Hair
+Fra:1 Mem:16.92M (Peak 16.92M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Right Arm
+Fra:1 Mem:16.95M (Peak 16.95M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Right Leg
+Fra:1 Mem:17.03M (Peak 17.03M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Synchronizing object | Meguna | Left Leg
+Fra:1 Mem:18.03M (Peak 20.24M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Initializing
+Fra:1 Mem:17.99M (Peak 20.24M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Updating Images | Loading Handle1_diff.png
+Fra:1 Mem:19.99M (Peak 20.24M) | Time:00:00.03 | Mem:0.00M, Peak:0.00M | Meguna | Red glare, ViewLayer | Updating Images | Loading 89095470452180.png
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Waiting for render to start
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Scene
+Fra:1 Mem:20.07M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Shaders
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Procedurals
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Background
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Camera
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Objects
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.66M, Peak:2.66M | Meguna | Red glare, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Particle Systems
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:20.16M (Peak 24.67M) | Time:00:00.07 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Meshes
+Fra:1 Mem:20.32M (Peak 24.67M) | Time:00:00.07 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.07 | Mem:2.67M, Peak:2.67M | Meguna | Red glare, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.07 | Mem:3.27M, Peak:3.27M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.07 | Mem:3.27M, Peak:3.27M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.07 | Mem:3.59M, Peak:3.59M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.08 | Mem:3.94M, Peak:4.26M | Meguna | Red glare, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:20.92M (Peak 24.67M) | Time:00:00.08 | Mem:3.94M, Peak:4.26M | Meguna | Red glare, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:3.94M, Peak:4.26M | Meguna | Red glare, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Objects Flags
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Images
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Camera Volume
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.10M, Peak:5.10M | Meguna | Red glare, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Lights
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Integrator
+Fra:1 Mem:22.08M (Peak 24.67M) | Time:00:00.08 | Mem:5.18M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Film
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.08 | Mem:5.10M, Peak:5.18M | Meguna | Red glare, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.08 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Updating Baking
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.08 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.08 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:22.09M (Peak 24.67M) | Time:00:00.08 | Mem:5.19M, Peak:5.19M | Meguna | Red glare, ViewLayer | Sample 0/5
+Fra:1 Mem:43.29M (Peak 43.29M) | Time:00:00.23 | Remaining:00:00.60 | Mem:26.33M, Peak:26.33M | Meguna | Red glare, ViewLayer | Sample 1/5
+Fra:1 Mem:52.19M (Peak 65.54M) | Time:00:02.50 | Mem:26.33M, Peak:26.33M | Meguna | Red glare, ViewLayer | Sample 5/5
+Fra:1 Mem:52.19M (Peak 65.54M) | Time:00:02.50 | Mem:26.33M, Peak:26.33M | Meguna | Red glare, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\Sukuna face review\Checks\Work\Red glare 3q.png'
+Time: 00:02.62 (Saving: 00:00.11)
+
+Info: Saved "Meguna - Red glare.blend"
+REVIEWED Red glare
+
+Blender quit

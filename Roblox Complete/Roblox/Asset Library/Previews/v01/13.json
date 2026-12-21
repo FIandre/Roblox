@@ -1,0 +1,20 @@
+{
+  "i": 13,
+  "profile": "campus",
+  "name": "Full bowl",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_bowl_full.glb",
+  "status": "in-use",
+  "source_sha256": "fb301620205cb9373189b15a9373b6e56e2385f4279fce24d162f30a89593abf",
+  "preview_sha256": "26e7dce2abe0b6e341e255b4a02bea7bde64f22f400553a4f862f5d7032183e2",
+  "meshes": 1,
+  "triangles": 3452,
+  "materials": 6,
+  "images": [],
+  "hidden": [],
+  "view": [
+    28,
+    45
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

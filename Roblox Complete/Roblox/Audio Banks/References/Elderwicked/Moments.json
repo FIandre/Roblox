@@ -1,0 +1,252 @@
+[
+  [
+    "Metal, glints and a heavy surge",
+    [
+      [
+        0.1,
+        2.61,
+        "Crackle and scrape"
+      ],
+      [
+        2.63,
+        4.7,
+        "Two sharp sweeps"
+      ],
+      [
+        4.77,
+        5.78,
+        "Metal ticks"
+      ],
+      [
+        5.89,
+        8.68,
+        "Sustained bell strike"
+      ],
+      [
+        8.83,
+        12.48,
+        "Rising energy and blast"
+      ]
+    ]
+  ],
+  [
+    "Chimes, punch and rippling finish",
+    [
+      [
+        0.54,
+        1.26,
+        "Dry ping"
+      ],
+      [
+        1.59,
+        3.2,
+        "Ringing ping"
+      ],
+      [
+        3.51,
+        4.15,
+        "Short hit"
+      ],
+      [
+        4.29,
+        5.36,
+        "Bass punch"
+      ],
+      [
+        5.39,
+        6.46,
+        "Metallic scatter"
+      ],
+      [
+        6.88,
+        7.61,
+        "Double click"
+      ],
+      [
+        8.33,
+        10.94,
+        "Strike and wobbling tail"
+      ]
+    ]
+  ],
+  [
+    "Fire throws and ignition",
+    [
+      [
+        0.06,
+        0.78,
+        "Snap"
+      ],
+      [
+        0.95,
+        3.68,
+        "Three air movements"
+      ],
+      [
+        3.82,
+        5.75,
+        "Fast projectiles"
+      ],
+      [
+        5.92,
+        7.97,
+        "Mechanical chatter"
+      ],
+      [
+        8.06,
+        9.17,
+        "Dry clicks"
+      ],
+      [
+        9.32,
+        14.06,
+        "Ignition and detonation"
+      ]
+    ]
+  ],
+  [
+    "Sword draw, parries and finisher",
+    [
+      [
+        0.34,
+        1.87,
+        "Draw and ring"
+      ],
+      [
+        1.91,
+        3.29,
+        "Blade slide"
+      ],
+      [
+        3.33,
+        5.25,
+        "Parries"
+      ],
+      [
+        5.27,
+        7.35,
+        "Air cuts and slap"
+      ],
+      [
+        7.67,
+        10.45,
+        "Draw and footwork"
+      ],
+      [
+        10.46,
+        13.33,
+        "Attack sequence"
+      ],
+      [
+        13.33,
+        18.32,
+        "Heavy slash with voice"
+      ]
+    ]
+  ],
+  [
+    "Air strikes and low explosion",
+    [
+      [
+        0.2,
+        1.33,
+        "Air and click"
+      ],
+      [
+        1.37,
+        2.29,
+        "Forceful whoosh"
+      ],
+      [
+        2.31,
+        3.14,
+        "Clap"
+      ],
+      [
+        3.43,
+        5.97,
+        "Swish variations"
+      ],
+      [
+        6.59,
+        10.96,
+        "Fire combo and boom"
+      ]
+    ]
+  ],
+  [
+    "Rapid barrage and glass",
+    [
+      [
+        0.04,
+        2.21,
+        "Shimmering impact"
+      ],
+      [
+        2.21,
+        4.62,
+        "Pressure swell"
+      ],
+      [
+        4.62,
+        7.58,
+        "Rapid volley"
+      ],
+      [
+        7.58,
+        10.48,
+        "Glass and final sweep"
+      ]
+    ]
+  ],
+  [
+    "Blade rush and close hits",
+    [
+      [
+        0.08,
+        2.06,
+        "Blade ring"
+      ],
+      [
+        2.06,
+        4.19,
+        "Dash and strikes"
+      ],
+      [
+        4.19,
+        6.56,
+        "Contact and recoil"
+      ],
+      [
+        6.56,
+        9.03,
+        "Charged slash"
+      ]
+    ]
+  ],
+  [
+    "Energy dive and bass pulse",
+    [
+      [
+        0,
+        2.18,
+        "Fast launch"
+      ],
+      [
+        2.18,
+        4.98,
+        "Low pressure dive"
+      ],
+      [
+        4.98,
+        7.32,
+        "Metal and wind"
+      ],
+      [
+        7.32,
+        10.38,
+        "Pulsing bass release"
+      ]
+    ]
+  ]
+]

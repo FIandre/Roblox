@@ -1,0 +1,181 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "86f23935367b4a1f9647c8a20e03d716",
+      "name": "Cultural Heritage & History",
+      "slug": "cultural-heritage-history",
+      "uri": "https://api.sketchfab.com/v3/categories/86f23935367b4a1f9647c8a20e03d716",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/bb22d75450272105e64c47756c323f1f-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/86f23935367b4a1f9647c8a20e03d716/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2021-03-26T11:43:19.674397",
+  "embedUrl": "https://sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/embed",
+  "faceCount": 247681,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 16,
+  "name": "The ruins of the mansion. Руины усадьбы",
+  "publishedAt": "2021-03-26T13:17:56.102471",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ruins",
+      "slug": "ruins",
+      "uri": "https://api.sketchfab.com/v3/tags/ruins"
+    },
+    {
+      "name": "mansion",
+      "slug": "mansion",
+      "uri": "https://api.sketchfab.com/v3/tags/mansion"
+    },
+    {
+      "name": "oldhouse",
+      "slug": "oldhouse",
+      "uri": "https://api.sketchfab.com/v3/tags/oldhouse"
+    },
+    {
+      "name": "photogrammetry",
+      "slug": "photogrammetry",
+      "uri": "https://api.sketchfab.com/v3/tags/photogrammetry"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "0fe14c0104ea486fa115d82176c83ede",
+        "width": 64,
+        "height": 36,
+        "size": 604,
+        "url": "https://media.sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/thumbnails/a42f82d51c394d6a9da46a4a8084f28e/4e2c9e18f36b4863a0337769eeb4ecba.jpeg"
+      },
+      {
+        "uid": "ac44af7df1584fdc8c66bddd9ee97080",
+        "width": 256,
+        "height": 144,
+        "size": 3158,
+        "url": "https://media.sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/thumbnails/a42f82d51c394d6a9da46a4a8084f28e/eae685cf27254ce8ab929dd634f39da4.jpeg"
+      },
+      {
+        "uid": "6e982f5ad7664c4383d4500e87da412d",
+        "width": 720,
+        "height": 405,
+        "size": 17350,
+        "url": "https://media.sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/thumbnails/a42f82d51c394d6a9da46a4a8084f28e/992896d96c924aacb85f4e5065c644c2.jpeg"
+      },
+      {
+        "uid": "bc7d7f4946c246e4b5bc653eb955eae1",
+        "width": 1024,
+        "height": 576,
+        "size": 31514,
+        "url": "https://media.sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/thumbnails/a42f82d51c394d6a9da46a4a8084f28e/896d5542e91d4151a2b8f798c795c95f.jpeg"
+      },
+      {
+        "uid": "4072f47636ff4da39e3a51c1b4742767",
+        "width": 1920,
+        "height": 1080,
+        "size": 106945,
+        "url": "https://media.sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/thumbnails/a42f82d51c394d6a9da46a4a8084f28e/efd08f5888b3438c8f12983d455c3019.jpeg"
+      }
+    ]
+  },
+  "uid": "58ab559135da4ac3954217b84b88c1bd",
+  "uri": "https://api.sketchfab.com/v3/models/58ab559135da4ac3954217b84b88c1bd",
+  "user": {
+    "uid": "9e2eafe01fa449a5b1a42c94ae0af25e",
+    "username": "dimakruchkov",
+    "displayName": "dimakruchkov",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/dimakruchkov",
+    "avatar": {
+      "uid": "566669563eff48bca8692342b0467f6d",
+      "uri": "https://api.sketchfab.com/v3/avatars/566669563eff48bca8692342b0467f6d",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3144,
+          "url": "https://media.sketchfab.com/avatars/566669563eff48bca8692342b0467f6d/22e472955d3a4a8aac4c2737384cbb22.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2702,
+          "url": "https://media.sketchfab.com/avatars/566669563eff48bca8692342b0467f6d/55a5a76d0d3442129f3cb2a4eccaef89.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1160,
+          "url": "https://media.sketchfab.com/avatars/566669563eff48bca8692342b0467f6d/ce55c7abc233494bb8bc4a368232196f.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 747,
+          "url": "https://media.sketchfab.com/avatars/566669563eff48bca8692342b0467f6d/e06c3df6c96f4b1f9ee2db940949cc2f.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/9e2eafe01fa449a5b1a42c94ae0af25e"
+  },
+  "vertexCount": 124496,
+  "viewCount": 606,
+  "viewerUrl": "https://sketchfab.com/3d-models/the-ruins-of-the-mansion-58ab559135da4ac3954217b84b88c1bd",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "",
+  "price": null,
+  "downloadCount": 121,
+  "editorUrl": "https://sketchfab.com/models/58ab559135da4ac3954217b84b88c1bd/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-15T20:16:10.659229",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 2
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restore Roblox Crew"
+  short_description: "Recreate seven Roblox sessions from saved preferences"
+  default_prompt: "Use $restore-roblox-crew to recreate my seven Roblox sessions with my saved department preferences."

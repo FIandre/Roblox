@@ -1,0 +1,22 @@
+{
+  "i": 40,
+  "profile": "campus",
+  "name": "Pal Hair",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/hair_pal/part0.obj",
+  "status": "approved",
+  "source_sha256": "71389d29a7a47410064de68bb90247ddc2274c281c36a545b16c5b591ce87260",
+  "preview_sha256": "319390db2c8ac7a1e53bdcd31f52e19ab310df88dfa9910f09a51fa2a14ddbff",
+  "meshes": 1,
+  "triangles": 1562,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    160,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

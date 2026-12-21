@@ -1,0 +1,15 @@
+{
+  "source": "https://opengameart.org/content/spell-sounds",
+  "page": "https://opengameart.org/content/spell-sounds",
+  "author": "HaelDB",
+  "bank": "Spell sounds",
+  "license": "CC0-1.0",
+  "license_urls": [
+    "http://creativecommons.org/publicdomain/zero/1.0/"
+  ],
+  "file": "https://opengameart.org/sites/default/files/teleport.ogg",
+  "original": "teleport.ogg",
+  "sha256": "dc4e4d1ca3fff8b2a849df80cc38393abec833987ca9315c82d89738f60e7176",
+  "retrieved": "2026-12-17T19:59:55.193868+00:00",
+  "stored_at": "Spell Sounds/teleport.ogg"
+}

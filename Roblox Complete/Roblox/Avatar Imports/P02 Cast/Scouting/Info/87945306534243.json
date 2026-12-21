@@ -1,0 +1,55 @@
+{
+  "asset": {
+    "id": 87945306534243,
+    "name": "Satoru Gojo (Shinjuku)",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Satoru Gojo in his Shinjuku outfit, with a layered white fringe, blue eyes, a fitted black shirt, white trousers and a dark sash. Full-body model for Roblox Studio. One skinned mesh with 9,998 triangles and a 17-bone rig.",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2026-12-17T11:04:27.485Z",
+    "updatedUtc": "2026-12-17T11:04:27.533Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {},
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "capabilities": {
+      "shouldSandbox": true
+    }
+  },
+  "creator": {
+    "id": 1752618742,
+    "name": "vaultunsafe",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

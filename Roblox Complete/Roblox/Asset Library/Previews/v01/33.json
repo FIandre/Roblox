@@ -1,0 +1,22 @@
+{
+  "i": 33,
+  "profile": "campus",
+  "name": "Bloxy Cola",
+  "path": "Campus Animation/_Packages/jr_studio/characters/_shared/roblox_catalog/gear_bloxy_cola/part0.obj",
+  "status": "approved",
+  "source_sha256": "84fbde959aa93fb475bbc0fd871880a3db230424410f1516cadd774cfec2286b",
+  "preview_sha256": "9982571dfada386ba634d1a10f8af5f2dce1f027bb393575549480b1bf481df8",
+  "meshes": 1,
+  "triangles": 144,
+  "materials": 1,
+  "images": [
+    "part0.png"
+  ],
+  "hidden": [],
+  "view": [
+    170,
+    16
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

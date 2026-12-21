@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 9813714985,
+    "name": "City sky",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2022-06-04T07:54:55.4Z",
+    "updatedUtc": "2022-06-04T07:54:55.443Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Cityscape",
+      "Building"
+    ]
+  },
+  "creator": {
+    "id": 1673597502,
+    "name": "gamerjaycee0805",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 16,
+    "downVotes": 14,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 30,
+    "upVotePercent": 55
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

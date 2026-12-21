@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 10424330443,
+    "name": "Mirror's Edge Building Sky",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "ReUpload",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2022-07-31T05:45:49.187Z",
+    "updatedUtc": "2022-07-31T05:45:49.227Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 0,
+        "vertices": 0
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 0,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "visual-effects__skyboxes-and-atmosphere",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Building",
+      "Cityscape"
+    ]
+  },
+  "creator": {
+    "id": 3506136204,
+    "name": "CrazyflakesDevDevDev",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 19,
+    "downVotes": 11,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 30,
+    "upVotePercent": 66
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

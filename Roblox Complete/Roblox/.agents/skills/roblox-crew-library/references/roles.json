@@ -1,0 +1,137 @@
+{
+  "Director": {
+    "chats": [
+      16,
+      20,
+      21,
+      2,
+      3,
+      4,
+      5,
+      6,
+      11
+    ],
+    "sample": 2360,
+    "paths": [
+      "r6-film-director/scripts/call-sheet.mjs",
+      "r6-film-director/scripts/board.mjs",
+      "Departments/Director/Production Standards.md",
+      "Departments/Director/Templates/Assignment.md"
+    ],
+    "guide": "director.md"
+  },
+  "Asset Manager": {
+    "chats": [
+      13,
+      1,
+      9,
+      18,
+      22,
+      23
+    ],
+    "sample": 115,
+    "paths": [
+      "AssetTools.ps1",
+      "asset-manager/WORKFLOW.md",
+      "3D Asset Memory.md",
+      "game-asset-workflow/SKILL.md",
+      "blender-asset-library/SKILL.md",
+      "uv-guided-texturing/SKILL.md"
+    ],
+    "guide": "asset-manager.md"
+  },
+  "World Builder": {
+    "chats": [
+      22,
+      23,
+      5,
+      16
+    ],
+    "sample": 105,
+    "paths": [
+      "WorldTools.ps1",
+      "AssetTools.ps1",
+      "world-builder/references/tools.md",
+      "World Builder/Memory.md"
+    ],
+    "guide": "world-builder.md"
+  },
+  "Animator": {
+    "chats": [
+      12,
+      15,
+      17,
+      18,
+      20,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "sample": 31,
+    "paths": [
+      "roblox-animation-direction/scripts/pose_track.mjs",
+      "roblox-animation-direction/scripts/exposure_sheet.mjs",
+      "roblox-animation-direction/scripts/trace_motion.py",
+      "r6-film-director/scripts/flight_timing.py",
+      "r6-film-director/scripts/action_scan.py"
+    ],
+    "guide": "animator.md"
+  },
+  "Lighting": {
+    "chats": [
+      19,
+      20,
+      7,
+      10,
+      15
+    ],
+    "sample": 75,
+    "paths": [
+      "roblox-animation-direction/references/genshin-lighting.md",
+      "roblox-animation-direction/assets/soft-lines.ffgraph",
+      "Departments/Lighting/Memory.md"
+    ],
+    "guide": "lighting.md"
+  },
+  "Audio": {
+    "chats": [
+      14,
+      4,
+      8,
+      11,
+      15,
+      20
+    ],
+    "sample": 6,
+    "paths": [
+      "animation-sound-design/scripts/music_join.py",
+      "animation-sound-design/scripts/soundcheck.py",
+      "Audio Banks/Guide.md",
+      "Audio Banks/Listen.html"
+    ],
+    "guide": "audio.md"
+  },
+  "Reviewer": {
+    "chats": [
+      16,
+      19,
+      20,
+      21,
+      1,
+      2,
+      12,
+      13
+    ],
+    "sample": 2126,
+    "paths": [
+      "Departments/Reviewer/Taste Calibration.md",
+      "Departments/Reviewer/Recurring Defects.md",
+      "roblox-animation-direction/scripts/check_frames.mjs",
+      "roblox-animation-direction/scripts/check_scene.py",
+      "roblox-animation-direction/scripts/review.mjs"
+    ],
+    "guide": "reviewer.md"
+  }
+}

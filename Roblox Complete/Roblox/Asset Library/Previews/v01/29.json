@@ -1,0 +1,29 @@
+{
+  "i": 29,
+  "profile": "campus",
+  "name": "Finals dorm student",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/finals_dorm_student.glb",
+  "status": "in-use",
+  "source_sha256": "70bd67b21c0900bf7f6b740e0796d2c88ccd59c0b1fda24d3d720fee3a82e887",
+  "preview_sha256": "efa274c751fbb27e61ba868f21ec12298467a55db0687279a038d6eb172d5152",
+  "meshes": 71,
+  "triangles": 7668,
+  "materials": 22,
+  "images": [],
+  "hidden": [],
+  "view": [
+    [
+      1.5,
+      3.4,
+      5.9
+    ],
+    [
+      1.5,
+      12.5,
+      2.4
+    ],
+    18
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

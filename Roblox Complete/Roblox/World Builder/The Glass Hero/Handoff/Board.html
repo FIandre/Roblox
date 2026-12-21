@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>The Glass Hero · World Builder</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f3f5;color:#162639;font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+main,header>div{max-width:1080px;margin:auto;padding:26px 4%}
+header{background:#12283c;color:white;border-top:5px solid #63d5c1}
+header small{color:#8de2d1}small,b{font:bold .76rem/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase}
+h1,h2,p,figure,dl,dd{margin:0}h1{font-size:clamp(1.7rem,4vw,2.7rem);margin:.2em 0}header p{color:#c7dae7}
+article{background:white;border:1px solid #ced9df;border-radius:14px;margin-bottom:26px;overflow:hidden;box-shadow:0 4px 14px #12283c08}
+.head,section,details{padding:18px 22px}.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.head small,b,dt{color:#496176}h2{font-size:1.25rem}
+strong{padding:5px 12px;font-size:.8rem;letter-spacing:.06em;border-radius:18px}
+.hold{color:#81400c;background:#ffeed3}.reuse{color:#07594e;background:#d8f6ed}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:2px}figure,.pair>div{min-width:0}
+figcaption{font-size:.91rem;padding:10px 20px;background:#edf1f5}figcaption b{display:block}
+.view{height:clamp(180px,31vw,345px);display:grid;grid-template:100% / 100%;place-items:center;background:#142234;color:#c2d0dc}
+.view a,.view img{width:100%;height:100%;min-height:0;display:block;object-fit:contain}
+.view span{text-align:center;padding:14px;font-size:.9rem}
+section.pair{gap:24px}section p{white-space:pre-line}
+.review{margin:0 22px 16px;padding:13px 18px;border-radius:6px}.review b{color:inherit}
+details{border-top:1px solid #e2e9ec}summary{cursor:pointer;font-weight:600}
+dl{display:grid;grid-template-columns:27% 1fr;gap:7px 18px;font-size:.92rem;margin-top:14px}
+dt{font-weight:600}dd{white-space:pre-line}a{color:#066b7b;text-underline-offset:3px}
+@media(max-width:580px){section.pair,dl{grid-template-columns:1fr;gap:6px}.head,section,details{padding:14px}
+.review{margin:0 14px 14px}figcaption{padding:8px}dt{margin-top:6px}.head small{font-size:.69rem}}
+@media print{article{break-inside:avoid;box-shadow:none}.view{height:180px}}
+</style></head><body>
+<header><div><small>World Builder &nbsp; / &nbsp; Model comparison</small><h1>The Glass Hero</h1>
+<p>1 candidate &nbsp; · &nbsp; 1 for reuse &nbsp; · &nbsp; 0 on hold</p></div></header><main>
+<article><div class="head"><div><small>GH01 &nbsp; / &nbsp; Summoning and confrontation</small>
+<h2>Reflective summoning court and layered mountains</h2></div><strong class="reuse">REUSE</strong></div>
+<div class="pair"><figure><div class="view"><a href="../Views/Eclipse-4.jpg" target="_blank" rel="noopener noreferrer"><img src="../Views/Eclipse-4.jpg" alt="Map view · Dark etched surface below the lead, mountains framing a red eclipse" loading="lazy"></a></div><figcaption><b>Map view</b>Dark etched surface below the lead, mountains framing a red eclipse</figcaption></figure><figure><div class="view"><a href="../Views/Eclipse-257.jpg" target="_blank" rel="noopener noreferrer"><img src="../Views/Eclipse-257.jpg" alt="Model · Red Eclipse · source3 terrain" loading="lazy"></a></div><figcaption><b>Model</b>Red Eclipse · source3 terrain</figcaption></figure></div>
+<section class="pair"><div><b>Match</b><p>The source3 floor and ridge profile match the aerial rings and reflective ground in the linked animator reference.</p></div>
+<div><b>Differences</b><p>The previous red trails, radius and eclipse timing belong to the prior skill test.</p></div></section>
+<div class="review reuse"><b>asset-manager</b>
+<p>GH01 terrain only. I inspected Eclipse-4, Eclipse-66 and Eclipse-257 and verified all 11 SHA-256 values. New Animation Sample/source3/plate.json Baseplate2 is a 2048 by 2048 stud surface at y=0.005. Bind stage.js stage() with Baseplate2_diff.png as marks, Spawnlocation1_diff.png as baseTex and Spawnlocation1_nmap.png as norm. Use ridges.js ridges() with timing.js seed and route three.js to Campus Animation/_Packages/jr_studio/engine/vendor/three/build/three.module.js. Preserve the fine etched rings, violet layered horizon and reflected eclipse. Give the court its own clock and remove timed ridge sinking, old red attack trails and skill-specific tints. Isolate it from the new village. Check foot contact and clearances on the new render. Source match only, no engine test or publication review.</p></div>
+<details open><summary>Placement</summary><dl><dt>Landmark and facing</dt><dd>Keep the horizon behind the King. Ground at 0.005 stud. Heel and reflected-light contact need checking.</dd><dt>Placements</dt><dd>One court, reused as a visual landmark</dd><dt>Scale and basis</dt><dd>Baseplate2 covers 2048 × 2048 studs. Old 128-stud effect radius is a visual reference only.</dd><dt>Intended use</dt><dd>Terrain for the summoning. If used near the houses, isolate the plane and let the visible floor define the playing area.</dd></dl></details>
+<details open><summary>Sources and checks</summary><dl><dt>Map reference</dt><dd>New Animation Sample/outputs/Red Eclipse - Void Rift.mp4 · f4, 66, 257 at 30 fps</dd><dt>Reference still</dt><dd>World Builder/The Glass Hero/Views/Eclipse-4.jpg</dd><dt>Other views</dt><dd><a href="../Views/Eclipse-66.jpg" target="_blank" rel="noopener noreferrer">World Builder/The Glass Hero/Views/Eclipse-66.jpg</a></dd><dt>Visible design</dt><dd>Violet-black terrain, fine ring inlays, jagged receding horizons, eclipse rim reflected across the floor.</dd><dt>Unknowns</dt><dd>New story radius and position of the village are undetermined.</dd><dt>Model source</dt><dd><a href="../../../New%20Animation%20Sample/source3/plate.json" target="_blank" rel="noopener noreferrer">New Animation Sample/source3/plate.json</a></dd><dt>Object or collection</dt><dd>Baseplate2 triangle positions and UVs only. stage.js stage() ground and sky, ridges.js ridges(). Use timing.js seed only. No original clock, actor or cuts.</dd><dt>Dependencies</dt><dd>New Animation Sample/source3/Baseplate2_diff.png|New Animation Sample/source3/Spawnlocation1_diff.png|New Animation Sample/source3/Spawnlocation1_nmap.png|New Animation Sample/source3/stage.js|New Animation Sample/source3/ridges.js|New Animation Sample/source3/timing.js|Campus Animation/_Packages/jr_studio/engine/vendor/three/build/three.module.js</dd><dt>Candidate preview</dt><dd>World Builder/The Glass Hero/Views/Eclipse-257.jpg</dd><dt>Credits</dt><dd>Roblox baseplate export and local Red Eclipse production</dd><dt>Usage terms</dt><dd>Local review only. No external publication rights verified.</dd><dt>Availability</dt><dd>Local plate and shader modules</dd><dt>Engine test</dt><dd>Earlier Three.js render inspected. No new build.</dd><dt>Review key</dt><dd>20308bb20d5e3ea5238b</dd></dl></details></article></main></body></html>

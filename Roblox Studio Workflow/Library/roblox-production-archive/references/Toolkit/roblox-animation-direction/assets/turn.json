@@ -1,0 +1,18 @@
+{
+  "name": "A floorboard creaks off to one side",
+  "fps": 30,
+  "frames": 48,
+  "loop": false,
+  "notes": "Original R6 acting study, feet planted. Add local XYZ offsets after rig.reset(). Pitch about X, yaw about Y, roll about Z, waistY in studs. Neck yaw is relative to the turning waist. Use one degree-to-radian conversion on the joint angles.",
+  "cues": {"4": "Creak", "6": "Compress", "8": "Head leads", "12": "Gaze catches", "16": "Shoulder follows", "22": "Settle", "46": "Still listening"},
+  "channels": {
+    "neckYawDeg":   [[0,0,"hold"],[4,0,"ease"],[6,-3],[8,7],[10,29],[12,39,"ease"],[16,24,"ease"],[22,27,"ease"],[46,26]],
+    "neckPitchDeg": [[0,1,"hold"],[4,1,"ease"],[6,4,"ease"],[12,-6,"ease"],[18,-1,"ease"],[24,-2,"ease"],[46,-1]],
+    "waistYawDeg":  [[0,0,"hold"],[6,0,"ease"],[8,-2],[10,1],[12,9],[14,19],[16,23,"ease"],[22,19,"ease"],[46,20]],
+    "waistRollDeg": [[0,0,"hold"],[6,0,"ease"],[10,2,"ease"],[16,-3,"ease"],[24,-1,"ease"],[46,-1.5]],
+    "waistY":       [[0,0,"hold"],[4,0,"ease"],[8,-0.055,"ease"],[14,0.025,"ease"],[22,-0.012,"ease"],[46,0]],
+    "rightPitchDeg":[[0,-4,"hold"],[8,-4,"ease"],[12,7,"ease"],[18,-16,"ease"],[26,-6,"ease"],[46,-7]],
+    "rightRollDeg": [[0,-6,"hold"],[10,-6,"ease"],[16,-17,"ease"],[24,-9,"ease"],[46,-8]],
+    "leftPitchDeg": [[0,3,"hold"],[8,3,"ease"],[14,-9,"ease"],[20,7,"ease"],[28,4,"ease"],[46,3]]
+  }
+}

@@ -1,0 +1,23 @@
+[log] BIND cable dims 0.5462 1.6396 0.3857 meshes 1 tri 384
+[log] BIND control dims 0.8000 0.4968 0.5332 meshes 1 tri 174
+[log] BIND cannon dims 0.6843 0.6862 1.5031 meshes 2 tri 2940
+[log] BIND earth dims 1000.0000 996.6469 1000.0000 meshes 1 tri 3072
+[log] BIND lumen dims 1.3000 0.8503 2.9000 meshes 3 tri 1592
+[log] BIND stone dims 0.8299 0.4156 1.0659 meshes 1 tri 28
+[log] BIND floor dims 2.0048 0.2503 2.0006 meshes 1 tri 1176
+[log] BIND wall dims 4.0000 4.4309 0.5230 meshes 6 tri 1148
+[log] BIND rock dims 0.8606 0.4169 1.1591 meshes 1 tri 24
+[log] BIND plate dims 0.1414 1.2009 5.9549 meshes 1 tri 540
+[log] BIND socket dims 0.2997 0.2970 0.0587 meshes 2 tri 316
+[log] BIND connector dims 0.4302 0.3827 0.1909 meshes 2 tri 374
+[log] BIND S30 dims 390.3931 210.4041 390.3931 meshes 13 tri 5488
+[log] BIND M2 dims 34.4847 9.8677 14.8144 meshes 6 tri 247681
+[log] BIND M7 dims 27.0006 14.1481 48.8961 meshes 6 tri 496115
+[log] BIND hammer dims 2.2171 4.9710 0.8057 meshes 4 tri 1918
+[log] BIND axe dims 1.1708 5.2599 0.2483 meshes 4 tri 1130
+[log] BIND S19 dims 8.4795 11.2781 9.1019 meshes 1 tri 600
+[log] Guard steel [[2.1744867803541412,4.2426351199671934,0.8175089798112163],[0.6952581860975975,5.952735636529785,1.231901445761172],[2.1670267250535282,4.329686230724285,0.8649389138042267],[-0.45626277776262075,5.47397168968568,0.33745427939290373]]
+[log] THREE r170 ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11) {"alpha":true,"antialias":false,"depth":true,"desynchronized":false,"failIfMajorPerformanceCaveat":false,"powerPreference":"high-performance","premultipliedAlpha":true,"preserveDrawingBuffer":true,"stencil":false,"xrCompatible":false}
+1/40   f2760   2.20s   0.46 fps
+40/40   f3245   5.54s   7.22 fps
+Saved C:\Users\janss\Downloads\Roblox\Three Earths\Redo\Episode\Strike\Sight

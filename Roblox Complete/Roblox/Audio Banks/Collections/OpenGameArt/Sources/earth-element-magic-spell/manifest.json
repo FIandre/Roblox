@@ -1,0 +1,25 @@
+{
+  "bank": "Earth Element Magic Spell",
+  "creator": "qubodup",
+  "source": "https://opengameart.org/content/earth-element-magic-spell",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/Earth%20Element%20Magic%20Spell_0.flac",
+      "name": "Earth Element Magic Spell.flac",
+      "file": "01.flac",
+      "bytes": 723328,
+      "sha256": "1248f39e7850dc3645e3e2185a38e7a499177649bcec9c793f58aba838281e1e"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/Earth%20Element%20Magic%20Spell_3.ogg",
+      "name": "Earth Element Magic Spell.ogg",
+      "file": "02.ogg",
+      "bytes": 27579,
+      "sha256": "8cd4f45a8e0ddeee0b9f9f576a560e4cd25b5533b555ee9968c554c2d0d3494f"
+    }
+  ],
+  "page_sha256": "bc6031ed14d23cc9ca11cb5c86768c86e2665ed3db576bdbd71a020ee4fd4788"
+}

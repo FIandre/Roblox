@@ -1,0 +1,157 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2024-02-05T15:22:44.213101",
+  "embedUrl": "https://sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/embed",
+  "faceCount": 50000,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/2628dbe5140a4e9592126c8df566c0b7",
+    "label": "CC Attribution-NonCommercial-ShareAlike",
+    "fullName": "CC Attribution-NonCommercial-ShareAlike",
+    "requirements": "Author must be credited. No commercial use. Modified versions must have the same license.",
+    "url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "slug": "by-nc-sa"
+  },
+  "likeCount": 0,
+  "name": "Water column",
+  "publishedAt": "2024-02-05T15:23:32.105867",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "column",
+      "slug": "column",
+      "uri": "https://api.sketchfab.com/v3/tags/column"
+    },
+    {
+      "name": "old_products",
+      "slug": "old_products",
+      "uri": "https://api.sketchfab.com/v3/tags/old_products"
+    },
+    {
+      "name": "polycam",
+      "slug": "polycam",
+      "uri": "https://api.sketchfab.com/v3/tags/polycam"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "5c984bfd4bc042cbb748eb276dcac403",
+        "width": 64,
+        "height": 36,
+        "size": 973,
+        "url": "https://media.sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/thumbnails/d7f23a34cd1f4ced99f62bb06ee4955a/2023da9b22b3485fa73de72e2fbd21a4.jpeg"
+      },
+      {
+        "uid": "905e81a8b6074fbe923e18c40beb6235",
+        "width": 256,
+        "height": 144,
+        "size": 2799,
+        "url": "https://media.sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/thumbnails/d7f23a34cd1f4ced99f62bb06ee4955a/29a20e5e6968404cb31a14ad63b501ed.jpeg"
+      },
+      {
+        "uid": "5e34809d3ce1437eaa95e768b0a5d30a",
+        "width": 720,
+        "height": 405,
+        "size": 13582,
+        "url": "https://media.sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/thumbnails/d7f23a34cd1f4ced99f62bb06ee4955a/86311f966ab44be688f0167dc6dc2f6c.jpeg"
+      },
+      {
+        "uid": "d3ce44fca2a94c3c92cd3293e0c451b1",
+        "width": 1024,
+        "height": 576,
+        "size": 24480,
+        "url": "https://media.sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/thumbnails/d7f23a34cd1f4ced99f62bb06ee4955a/20e465bf7c2f4382827ae662cf01217d.jpeg"
+      },
+      {
+        "uid": "645267600c85498bb6743c06678da4fd",
+        "width": 1920,
+        "height": 1080,
+        "size": 77760,
+        "url": "https://media.sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/thumbnails/d7f23a34cd1f4ced99f62bb06ee4955a/e23ac6e0b62c4a46a7581368015619ef.jpeg"
+      }
+    ]
+  },
+  "uid": "0e23435909b94fb8ae3d2c76cee174f4",
+  "uri": "https://api.sketchfab.com/v3/models/0e23435909b94fb8ae3d2c76cee174f4",
+  "user": {
+    "uid": "d59fe96f2fd3491d85cee488ceefb87b",
+    "username": "The300",
+    "displayName": "The300",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/The300",
+    "avatar": {
+      "uid": "86130657ee194c09a5aa3775f9bb7f13",
+      "uri": "https://api.sketchfab.com/v3/avatars/86130657ee194c09a5aa3775f9bb7f13",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5068,
+          "url": "https://media.sketchfab.com/avatars/86130657ee194c09a5aa3775f9bb7f13/b43aa1164a234dcc9562ccf155571dfa.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4347,
+          "url": "https://media.sketchfab.com/avatars/86130657ee194c09a5aa3775f9bb7f13/b6e751b6055a47e898c577a1b8c1b5c9.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1827,
+          "url": "https://media.sketchfab.com/avatars/86130657ee194c09a5aa3775f9bb7f13/a835415fe5614fb5b2ee75fb1157cd3b.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1207,
+          "url": "https://media.sketchfab.com/avatars/86130657ee194c09a5aa3775f9bb7f13/19dce6aaaaa54131b9fa5455b5511a13.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/d59fe96f2fd3491d85cee488ceefb87b"
+  },
+  "vertexCount": 25002,
+  "viewCount": 58,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-column-0e23435909b94fb8ae3d2c76cee174f4",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Created with Polycam",
+  "price": null,
+  "downloadCount": 33,
+  "editorUrl": "https://sketchfab.com/models/0e23435909b94fb8ae3d2c76cee174f4/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "polycam",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2024-02-05T15:28:52.522915",
+  "pbrType": null,
+  "textureCount": 3,
+  "materialCount": 1
+}

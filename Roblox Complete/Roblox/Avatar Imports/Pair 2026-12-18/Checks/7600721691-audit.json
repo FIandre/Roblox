@@ -1,0 +1,761 @@
+{
+  "input": "C:\\Users\\janss\\Downloads\\Roblox\\Avatar Imports\\7600721691\\Avatar.blend",
+  "blender": "4.2.3 LTS",
+  "scene": "GOJO | R15",
+  "collection": null,
+  "frame": 1,
+  "unit_scale": 1.0,
+  "grid": null,
+  "axes": null,
+  "pivot": null,
+  "mesh_objects": 15,
+  "mesh_datablocks": 15,
+  "triangles": 11966,
+  "objects": [
+    {
+      "object": "Gojo Haori",
+      "mesh": "Gojo Haori",
+      "vertices": 2848,
+      "faces": 3926,
+      "triangles": 3926,
+      "geometry_sha256": "fc826ecc1d18a2254a6840fbbbc57ea05397d9fc8631565a4fef12a4890abf23",
+      "bounds": {
+        "min": [
+          -2.3175198435783386,
+          -1.3472700417041779,
+          0.6906228065490723
+        ],
+        "max": [
+          2.3181801438331604,
+          1.9548300206661224,
+          4.585050106048584
+        ],
+        "dimensions": [
+          4.635699987411499,
+          3.3021000623703003,
+          3.8944272994995117
+        ],
+        "origin": [
+          0.0003300309181213379,
+          0.30377981066703796,
+          2.6378366947174072
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "81a782f10d1813734161f2b95daffcf662cc2f37a6941e2d7221fb2380748fb7",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Gojo Haori"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Gojo | hair and face",
+      "mesh": "Gojo | hair and face",
+      "vertices": 3915,
+      "faces": 3988,
+      "triangles": 3988,
+      "geometry_sha256": "f93f0c866c09796cc045de589f958bbe4240de5e816ce47d6ae33b1c95c8c611",
+      "bounds": {
+        "min": [
+          -0.978003054857254,
+          -0.8920713365077972,
+          4.169139862060547
+        ],
+        "max": [
+          0.9917850196361542,
+          1.3313796818256378,
+          6.098780155181885
+        ],
+        "dimensions": [
+          1.9697880744934082,
+          2.223451018333435,
+          1.929640293121338
+        ],
+        "origin": [
+          0.006890982389450073,
+          0.2196541130542755,
+          5.133960247039795
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "4de4fe7facdbae93a1d1d95e52934c7f27669c648ca74d2221351d18e42d2f77",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 10
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Gojo | hair and face"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "Head",
+      "mesh": "Head",
+      "vertices": 1161,
+      "faces": 1802,
+      "triangles": 1802,
+      "geometry_sha256": "209c651275c34b038ba1a592cd1e4a4972b45062058912362d151e91137557b1",
+      "bounds": {
+        "min": [
+          -0.5984410166742578,
+          -0.5989313840854038,
+          4.2168498039245605
+        ],
+        "max": [
+          0.598445999622129,
+          0.5999306321156155,
+          5.387829780578613
+        ],
+        "dimensions": [
+          1.1968870162963867,
+          1.1988620162010193,
+          1.1709799766540527
+        ],
+        "origin": [
+          -2.503397240616323e-07,
+          -2.503383029761608e-07,
+          4.1999993324279785
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "b82eb97db1d13118b799da33979715798de6d8ee7ed14b2639d0b5a097ffc9d6",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftFoot",
+      "mesh": "LeftFoot",
+      "vertices": 174,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "a4d12769facf6c4cd7820a2b3db2c0c471e2da91af98166c0335fc420e202972",
+      "bounds": {
+        "min": [
+          7.748603820800781e-07,
+          -0.50000100452894,
+          8.940696716308594e-08
+        ],
+        "max": [
+          1.0,
+          0.49999997894769876,
+          0.3150000274181366
+        ],
+        "dimensions": [
+          0.9999992251396179,
+          1.0000009834766388,
+          0.31499993801116943
+        ],
+        "origin": [
+          0.5000008344650269,
+          -2.1072148683742853e-06,
+          0.2645365595817566
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "e5e8dff135e0322dbcde9c5f5016a4302535abaa9d02e1ec25f92acdb3c2c2a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftHand",
+      "mesh": "LeftHand",
+      "vertices": 193,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "6b880868e3c52feee7758b688bcfdef52bd33fe9b080ee48dd062814cab5bb80",
+      "bounds": {
+        "min": [
+          0.9985569715499878,
+          -0.5018271772419212,
+          2.099169969558716
+        ],
+        "max": [
+          2.000649929046631,
+          0.5018178256000283,
+          2.4212000370025635
+        ],
+        "dimensions": [
+          1.002092957496643,
+          1.0036450028419495,
+          0.32203006744384766
+        ],
+        "origin": [
+          1.499521255493164,
+          -1.248553871846525e-06,
+          2.3887500762939453
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "060ba69b802594b70639187e2d2ef587a9676881ada2e468abd0cd50e79f905c",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftLowerArm",
+      "mesh": "LeftLowerArm",
+      "vertices": 187,
+      "faces": 128,
+      "triangles": 128,
+      "geometry_sha256": "9af402dc9fbc4ab23f3fc243626d636772c48c183fea8aba3bdd162478dd2c13",
+      "bounds": {
+        "min": [
+          1.0081700086593628,
+          -0.49375519976808846,
+          2.3627099990844727
+        ],
+        "max": [
+          1.991919994354248,
+          0.49458580388829887,
+          2.8259599208831787
+        ],
+        "dimensions": [
+          0.9837499856948853,
+          0.9883410036563873,
+          0.46324992179870605
+        ],
+        "origin": [
+          1.499521017074585,
+          -1.438715003132529e-06,
+          3.1863479614257812
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "583edda33d6be8f3057b2449e11b067aee22d13676a4356c30e3150bfdc9785d",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftLowerLeg",
+      "mesh": "LeftLowerLeg",
+      "vertices": 501,
+      "faces": 332,
+      "triangles": 332,
+      "geometry_sha256": "a9827bfec522daae64e0e26804f496274b134110195c24ab8a6a20d6222764ea",
+      "bounds": {
+        "min": [
+          -2.288818359375e-05,
+          -0.4999999878933181,
+          0.21267402172088623
+        ],
+        "max": [
+          1.0,
+          0.4999869288871537,
+          1.4654300212860107
+        ],
+        "dimensions": [
+          1.0000228881835938,
+          0.9999869167804718,
+          1.2527559995651245
+        ],
+        "origin": [
+          0.5000004172325134,
+          -2.8591654199772165e-07,
+          1.2370208501815796
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "1ff1a7bc6e8af9a228d39c37a41237c674faac405b88e6b867547af775e877fe",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LeftUpperLeg",
+      "mesh": "LeftUpperLeg",
+      "vertices": 371,
+      "faces": 344,
+      "triangles": 344,
+      "geometry_sha256": "f8ccf688a46167b81f141122b55b5e53c7bf51bdb6f893a7115b728ebc63e5c9",
+      "bounds": {
+        "min": [
+          -0.00014454126358032227,
+          -0.500236082076384,
+          1.0194400548934937
+        ],
+        "max": [
+          1.000040054321289,
+          0.4999869287020431,
+          2.3061299324035645
+        ],
+        "dimensions": [
+          1.0001845955848694,
+          1.0002230107784271,
+          1.2866898775100708
+        ],
+        "origin": [
+          0.5000002384185791,
+          -2.2649700781585125e-07,
+          2.0999996662139893
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "321e5b17db9ebea6114ef8be78ee55efad0331d77ef27c82791dd524814a4a7f",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "LowerTorso",
+      "mesh": "LowerTorso",
+      "vertices": 160,
+      "faces": 102,
+      "triangles": 102,
+      "geometry_sha256": "bf4c8139333be444a8bf2fae20a8bc5ed25ce175e572798529f0b96fa66dc0d5",
+      "bounds": {
+        "min": [
+          -1.0001599669454322,
+          -0.5008781433117804,
+          2.100260019302368
+        ],
+        "max": [
+          1.0003900647165551,
+          0.5014518618571344,
+          2.5271599292755127
+        ],
+        "dimensions": [
+          2.0005500316619873,
+          1.0023300051689148,
+          0.42689990997314453
+        ],
+        "origin": [
+          2.503397240616323e-07,
+          2.5033827455445135e-07,
+          2.09999942779541
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "016c15a8ab07076dd8c4470efde4b50966b5ec891d77f952a28fec77ba17d08b",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightFoot",
+      "mesh": "RightFoot",
+      "vertices": 169,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "5a197aa7b31300b1602c2cf914bdef3da1890ef54309072ce77de2dd8d3db685",
+      "bounds": {
+        "min": [
+          -1.0000000298023224,
+          -0.4999990389987943,
+          -2.9802322387695312e-08
+        ],
+        "max": [
+          1.1622905731201172e-06,
+          0.5000020338848117,
+          0.3149990439414978
+        ],
+        "dimensions": [
+          1.0000011920928955,
+          1.000001072883606,
+          0.3149990737438202
+        ],
+        "origin": [
+          -0.4999993145465851,
+          7.761257438687608e-05,
+          0.2645363211631775
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "3c92c7864677befa56158d362a324a212c3f0ebe443bcc03311df62c26ae21f0",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightHand",
+      "mesh": "RightHand",
+      "vertices": 193,
+      "faces": 112,
+      "triangles": 112,
+      "geometry_sha256": "aa948f964739ce6c530c893bcd7e26aedea843c1a9eb858e4e6a38742e8cdf39",
+      "bounds": {
+        "min": [
+          -2.0009799003601074,
+          -0.5020341846411611,
+          2.099100112915039
+        ],
+        "max": [
+          -1.0060299634933472,
+          0.5021708038384531,
+          2.4375
+        ],
+        "dimensions": [
+          0.9949499368667603,
+          1.0042049884796143,
+          0.33839988708496094
+        ],
+        "origin": [
+          -1.5,
+          1.6120011423481628e-06,
+          2.388749122619629
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "6d98424027786195bfa28583efde512ac036f0768cd736d0718f60bde01d8641",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightLowerArm",
+      "mesh": "RightLowerArm",
+      "vertices": 170,
+      "faces": 111,
+      "triangles": 111,
+      "geometry_sha256": "c4ae912d41770fab14c95b6130890a82af68cc80f29ace577b0bd691f8194a13",
+      "bounds": {
+        "min": [
+          -1.9917700290679932,
+          -0.49420318871898417,
+          2.3627700805664062
+        ],
+        "max": [
+          -1.0399399995803833,
+          0.4937998267992043,
+          2.8331398963928223
+        ],
+        "dimensions": [
+          0.9518300294876099,
+          0.9880030155181885,
+          0.470369815826416
+        ],
+        "origin": [
+          -1.500000238418579,
+          1.4218671822163742e-06,
+          3.186232805252075
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "33336a5ceeb63988b5b84f0bea2b6d4455a34ec7a205138903e75ac119d4434d",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightLowerLeg",
+      "mesh": "RightLowerLeg",
+      "vertices": 503,
+      "faces": 332,
+      "triangles": 332,
+      "geometry_sha256": "ecccdc4913b35ac1148a57e6798c6951014a6b6e7aeab3b2713e9ab7752d9aad",
+      "bounds": {
+        "min": [
+          -1.0,
+          -0.4999990243013599,
+          0.21267402172088623
+        ],
+        "max": [
+          1.1324882507324219e-06,
+          0.5000798922483227,
+          1.4654300212860107
+        ],
+        "dimensions": [
+          1.0000011324882507,
+          1.0000789165496826,
+          1.2527559995651245
+        ],
+        "origin": [
+          -0.4999995231628418,
+          2.6665300538297743e-05,
+          1.2371842861175537
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "2aa3fe7cc211f0e0c3eb212142b891f47e9be26e6a60be46b83ccb10ea36345e",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "RightUpperLeg",
+      "mesh": "RightUpperLeg",
+      "vertices": 374,
+      "faces": 344,
+      "triangles": 344,
+      "geometry_sha256": "4f940698c0ca6a50d3cf44cfb9ae9a00085670473ea43fe4535b75786b28834f",
+      "bounds": {
+        "min": [
+          -1.0001200437545776,
+          -0.5001570936947246,
+          1.0194799900054932
+        ],
+        "max": [
+          5.1140785217285156e-05,
+          0.5009238961429219,
+          2.3006200790405273
+        ],
+        "dimensions": [
+          1.000171184539795,
+          1.0010809898376465,
+          1.2811400890350342
+        ],
+        "origin": [
+          -0.4999997615814209,
+          -1.839368633227423e-05,
+          2.09999942779541
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "38bde96bfc283b79bd8c3f764301fa27e505d4f18b5bb8482cd642f7504521a3",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 2
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    },
+    {
+      "object": "UpperTorso",
+      "mesh": "UpperTorso",
+      "vertices": 126,
+      "faces": 109,
+      "triangles": 109,
+      "geometry_sha256": "0fd5d39ac2ffd377aae5973f20f3a3fbb9d74ab521f503d25d305e9613db7fdb",
+      "bounds": {
+        "min": [
+          -0.9464410233489389,
+          -0.5028842973709544,
+          2.512500047683716
+        ],
+        "max": [
+          0.9579169464119559,
+          0.5007328104972402,
+          4.20143985748291
+        ],
+        "dimensions": [
+          1.9043579697608948,
+          1.0036171078681946,
+          1.6889398097991943
+        ],
+        "origin": [
+          1.5020452792668948e-07,
+          1.5020366106455185e-07,
+          2.5199966430664062
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "b3942e634ab20687296df5c6415b769eee8f0ed1e540a60d571fdc446230b541",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 0
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "GOJO | Outfit and skin"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    }
+  ],
+  "materials": {
+    "GOJO | Gojo Haori": [
+      {
+        "image": "Handle2_diff.png",
+        "path": "//Source\\OBJ\\Handle2_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "Handle2_nmap.png",
+        "path": "//Source\\OBJ\\Handle2_nmap.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ],
+    "GOJO | Gojo | hair and face": [
+      {
+        "image": "Handle1_diff.png",
+        "path": "//Source\\OBJ\\Handle1_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ],
+    "GOJO | Outfit and skin": [
+      {
+        "image": "Gojo76007216911_diff.png",
+        "path": "//Source\\OBJ\\Gojo76007216911_diff.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      }
+    ]
+  },
+  "armatures": {},
+  "file_actions": [],
+  "duplicate_candidates": [],
+  "high_low_pairs": {}
+}

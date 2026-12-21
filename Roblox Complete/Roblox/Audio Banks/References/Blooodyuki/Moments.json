@@ -1,0 +1,747 @@
+{
+ "DWnSqrzDEFw": [
+  "Creature growl and wet recoil",
+  [
+   [
+    1.7,
+    3.04,
+    "Tone to dry snaps"
+   ],
+   [
+    3.09,
+    5.98,
+    "Growl opens into wet crunch"
+   ],
+   [
+    8.52,
+    11.73,
+    "Liquid gurgle and breath"
+   ],
+   [
+    20,
+    23.95,
+    "Shrill sweep and splash tail"
+   ]
+  ]
+ ],
+ "DXeodOHjKGc": [
+  "Ratchet to explosive rush",
+  [
+   [
+    2.36,
+    4.25,
+    "Tiny rattles into a metal hit"
+   ],
+   [
+    8.15,
+    9.66,
+    "Dry scraping strokes"
+   ],
+   [
+    11.8,
+    14.25,
+    "Accelerating chatter and impact"
+   ],
+   [
+    14.3,
+    17.76,
+    "Ripping burst and echo"
+   ]
+  ]
+ ],
+ "DgH9VaxtWB4": [
+  "Red lightning and sword",
+  [
+   [
+    0,
+    2.69,
+    "Two light metal slides"
+   ],
+   [
+    2.74,
+    5.7,
+    "Sword clicks with ringing decay"
+   ],
+   [
+    5.87,
+    7.89,
+    "Electric charge and sweep"
+   ],
+   [
+    7.36,
+    11.7,
+    "Blade ping through impact and crackle"
+   ]
+  ]
+ ],
+ "Dfr56JHOcxE": [
+  "Tareq’s daggers",
+  [
+   [
+    0,
+    2.07,
+    "Two distinct metal rings"
+   ],
+   [
+    2.1,
+    4.96,
+    "Soft rustling passes"
+   ],
+   [
+    5.95,
+    9.96,
+    "Alternating swishes and dagger contacts"
+   ],
+   [
+    11.1,
+    16,
+    "Music follows the action"
+   ]
+  ]
+ ],
+ "DfUBUFdNcfg": [
+  "Staff strike and crackling spell",
+  [
+   [
+    0,
+    2.12,
+    "Irregular sharp clicks"
+   ],
+   [
+    2.18,
+    4.24,
+    "Fine crackle thinning out"
+   ],
+   [
+    4.25,
+    7.36,
+    "Deep attack opens into a rising roar"
+   ],
+   [
+    7.38,
+    9.87,
+    "Final slam and bubbling tail"
+   ]
+  ]
+ ],
+ "DfSKm_ktq3X": [
+  "Twin slashes and low finisher",
+  [
+   [
+    0,
+    2.35,
+    "Mechanical catches"
+   ],
+   [
+    2.42,
+    4.53,
+    "Short electrical rasps"
+   ],
+   [
+    4.55,
+    6.14,
+    "Matched pair of ringing swipes"
+   ],
+   [
+    6.16,
+    9.18,
+    "Lower hit and trailing pulses"
+   ]
+  ]
+ ],
+ "De9CxdtN0o9": [
+  "Liquid rush and stuttering blast",
+  [
+   [
+    0,
+    1.63,
+    "Fluttering low pulses"
+   ],
+   [
+    1.63,
+    3.83,
+    "Bright brittle tearing"
+   ],
+   [
+    3.84,
+    5.9,
+    "Liquid plunge and swirl"
+   ],
+   [
+    5.91,
+    7.78,
+    "Rapid burst and falling fragments"
+   ]
+  ]
+ ],
+ "DeryzA1tQSY": [
+  "Air pass and pitched ricochet",
+  [
+   [
+    0,
+    1.35,
+    "Rounded air swishes"
+   ],
+   [
+    1.36,
+    3.42,
+    "Rubbery pitch bends"
+   ],
+   [
+    3.52,
+    6.72,
+    "Swish to bass impact and rumble"
+   ],
+   [
+    6.73,
+    10.82,
+    "Glass-like ring and falling pitch"
+   ]
+  ]
+ ],
+ "DegUTTrNRXy": [
+  "Lightning impact and sustained sizzle",
+  [
+   [
+    0,
+    1.93,
+    "Dry loose rattle"
+   ],
+   [
+    1.97,
+    3.58,
+    "Two separated smacks"
+   ],
+   [
+    3.67,
+    6.3,
+    "Two attacks and hiss"
+   ],
+   [
+    6.31,
+    9.41,
+    "Rising whine to heavy lightning hit"
+   ]
+  ]
+ ],
+ "Dd9Fu3vsLqp": [
+  "Robot spear flurry",
+  [
+   [
+    0,
+    3.91,
+    "Dry scraping and rapid strokes"
+   ],
+   [
+    4.04,
+    6.57,
+    "Short evenly spaced contacts"
+   ],
+   [
+    6.58,
+    10.42,
+    "High metal spin and hard stop"
+   ],
+   [
+    10.48,
+    13.84,
+    "Two rings into a ground crash"
+   ]
+  ]
+ ],
+ "DdyoLjxMGIn": [
+  "Hammer and shattered floor",
+  [
+   [
+    0,
+    2.04,
+    "Crumpling and snaps"
+   ],
+   [
+    2.18,
+    3.94,
+    "Pulsing friction"
+   ],
+   [
+    4,
+    8.21,
+    "Charged swing and breaking floor"
+   ],
+   [
+    8.31,
+    11.4,
+    "Three spaced hits with debris"
+   ],
+   [
+    11.42,
+    14.91,
+    "Rising metal and fast triple slam"
+   ]
+  ]
+ ],
+ "Dcv8QGCtsNs": [
+  "Frozen shield",
+  [
+   [
+    0,
+    1.91,
+    "Individual clicks"
+   ],
+   [
+    1.95,
+    4,
+    "Glass-like trills"
+   ],
+   [
+    4.36,
+    6.39,
+    "Shield swells and clanks"
+   ],
+   [
+    6.41,
+    9.35,
+    "Warped counter and hollow close"
+   ]
+  ]
+ ],
+ "Dcs841Atm0X": [
+  "Mech barrage",
+  [
+   [
+    0,
+    2.02,
+    "Short bass pulses"
+   ],
+   [
+    2.07,
+    4.01,
+    "Hollow mechanical taps"
+   ],
+   [
+    4.02,
+    7.82,
+    "Latch into rapid fire"
+   ],
+   [
+    7.84,
+    10.73,
+    "High winding charge and cannon hit"
+   ]
+  ]
+ ],
+ "DcjW1JzNru2": [
+  "Black hole and collapse",
+  [
+   [
+    0,
+    3.99,
+    "Rattling glass progression"
+   ],
+   [
+    4.04,
+    6.95,
+    "Low pull and high whistle"
+   ],
+   [
+    6.97,
+    10.97,
+    "Crackling blast to liquid close"
+   ]
+  ]
+ ],
+ "DcBJ7FhMF7B": [
+  "Energy build and discharge",
+  [
+   [
+    0,
+    1.97,
+    "Low air pulses"
+   ],
+   [
+    2,
+    3.9,
+    "Four metal pings"
+   ],
+   [
+    3.96,
+    7.24,
+    "Pressure wave and two sharp impacts"
+   ],
+   [
+    7.27,
+    10.4,
+    "Long grinding charge and cut"
+   ]
+  ]
+ ],
+ "Db-7gOZMUsk": [
+  "Compressed energy release",
+  [
+   [
+    0,
+    1.86,
+    "Fast squeaking scrapes"
+   ],
+   [
+    1.87,
+    3.68,
+    "Spaced metal ticks"
+   ],
+   [
+    3.73,
+    5.56,
+    "Plunge and sharp launch"
+   ],
+   [
+    5.57,
+    8.12,
+    "Sustained roaring beam"
+   ]
+  ]
+ ],
+ "Dbks3dSMVRl": [
+  "Magic blast with a sudden gap",
+  [
+   [
+    0,
+    1.91,
+    "Distorted low buzz"
+   ],
+   [
+    2,
+    4.09,
+    "Hissing strokes"
+   ],
+   [
+    4.1,
+    6.56,
+    "Rise, short silence and crack"
+   ],
+   [
+    6.58,
+    11.35,
+    "Staggered hits and long echo"
+   ]
+  ]
+ ],
+ "DbFZpr-NlRz": [
+  "Lightning and rolling thunder",
+  [
+   [
+    0,
+    1.84,
+    "Delicate crackle"
+   ],
+   [
+    1.88,
+    3.96,
+    "Low pulse and buzz"
+   ],
+   [
+    4.02,
+    6.77,
+    "Crackle swells into thunder"
+   ],
+   [
+    6.78,
+    10.74,
+    "Rolling bass and last sparks"
+   ]
+  ]
+ ],
+ "DbA1m4itkSg": [
+  "Fire cast",
+  [
+   [
+    0,
+    1.97,
+    "Click then low pop"
+   ],
+   [
+    2,
+    3.96,
+    "Crunching fragments"
+   ],
+   [
+    4,
+    6.46,
+    "Fast ignition and widening fire roar"
+   ]
+  ]
+ ],
+ "Dakr1l5s2Tj": [
+  "Glitch and metal sweep",
+  [
+   [
+    0,
+    1.66,
+    "Metal scrape into ping"
+   ],
+   [
+    1.71,
+    4.77,
+    "Stable hum to broken pulses"
+   ],
+   [
+    4.78,
+    8.28,
+    "Glitching sweep and abrupt cut"
+   ]
+  ]
+ ],
+ "DaI5URysyWn": [
+  "Crystal spell",
+  [
+   [
+    0,
+    4.04,
+    "Crunch to fine rattle"
+   ],
+   [
+    4.06,
+    6.7,
+    "Pouring glass and clinks"
+   ],
+   [
+    6.72,
+    9.95,
+    "Grinding and metal accents"
+   ],
+   [
+    10,
+    13.33,
+    "Crystalline burst and liquid decay"
+   ]
+  ]
+ ],
+ "DYxssrOPfuh": [
+  "Twin Fish · music and vocals",
+  [
+   [
+    0,
+    3.4,
+    "Song sinks into a muffled wash"
+   ],
+   [
+    3.42,
+    6.18,
+    "Bubbles under returning music"
+   ],
+   [
+    6.2,
+    9.41,
+    "Splash and pulsing vocal rhythm"
+   ]
+  ]
+ ],
+ "DYAFqV2soys": [
+  "Low rumble and accelerating rush",
+  [
+   [
+    0,
+    3.92,
+    "Bass note then noise bed"
+   ],
+   [
+    7.13,
+    11.71,
+    "Air sweeps and quiet build"
+   ],
+   [
+    12,
+    17.82,
+    "Rolling crunch into a rising roar"
+   ],
+   [
+    17.85,
+    20.75,
+    "Impact, echo and short air cut"
+   ]
+  ]
+ ],
+ "DXmn6Z7kfTj": [
+  "Comic reaction",
+  [
+   [
+    0,
+    2.69,
+    "Clicks and rapid flutter"
+   ],
+   [
+    2.71,
+    6.32,
+    "Three spaced metallic stabs"
+   ],
+   [
+    6.33,
+    8.66,
+    "Riser and tiny meow"
+   ],
+   [
+    8.68,
+    11.32,
+    "Ratchet, slam and comic ding"
+   ]
+  ]
+ ],
+ "DXgzUf7DcyX": [
+  "Motion demo · electronic music and voice",
+  [
+   [
+    0,
+    4.95,
+    "Synth sweep into music"
+   ],
+   [
+    8,
+    12.95,
+    "Arcade voice over beat"
+   ],
+   [
+    13,
+    17.96,
+    "Percussive digital edits"
+   ],
+   [
+    29,
+    33.79,
+    "Bell and fading bass"
+   ]
+  ]
+ ],
+ "DXcAbe6jL4w": [
+  "Ominous approach and attack",
+  [
+   [
+    0,
+    2.93,
+    "Ratchets and locking clicks"
+   ],
+   [
+    5.3,
+    9.74,
+    "Light metal scrape and air slash"
+   ],
+   [
+    11,
+    15.67,
+    "Rumble, distant breath and ring"
+   ],
+   [
+    15.7,
+    21.9,
+    "Rising howl and abrupt strike"
+   ]
+  ]
+ ],
+ "DXZXsf_DGGD": [
+  "Blade pass and whispered threat",
+  [
+   [
+    0,
+    2.85,
+    "Friction to blade ring"
+   ],
+   [
+    5,
+    8.03,
+    "Bright and dull taps"
+   ],
+   [
+    8.05,
+    12.95,
+    "Air hits and whisper"
+   ],
+   [
+    12.96,
+    16.92,
+    "Tearing rise and piercing clang"
+   ]
+  ]
+ ],
+ "DW50ZdxDMIk": [
+  "Sci-fi action · voices and score",
+  [
+   [
+    0,
+    4.49,
+    "Clicks and heartbeat"
+   ],
+   [
+    7.72,
+    13.63,
+    "Bass vibration, gap and sustained chime"
+   ],
+   [
+    17.52,
+    21.82,
+    "Snaps to rough rattling"
+   ],
+   [
+    22,
+    29.63,
+    "Cries, footsteps and crashes"
+   ],
+   [
+    30,
+    37.22,
+    "Energy sweeps and breathing"
+   ]
+  ]
+ ],
+ "DW1IGOEDLVw": [
+  "Creature lunge and crackle",
+  [
+   [
+    0,
+    4.23,
+    "Hollow knocks and scratch"
+   ],
+   [
+    6.34,
+    9.83,
+    "Low spaced thuds"
+   ],
+   [
+    9.87,
+    13.95,
+    "Breath and rushing attack"
+   ],
+   [
+    14,
+    17.32,
+    "Splash, crackle and last slice"
+   ]
+  ]
+ ],
+ "DWyzRoRDPAy": [
+  "Spider attack",
+  [
+   [
+    0,
+    2.55,
+    "Crunch and ringing taps"
+   ],
+   [
+    5.64,
+    8.72,
+    "Wet clicks and brittle snaps"
+   ],
+   [
+    12,
+    16.99,
+    "Pitch bends and quick passes"
+   ],
+   [
+    17,
+    21.39,
+    "Rattle, growl and hiss"
+   ],
+   [
+    21.41,
+    26.7,
+    "Heavy break and second swipe"
+   ]
+  ]
+ ]
+}

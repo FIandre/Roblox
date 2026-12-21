@@ -1,0 +1,20 @@
+{
+  "i": 14,
+  "profile": "campus",
+  "name": "Half bowl",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_bowl_half.glb",
+  "status": "in-use",
+  "source_sha256": "1db7b8e72ae5ca49b8b76a210a9c2d993c8fad9916f03ca78cd22c3bce0676b5",
+  "preview_sha256": "d648397a1867b8289ee4d691f8bb13aa9dda83b013027819f7288f21554aff21",
+  "meshes": 1,
+  "triangles": 2460,
+  "materials": 6,
+  "images": [],
+  "hidden": [],
+  "view": [
+    28,
+    45
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

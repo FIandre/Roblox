@@ -1,0 +1,90 @@
+{
+  "retreat_m": [
+    99.48596081859993,
+    251.41185952067275
+  ],
+  "min_move_m_per_frame": 1.3893005552490365,
+  "min_beam_camera_m": 5.453827872714655,
+  "beam_origin_lowest_fraction": 0.6867082143022805,
+  "centre_xyz": [
+    -12.0,
+    162.0,
+    134.0
+  ],
+  "radius_m": [
+    65.0,
+    176.00000000000003,
+    441.4925851147012
+  ],
+  "zoom_min": 0.5,
+  "widest_frames": [
+    1635,
+    1646
+  ],
+  "negative_frames": [
+    1632,
+    1643
+  ],
+  "first_afterglow_frame": 1644,
+  "zoom_street": [
+    0.8,
+    0.5052006442557427,
+    0.4632172762084173,
+    0.6999395996468329
+  ],
+  "rise_begins": 291,
+  "climb_first_peak_m_per_s": [
+    12.172417571736332,
+    259.47790817480427
+  ],
+  "rooftop_first_frame": 360,
+  "reveal_frames": 443,
+  "arm_checks": {
+    "right": [
+      1,
+      false
+    ],
+    "left": [
+      0.763,
+      true
+    ]
+  },
+  "plume_full_frame": 1716,
+  "new_recoil_minima": {
+    "1538": 0.978,
+    "1671": 0.82,
+    "1701": 0.54,
+    "1720": 0.785,
+    "1761": 0.735,
+    "1783": 0.87
+  },
+  "impact_seconds": 3,
+  "transition_frames": 9,
+  "whirlpool_s": 68.4,
+  "underpass_s": 8.583333333333334,
+  "versus_s": 8.875,
+  "street_source_frame": 247,
+  "sky_start": 25,
+  "arrival_s": 27.583333333333332,
+  "descent_frames": 62,
+  "only_first_recoil": [
+    1538
+  ],
+  "retained_star_source_frames": 60,
+  "Gojo vs Sukuna - Flashpoint 10.mp4": {
+    "first_live_frame_rgb": [
+      122.4,
+      208.6,
+      101.3
+    ],
+    "star_darkest_pixel": 2
+  },
+  "Flashpoint 10 - Phone.mp4": {
+    "first_live_frame_rgb": [
+      122.6,
+      208.6,
+      101.4
+    ],
+    "star_darkest_pixel": 0
+  }
+}

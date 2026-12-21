@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 71747088497838,
+    "name": "Gojo Moveset but its a morph!",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "Epic edit from RyomenSonic06 which used one of my old boss scripts. I just made it into a morph pad.",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 16,
+    "createdUtc": "2026-03-01T04:58:46.48Z",
+    "updatedUtc": "2026-03-07T09:05:38.31Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 18664,
+        "vertices": 33173
+      },
+      "instanceCounts": {
+        "script": 16,
+        "meshPart": 11,
+        "animation": 12,
+        "decal": 0,
+        "audio": 9,
+        "tool": 1
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Character",
+      "Avatar"
+    ]
+  },
+  "creator": {
+    "id": 173095614,
+    "name": "NovaGamingBird",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 33
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

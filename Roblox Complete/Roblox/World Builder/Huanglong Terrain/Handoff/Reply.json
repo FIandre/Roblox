@@ -1,0 +1,41 @@
+{
+  "map": "Huanglong Terrain",
+  "reviewer": "asset-manager",
+  "items": [
+    {
+      "review_key": "30e808bdc5001cf08d50",
+      "decision": "HOLD",
+      "reason": "Verified frame 476 and the local source dependencies. Three shader silhouettes reflect on a flat plate while the physical ridge rings are lowered. The sample establishes the desired look but supplies no walkable basin."
+    },
+    {
+      "review_key": "9d8e51e6413dc43076eb",
+      "decision": "HOLD",
+      "reason": "The broad reflective lake and uneven green slopes best match the basin view. A second distant range, coverage from above and the terrain and water files remain unverified."
+    },
+    {
+      "review_key": "b5f84714a359d59f81db",
+      "decision": "HOLD",
+      "reason": "The single peak could frame a distant coastal view. Visible square edges limit coverage, and the preview shows no continuous sea or layered ranges. The package remains unverified."
+    },
+    {
+      "review_key": "46d2368fb3e060cd571e",
+      "decision": "HOLD",
+      "reason": "Receding angular peaks match the skyline. The narrow channel and steep left bank differ from the open approach past the right-hand outcrop. Terrain files, water and elevated coverage remain unverified."
+    },
+    {
+      "review_key": "9f41d8883b088c830162",
+      "decision": "REUSE",
+      "reason": "Verified the native mesh, separate terrain and lake materials, six packed maps and original render. The broad reflection and low saddle suit the authorized colour study on a copy. Preserve geometry and UVs. Recolouring alone cannot add distant ranges."
+    },
+    {
+      "review_key": "3dc9b3dd919f6219833a",
+      "decision": "HOLD",
+      "reason": "The aerial preview shows staggered island chains and open channels within a raised circular rim. Waterline coverage, model files and dependencies remain unverified. Keep T05 for comparison only."
+    },
+    {
+      "review_key": "d9b7304615c2c0b3e688",
+      "decision": "REUSE",
+      "reason": "Verified the private colour study against daylight and T01 across three views. Rose reflections, indigo water and violet haze retain T02’s broader skyline. Both Blender files have identical geometry, UVs, face assignments, transforms and six packed 4K maps. The documented face-slot hash matches independently."
+    }
+  ]
+}

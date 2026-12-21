@@ -1,0 +1,286 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "17d20ca7b35243d4a45171838b50704c",
+      "name": "Science & Technology",
+      "slug": "science-technology",
+      "uri": "https://api.sketchfab.com/v3/categories/17d20ca7b35243d4a45171838b50704c",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/86b1bae49e0ed3f43b2d59b26700234e-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/17d20ca7b35243d4a45171838b50704c/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-03-08T16:48:21.866185",
+  "embedUrl": "https://sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/embed",
+  "faceCount": 133536,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 0,
+  "name": "Prototype 06/12 Abyssal Bowl | PAPP",
+  "publishedAt": "2026-03-08T17:21:25.603741",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "topology",
+      "slug": "topology",
+      "uri": "https://api.sketchfab.com/v3/tags/topology"
+    },
+    {
+      "name": "geometry",
+      "slug": "geometry",
+      "uri": "https://api.sketchfab.com/v3/tags/geometry"
+    },
+    {
+      "name": "4d",
+      "slug": "4d",
+      "uri": "https://api.sketchfab.com/v3/tags/4d"
+    },
+    {
+      "name": "manifold",
+      "slug": "manifold",
+      "uri": "https://api.sketchfab.com/v3/tags/manifold"
+    },
+    {
+      "name": "fibonacci",
+      "slug": "fibonacci",
+      "uri": "https://api.sketchfab.com/v3/tags/fibonacci"
+    },
+    {
+      "name": "digitalart",
+      "slug": "digitalart",
+      "uri": "https://api.sketchfab.com/v3/tags/digitalart"
+    },
+    {
+      "name": "mathematical-art",
+      "slug": "mathematical-art",
+      "uri": "https://api.sketchfab.com/v3/tags/mathematical-art"
+    },
+    {
+      "name": "mathart",
+      "slug": "mathart",
+      "uri": "https://api.sketchfab.com/v3/tags/mathart"
+    },
+    {
+      "name": "sacred-geometry",
+      "slug": "sacred-geometry",
+      "uri": "https://api.sketchfab.com/v3/tags/sacred-geometry"
+    },
+    {
+      "name": "digital-sculpture",
+      "slug": "digital-sculpture",
+      "uri": "https://api.sketchfab.com/v3/tags/digital-sculpture"
+    },
+    {
+      "name": "golden-ratio",
+      "slug": "golden-ratio",
+      "uri": "https://api.sketchfab.com/v3/tags/golden-ratio"
+    },
+    {
+      "name": "3d-sculpture",
+      "slug": "3d-sculpture",
+      "uri": "https://api.sketchfab.com/v3/tags/3d-sculpture"
+    },
+    {
+      "name": "3d",
+      "slug": "3d",
+      "uri": "https://api.sketchfab.com/v3/tags/3d"
+    },
+    {
+      "name": "art",
+      "slug": "art",
+      "uri": "https://api.sketchfab.com/v3/tags/art"
+    },
+    {
+      "name": "pythagorean",
+      "slug": "pythagorean",
+      "uri": "https://api.sketchfab.com/v3/tags/pythagorean"
+    },
+    {
+      "name": "computational-design",
+      "slug": "computational-design",
+      "uri": "https://api.sketchfab.com/v3/tags/computational-design"
+    },
+    {
+      "name": "papp",
+      "slug": "papp",
+      "uri": "https://api.sketchfab.com/v3/tags/papp"
+    },
+    {
+      "name": "generative-geometry",
+      "slug": "generative-geometry",
+      "uri": "https://api.sketchfab.com/v3/tags/generative-geometry"
+    },
+    {
+      "name": "procedural-art",
+      "slug": "procedural-art",
+      "uri": "https://api.sketchfab.com/v3/tags/procedural-art"
+    },
+    {
+      "name": "hopf-fibration",
+      "slug": "hopf-fibration",
+      "uri": "https://api.sketchfab.com/v3/tags/hopf-fibration"
+    },
+    {
+      "name": "number-theory",
+      "slug": "number-theory",
+      "uri": "https://api.sketchfab.com/v3/tags/number-theory"
+    },
+    {
+      "name": "4d-projection",
+      "slug": "4d-projection",
+      "uri": "https://api.sketchfab.com/v3/tags/4d-projection"
+    },
+    {
+      "name": "computational-topology",
+      "slug": "computational-topology",
+      "uri": "https://api.sketchfab.com/v3/tags/computational-topology"
+    },
+    {
+      "name": "deterministic",
+      "slug": "deterministic",
+      "uri": "https://api.sketchfab.com/v3/tags/deterministic"
+    },
+    {
+      "name": "euler-characteristic",
+      "slug": "euler-characteristic",
+      "uri": "https://api.sketchfab.com/v3/tags/euler-characteristic"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "dd38ee9a2a434a408289c2fea280e84d",
+        "width": 64,
+        "height": 36,
+        "size": 1414,
+        "url": "https://media.sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/thumbnails/23d80a26b19a4af18eb8ebc06551f776/e2508e745ae34776b894c8420459c948.jpeg"
+      },
+      {
+        "uid": "e629a2eecae8447ca59ba929eaaee78b",
+        "width": 256,
+        "height": 144,
+        "size": 10216,
+        "url": "https://media.sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/thumbnails/23d80a26b19a4af18eb8ebc06551f776/9645a8c76130414fb5f835ccce97e300.jpeg"
+      },
+      {
+        "uid": "5f5403c78bee4f28a4596435352008cb",
+        "width": 720,
+        "height": 405,
+        "size": 55222,
+        "url": "https://media.sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/thumbnails/23d80a26b19a4af18eb8ebc06551f776/ff51bfd0bc5149468b3b1b4476155427.jpeg"
+      },
+      {
+        "uid": "3eb7dc6ce3424233b137c6a721c4a434",
+        "width": 1024,
+        "height": 576,
+        "size": 96691,
+        "url": "https://media.sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/thumbnails/23d80a26b19a4af18eb8ebc06551f776/74d10be85af444fc9ce9dc0993ae8347.jpeg"
+      },
+      {
+        "uid": "966d09f422d34802b5492f41f76d4ccc",
+        "width": 1920,
+        "height": 1080,
+        "size": 512526,
+        "url": "https://media.sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/thumbnails/23d80a26b19a4af18eb8ebc06551f776/08ad6eda0e0844168d00e5d2f61d9b43.jpeg"
+      }
+    ]
+  },
+  "uid": "78b9bddb8f2d44b3846851b6be5a6676",
+  "uri": "https://api.sketchfab.com/v3/models/78b9bddb8f2d44b3846851b6be5a6676",
+  "user": {
+    "uid": "10d20d8ed647428ca8e4fcd0e410e2a1",
+    "username": "consciousfractal",
+    "displayName": "consciousfractal",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/consciousfractal",
+    "avatar": {
+      "uid": "b033d6fc308c496982e54b2a5d831b9d",
+      "uri": "https://api.sketchfab.com/v3/avatars/b033d6fc308c496982e54b2a5d831b9d",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 19116,
+          "url": "https://media.sketchfab.com/avatars/b033d6fc308c496982e54b2a5d831b9d/fad41a3d2cb04b02b8f1c6c54ffe37a5.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 15774,
+          "url": "https://media.sketchfab.com/avatars/b033d6fc308c496982e54b2a5d831b9d/05ee17e5554e4e21816465293e06feeb.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 5044,
+          "url": "https://media.sketchfab.com/avatars/b033d6fc308c496982e54b2a5d831b9d/e43174760c054a26a0c27baa2aa67f27.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 2410,
+          "url": "https://media.sketchfab.com/avatars/b033d6fc308c496982e54b2a5d831b9d/65367ed22db040f4ac47ca85311ec054.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/10d20d8ed647428ca8e4fcd0e410e2a1"
+  },
+  "vertexCount": 66770,
+  "viewCount": 43,
+  "viewerUrl": "https://sketchfab.com/3d-models/prototype-0612-abyssal-bowl-papp-78b9bddb8f2d44b3846851b6be5a6676",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "06 — Abyssal Bowl\n\nConcave ceremonial plate. 280-seed Voronoi ripples network with Gaussian fault walls, 6-wave coral reef crust texture, double counter-rotating logarithmic vortex poles, and kite network diagonals at 54°/126°. PAPP 4D hull-first mode ranks each plate by φ-elevation. Deep ocean palette — navy body, turquoise ripples, bioluminescent cyan at vortex cores. 66,770 vertices, 133,536 faces, χ=2, closed manifold. \n\nGenerated by PAPP Framework.",
+  "price": null,
+  "downloadCount": 18,
+  "editorUrl": "https://sketchfab.com/models/78b9bddb8f2d44b3846851b6be5a6676/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-03-08T17:21:25.718968",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

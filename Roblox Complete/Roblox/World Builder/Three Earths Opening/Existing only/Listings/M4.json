@@ -1,0 +1,141 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-03-28T18:34:52.018269",
+  "embedUrl": "https://sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/embed",
+  "faceCount": 635468,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 35,
+  "name": "Ravencrest Manor - haunted house",
+  "publishedAt": "2025-03-28T18:41:49.246491",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "2fa7d842429e49f7845b1662cb91ffd8",
+        "width": 64,
+        "height": 36,
+        "size": 1277,
+        "url": "https://media.sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/thumbnails/b303dff21dca4d58b84eb02faaf274a6/a25628f69fde4daebd261433e122e032.jpeg"
+      },
+      {
+        "uid": "1ed3bc7671e748e0a906c148be23548c",
+        "width": 256,
+        "height": 144,
+        "size": 6219,
+        "url": "https://media.sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/thumbnails/b303dff21dca4d58b84eb02faaf274a6/b00b2ff306224542996f1aada2c8b778.jpeg"
+      },
+      {
+        "uid": "952b568877f34b67b70d0ce38363785c",
+        "width": 720,
+        "height": 405,
+        "size": 30451,
+        "url": "https://media.sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/thumbnails/b303dff21dca4d58b84eb02faaf274a6/37532549c5f443db98118e57b27699e1.jpeg"
+      },
+      {
+        "uid": "5f96adb1e759437bab860acfcf428cb2",
+        "width": 1024,
+        "height": 576,
+        "size": 52438,
+        "url": "https://media.sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/thumbnails/b303dff21dca4d58b84eb02faaf274a6/ee670ec3f0004b11a71da4cf8d52cf3f.jpeg"
+      },
+      {
+        "uid": "68ea41f5b9054911a91eb58ed35b090f",
+        "width": 1920,
+        "height": 1080,
+        "size": 152542,
+        "url": "https://media.sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/thumbnails/b303dff21dca4d58b84eb02faaf274a6/ad4ed0c11b1c4a9b92179fd2ddbfc118.jpeg"
+      }
+    ]
+  },
+  "uid": "d4dbd3d3911c4920b600056b962a3085",
+  "uri": "https://api.sketchfab.com/v3/models/d4dbd3d3911c4920b600056b962a3085",
+  "user": {
+    "uid": "97940a6dfa434d689838641c6c168fa4",
+    "username": "CMBC",
+    "displayName": "Brian Trepanier",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/CMBC",
+    "avatar": {
+      "uid": "ade567e10ef64375b161d0643e1022c1",
+      "uri": "https://api.sketchfab.com/v3/avatars/ade567e10ef64375b161d0643e1022c1",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4309,
+          "url": "https://media.sketchfab.com/avatars/ade567e10ef64375b161d0643e1022c1/906497c62ca4436da40577f57abdea0a.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3730,
+          "url": "https://media.sketchfab.com/avatars/ade567e10ef64375b161d0643e1022c1/9e9de1ad43894ab1ae4e209ec49d2925.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1577,
+          "url": "https://media.sketchfab.com/avatars/ade567e10ef64375b161d0643e1022c1/a533f6ed9b064b7cbc69810930aa884b.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1088,
+          "url": "https://media.sketchfab.com/avatars/ade567e10ef64375b161d0643e1022c1/c05e99b953a4434b851214a3210bc857.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/97940a6dfa434d689838641c6c168fa4"
+  },
+  "vertexCount": 315485,
+  "viewCount": 1443,
+  "viewerUrl": "https://sketchfab.com/3d-models/ravencrest-manor-haunted-house-d4dbd3d3911c4920b600056b962a3085",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Ravencrest Manor: A House of Lost Souls\n\nPerched on a lonely hill, shrouded in fog and ivy, Ravencrest Manor has stood for over two centuries, a silent witness to its own dark history. Built in 1812 by the enigmatic Lord Edwin Hargrave, the grand estate was a place of wealth, excess—and tragedy. Hargrave’s wife, Isabella, mysteriously vanished in 1820, and soon after, the servants began fleeing, whispering of strange sounds and ghostly figures wandering the halls.\n\nOver time, Ravencrest fell into decay, its once-glorious ballroom now a ruin of dust and cobwebs. Visitors report flickering candlelight in the empty windows, doors that lock on their own, and Isabella’s spectral figure gliding through the halls, forever searching for something—or someone.\n\nToday, Ravencrest stands abandoned, a relic of sorrow and secrets. But those who enter say the house is not empty—it is waiting.",
+  "price": null,
+  "downloadCount": 258,
+  "editorUrl": "https://sketchfab.com/models/d4dbd3d3911c4920b600056b962a3085/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "blender-exporter",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-03-28T18:42:19.362532",
+  "pbrType": null,
+  "textureCount": 1,
+  "materialCount": 1
+}

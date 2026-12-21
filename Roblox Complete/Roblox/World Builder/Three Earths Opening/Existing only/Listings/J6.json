@@ -1,0 +1,212 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2025-08-15T16:23:14.958977",
+  "embedUrl": "https://sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/embed",
+  "faceCount": 125650,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 5,
+  "name": "F-16 fighter jet",
+  "publishedAt": "2025-08-15T16:39:19.901526",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "strike",
+      "slug": "strike",
+      "uri": "https://api.sketchfab.com/v3/tags/strike"
+    },
+    {
+      "name": "skies",
+      "slug": "skies",
+      "uri": "https://api.sketchfab.com/v3/tags/skies"
+    },
+    {
+      "name": "fighting",
+      "slug": "fighting",
+      "uri": "https://api.sketchfab.com/v3/tags/fighting"
+    },
+    {
+      "name": "fast",
+      "slug": "fast",
+      "uri": "https://api.sketchfab.com/v3/tags/fast"
+    },
+    {
+      "name": "falcon",
+      "slug": "falcon",
+      "uri": "https://api.sketchfab.com/v3/tags/falcon"
+    },
+    {
+      "name": "the",
+      "slug": "the",
+      "uri": "https://api.sketchfab.com/v3/tags/the"
+    },
+    {
+      "name": "flies",
+      "slug": "flies",
+      "uri": "https://api.sketchfab.com/v3/tags/flies"
+    },
+    {
+      "name": "fearless",
+      "slug": "fearless",
+      "uri": "https://api.sketchfab.com/v3/tags/fearless"
+    },
+    {
+      "name": "f-16",
+      "slug": "f-16",
+      "uri": "https://api.sketchfab.com/v3/tags/f-16"
+    },
+    {
+      "name": "agile",
+      "slug": "agile",
+      "uri": "https://api.sketchfab.com/v3/tags/agile"
+    },
+    {
+      "name": "lethal",
+      "slug": "lethal",
+      "uri": "https://api.sketchfab.com/v3/tags/lethal"
+    },
+    {
+      "name": "rule",
+      "slug": "rule",
+      "uri": "https://api.sketchfab.com/v3/tags/rule"
+    },
+    {
+      "name": "fly",
+      "slug": "fly",
+      "uri": "https://api.sketchfab.com/v3/tags/fly"
+    },
+    {
+      "name": "proven",
+      "slug": "proven",
+      "uri": "https://api.sketchfab.com/v3/tags/proven"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "616595eaf3214f8496aae6b7708e7bc3",
+        "width": 64,
+        "height": 36,
+        "size": 766,
+        "url": "https://media.sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/thumbnails/2babd5659d734159a626e7520a0505de/b286615dac1140f6a5007eacca8b62d2.jpeg"
+      },
+      {
+        "uid": "ff6f80809d634f9ea33cd283dcfe40d9",
+        "width": 256,
+        "height": 144,
+        "size": 1954,
+        "url": "https://media.sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/thumbnails/2babd5659d734159a626e7520a0505de/721a8020a905461f99a1ed06c86db0f3.jpeg"
+      },
+      {
+        "uid": "d116a76ed8624a3aaecad1a507582727",
+        "width": 720,
+        "height": 405,
+        "size": 8266,
+        "url": "https://media.sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/thumbnails/2babd5659d734159a626e7520a0505de/524180d44470454a9c5ce62c7dd2807b.jpeg"
+      },
+      {
+        "uid": "fe979b31a9c741d1b796ec898db345c0",
+        "width": 1024,
+        "height": 576,
+        "size": 14499,
+        "url": "https://media.sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/thumbnails/2babd5659d734159a626e7520a0505de/c709f40a60cd411b93701dee206c2d0a.jpeg"
+      },
+      {
+        "uid": "59234120e16b4dec8cf7e05f193853f1",
+        "width": 1920,
+        "height": 1080,
+        "size": 45431,
+        "url": "https://media.sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/thumbnails/2babd5659d734159a626e7520a0505de/5b943cf97dc948a2a9b0b6318e765b53.jpeg"
+      }
+    ]
+  },
+  "uid": "11c3618786dc4626a0444bfde14ff194",
+  "uri": "https://api.sketchfab.com/v3/models/11c3618786dc4626a0444bfde14ff194",
+  "user": {
+    "uid": "0b51bf83b66649bf88148109754aa5c1",
+    "username": "iniestaakinbo",
+    "displayName": "Edrigo",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/iniestaakinbo",
+    "avatar": {
+      "uid": "dcaaa257957a49858e6f55e6e8c62690",
+      "uri": "https://api.sketchfab.com/v3/avatars/dcaaa257957a49858e6f55e6e8c62690",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 5714,
+          "url": "https://media.sketchfab.com/avatars/dcaaa257957a49858e6f55e6e8c62690/b78938fea8724d26b5c996a8548c59a4.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4669,
+          "url": "https://media.sketchfab.com/avatars/dcaaa257957a49858e6f55e6e8c62690/70b83a0fcbf94feb80bf183fc729ab2b.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1869,
+          "url": "https://media.sketchfab.com/avatars/dcaaa257957a49858e6f55e6e8c62690/a796f472fba948fc98d47e116d4449da.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1200,
+          "url": "https://media.sketchfab.com/avatars/dcaaa257957a49858e6f55e6e8c62690/d82fde85bf5342e087ac9f80f135c67f.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/0b51bf83b66649bf88148109754aa5c1"
+  },
+  "vertexCount": 64789,
+  "viewCount": 533,
+  "viewerUrl": "https://sketchfab.com/3d-models/f-16-fighter-jet-11c3618786dc4626a0444bfde14ff194",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "F-16 Fighting Falcon Aircraft Model – Description\n\nThis F-16 Fighting Falcon model is a highly detailed scale replica of one of the most iconic multirole fighter jets in the world. Designed for aviation enthusiasts, collectors, or as a display piece for military history buffs, the model captures the sleek, aggressive lines and advanced features of the real aircraft with impressive accuracy.\n\nGeneral Features:\n\nScale: Typically available in 1:72, 1:48, or 1:32 scale (customizable depending on manufacturer)\n\nLength: Approx. 8–18 inches, depending on scale\n\nMaterial: High-quality plastic, resin, or die-cast metal construction\n\nFinish: Professionally painted with authentic USAF markings, camouflage or gray low-visibility scheme\n\nCanopy: Clear cockpit canopy with visible interior details (some models have opening canopies)\n\nLanding Gear: Retractable or fixed (varies by model type)\n\nOrdnance Loadout: Includes missiles (AIM-9 Sidewinders, AIM-120 AMRAAMs), fuel tanks, and bombs mounted on realistic hardpoints.",
+  "price": null,
+  "downloadCount": 102,
+  "editorUrl": "https://sketchfab.com/models/11c3618786dc4626a0444bfde14ff194/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-08-15T16:39:20.283396",
+  "pbrType": "metalness",
+  "textureCount": 12,
+  "materialCount": 17
+}

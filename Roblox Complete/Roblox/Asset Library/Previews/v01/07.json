@@ -1,0 +1,29 @@
+{
+  "i": 7,
+  "profile": "campus",
+  "name": "Old Pagoda Interior",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/pagoda_interior.glb",
+  "status": "superseded",
+  "source_sha256": "5c490e1305e48075079102e85b17c8265f85002d5fa4ca45f989ec785f43f822",
+  "preview_sha256": "0b19b9e34229910c5390addac2f18a83a0f0e10178e5d2e252f678e3a2194a0f",
+  "meshes": 365,
+  "triangles": 10530,
+  "materials": 25,
+  "images": [],
+  "hidden": [],
+  "view": [
+    [
+      0,
+      -19,
+      8
+    ],
+    [
+      0,
+      8,
+      5
+    ],
+    20
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

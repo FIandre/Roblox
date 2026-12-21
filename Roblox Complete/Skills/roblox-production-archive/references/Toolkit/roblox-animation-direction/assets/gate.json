@@ -1,0 +1,25 @@
+{
+  "name": "The gate",
+  "fps": 24,
+  "frames": 72,
+  "notes": "Original timing exercise, zero-based. Sample local angles in degrees. Add world travel, solve planted contacts and evaluate the camera separately. The final stillness is deliberate.",
+  "cues": {
+    "11": "Gate starts down",
+    "16": "Look up",
+    "19": "Signal",
+    "23": "Runner notices",
+    "27": "Foot plants",
+    "30": "Weight settles",
+    "31": "Turn begins",
+    "39": "Arm catches up",
+    "47": "Gate shuts",
+    "55": "Exit spotted"
+  },
+  "channels": {
+    "runnerChestYawDeg": [[0,0,"hold"],[23,0,"ease"],[27,-6],[30,-9],[31,-7],[33,6],[35,44],[37,69,"ease"],[40,78,"ease"],[44,73,"hold"],[55,73,"ease"],[62,80]],
+    "runnerNeckYawDeg": [[0,0,"hold"],[23,3],[25,19],[27,27,"ease"],[30,24],[32,30],[35,11],[37,0],[40,-9,"ease"],[44,-4,"hold"],[55,1],[57,18,"ease"],[62,11]],
+    "runnerArmRollDeg": [[0,2,"hold"],[23,2,"ease"],[30,14],[33,15],[35,8],[39,-22,"ease"],[44,-13,"ease"],[50,-15]],
+    "partnerPitchDeg": [[0,0,"hold"],[15,0],[16,-7],[18,-24,"ease"],[23,-20,"ease"],[28,2,"hold"],[47,2],[49,-3,"ease"],[55,0]],
+    "partnerArmRollDeg": [[0,3,"hold"],[16,3],[17,12],[19,76],[21,84,"ease"],[24,79,"hold"],[32,79,"ease"],[43,9,"ease"],[50,3]]
+  }
+}

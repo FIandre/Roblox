@@ -1,0 +1,366 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "c51b29706d4e4e93a82e5eea7cbe6f91",
+      "name": "Places & Travel",
+      "slug": "places-travel",
+      "uri": "https://api.sketchfab.com/v3/categories/c51b29706d4e4e93a82e5eea7cbe6f91",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/49547fe422db0fdef3c06c199f367b2a-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/c51b29706d4e4e93a82e5eea7cbe6f91/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 14,
+  "createdAt": "2021-02-17T19:19:18.580002",
+  "embedUrl": "https://sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/embed",
+  "faceCount": 747899,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 767,
+  "name": "New York blvd.",
+  "publishedAt": "2021-02-17T19:32:30.596141",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "office",
+      "slug": "office",
+      "uri": "https://api.sketchfab.com/v3/tags/office"
+    },
+    {
+      "name": "tower",
+      "slug": "tower",
+      "uri": "https://api.sketchfab.com/v3/tags/tower"
+    },
+    {
+      "name": "modern",
+      "slug": "modern",
+      "uri": "https://api.sketchfab.com/v3/tags/modern"
+    },
+    {
+      "name": "film",
+      "slug": "film",
+      "uri": "https://api.sketchfab.com/v3/tags/film"
+    },
+    {
+      "name": "tall",
+      "slug": "tall",
+      "uri": "https://api.sketchfab.com/v3/tags/tall"
+    },
+    {
+      "name": "skyline",
+      "slug": "skyline",
+      "uri": "https://api.sketchfab.com/v3/tags/skyline"
+    },
+    {
+      "name": "3d-scan",
+      "slug": "3d-scan",
+      "uri": "https://api.sketchfab.com/v3/tags/3d-scan"
+    },
+    {
+      "name": "ny",
+      "slug": "ny",
+      "uri": "https://api.sketchfab.com/v3/tags/ny"
+    },
+    {
+      "name": "urban",
+      "slug": "urban",
+      "uri": "https://api.sketchfab.com/v3/tags/urban"
+    },
+    {
+      "name": "new",
+      "slug": "new",
+      "uri": "https://api.sketchfab.com/v3/tags/new"
+    },
+    {
+      "name": "cyberpunk",
+      "slug": "cyberpunk",
+      "uri": "https://api.sketchfab.com/v3/tags/cyberpunk"
+    },
+    {
+      "name": "ave",
+      "slug": "ave",
+      "uri": "https://api.sketchfab.com/v3/tags/ave"
+    },
+    {
+      "name": "night",
+      "slug": "night",
+      "uri": "https://api.sketchfab.com/v3/tags/night"
+    },
+    {
+      "name": "manhattan",
+      "slug": "manhattan",
+      "uri": "https://api.sketchfab.com/v3/tags/manhattan"
+    },
+    {
+      "name": "york",
+      "slug": "york",
+      "uri": "https://api.sketchfab.com/v3/tags/york"
+    },
+    {
+      "name": "america",
+      "slug": "america",
+      "uri": "https://api.sketchfab.com/v3/tags/america"
+    },
+    {
+      "name": "4k",
+      "slug": "4k",
+      "uri": "https://api.sketchfab.com/v3/tags/4k"
+    },
+    {
+      "name": "avenue",
+      "slug": "avenue",
+      "uri": "https://api.sketchfab.com/v3/tags/avenue"
+    },
+    {
+      "name": "neon",
+      "slug": "neon",
+      "uri": "https://api.sketchfab.com/v3/tags/neon"
+    },
+    {
+      "name": "logo",
+      "slug": "logo",
+      "uri": "https://api.sketchfab.com/v3/tags/logo"
+    },
+    {
+      "name": "nyc",
+      "slug": "nyc",
+      "uri": "https://api.sketchfab.com/v3/tags/nyc"
+    },
+    {
+      "name": "8k",
+      "slug": "8k",
+      "uri": "https://api.sketchfab.com/v3/tags/8k"
+    },
+    {
+      "name": "Free3DModel",
+      "slug": "free3dmodel",
+      "uri": "https://api.sketchfab.com/v3/tags/free3dmodel"
+    },
+    {
+      "name": "downtown",
+      "slug": "downtown",
+      "uri": "https://api.sketchfab.com/v3/tags/downtown"
+    },
+    {
+      "name": "broadway",
+      "slug": "broadway",
+      "uri": "https://api.sketchfab.com/v3/tags/broadway"
+    },
+    {
+      "name": "freedownload",
+      "slug": "freedownload",
+      "uri": "https://api.sketchfab.com/v3/tags/freedownload"
+    },
+    {
+      "name": "metropolitan",
+      "slug": "metropolitan",
+      "uri": "https://api.sketchfab.com/v3/tags/metropolitan"
+    },
+    {
+      "name": "dronemapping",
+      "slug": "dronemapping",
+      "uri": "https://api.sketchfab.com/v3/tags/dronemapping"
+    },
+    {
+      "name": "metropolis",
+      "slug": "metropolis",
+      "uri": "https://api.sketchfab.com/v3/tags/metropolis"
+    },
+    {
+      "name": "blvd",
+      "slug": "blvd",
+      "uri": "https://api.sketchfab.com/v3/tags/blvd"
+    },
+    {
+      "name": "skyscrapper",
+      "slug": "skyscrapper",
+      "uri": "https://api.sketchfab.com/v3/tags/skyscrapper"
+    },
+    {
+      "name": "cyberpunk-2077",
+      "slug": "cyberpunk-2077",
+      "uri": "https://api.sketchfab.com/v3/tags/cyberpunk-2077"
+    },
+    {
+      "name": "architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/tags/architecture"
+    },
+    {
+      "name": "sci-fi",
+      "slug": "sci-fi",
+      "uri": "https://api.sketchfab.com/v3/tags/sci-fi"
+    },
+    {
+      "name": "gameasset",
+      "slug": "gameasset",
+      "uri": "https://api.sketchfab.com/v3/tags/gameasset"
+    },
+    {
+      "name": "usa",
+      "slug": "usa",
+      "uri": "https://api.sketchfab.com/v3/tags/usa"
+    },
+    {
+      "name": "city",
+      "slug": "city",
+      "uri": "https://api.sketchfab.com/v3/tags/city"
+    },
+    {
+      "name": "free",
+      "slug": "free",
+      "uri": "https://api.sketchfab.com/v3/tags/free"
+    },
+    {
+      "name": "building",
+      "slug": "building",
+      "uri": "https://api.sketchfab.com/v3/tags/building"
+    },
+    {
+      "name": "3dmodel",
+      "slug": "3dmodel",
+      "uri": "https://api.sketchfab.com/v3/tags/3dmodel"
+    },
+    {
+      "name": "street",
+      "slug": "street",
+      "uri": "https://api.sketchfab.com/v3/tags/street"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "749fb1d514d343e6bdec7775d496f1bb",
+        "width": 64,
+        "height": 36,
+        "size": 1132,
+        "url": "https://media.sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/thumbnails/a24536200f88473b84605c92b393f2b5/000b99ae2d814c02807d355fbcc06cd0.jpeg"
+      },
+      {
+        "uid": "06a9b1e768e54a88b72552c2da2752c1",
+        "width": 256,
+        "height": 144,
+        "size": 9604,
+        "url": "https://media.sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/thumbnails/a24536200f88473b84605c92b393f2b5/bce9660ec63f4ffeac5598eb1f778f0e.jpeg"
+      },
+      {
+        "uid": "3209d80fccda424da96461184a668f87",
+        "width": 720,
+        "height": 405,
+        "size": 72988,
+        "url": "https://media.sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/thumbnails/a24536200f88473b84605c92b393f2b5/08affed0cf90455c91d8d234a70e2dfa.jpeg"
+      },
+      {
+        "uid": "c2d8aa024ce74ae8b332fcd243c8aa71",
+        "width": 1024,
+        "height": 576,
+        "size": 143956,
+        "url": "https://media.sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/thumbnails/a24536200f88473b84605c92b393f2b5/789fb866a72f40dea60b83e7ade0b5ad.jpeg"
+      },
+      {
+        "uid": "269dafd4924047549a522f6f4504ed54",
+        "width": 1920,
+        "height": 1080,
+        "size": 562102,
+        "url": "https://media.sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/thumbnails/a24536200f88473b84605c92b393f2b5/3f6f7d6a0ee6464e99137289d7a45fe4.jpeg"
+      }
+    ]
+  },
+  "uid": "ed0701bcb94c4b1692bd97a54df19ad7",
+  "uri": "https://api.sketchfab.com/v3/models/ed0701bcb94c4b1692bd97a54df19ad7",
+  "user": {
+    "uid": "01c3a3d216ed4051b1f85787bcf76fba",
+    "username": "matousekfoto",
+    "displayName": "matousekfoto",
+    "account": "pro",
+    "profileUrl": "https://sketchfab.com/matousekfoto",
+    "avatar": {
+      "uid": "75a0bb33b625418eadeeabf5171a6e5f",
+      "uri": "https://api.sketchfab.com/v3/avatars/75a0bb33b625418eadeeabf5171a6e5f",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 2950,
+          "url": "https://media.sketchfab.com/avatars/75a0bb33b625418eadeeabf5171a6e5f/380cd8c41e11417fb49f28d709131be6.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2575,
+          "url": "https://media.sketchfab.com/avatars/75a0bb33b625418eadeeabf5171a6e5f/b99c14eaac7a4c10be7c1c93e9bb676e.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1089,
+          "url": "https://media.sketchfab.com/avatars/75a0bb33b625418eadeeabf5171a6e5f/f7656e9c4430494fb0342c832dfeb9b1.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 716,
+          "url": "https://media.sketchfab.com/avatars/75a0bb33b625418eadeeabf5171a6e5f/c8424889ac9b489da27721a6e38780a3.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/01c3a3d216ed4051b1f85787bcf76fba"
+  },
+  "vertexCount": 447330,
+  "viewCount": 76531,
+  "viewerUrl": "https://sketchfab.com/3d-models/new-york-blvd-ed0701bcb94c4b1692bd97a54df19ad7",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "NYC New York city boulevard avenue street downtown skyscrapers skyline at night\n\n\nExperimental vr, reconstructed from 8K drone footage only, looks best when moving straight in one direction (as with annotations).\n\n2x16K textures\n\nConsider 🎁 me a coffee https://www.buymeacoffee.com/matousekfoto",
+  "price": null,
+  "downloadCount": 9111,
+  "editorUrl": "https://sketchfab.com/models/ed0701bcb94c4b1692bd97a54df19ad7/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2025-11-21T16:35:49.413405",
+  "pbrType": null,
+  "textureCount": 2,
+  "materialCount": 2
+}

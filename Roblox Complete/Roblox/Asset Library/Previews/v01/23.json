@@ -1,0 +1,20 @@
+{
+  "i": 23,
+  "profile": "campus",
+  "name": "Nixon result bag",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/nixon_finals/result_bag_nixon.glb",
+  "status": "in-use",
+  "source_sha256": "19d529ed47a7e2728ea4e6a79a035e623b59901fa0460af8f0958a340ea451b7",
+  "preview_sha256": "3aad8b6a00aeabc2ccdda008cbc4a2d7d655217ffc45fee8f93cdd621ca1e45e",
+  "meshes": 47,
+  "triangles": 8828,
+  "materials": 6,
+  "images": [],
+  "hidden": [],
+  "view": [
+    22,
+    27
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

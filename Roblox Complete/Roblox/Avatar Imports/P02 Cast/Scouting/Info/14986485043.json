@@ -1,0 +1,73 @@
+{
+  "asset": {
+    "id": 14986485043,
+    "name": "kagura cylinder",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "kagura what????????",
+    "duration": 0,
+    "hasScripts": false,
+    "createdUtc": "2023-10-07T00:03:06.113Z",
+    "updatedUtc": "2023-10-07T00:03:06.117Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 2954,
+        "vertices": 3553
+      },
+      "instanceCounts": {
+        "script": 0,
+        "meshPart": 14,
+        "animation": 0,
+        "decal": 8,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "3d__characters",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Cylinder",
+      "Container"
+    ]
+  },
+  "creator": {
+    "id": 423864233,
+    "name": "world_drop555",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "map": "Three Earths Opening",
+  "brief": "# Three Earths Opening\n\nOpening sample of the supplied 03:00 Roblox parody shooting script. Environment research for script shots 02 through 05 only. The source is Pasted text.txt, attachment 264fe934-ca1f-45cc-9ceb-1c95ed69e2ba. Script times are in the original clock. No map footage or reference image came with the text. Never substitute the model preview for a missing reference frame.\n\n1. E01 at 00:07-00:15. Dusty orange and grey ruined mansion courtyard. Move from a hologram to a broken staircase and through a masonry gap, then rise toward an immense cannon whose brace circles the frame.\n2. E02 at 00:15-00:18. Bright cyan vertical ocean enclosing a dry circular field. Stationary cannon at centre.\n3. E03 at 00:15-00:18. Jets on their wheels just inside the wall. Spray crosses the landing gear. A wing crosses the lens to motivate the cut.\n4. E04 at 00:18-00:21. Warm retro-futuristic New York towers. Preserve a street canyon to emerge over the last roof and bank toward the cannon beside a distinctive tower. The ring is still dark on arrival.\n\nThese sources are comparisons and leads for review. No external files acquired, assembly, substitution or owner sign-off. The independent Asset Manager should evaluate each candidate against the script, flag blocked reuse and identify which gaps remain for separate original work. See Map memory.md for external evidence and placement reasoning.\n",
+  "items": [
+    {
+      "proposal": {
+        "Item_ID": "E01",
+        "Item_name": "Ruined mansion courtyard",
+        "Area": "Earth-10005",
+        "Reference_URL_and_time": "Owner shooting script 02-03 00:07-00:15",
+        "Screen_position": "Console to stairs, between piers, above plaza",
+        "Other_views": "",
+        "Visible_design": "Orange dust, grey stone, damaged steps and open breach",
+        "Unknowns": "Script only. No source view or dimensions.",
+        "Distinct_placements": "One courtyard and one connected set of stairs",
+        "Landmark_and_facing": "Frame the cannon between two broken piers. Keep a stair cheek visible on the way up.",
+        "Scale_estimate_and_basis": "Test a breach two R6 heights wide and three high. Support bolt taller than one character.",
+        "Intended_use": "Hologram reveal and low climb to brace",
+        "Candidate": "Dawn Winery Manor (Exterior) #609576",
+        "Source_path_or_listing": "Asset Library/Genshin Impact/Blender/Points of Interest/609576 Dawn Winery Manor (Exterior).blend",
+        "Selector": "Dawn Winery Manor (Exterior)",
+        "Companion_files": "packed",
+        "Preview_inspected": "Asset Library/Genshin Impact/Previews/609576.png",
+        "Match": "Paved forecourt, manor wings and stairs",
+        "Differences": "Intact Tudor timber, vines, red roof and unbroken steps. Missing breach.",
+        "Creator_and_uploader": "Genshin Impact, uploaded by Adverse56",
+        "Usage_terms_and_link": "https://models.spriters-resource.com/page/tou/ - publication rights unresolved",
+        "Availability": "Local verified library package with 34 packed images",
+        "Engine_test": "Not tested for this sample",
+        "Reason_or_owner_question": "Verify source fit or identify a separate draft requirement.",
+        "Reference_frame": "",
+        "Search_terms": "mansion|courtyard|estate|manor|ruins|stone steps"
+      },
+      "sha256": {
+        "Asset Library/Genshin Impact/Previews/609576.png": "80e8c1812d3f642eaa1b05bd0af00fb2fff98819e5843ea94b5a298904692423",
+        "Asset Library/Genshin Impact/Blender/Points of Interest/609576 Dawn Winery Manor (Exterior).blend": "d64bc66c368c88dd33a872eac7870e64c3053a4837e66f07d1fe86cfb0c231d9"
+      },
+      "blockers": [
+        "Check local map view"
+      ],
+      "review_key": "25ec372916178f258ca3"
+    },
+    {
+      "proposal": {
+        "Item_ID": "E02",
+        "Item_name": "Circular sea wall",
+        "Area": "Earth-616",
+        "Reference_URL_and_time": "Owner shooting script 04 00:15-00:18",
+        "Screen_position": "Overhead concentric circle to near rim",
+        "Other_views": "",
+        "Visible_design": "Vertical cyan moving seawater around dry sand",
+        "Unknowns": "Script only. No source view or dimensions.",
+        "Distinct_placements": "One complete ring",
+        "Landmark_and_facing": "Keep the cannon centred and stationary. Match the incoming circular outline exactly.",
+        "Scale_estimate_and_basis": "Test an inner radius of three jet lengths, with the dry field retaining a clear annulus.",
+        "Intended_use": "Match cut and scale reveal",
+        "Candidate": "Living Harbour tide effect",
+        "Source_path_or_listing": "Red Tide Full/Living Harbour/Seabed/js/tide.js",
+        "Selector": "tide(scene)",
+        "Companion_files": "Red Tide Full/Living Harbour/Seabed/js/storm.js|Red Tide Full/Living Harbour/Seabed/Handoff.md",
+        "Preview_inspected": "Red Tide Full/Living Harbour/Seabed/plates/1044.jpg",
+        "Match": "Wet sand and receding foam technique",
+        "Differences": "Open horizontal beach and harbour geometry. No upright cylinder or stationary dry centre.",
+        "Creator_and_uploader": "Red Tide Full Living Harbour, individual credits unconfirmed",
+        "Usage_terms_and_link": "Source credits in project handoff",
+        "Availability": "Local shader excerpt requires Three.js and project dependencies. Technique reference only.",
+        "Engine_test": "Not tested for this sample",
+        "Reason_or_owner_question": "Verify source fit or identify a separate draft requirement.",
+        "Reference_frame": "",
+        "Search_terms": "ocean|water wall|sea wall|whirlpool|vortex|seabed"
+      },
+      "sha256": {
+        "Red Tide Full/Living Harbour/Seabed/plates/1044.jpg": "69267b543026e4d828ada345e245b349d89a16fb07fafc265a6ba38a8c244c44",
+        "Red Tide Full/Living Harbour/Seabed/js/storm.js": "6a229858f3ab60beb730f3e01e5aad70f7fd120aa403732ead75ffd5f4b03552",
+        "Red Tide Full/Living Harbour/Seabed/Handoff.md": "4a35d896258ddda7ad73bdb626fdf33fb9fa5bc6ae2b4eb0b4a38361f601a35f"
+      },
+      "blockers": [
+        "Check local map view",
+        "Check local model"
+      ],
+      "review_key": "060c994b5a765a55390b"
+    },
+    {
+      "proposal": {
+        "Item_ID": "E03",
+        "Item_name": "Parked jets",
+        "Area": "Earth-616",
+        "Reference_URL_and_time": "Owner shooting script 04 00:15-00:18",
+        "Screen_position": "At dry edge with one wing passing close",
+        "Other_views": "",
+        "Visible_design": "Several parked jets and foam at wheels",
+        "Unknowns": "Script only. No source view or dimensions.",
+        "Distinct_placements": "At least two, staging proposal three",
+        "Landmark_and_facing": "Seat wheels on dry sand. Orient one wing across camera at exit.",
+        "Scale_estimate_and_basis": "Test a length of eight R6 heights. Allow a wingspan plus one body width between centres.",
+        "Intended_use": "Give scale to central cannon and motivate cut",
+        "Candidate": "Fighter Jets low-poly pack VER1",
+        "Source_path_or_listing": "https://sketchfab.com/3d-models/fighter-jets-low-poly-pack-ver1-d32b0f16b2164425a80f4a2bd95c7b38",
+        "Selector": "",
+        "Companion_files": "",
+        "Preview_inspected": "",
+        "Match": "Listing specifies landing gear and wing parts",
+        "Differences": "No local geometry or verified silhouette. Armament not specified by the brief.",
+        "Creator_and_uploader": "Herrsher",
+        "Usage_terms_and_link": "Sketchfab listing states CC Attribution. Verify files and credit before any use.",
+        "Availability": "Download listed. No download or local test.",
+        "Engine_test": "Not tested for this sample",
+        "Reason_or_owner_question": "Verify source fit or identify a separate draft requirement.",
+        "Reference_frame": "",
+        "Search_terms": "fighter jet|aircraft|jet|airplane|fighter plane"
+      },
+      "sha256": {},
+      "blockers": [
+        "Missing Selector",
+        "Missing Companion_files",
+        "Check local map view",
+        "Check local candidate preview",
+        "Check local model"
+      ],
+      "review_key": "c5172613cfffc41ab16f"
+    },
+    {
+      "proposal": {
+        "Item_ID": "E04",
+        "Item_name": "Retro futuristic skyline",
+        "Area": "Earth-828",
+        "Reference_URL_and_time": "Owner shooting script 05 00:18-00:21",
+        "Screen_position": "Street canyon into rooftop view",
+        "Other_views": "",
+        "Visible_design": "Sunlit towers in yellow and orange beside a dark cannon ring",
+        "Unknowns": "Script only. No source view or dimensions.",
+        "Distinct_placements": "One street axis, two rows of towers, one primary tower",
+        "Landmark_and_facing": "Carry the preceding wing angle into a tower edge. Leave open sky between the rooftop and the cannon.",
+        "Scale_estimate_and_basis": "Test an avenue two facade widths across and keep the last rooftop below the destination.",
+        "Intended_use": "Fast flight, bank and reveal",
+        "Candidate": "Shinjuku towers",
+        "Source_path_or_listing": "Gojo vs Sukuna/Environment/Build/Tokyo.blend",
+        "Selector": "SJ | Towers",
+        "Companion_files": "packed",
+        "Preview_inspected": "Gojo vs Sukuna/Environment/Review/Shinjuku.png",
+        "Match": "Roof detail and parallax, distinctive massing",
+        "Differences": "Specific modern Tokyo phototexture grid, not the warm retro-future district or central tower.",
+        "Creator_and_uploader": "Project PLATEAU, 13104 survey, prior environment team",
+        "Usage_terms_and_link": "Check Tokyo production credits and survey terms before any use.",
+        "Availability": "Local file. Verified.json lists 106 tower objects and 485 packed images overall.",
+        "Engine_test": "Not tested for this sample",
+        "Reason_or_owner_question": "Verify source fit or identify a separate draft requirement.",
+        "Reference_frame": "",
+        "Search_terms": "skyscraper|new york|retro futuristic|art deco|baxter|skyline|city"
+      },
+      "sha256": {
+        "Gojo vs Sukuna/Environment/Review/Shinjuku.png": "59d1ee33e16ac27cb37a5d898578b1a6eff78dde41184ad1d4909cfefcfb0b9d",
+        "Gojo vs Sukuna/Environment/Build/Tokyo.blend": "34cab197b74057662aab18b4d7dc8e9b88fc86cbd0c0113c88b3516984ec1737"
+      },
+      "blockers": [
+        "Check local map view"
+      ],
+      "review_key": "666a6dc8cba29d1ae412"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "bank": "20 Sword Sound Effects (Attacks and Clashes)",
+  "creator": "StarNinjas",
+  "source": "https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Credit is appreciated, thanks! (Just put a link to my OGA profile)\r\nI'd also appreciate if you could show me the projects you use these in!",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/sword_-_starninjas_1.zip",
+      "name": "sword_-_starninjas.zip",
+      "file": "01.zip",
+      "bytes": 149512,
+      "sha256": "87a1fe1cfeee5f282fe06a7a9c25ab9ebf24b7674fe19171b7f2762dffb628c1"
+    },
+    {
+      "url": "https://opengameart.org/sites/default/files/sword_clash_-_starninjas_0.zip",
+      "name": "sword_clash_-_starninjas.zip",
+      "file": "02.zip",
+      "bytes": 144575,
+      "sha256": "f363c80ea1627548d336370750651b0d2d092978148ecfb3642717c2efb54b6b"
+    }
+  ],
+  "page_sha256": "0e5e49e7f7e2458d611bf7d238537d15a5afdf3a25bb6d21cd29027866cb6891"
+}

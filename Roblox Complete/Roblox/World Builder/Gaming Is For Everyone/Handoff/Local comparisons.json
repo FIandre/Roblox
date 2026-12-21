@@ -1,0 +1,196 @@
+[
+  {
+    "asset": "chaoshi exterior",
+    "decision": "HOLD",
+    "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+    "candidates": [
+      {
+        "profile": "campus",
+        "name": "Chaoshi Exterior",
+        "aliases": [
+          "chaoshi_exterior",
+          "shop exterior",
+          "supermarket exterior"
+        ],
+        "kind": "set",
+        "status": "approved",
+        "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.glb",
+        "evidence": "Campus Animation/Assets/Backgrounds/BG Chaoshi Exterior.md",
+        "preview": "Campus Animation/_Work/texture_bg/renders/chaoshi_exterior/after/wide.png",
+        "companions": [
+          "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/chaoshi_exterior.meta.json",
+          "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior_tex.blend",
+          "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/spec.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/anchors.json",
+          "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/assign.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/preview.jpg"
+        ],
+        "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+      }
+    ],
+    "library": [],
+    "unverified": [
+      "Pagoda-New-Recreation/work/engine2/assets/backgrounds/chaoshi_exterior.glb",
+      "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/chaoshi_exterior.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/chaoshi_exterior/chaoshi_exterior.blend",
+      "Campus Animation/_Work/texture_bg/out/chaoshi_exterior/chaoshi_exterior_tex.blend"
+    ]
+  },
+  {
+    "asset": "luckin plaza",
+    "decision": "HOLD",
+    "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+    "candidates": [
+      {
+        "profile": "campus",
+        "name": "Luckin Plaza",
+        "aliases": [
+          "luckin_plaza",
+          "Luckin Coffee",
+          "coffee plaza"
+        ],
+        "kind": "set",
+        "status": "approved",
+        "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/luckin_plaza.glb",
+        "evidence": "Campus Animation/Assets/Backgrounds/BG Luckin Plaza.md",
+        "preview": "Campus Animation/_Work/texture_bg/renders/luckin_plaza/after/wide.png",
+        "companions": [
+          "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/luckin_plaza.meta.json",
+          "Campus Animation/_Work/texture_bg/out/luckin_plaza/luckin_plaza_tex.blend",
+          "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/spec.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/anchors.json",
+          "Campus Animation/_Work/texture_bg/out/luckin_plaza/assign.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/preview.jpg",
+          "Campus Animation/_Work/pagoda_after_1am/out/.series_production/shots/PGS_REAL_CAMPUS/final_series_master/stills/f_0000.png"
+        ],
+        "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured. PGS_REAL_CAMPUS shows the brick storefront, blue umbrellas and paved forecourt."
+      }
+    ],
+    "library": [],
+    "unverified": [
+      "Campus Animation/_Work/texture_bg/out/luckin_plaza/luckin_plaza.glb",
+      "Pagoda-New-Recreation/work/engine2/assets/backgrounds/luckin_plaza.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/luckin_plaza.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/luckin_plaza/luckin_plaza.blend",
+      "Campus Animation/_Work/texture_bg/out/luckin_plaza/luckin_plaza_tex.blend"
+    ]
+  },
+  {
+    "asset": "janssens room",
+    "decision": "HOLD",
+    "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+    "candidates": [
+      {
+        "profile": "campus",
+        "name": "Janssens Room",
+        "aliases": [
+          "janssens_room",
+          "Janssen's room",
+          "Janssen bedroom"
+        ],
+        "kind": "set",
+        "status": "approved",
+        "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/janssens_room.glb",
+        "evidence": "Campus Animation/Assets/Backgrounds/BG Janssens Room.md",
+        "preview": "Campus Animation/_Work/texture_bg/renders/janssens_room/after/wide.png",
+        "companions": [
+          "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/janssens_room.meta.json",
+          "Campus Animation/_Work/texture_bg/out/janssens_room/janssens_room_tex.blend",
+          "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/spec.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/anchors.json",
+          "Campus Animation/_Work/texture_bg/out/janssens_room/assign.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/preview.jpg"
+        ],
+        "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+      }
+    ],
+    "library": [],
+    "unverified": [
+      "Campus Animation/_Work/dj7/blender/locations/janssens_room.glb",
+      "Campus Animation/_Work/texture_bg/out/janssens_room/janssens_room.glb",
+      "Pagoda-New-Recreation/work/engine2/assets/backgrounds/janssens_room.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/janssens_room.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/janssens_room/janssens_room.blend",
+      "Campus Animation/_Work/texture_bg/out/janssens_room/janssens_room_tex.blend"
+    ]
+  },
+  {
+    "asset": "rc4 hallway",
+    "decision": "HOLD",
+    "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+    "candidates": [
+      {
+        "profile": "campus",
+        "name": "RC4 Hallway",
+        "aliases": [
+          "rc4_hallway",
+          "RC-4 corridor",
+          "dorm corridor",
+          "dorm hallway"
+        ],
+        "kind": "set",
+        "status": "approved",
+        "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_hallway.glb",
+        "evidence": "Campus Animation/Assets/Backgrounds/BG RC4 Hallway.md",
+        "preview": "Campus Animation/_Work/texture_bg/renders/rc4_hallway/after/wide.png",
+        "companions": [
+          "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/rc4_hallway.meta.json",
+          "Campus Animation/_Work/texture_bg/out/rc4_hallway/rc4_hallway_tex.blend",
+          "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/spec.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/anchors.json",
+          "Campus Animation/_Work/texture_bg/out/rc4_hallway/assign.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/preview.jpg"
+        ],
+        "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+      }
+    ],
+    "library": [],
+    "unverified": [
+      "Campus Animation/_Work/dj7/blender/locations/rc4_hallway.glb",
+      "Campus Animation/_Work/texture_bg/out/rc4_hallway/rc4_hallway.glb",
+      "Pagoda-New-Recreation/work/engine2/assets/backgrounds/rc4_hallway.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/rc4_hallway.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/rc4_hallway/rc4_hallway.blend",
+      "Campus Animation/_Work/texture_bg/out/rc4_hallway/rc4_hallway_tex.blend"
+    ]
+  },
+  {
+    "asset": "family mart",
+    "decision": "HOLD",
+    "reason": "Confirm the production and style from the brief. Pass --project for a decision.",
+    "candidates": [
+      {
+        "profile": "campus",
+        "name": "Family Mart",
+        "aliases": [
+          "family_mart",
+          "FamilyMart",
+          "convenience store"
+        ],
+        "kind": "set",
+        "status": "approved",
+        "path": "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/family_mart.glb",
+        "evidence": "Campus Animation/Assets/Backgrounds/BG Family Mart.md",
+        "preview": "Campus Animation/_Work/texture_bg/renders/family_mart/after/wide.png",
+        "companions": [
+          "Campus Animation/_Packages/jr_studio/engine/assets/backgrounds/family_mart.meta.json",
+          "Campus Animation/_Work/texture_bg/out/family_mart/family_mart_tex.blend",
+          "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/spec.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/anchors.json",
+          "Campus Animation/_Work/texture_bg/out/family_mart/assign.json",
+          "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/preview.jpg"
+        ],
+        "note": "Keep the textured engine copy, anchor positions and palette. The original background source is untextured."
+      }
+    ],
+    "library": [],
+    "unverified": [
+      "Campus Animation/_Work/texture_bg/out/family_mart/family_mart.glb",
+      "Pagoda-New-Recreation/work/engine2/assets/backgrounds/family_mart.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/family_mart.glb",
+      "Campus Animation/_Packages/jr_studio/backgrounds/family_mart/family_mart.blend",
+      "Campus Animation/_Work/texture_bg/out/family_mart/family_mart_tex.blend"
+    ]
+  }
+]

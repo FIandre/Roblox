@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Director’s review</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--base:#101416;--line:#31383c;--ink:#f3f3ed;--dim:#a4b0b4;--mint:#82ebd7;--hold:#ffc58c;--mono:'Cascadia Mono',Consolas,monospace}
+body{background:var(--base);margin:0 auto;color:var(--ink);font:15px/1.48 'Segoe UI',system-ui,sans-serif;max-width:1720px}
+button,textarea,select{font:inherit;color:inherit;background:#1a2023;border:1px solid var(--line);border-radius:6px;padding:8px 13px}
+button,select,summary{cursor:pointer}
+button:hover,select:hover{background:#2b3437}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true],button.primary{background:var(--mint);color:#0a2524;border-color:transparent;font-weight:650}
+header,footer,.bar,.modes,.arrows,.stats,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer{padding:16px 3vw;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand,.kicker,.meta,figcaption,.num,footer,.flag{font:12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.09em}
+.brand{display:flex;align-items:center;gap:12px;color:var(--mint);font-weight:bold}
+.brand svg{width:30px;height:26px}
+header button,.bar button,select{font-size:13px;padding:7px 12px}
+main{padding:22px 3vw 14px}
+.intro{display:grid;grid-template-columns:minmax(240px,.82fr) 1.8fr;align-items:center;gap:24px}
+h1,h2,h3,p,figure{margin:0}h1{font:normal clamp(36px,3.6vw,62px)/1.08 Georgia,serif;letter-spacing:-.04em}
+#intent{color:#d0dbdc;max-width:62ch;font-size:clamp(15px,1.3vw,19px);line-height:1.4}
+.meta{color:var(--dim)}.kicker,.num{color:var(--mint)}.meta{margin-top:7px;text-transform:none;letter-spacing:.035em}
+#timeline{display:flex;gap:3px;margin:22px 0 24px}
+#timeline button{background:#384549;min-width:3px;position:relative;height:27px;padding:0;border:0;border-radius:2px;color:#c4cdcd;overflow:hidden;font:12px var(--mono)}
+#timeline button.hold{box-shadow:inset 0 -3px var(--hold)}
+#timeline button[aria-pressed=true],#timeline button:hover{background:var(--mint);color:#0b2321}
+.work{display:grid;grid-template-columns:clamp(175px,16vw,270px) minmax(340px,1.7fr) minmax(285px,1fr);border-top:1px solid var(--line)}
+nav{padding-right:16px;border-right:1px solid var(--line)}
+nav h3{padding:19px 0 14px;color:var(--dim);font-size:13px;letter-spacing:.02em}
+#list{max-height:clamp(480px,65vh,850px);overflow:auto;scrollbar-width:thin;scrollbar-color:#465457 transparent}
+#list button{width:100%;text-align:left;display:flex;align-items:center;gap:12px;background:none;border:0;border-radius:4px;padding:7px;color:var(--ink);font-weight:500;line-height:1.2;font-size:14px}
+#list small{display:block;font:11px var(--mono);color:var(--dim);margin-bottom:6px}
+#list button[aria-pressed=true]{background:#213b39;color:var(--mint);box-shadow:inset 3px 0 var(--mint)}
+#list button:hover{background:#253135}#list img{width:34px;height:53px;object-fit:cover;border-radius:2px}
+section{padding:14px clamp(14px,2vw,30px) 18px;min-width:0}.bar{justify-content:space-between;margin-bottom:17px}
+.modes,.arrows,.actions{gap:5px}.arrows button{font-size:18px;line-height:18px}
+.pair{display:flex;gap:10px;justify-content:center;align-items:start}
+figure{flex:1;min-width:0}figure img{display:block;width:100%;max-height:57vh;object-fit:contain;background:#080b0c;border-radius:4px}
+figcaption{font-size:11px;letter-spacing:.045em;color:var(--dim);margin:10px 0;display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap}
+#cues{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}#cues button{font:12px var(--mono);padding:6px 10px}
+aside{padding:22px 0 16px clamp(16px,2vw,32px);border-left:1px solid var(--line);overflow-wrap:anywhere}
+h2{font:normal clamp(24px,2.2vw,37px)/1.08 Georgia,serif;margin:8px 0 11px;letter-spacing:-.025em}
+#why{color:#e0e8e6;font-size:16px}
+#what,#move{margin:6px 0;color:#c6cfd1;font-size:14px}
+h3,label,summary{font-size:14px;font-weight:600}aside h3{margin-top:16px}
+#question{background:#1a292a;padding:12px 14px;border-left:2px solid var(--mint);margin:14px 0;font-size:14px}
+details{margin:12px 0;border-block:1px solid var(--line);padding:12px 0}
+details p{font-size:13px;color:#c4d0d0;margin:10px 0}
+summary{color:var(--dim)}.flag{letter-spacing:.04em;color:var(--hold);font-size:11px}
+textarea{display:block;width:100%;resize:vertical;margin-top:6px;font-size:14px}
+.hint{font-size:12px;color:var(--dim);margin-top:6px}
+footer{border-top:1px solid var(--line);border-bottom:0;letter-spacing:0;color:var(--dim);text-transform:none;font-size:11px;overflow-wrap:anywhere}
+#pick{display:none;max-width:100%}
+@media(max-width:1070px){.work{grid-template-columns:minmax(310px,1.3fr) minmax(255px,1fr)}nav{display:none}#pick{display:block}section{padding-left:0}.bar{gap:8px}}
+@media(max-width:720px){header,main,footer{padding:14px 4vw}.intro,.work{display:block}#intent{font-size:14px;margin-top:10px}#timeline{margin:14px 0;gap:2px}#timeline button{font-size:0;height:18px}aside{padding:13px 0;border:0;border-top:1px solid var(--line)}section{padding:12px 0}.bar{margin-bottom:12px}#pick{width:100%}header button,.bar button{padding:7px 10px}.pair{gap:6px}.brand{font-size:11px}figcaption{font-size:10px}}
+</style>
+<header><div class="brand"><svg viewBox="0 0 32 28" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 10V2h9m12 0h9v8m0 8v8h-9m-12 0H1v-8"/><path d="M10 8v12m6-15v18m6-13v8"/></svg>Director’s review</div>
+<div class="actions"><button id="csv">Shot list</button><button id="brief">Crew brief</button><button id="notes" class="primary">Export notes</button></div></header>
+<main><div class="intro"><div><h1 id="title"></h1><p class="meta" id="meta"></p></div><p id="intent"></p></div>
+<div id="timeline" aria-label="Duration of each shot"></div>
+<div class="work">
+<nav><h3 id="count"></h3><div id="list"></div></nav>
+<section aria-label="Frame comparison"><div class="bar"><select aria-label="Select shot" id="pick"></select>
+<div class="modes"><button id="beat">Story beat</button><button id="cut">At cut</button><button id="ends">In / out</button></div>
+<div class="arrows"><button id="prev" aria-label="Previous shot">←</button><button id="next" aria-label="Next shot">→</button></div></div>
+<div class="pair"><figure><img id="left" alt=""><figcaption id="leftText"></figcaption></figure><figure><img id="right" alt=""><figcaption id="rightText"></figcaption></figure></div>
+<div id="cues"></div></section>
+<aside><div id="number" class="kicker"></div><h2 id="name"></h2><p id="why"></p>
+<h3 id="cue"></h3><p id="what"></p><p id="move"></p><p id="question"></p>
+<details id="register"><summary id="summary"></summary><div id="sources"></div></details>
+<label for="note">Direction for this shot</label><textarea id="note" rows="2" placeholder="What should change, and what must stay?"></textarea><p class="hint" id="status" aria-live="polite"></p>
+</aside></div></main>
+<footer><span id="master"></span><span>Selected frames only · ← / → change shots · Gold marks a held asset</span></footer>
+<script>
+'use strict'
+const {plan:p,pics,report,shots,brief,digest,movie}=/*BUNDLE*/;
+const $=id=>document.getElementById(id),set=(id,v)=>$(id).textContent=v
+const el=(tag,v)=>{const a=document.createElement(tag);a.textContent=v;return a}
+const title=t=>t.title||t.beats[0].cue
+const pad=f=>String(f).padStart(2,'0'), secs=f=>(f/p.fps).toFixed(3)+' s'
+let at=0,mode='beat',which=0
+const tks=p.takes,holds=new Set(report.holds),notes=new Map()
+document.title=p.title+' · Director’s review'
+set('title',p.title);set('intent',p.intent)
+set('meta',p.fps+' fps  /  '+p.frames+' frames  /  '+(p.frames/p.fps).toFixed(2)+' s')
+set('master',movie+'  ·  SHA-256 '+digest.slice(0,12)+'…  ·  '+report.frames.length+' stills')
+$('master').title=digest
+set('count',tks.length+' shots  /  '+(tks.length-1)+' cuts')
+function btn(parent,label,fn){const b=el('button',label);b.onclick=fn;$(parent).append(b);return b}
+function flag(b,val){b.setAttribute('aria-pressed',String(val))}
+function go(i){if(i<0||i>=tks.length)return;at=i;which=0;if(!at&&mode==='cut')mode='beat';$('register').open=false;show()}
+const links=tks.map((t,i)=>{
+ const a=btn('timeline',pad(i+1),()=>go(i));a.style.flexGrow=t.end-t.start;a.style.flexBasis='0'
+ a.title=t.id+' · '+title(t)+' · '+(t.end-t.start)+' frames';a.setAttribute('aria-label',a.title)
+ if(t.assets.some(id=>holds.has(id)))a.className='hold'
+ const b=btn('list','',()=>go(i)),img=el('img',''),desc=el('span',title(t))
+ img.src=pics[t.beats[0].frame];img.alt='';desc.prepend(el('small',t.id+'  /  '+(t.end-t.start)+'f'));b.append(img,desc)
+ const opt=el('option',t.id+'  ·  '+title(t));opt.value=i;$('pick').append(opt)
+ return [a,b]
+})
+function still(side,f,name){$(side).src=pics[f];$(side).alt=name+' frame '+f;$(side+'Text').replaceChildren(el('span',name+' · f'+f),el('span',secs(f)))}
+function show(){
+ const t=tks[at],b=t.beats[which],list=$('list')
+ links.forEach((pair,i)=>pair.forEach(btn=>flag(btn,i===at)))
+ const row=links[at][1],dy=row.getBoundingClientRect().top-list.getBoundingClientRect().top
+ if(dy<0||dy+row.offsetHeight>list.clientHeight)list.scrollTop+=dy-list.clientHeight/2
+ $('pick').value=at;$('prev').disabled=!at;$('cut').disabled=!at;$('next').disabled=at===tks.length-1
+ for(const m of ['beat','cut','ends'])flag($(m),mode===m)
+ if(mode==='cut'){still('left',t.start-1,'Previous');still('right',t.start,'Incoming')}
+ else if(mode==='ends'){still('left',t.start,'First');still('right',t.end-1,'Last')}
+ else if((b.after??t.start)===b.frame){still('left',b.frame,'Cue');still('right',t.end-1,'Last')}
+ else{still('left',b.after??t.start,b.after==null?'First':'Cause');still('right',b.frame,'Cue')}
+ $('cues').replaceChildren()
+ t.beats.forEach((x,i)=>flag(btn('cues','f'+x.frame+'  '+x.cue,()=>{which=i;mode='beat';show()}),which===i&&mode==='beat'))
+ set('number',t.id+'  /  f'+t.start+'–'+(t.end-1)+'  /  '+(t.end-t.start)+'f')
+ set('name',title(t));set('why',t.why);set('cue',b.cue+' · f'+b.frame)
+ set('what',b.action);set('move',t.from+' → '+t.to+' · '+t.landmark)
+ set('question',t.question||'Can a viewer follow the change with the audio muted?')
+ const h=t.assets.filter(id=>holds.has(id))
+ set('summary','Source review · '+t.assets.length+' assets')
+ if(h.length)$('summary').append(el('span','   /   HOLD '+h.join(', '))),$('summary').lastChild.className='flag'
+ $('sources').replaceChildren()
+ for(const id of [...h,...t.assets.filter(x=>!holds.has(x))]){
+ const x=p.assets.find(y=>y.id===id)
+ $('sources').append(el('h3',x.decision+' · '+id),el('p',x.note),el('p',x.source||'Awaiting source'),el('p','Compare with '+(x.reference||'pending reference')))
+ }
+ $('note').value=notes.get(at)||'';noteStatus()
+}
+function noteStatus(){set('status',notes.size+' annotated · Export before closing. Notes stay in this tab.')}
+$('note').oninput=()=>{const v=$('note').value;if(v.trim())notes.set(at,v);else notes.delete(at);noteStatus()}
+$('prev').onclick=()=>go(at-1);$('next').onclick=()=>go(at+1);$('pick').onchange=e=>go(+e.target.value)
+for(const m of ['cut','ends','beat'])$(m).onclick=()=>{mode=m;show()}
+document.onkeydown=e=>{if(['TEXTAREA','SELECT','INPUT'].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;if(e.key==='ArrowRight')go(at+1);if(e.key==='ArrowLeft')go(at-1)}
+function save(text,ext,mime){const a=el('a','');a.href=URL.createObjectURL(new Blob([text],{type:mime}));a.download=p.title+' - '+ext;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('csv').onclick=()=>save('\uFEFF'+shots,'shots.csv','text/csv;charset=utf-8')
+$('brief').onclick=()=>save(brief,'brief.md','text/markdown')
+$('notes').onclick=()=>save(['# '+p.title+' · Director review',p.cut+' · '+p.fps+' fps',movie+' · SHA-256 '+digest,'Review notes only. Asset decisions remain with the owner.',...tks.flatMap((t,i)=>[ '## '+t.id+' · '+title(t)+' · f'+t.start+'–'+(t.end-1),t.question||t.why,notes.get(i)||'No note entered.'])].join('\n\n'),'notes.md','text/markdown')
+show()
+</script></html>

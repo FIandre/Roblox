@@ -1,0 +1,1035 @@
+{
+  "map": "Three Earths Opening",
+  "items": [
+    {
+      "item": "E01",
+      "candidate": "Dawn Winery Manor (Exterior) #609576",
+      "queries": [
+        "Ruined mansion courtyard",
+        "mansion",
+        "courtyard",
+        "estate",
+        "manor",
+        "ruins",
+        "stone steps"
+      ]
+    },
+    {
+      "item": "E02",
+      "candidate": "Living Harbour tide effect",
+      "queries": [
+        "Circular sea wall",
+        "ocean",
+        "water wall",
+        "sea wall",
+        "whirlpool",
+        "vortex",
+        "seabed"
+      ]
+    },
+    {
+      "item": "E03",
+      "candidate": "Fighter Jets low-poly pack VER1",
+      "queries": [
+        "Parked jets",
+        "fighter jet",
+        "aircraft",
+        "jet",
+        "airplane",
+        "fighter plane"
+      ]
+    },
+    {
+      "item": "E04",
+      "candidate": "Shinjuku towers",
+      "queries": [
+        "Retro futuristic skyline",
+        "skyscraper",
+        "new york",
+        "retro futuristic",
+        "art deco",
+        "baxter",
+        "skyline",
+        "city"
+      ]
+    }
+  ],
+  "results": {
+    "Ruined mansion courtyard": {
+      "asset": "Ruined mansion courtyard",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "mansion": {
+      "asset": "mansion",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [],
+      "library": [
+        {
+          "id": "609576",
+          "name": "Dawn Winery Manor (Exterior)",
+          "section": "Points of Interest",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Points of Interest/609576",
+          "intake": "Asset Library/Genshin Impact/Intake/609576.json",
+          "report": "Asset Library/Genshin Impact/Reports/609576.json",
+          "preview": "Asset Library/Genshin Impact/Previews/609576.png",
+          "matched_collection": null,
+          "blend": "Asset Library/Genshin Impact/Blender/Points of Interest/609576 Dawn Winery Manor (Exterior).blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Dawn Winery Manor (Exterior)",
+              "fbx": "Asset Library/Genshin Impact/Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/609576.png"
+            }
+          ],
+          "collections": [
+            "Dawn Winery Manor (Exterior)"
+          ],
+          "warnings": [
+            "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+          ]
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Dawn Winery Manor (Exterior)",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+            "section": "Points of Interest",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 74,
+            "aliases": [
+              "mansion",
+              "winery"
+            ]
+          }
+        ]
+      }
+    },
+    "courtyard": {
+      "asset": "courtyard",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [],
+      "library": [
+        {
+          "id": "614341",
+          "name": "Birch Main Courtyard Gate",
+          "section": "Furniture",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614341/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Furniture/614341",
+          "intake": "Asset Library/Genshin Impact/Intake/614341.json",
+          "report": "Asset Library/Genshin Impact/Reports/614341.json",
+          "preview": "Asset Library/Genshin Impact/Previews/614341.png",
+          "matched_collection": "Birch Main Courtyard Gate",
+          "blend": "Asset Library/Genshin Impact/Blender/Furniture/614341 Birch Main Courtyard Gate.blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Birch Main Courtyard Gate",
+              "fbx": "Asset Library/Genshin Impact/Sources/Furniture/614341/Birch Main Courtyard Gate/BirchMainCourtyardGate.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/614341.png"
+            }
+          ],
+          "collections": [
+            "Birch Main Courtyard Gate"
+          ],
+          "warnings": []
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Birch Main Courtyard Gate",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/614341/",
+            "section": "Furniture",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 8,
+            "aliases": [
+              "wooden gate"
+            ]
+          }
+        ]
+      }
+    },
+    "estate": {
+      "asset": "estate",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "manor": {
+      "asset": "manor",
+      "decision": "HOLD",
+      "reason": "Local library match. Check its preview and the project brief before selecting it.",
+      "candidates": [],
+      "library": [
+        {
+          "id": "609576",
+          "name": "Dawn Winery Manor (Exterior)",
+          "section": "Points of Interest",
+          "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+          "submitter": "Adverse56",
+          "status": "review-only",
+          "fbx": [
+            "Asset Library/Genshin Impact/Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx"
+          ],
+          "dae": [
+            "Asset Library/Genshin Impact/Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.dae"
+          ],
+          "source_dir": "Asset Library/Genshin Impact/Sources/Points of Interest/609576",
+          "intake": "Asset Library/Genshin Impact/Intake/609576.json",
+          "report": "Asset Library/Genshin Impact/Reports/609576.json",
+          "preview": "Asset Library/Genshin Impact/Previews/609576.png",
+          "matched_collection": "Dawn Winery Manor (Exterior)",
+          "blend": "Asset Library/Genshin Impact/Blender/Points of Interest/609576 Dawn Winery Manor (Exterior).blend",
+          "verified": true,
+          "variants": [
+            {
+              "collection": "Dawn Winery Manor (Exterior)",
+              "fbx": "Asset Library/Genshin Impact/Sources/Points of Interest/609576/Dawn Winery Manor/DawnWineryManor.fbx",
+              "preview": "Asset Library/Genshin Impact/Previews/609576.png"
+            }
+          ],
+          "collections": [
+            "Dawn Winery Manor (Exterior)"
+          ],
+          "warnings": [
+            "Shadow and occlusion proxies retained with viewport and render visibility off. See hidden_proxies."
+          ]
+        }
+      ],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": [
+          {
+            "name": "Dawn Winery Manor (Exterior)",
+            "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/609576/",
+            "section": "Points of Interest",
+            "submitter": "Adverse56",
+            "formats": "dae, fbx, png",
+            "file_count": 74,
+            "aliases": [
+              "mansion",
+              "winery"
+            ]
+          }
+        ]
+      }
+    },
+    "ruins": {
+      "asset": "ruins",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "stone steps": {
+      "asset": "stone steps",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/Film/town/9082007180.json",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/town/readme.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/Location frames.jpg",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/town.js",
+            "Campus Animation/Roblox Asset Review/Film/town/9082007180.b64"
+          ],
+          "note": "Studio parts transfer. @lynitaaaaaaaaa100. Repeat the existing paving section along the quay."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "red-tide",
+          "name": "Japanese Town paving",
+          "aliases": [
+            "Japanese Town",
+            "walkway",
+            "paving",
+            "stone quay",
+            "quay paving",
+            "pavement",
+            "9082007180"
+          ],
+          "kind": "set",
+          "status": "in-use",
+          "path": "Butterfly - Red Tide/source/places/9082007180.json",
+          "evidence": "asset-manager/Butterfly Redo/README.md",
+          "note": "Creator Store @lynitaaaaaaaaa100 · 596 source part records. Use the source data for the new composition.",
+          "preview": "asset-manager/Butterfly Redo/reference/red-tide-0000.jpg"
+        }
+      ],
+      "library": [],
+      "unverified": [
+        "The Glass Hero/incoming/stone/kenney_nature-kit.zip!/Models/DAE format/cliff_steps_stone.dae",
+        "The Glass Hero/incoming/stone/kenney_nature-kit.zip!/Models/FBX format/cliff_steps_stone.fbx",
+        "The Glass Hero/incoming/stone/kenney_nature-kit.zip!/Models/OBJ format/cliff_steps_stone.obj",
+        "The Glass Hero/incoming/stone/kenney_nature-kit.zip!/Models/STL format/cliff_steps_stone.stl",
+        "The Glass Hero/incoming/stone/kenney_nature-kit.zip!/Models/GLTF format/cliff_steps_stone.glb",
+        "The Glass Hero/incoming/stone/kenney_nature-kit.zip!/Models/DAE format/cliff_steps_rock.dae"
+      ],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Circular sea wall": {
+      "asset": "Circular sea wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Vorath · M6 Full Moon",
+          "aliases": [
+            "M6",
+            "Sea Dweller",
+            "Leviathan",
+            "three headed serpent",
+            "3 headed monster",
+            "sea monster",
+            "harbour monster",
+            "sea dragon",
+            "388890327",
+            "Vorath",
+            "Original Vorath",
+            "M6 Vorath",
+            "Vorath M6",
+            "three headed Vorath",
+            "Full Moon Vorath"
+          ],
+          "kind": "rig",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/M6 motion/three_heads/Vorath - Full Moon.blend",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/vorath/Transfer.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/vorath/pose.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.json",
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.bin",
+            "Campus Animation/Roblox Asset Review/Film/vorath.js",
+            "Campus Animation/Roblox Asset Review/Film/vorath/export_rig.py",
+            "Campus Animation/Roblox Asset Review/Film/M6 full moon check.jpg"
+          ],
+          "note": "Sea Dweller by @kaizerguy, three heads and 27 controls. Use the Full Moon rig for the harbour cut and preserve the spacing between heads."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "ocean": {
+      "asset": "ocean",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "water wall": {
+      "asset": "water wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "sea wall": {
+      "asset": "sea wall",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [
+        {
+          "profile": "harbour",
+          "name": "Vorath · M6 Full Moon",
+          "aliases": [
+            "M6",
+            "Sea Dweller",
+            "Leviathan",
+            "three headed serpent",
+            "3 headed monster",
+            "sea monster",
+            "harbour monster",
+            "sea dragon",
+            "388890327",
+            "Vorath",
+            "Original Vorath",
+            "M6 Vorath",
+            "Vorath M6",
+            "three headed Vorath",
+            "Full Moon Vorath"
+          ],
+          "kind": "rig",
+          "status": "in-use",
+          "path": "Campus Animation/Roblox Asset Review/M6 motion/three_heads/Vorath - Full Moon.blend",
+          "evidence": "Campus Animation/Roblox Asset Review/Film/vorath/Transfer.md",
+          "preview": "Campus Animation/Roblox Asset Review/Film/vorath/pose.png",
+          "companions": [
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.json",
+            "Campus Animation/Roblox Asset Review/Film/vorath/m6.bin",
+            "Campus Animation/Roblox Asset Review/Film/vorath.js",
+            "Campus Animation/Roblox Asset Review/Film/vorath/export_rig.py",
+            "Campus Animation/Roblox Asset Review/Film/M6 full moon check.jpg"
+          ],
+          "note": "Sea Dweller by @kaizerguy, three heads and 27 controls. Use the Full Moon rig for the harbour cut and preserve the spacing between heads."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings stone blocks",
+          "aliases": [
+            "stone_blocks tile",
+            "stone wall",
+            "buildings/stone_blocks"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/stone_blocks/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        },
+        {
+          "profile": "campus",
+          "name": "buildings brick",
+          "aliases": [
+            "brick tile",
+            "red brick wall",
+            "buildings/brick"
+          ],
+          "kind": "material",
+          "status": "in-use",
+          "path": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "evidence": "Campus Animation/Systems/Background Texture Pipeline.md",
+          "preview": "Campus Animation/_Work/texture_bg/textures/buildings/brick/color.png",
+          "companions": [
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/normal.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/rough.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/height.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/gloss.png",
+            "Campus Animation/_Work/texture_bg/textures/buildings/brick/meta.json"
+          ],
+          "note": "Campus painted tile. Retain the assigned tint, UV scale and matching data maps."
+        }
+      ],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "whirlpool": {
+      "asset": "whirlpool",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "vortex": {
+      "asset": "vortex",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "seabed": {
+      "asset": "seabed",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Parked jets": {
+      "asset": "Parked jets",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "fighter jet": {
+      "asset": "fighter jet",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "aircraft": {
+      "asset": "aircraft",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "jet": {
+      "asset": "jet",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "airplane": {
+      "asset": "airplane",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "fighter plane": {
+      "asset": "fighter plane",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "Retro futuristic skyline": {
+      "asset": "Retro futuristic skyline",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "skyscraper": {
+      "asset": "skyscraper",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "new york": {
+      "asset": "new york",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "retro futuristic": {
+      "asset": "retro futuristic",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "art deco": {
+      "asset": "art deco",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "baxter": {
+      "asset": "baxter",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "skyline": {
+      "asset": "skyline",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    },
+    "city": {
+      "asset": "city",
+      "decision": "HOLD",
+      "reason": "No exact documented match. Search aliases, the current inventory and production bindings.",
+      "candidates": [],
+      "library": [],
+      "unverified": [],
+      "external": {
+        "provider": "The Models Resource",
+        "game": "Genshin Impact",
+        "platform": "PC / Computer",
+        "directory": "https://models.spriters-resource.com/pc_computer/genshinimpact/",
+        "more": "https://models.spriters-resource.com/pc_computer/genshinimpact/page-2/",
+        "terms": "https://models.spriters-resource.com/page/tou/",
+        "checked": "2026-12-14",
+        "coverage": "Selected listings only. Check the current game directory for other models and updates.",
+        "status": "review-only",
+        "listings": []
+      }
+    }
+  }
+}

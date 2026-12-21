@@ -1,0 +1,52 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Blender 4.2.3 LTS (hash 0e22e4fcea03 built 2024-10-15 01:37:33)
+Read blend: "C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Biwa.blend"
+Fra:1 Mem:13.17M (Peak 13.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Biwa, ViewLayer | Synchronizing object | Biwa | Biwa
+Fra:1 Mem:17.61M (Peak 18.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Biwa, ViewLayer | Initializing
+Fra:1 Mem:17.60M (Peak 18.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Biwa, ViewLayer | Updating Images | Loading Biwa1_nmap.png
+Fra:1 Mem:17.60M (Peak 18.88M) | Time:00:00.02 | Mem:0.00M, Peak:0.00M | Biwa, ViewLayer | Updating Images | Loading Biwa1_diff.png
+Fra:1 Mem:21.37M (Peak 29.63M) | Time:00:00.05 | Mem:4.00M, Peak:4.00M | Biwa, ViewLayer | Waiting for render to start
+Fra:1 Mem:21.37M (Peak 29.63M) | Time:00:00.05 | Mem:4.00M, Peak:4.00M | Biwa, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:21.37M (Peak 29.63M) | Time:00:00.05 | Mem:4.00M, Peak:4.00M | Biwa, ViewLayer | Updating Scene
+Fra:1 Mem:21.37M (Peak 29.63M) | Time:00:00.05 | Mem:4.00M, Peak:4.00M | Biwa, ViewLayer | Updating Shaders
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Procedurals
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Background
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Camera
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Objects
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.05 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.06 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Particle Systems
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.06 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:21.45M (Peak 29.63M) | Time:00:00.06 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Meshes
+Fra:1 Mem:21.60M (Peak 29.63M) | Time:00:00.06 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:22.55M (Peak 29.63M) | Time:00:00.06 | Mem:4.01M, Peak:4.01M | Biwa, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:22.55M (Peak 29.63M) | Time:00:00.06 | Mem:4.96M, Peak:4.96M | Biwa, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:22.55M (Peak 29.63M) | Time:00:00.06 | Mem:4.96M, Peak:4.96M | Biwa, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:22.55M (Peak 29.63M) | Time:00:00.06 | Mem:5.24M, Peak:5.24M | Biwa, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:22.55M (Peak 29.63M) | Time:00:00.06 | Mem:5.61M, Peak:5.89M | Biwa, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:22.55M (Peak 29.63M) | Time:00:00.06 | Mem:5.61M, Peak:5.89M | Biwa, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:5.61M, Peak:5.89M | Biwa, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.63M, Peak:6.63M | Biwa, ViewLayer | Updating Objects Flags
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.63M, Peak:6.63M | Biwa, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.63M, Peak:6.63M | Biwa, ViewLayer | Updating Images
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.63M, Peak:6.63M | Biwa, ViewLayer | Updating Camera Volume
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.63M, Peak:6.63M | Biwa, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Updating Lights
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Updating Integrator
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Updating Film
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.63M, Peak:6.71M | Biwa, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Updating Baking
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:23.57M (Peak 29.63M) | Time:00:00.06 | Mem:6.71M, Peak:6.71M | Biwa, ViewLayer | Sample 0/6
+Fra:1 Mem:58.89M (Peak 58.89M) | Time:00:00.11 | Remaining:00:00.26 | Mem:41.98M, Peak:41.98M | Biwa, ViewLayer | Sample 1/6
+Fra:1 Mem:73.74M (Peak 96.00M) | Time:00:02.29 | Mem:41.98M, Peak:41.98M | Biwa, ViewLayer | Sample 6/6
+Fra:1 Mem:73.74M (Peak 96.00M) | Time:00:02.29 | Mem:41.98M, Peak:41.98M | Biwa, ViewLayer | Finished
+Saved: 'C:\Users\janss\Downloads\Roblox\Avatar Imports\P02 Cast\Blender\Biwa.png'
+Time: 00:02.34 (Saving: 00:00.05)
+
+REVIEWED Biwa
+
+Blender quit

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fight library · Audio Banks</title>
+<link rel="stylesheet" href="Catalog/style.css">
+</head>
+<body>
+<div class="shell">
+<aside>
+  <header><svg viewBox="0 0 48 42" width="38" height="38" aria-hidden="true"><path d="M4 18v6m8-15v24m8-29v34m8-25v16m8-21v26m8-18v10" stroke="currentColor" stroke-linecap="round" stroke-width="4.6"/></svg>Audio Banks</header>
+  <nav id="views"></nav>
+  <section class="filters"><div class="caps">Browse by action</div><div id="cats"></div></section>
+  <div class="small"><a href="Catalog/Sounds.csv" download>Index CSV ↗</a><a href="Guide.md">Credits &amp; use ↗</a></div>
+</aside>
+<main>
+  <div class="top"><div><div class="caps" id="over"></div><h1 id="heading">Fight effects</h1></div><button id="export" title="Export starred items with preview settings">Save selection ↓</button></div>
+  <p id="help"></p>
+  <section class="query"><input id="search" type="search" placeholder="Search by sound, creator or tag" aria-label="Search sounds"><select id="pack" aria-label="Filter by pack"></select><select id="terms" aria-label="Filter by usage"><option value="">All terms</option><option value="cc0">CC0</option><option value="other">Creator terms</option></select><select id="sort" aria-label="Sort"><option value="">Featured</option><option value="name">A to Z</option><option value="short">Shortest</option><option value="long">Longest</option></select></section>
+  <div class="counts"><span id="stats" aria-live="polite"></span><button id="clear">Clear filters</button></div>
+  <div class="columns"><span></span><span>Sound &amp; pack</span><span>Waveform</span><span>Time</span><span>Terms</span><span></span></div>
+  <section id="results"></section>
+  <div class="paging"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
+</main>
+</div>
+<footer>
+<div class="info"><div class="caps" id="badge">SELECT A SOUND</div><strong id="title">Ready to listen</strong><div id="details"></div><div id="links"></div></div>
+<div class="transport">
+<div class="row"><button id="play" disabled aria-label="Play or pause">▶</button><div class="track"><div id="wave"></div><input type="range" id="position" aria-label="Playback position" min="0" max="1" value="0" step="0.001"></div><output id="time">0.00</output></div>
+<div class="row controls"><label>Speed <select id="speed" aria-label="Preview speed"><option>0.5</option><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select> ×</label><label>Level <input type="range" aria-label="Preview volume" min="0" max="100" value="60" id="gain"></label><label><input id="loop" type="checkbox"> Loop</label><span id="status" role="status">Preview only</span></div>
+</div>
+</footer>
+<script src="Catalog/sounds.js"></script><script src="Catalog/player.js"></script>
+</body></html>

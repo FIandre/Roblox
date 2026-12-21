@@ -1,0 +1,196 @@
+{
+  "animationCount": 1,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "3badf36bd9f549bdba295334d75e04d3",
+      "name": "Weapons & Military",
+      "slug": "weapons-military",
+      "uri": "https://api.sketchfab.com/v3/categories/3badf36bd9f549bdba295334d75e04d3",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/6f71af8dadcca706c7404c9a0f82c1a3-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/3badf36bd9f549bdba295334d75e04d3/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2019-08-22T04:46:28.349122",
+  "embedUrl": "https://sketchfab.com/models/38b20212d77844b6af9303e55002c66c/embed",
+  "faceCount": 7214,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 10,
+  "name": "S-90 Fighter Jet",
+  "publishedAt": "2019-08-22T05:16:19.517517",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "aircraft",
+      "slug": "aircraft",
+      "uri": "https://api.sketchfab.com/v3/tags/aircraft"
+    },
+    {
+      "name": "jet",
+      "slug": "jet",
+      "uri": "https://api.sketchfab.com/v3/tags/jet"
+    },
+    {
+      "name": "Game-ready",
+      "slug": "game-ready",
+      "uri": "https://api.sketchfab.com/v3/tags/game-ready"
+    },
+    {
+      "name": "fighter-jet",
+      "slug": "fighter-jet",
+      "uri": "https://api.sketchfab.com/v3/tags/fighter-jet"
+    },
+    {
+      "name": "low-poly-model",
+      "slug": "low-poly-model",
+      "uri": "https://api.sketchfab.com/v3/tags/low-poly-model"
+    },
+    {
+      "name": "low-poly-blender",
+      "slug": "low-poly-blender",
+      "uri": "https://api.sketchfab.com/v3/tags/low-poly-blender"
+    },
+    {
+      "name": "animated-models",
+      "slug": "animated-models",
+      "uri": "https://api.sketchfab.com/v3/tags/animated-models"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "3a553a24e73b47959c491e9b527dc86c",
+        "width": 64,
+        "height": 36,
+        "size": 771,
+        "url": "https://media.sketchfab.com/models/38b20212d77844b6af9303e55002c66c/thumbnails/77d868f361b14c1084e63455685b616b/000eb9f50aa04a1ab52fb7a633d7b707.jpeg"
+      },
+      {
+        "uid": "b09551c6c8f947a398d9470d2776e7ef",
+        "width": 256,
+        "height": 144,
+        "size": 4002,
+        "url": "https://media.sketchfab.com/models/38b20212d77844b6af9303e55002c66c/thumbnails/77d868f361b14c1084e63455685b616b/fc56b37ecbfb476c8efde6d85efc6a50.jpeg"
+      },
+      {
+        "uid": "0cd78c5587e741c49e4b3a22c099599b",
+        "width": 720,
+        "height": 405,
+        "size": 16228,
+        "url": "https://media.sketchfab.com/models/38b20212d77844b6af9303e55002c66c/thumbnails/77d868f361b14c1084e63455685b616b/8f7518c54fc74378820fc0f71db3e908.jpeg"
+      },
+      {
+        "uid": "98d9c02206954d83ac7fa8554964373f",
+        "width": 1024,
+        "height": 576,
+        "size": 26285,
+        "url": "https://media.sketchfab.com/models/38b20212d77844b6af9303e55002c66c/thumbnails/77d868f361b14c1084e63455685b616b/893b40e24c63422cb467b43ff96f21bf.jpeg"
+      },
+      {
+        "uid": "9970392eacd245f8ba8e1ad90dcebdca",
+        "width": 1920,
+        "height": 1080,
+        "size": 71079,
+        "url": "https://media.sketchfab.com/models/38b20212d77844b6af9303e55002c66c/thumbnails/77d868f361b14c1084e63455685b616b/c1f1c94dd562493b8c880548aeb55f82.jpeg"
+      }
+    ]
+  },
+  "uid": "38b20212d77844b6af9303e55002c66c",
+  "uri": "https://api.sketchfab.com/v3/models/38b20212d77844b6af9303e55002c66c",
+  "user": {
+    "uid": "cc1c67eea13041bab1cff2e313232db1",
+    "username": "mozfoo",
+    "displayName": "Mozfoo",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/mozfoo",
+    "avatar": {
+      "uid": "4f2ed2fef2fa4f73a1c40aa8ad90f95e",
+      "uri": "https://api.sketchfab.com/v3/avatars/4f2ed2fef2fa4f73a1c40aa8ad90f95e",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3802,
+          "url": "https://media.sketchfab.com/avatars/4f2ed2fef2fa4f73a1c40aa8ad90f95e/8521885b9d5e446baaad3144f1e57c5d.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3426,
+          "url": "https://media.sketchfab.com/avatars/4f2ed2fef2fa4f73a1c40aa8ad90f95e/b6f87c8bd70f4a99bdc892b7684778d4.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1495,
+          "url": "https://media.sketchfab.com/avatars/4f2ed2fef2fa4f73a1c40aa8ad90f95e/f2bbe0a75f6840b9b53f7f6016fbfa6a.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 899,
+          "url": "https://media.sketchfab.com/avatars/4f2ed2fef2fa4f73a1c40aa8ad90f95e/7f83225badc841cfb00bc1ef82d8502b.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/cc1c67eea13041bab1cff2e313232db1"
+  },
+  "vertexCount": 4160,
+  "viewCount": 671,
+  "viewerUrl": "https://sketchfab.com/3d-models/s-90-fighter-jet-38b20212d77844b6af9303e55002c66c",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "The S-90 is a fictional fighter aircraft, armed with two Air-to-Air missiles and a minigun. The landing gears are animated. \n\nIt's probably good enough for a simple game or project.",
+  "price": null,
+  "downloadCount": 132,
+  "editorUrl": "https://sketchfab.com/models/38b20212d77844b6af9303e55002c66c/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-20T20:00:53.051173",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 13
+}

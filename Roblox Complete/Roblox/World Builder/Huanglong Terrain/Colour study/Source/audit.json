@@ -1,0 +1,115 @@
+{
+  "input": "C:\\Users\\janss\\Downloads\\Roblox\\World Builder\\Huanglong Terrain\\Colour study\\Source\\T02 - Bipro Fx.blend",
+  "blender": "5.3.0",
+  "scene": "upload",
+  "collection": null,
+  "frame": 1,
+  "unit_scale": 1.0,
+  "grid": null,
+  "axes": null,
+  "pivot": null,
+  "mesh_objects": 1,
+  "mesh_datablocks": 1,
+  "triangles": 132123,
+  "objects": [
+    {
+      "object": "Mountain Valley Terrain",
+      "mesh": "Mountain Valley Terrain",
+      "vertices": 66347,
+      "faces": 132117,
+      "triangles": 132123,
+      "geometry_sha256": "774cb959343cb58233594dbed1a00612189f15a71bf83a24d2cf37fb699505c1",
+      "bounds": {
+        "min": [
+          -1500.0,
+          -1499.27001953125,
+          0.0
+        ],
+        "max": [
+          1499.27001953125,
+          1500.0,
+          512.9937133789062
+        ],
+        "dimensions": [
+          2999.27001953125,
+          2999.27001953125,
+          512.9937133789062
+        ],
+        "origin": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "uv_missing": false,
+      "uv_layers": [
+        {
+          "name": "UVMap",
+          "uv_sha256": "b2892c73c94c0ed8b03a08148ab993afdbdc77e22d575132e9f9628d6ca31465",
+          "nonfinite_corners": 0,
+          "outside_0_1_corners": 0,
+          "collapsed_triangles": 8
+        }
+      ],
+      "active_uv": "UVMap",
+      "materials": [
+        "Mountain Valley Terrain",
+        "Lake"
+      ],
+      "armature": null,
+      "vertex_groups": 0,
+      "modifiers": []
+    }
+  ],
+  "materials": {
+    "Mountain Valley Terrain": [
+      {
+        "image": "MtR.001.BaseCol_Out.png",
+        "path": "D:\\Bipro(work)\\Gaea Project Files\\Terrains for Blenderkit\\Exports.Mt.Range_Pack\\MtR.001.BaseCol_Out.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "sRGB"
+      },
+      {
+        "image": "MtR.001.Metallic_Out.png",
+        "path": "D:\\Bipro(work)\\Gaea Project Files\\Terrains for Blenderkit\\Exports.Mt.Range_Pack\\MtR.001.Metallic_Out.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      },
+      {
+        "image": "MtR.001.Specular_Out.png",
+        "path": "D:\\Bipro(work)\\Gaea Project Files\\Terrains for Blenderkit\\Exports.Mt.Range_Pack\\MtR.001.Specular_Out.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      },
+      {
+        "image": "MtR.001.Roughness_Out.png",
+        "path": "D:\\Bipro(work)\\Gaea Project Files\\Terrains for Blenderkit\\Exports.Mt.Range_Pack\\MtR.001.Roughness_Out.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      },
+      {
+        "image": "MtR.001.Normal_Normals.png",
+        "path": "D:\\Bipro(work)\\Gaea Project Files\\Terrains for Blenderkit\\Exports.Mt.Range_Pack\\MtR.001.Normal_Normals.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      },
+      {
+        "image": "MtR.001.AO_Out.png",
+        "path": "D:\\Bipro(work)\\Gaea Project Files\\Terrains for Blenderkit\\Exports.Mt.Range_Pack\\MtR.001.AO_Out.png",
+        "state": "packed",
+        "source": "FILE",
+        "color_space": "Non-Color"
+      }
+    ],
+    "Lake": []
+  },
+  "armatures": {},
+  "file_actions": [],
+  "duplicate_candidates": [],
+  "high_low_pairs": {}
+}

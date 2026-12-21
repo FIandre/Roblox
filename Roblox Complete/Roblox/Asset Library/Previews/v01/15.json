@@ -1,0 +1,20 @@
+{
+  "i": 15,
+  "profile": "campus",
+  "name": "Milk tea",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/st01_milktea.glb",
+  "status": "in-use",
+  "source_sha256": "475b592c526958094b680b1068ed32c306b264a1811907ffd5d9fcc71bea2124",
+  "preview_sha256": "9677535602c2e47d12dfd1da2289845dda12c1c1c613e2e94db371c0d58f4356",
+  "meshes": 1,
+  "triangles": 852,
+  "materials": 5,
+  "images": [],
+  "hidden": [],
+  "view": [
+    26,
+    19
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

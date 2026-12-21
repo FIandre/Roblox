@@ -1,0 +1,172 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "22a2f677efad4d7bbca5ad45f9b5868e",
+      "name": "Cars & Vehicles",
+      "slug": "cars-vehicles",
+      "uri": "https://api.sketchfab.com/v3/categories/22a2f677efad4d7bbca5ad45f9b5868e",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/45dd0cc0860ac57fcd63bde1cc3f2b7c-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/22a2f677efad4d7bbca5ad45f9b5868e/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 0,
+  "createdAt": "2026-10-21T15:52:59.912336",
+  "embedUrl": "https://sketchfab.com/models/9784c424c71245138e7506d7c5917313/embed",
+  "faceCount": 3047,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 2,
+  "name": "Tsunami",
+  "publishedAt": "2026-10-21T16:11:54.493089",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "ps1",
+      "slug": "ps1",
+      "uri": "https://api.sketchfab.com/v3/tags/ps1"
+    },
+    {
+      "name": "AI",
+      "slug": "ai",
+      "uri": "https://api.sketchfab.com/v3/tags/ai"
+    },
+    {
+      "name": "artificial-intelligence",
+      "slug": "artificial-intelligence",
+      "uri": "https://api.sketchfab.com/v3/tags/artificial-intelligence"
+    },
+    {
+      "name": "low-poly",
+      "slug": "low-poly",
+      "uri": "https://api.sketchfab.com/v3/tags/low-poly"
+    },
+    {
+      "name": "burninrubber",
+      "slug": "burninrubber",
+      "uri": "https://api.sketchfab.com/v3/tags/burninrubber"
+    },
+    {
+      "name": "burninrubber5",
+      "slug": "burninrubber5",
+      "uri": "https://api.sketchfab.com/v3/tags/burninrubber5"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "1c0791d6d839430cb72391751f30d63a",
+        "width": 64,
+        "height": 36,
+        "size": 913,
+        "url": "https://media.sketchfab.com/models/9784c424c71245138e7506d7c5917313/thumbnails/64553801c722459582ccacedd8ca2eec/ff1e80225e73477bb32100732b4f8e00.jpeg"
+      },
+      {
+        "uid": "9828970c7af44dc4a2a501af996610f7",
+        "width": 256,
+        "height": 144,
+        "size": 3106,
+        "url": "https://media.sketchfab.com/models/9784c424c71245138e7506d7c5917313/thumbnails/64553801c722459582ccacedd8ca2eec/79a03ef0de1346a28fe26bd966fd0c9e.jpeg"
+      },
+      {
+        "uid": "7a9af84012084ae0b795bced128ee6f4",
+        "width": 720,
+        "height": 405,
+        "size": 13403,
+        "url": "https://media.sketchfab.com/models/9784c424c71245138e7506d7c5917313/thumbnails/64553801c722459582ccacedd8ca2eec/d14bfbb10e6b41ea9dff1ef2150792be.jpeg"
+      },
+      {
+        "uid": "10bd6bebc617473c9195fc36cb6317d6",
+        "width": 1024,
+        "height": 576,
+        "size": 22980,
+        "url": "https://media.sketchfab.com/models/9784c424c71245138e7506d7c5917313/thumbnails/64553801c722459582ccacedd8ca2eec/30fb8833b840458c989926270de2e729.jpeg"
+      },
+      {
+        "uid": "101b57a71dcf4dc4829981d28e4ae536",
+        "width": 1920,
+        "height": 1080,
+        "size": 68982,
+        "url": "https://media.sketchfab.com/models/9784c424c71245138e7506d7c5917313/thumbnails/64553801c722459582ccacedd8ca2eec/168070605c854719aa5502d7d884ae01.jpeg"
+      }
+    ]
+  },
+  "uid": "9784c424c71245138e7506d7c5917313",
+  "uri": "https://api.sketchfab.com/v3/models/9784c424c71245138e7506d7c5917313",
+  "user": {
+    "uid": "ca86db79d315469c8d9c8355de6e354f",
+    "username": "HenryXDiabloGAME",
+    "displayName": "HenryXDiabloGAME",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/HenryXDiabloGAME",
+    "avatar": {
+      "uid": "e36fb54ecc8f419980aa43d393e28487",
+      "uri": "https://api.sketchfab.com/v3/avatars/e36fb54ecc8f419980aa43d393e28487",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 12041,
+          "url": "https://media.sketchfab.com/avatars/e36fb54ecc8f419980aa43d393e28487/2a499f5e87b0414a8681b43354c12427.png"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 10320,
+          "url": "https://media.sketchfab.com/avatars/e36fb54ecc8f419980aa43d393e28487/cf25d4a580994947b761c6d4bda23b17.png"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 3940,
+          "url": "https://media.sketchfab.com/avatars/e36fb54ecc8f419980aa43d393e28487/bfcacdb5854c4e0fabd6a7ac2261d845.png"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1919,
+          "url": "https://media.sketchfab.com/avatars/e36fb54ecc8f419980aa43d393e28487/2c5c8a0641a540b09639508d19bfb8d1.png"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/ca86db79d315469c8d9c8355de6e354f"
+  },
+  "vertexCount": 1544,
+  "viewCount": 39,
+  "viewerUrl": "https://sketchfab.com/3d-models/tsunami-9784c424c71245138e7506d7c5917313",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "It's remake of the Tsunami as .fbx file format, because I download this model but it's not .fbx and it's just .obj file format when I download this from Aeroux, and converted this .obj file format into .fbx with Sloyd AI, and also change color HUE of the original car body skin with rogue hot pink instead of that old shank lemon green one. This one is not AI but changes file format name by AI so it doesn't means it's made by AI, it's still original human handmade. Enjoy it. :)",
+  "price": null,
+  "downloadCount": 5,
+  "editorUrl": "https://sketchfab.com/models/9784c424c71245138e7506d7c5917313/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-10-22T15:07:49.132406",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 4
+}

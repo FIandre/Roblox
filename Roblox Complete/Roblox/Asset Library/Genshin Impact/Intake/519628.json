@@ -1,0 +1,187 @@
+{
+  "id": "519628",
+  "name": "Azhdaha",
+  "url": "https://models.spriters-resource.com/pc_computer/genshinimpact/asset/519628/",
+  "section": "Bosses",
+  "submitter": "Adverse56",
+  "formats": "dae, fbx, png",
+  "file_count": 32,
+  "aliases": [
+    "dahaka",
+    "monster dahaka",
+    "geo dragon",
+    "dragon"
+  ],
+  "archive": "PC _ Computer - Genshin Impact - Bosses - Azhdaha.zip",
+  "archive_sha256": "52fbca385db22e8dbf6be186590e331f806f8ee14bf0e1ff22a5d89b85d09854",
+  "source_dir": "Sources/Bosses/519628",
+  "provider": "The Models Resource",
+  "terms": "https://models.spriters-resource.com/page/tou/",
+  "counts": {
+    "dae": 1,
+    "fbx": 1,
+    "png": 30
+  },
+  "files": [
+    {
+      "path": "Azhdaha/Azhdaha.dae",
+      "bytes": 35819615,
+      "sha256": "382437f2c979e49cf3bd2af37baa07ee41fa699335a90102527ce8e23b184769"
+    },
+    {
+      "path": "Azhdaha/Azhdaha.fbx",
+      "bytes": 6262668,
+      "sha256": "b85dde7d0fbe5fedd938d6c814758511421eac7689ee0346835e5acead3de61c"
+    },
+    {
+      "path": "Azhdaha/Eff_Noise_08_A.png",
+      "bytes": 482301,
+      "sha256": "10abefbecaebcca6e8a2d12041271e926bd7c5e8786298b864c85526b17a8be6"
+    },
+    {
+      "path": "Azhdaha/Eff_Noise_08_B.png",
+      "bytes": 354909,
+      "sha256": "ed0cf57530d8e3665567eccf3c875b986acef6b74cbb066d0d455dc64acff3ae"
+    },
+    {
+      "path": "Azhdaha/Eff_Noise_08_G.png",
+      "bytes": 475783,
+      "sha256": "65d7c13872745fe615e2e02513143cb19813dfba0296451f967fa33ed4aad164"
+    },
+    {
+      "path": "Azhdaha/Eff_Noise_08_R.png",
+      "bytes": 469273,
+      "sha256": "061c77a3e210b02535712f35424edfa1ad47d6950666a1fe29f544c749afebab"
+    },
+    {
+      "path": "Azhdaha/Eff_Normal_Fluid_01_Normal.png",
+      "bytes": 217023,
+      "sha256": "8a3f78d822ef01313b7dd366fdf4f6e5eaa4d6d3c828e8f6cd627232875aeca9"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Back_Tex_Diffuse.png",
+      "bytes": 712307,
+      "sha256": "1c7c45deeb224792355b6d1080abcd3047e325459dc79bdb0e2b026b142c4c81"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Back_Tex_Diffuse_A.png",
+      "bytes": 100271,
+      "sha256": "d54d132a9283b8354cf7fa4eb430a3886cf5ff0986126c4dd31cfa36bfc0a1d3"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_A.png",
+      "bytes": 209652,
+      "sha256": "5b7c7ec16d10f6bda1b114ff3981556db376afed1020008fe6618e1b4e8aa88f"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_B.png",
+      "bytes": 659608,
+      "sha256": "1f35e3faab5c1a6699d223a6714220246955e9a216481b60c5994a919e533e37"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_G.png",
+      "bytes": 582153,
+      "sha256": "734b5c4610bdacf8b322fa54726f68c3211efaafff9ecf86d014310e6c0df593"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Back_Tex_Lightmap_R.png",
+      "bytes": 436169,
+      "sha256": "d4c1fb8f9e619feaeaefa9c9ed86bed8dd8b304ac6ecacd70c8d66d9d3f642fc"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse.png",
+      "bytes": 917799,
+      "sha256": "6ae0d25f330fcfe54d85c2c90ffb0ce7e200a3eb9f6d08e70b7aea0e737ca3c2"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Belly_Tex_Diffuse_A.png",
+      "bytes": 120736,
+      "sha256": "2b9cb48edc3c0a5597b3aad22d705543086517e6e00159d24806c1917e6bab11"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_A.png",
+      "bytes": 289595,
+      "sha256": "892b5f6b8e5820b9a1e437a6596ef722f2ed6a8b012119bf83acb6eb95dca3bc"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_B.png",
+      "bytes": 300705,
+      "sha256": "1ba063692bc1b70b3834e03827b799e1ce7b2a4d57230b5fdac3c94888e6216f"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_G.png",
+      "bytes": 513907,
+      "sha256": "e5018ce855577ebb38c2a243156604278e1622e52880f0c591b39b34b1447c73"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Belly_Tex_Lightmap_R.png",
+      "bytes": 211792,
+      "sha256": "cc305072c485b3478d2713e85d5b7f3d2b2964bb26a091b336f7f8b23f422e00"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Body_Tex_Diffuse.png",
+      "bytes": 907131,
+      "sha256": "88fad843807d6fdbbdda2752cd12cbd8cb4238ce535b53e94502a0d0307322e7"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Body_Tex_Diffuse_A.png",
+      "bytes": 159445,
+      "sha256": "e81b46bee11ff8194857aca43e94e261bc85248ac0da1b969f864ed7269e4a6d"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_A.png",
+      "bytes": 359713,
+      "sha256": "8e774fbdbd5d7f9e5241471b3e6034c381a292adeffb37e0811c4be08a777398"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_B.png",
+      "bytes": 245039,
+      "sha256": "0c6cd63c3bb392d5d54f82b3bc2e9b8b78d21a6ca0c67e2fe075cdaba9857be3"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_G.png",
+      "bytes": 568694,
+      "sha256": "869b0651e9495d394d06824a2daa4c9803987fbb090634fe6bfa2c170e8853ca"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Body_Tex_Lightmap_R.png",
+      "bytes": 170605,
+      "sha256": "a5919f797eadb1afbc91c045c89c5bb0c825cc16a57476efea7f104ffbc90cb5"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Head_Tex_Diffuse.png",
+      "bytes": 970195,
+      "sha256": "3bf557d6da87d11308c5b114fc4359e04904fdc383982a37df7d1a1cf2593288"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Head_Tex_Diffuse_A.png",
+      "bytes": 103363,
+      "sha256": "17e42854db1836a92c338137a429987fe8a9f19f8e4599baf71edb8fda66ec07"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_A.png",
+      "bytes": 184044,
+      "sha256": "6d90a3977b22c01f088eb5dea265f9111792c027e2179745ddb8cd7d866aa589"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_B.png",
+      "bytes": 359139,
+      "sha256": "9d444bbdba25ac30d2122c39304b4e17151b82660feafbe4a85d38a227b7a5fd"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_G.png",
+      "bytes": 547318,
+      "sha256": "3c52d8d57feeee3c7db309a17bf97473a31316d0cf035d8b7a1e968326a88a80"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Head_Tex_Lightmap_R.png",
+      "bytes": 276258,
+      "sha256": "0c1d3cc2f158c567ebdd104049ac4f9e9d5e9719145a2f8b62f18e7980b633bd"
+    },
+    {
+      "path": "Azhdaha/Monster_Dahaka_Leaves_Tex_Diffuse.png",
+      "bytes": 121120,
+      "sha256": "78abd4b2951b4c8757796f1ffbcf62ea5712980220deb441b6ac31cb924f0c20"
+    }
+  ]
+}

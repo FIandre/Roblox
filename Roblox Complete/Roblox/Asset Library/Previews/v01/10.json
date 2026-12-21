@@ -1,0 +1,20 @@
+{
+  "i": 10,
+  "profile": "campus",
+  "name": "Plaza lamps",
+  "path": "Campus Animation/_Packages/jr_studio/engine/assets/props/drone_plaza_lamps.glb",
+  "status": "in-use",
+  "source_sha256": "5adb9a4e243f76f0f47a59b9975f0b20728fc8f10bb634551ea8626cc89c2e8a",
+  "preview_sha256": "08b49ac205a5d04bb5b50ebb530447831fc419efbe67a3bfe9ce08bcd8726e13",
+  "meshes": 28,
+  "triangles": 336,
+  "materials": 2,
+  "images": [],
+  "hidden": [],
+  "view": [
+    76,
+    8
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

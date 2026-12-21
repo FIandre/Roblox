@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 1587073296,
+    "name": "CITY!!",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "No Description",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 13,
+    "createdUtc": "2018-04-06T17:39:27.137Z",
+    "updatedUtc": "2018-04-06T17:39:27.153Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 572010,
+        "vertices": 962503
+      },
+      "instanceCounts": {
+        "script": 13,
+        "meshPart": 0,
+        "animation": 0,
+        "decal": 8,
+        "audio": 0,
+        "tool": 0
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__mechanics",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "Cityscape",
+      "Building"
+    ]
+  },
+  "creator": {
+    "id": 90416623,
+    "name": "VloneDerrick",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 18,
+    "downVotes": 12,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 30,
+    "upVotePercent": 63
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

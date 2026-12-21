@@ -1,0 +1,137 @@
+{
+  "animationCount": 0,
+  "categories": [],
+  "commentCount": 0,
+  "createdAt": "2026-04-18T20:07:58.218914",
+  "embedUrl": "https://sketchfab.com/models/dcb73f0425b34755a85734677b90e141/embed",
+  "faceCount": 1054740,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 2,
+  "name": "Ruined Courtyard Wall Diorama",
+  "publishedAt": "2026-05-05T21:16:15.663970",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "AI",
+      "slug": "ai",
+      "uri": "https://api.sketchfab.com/v3/tags/ai"
+    },
+    {
+      "name": "createdwithai",
+      "slug": "createdwithai",
+      "uri": "https://api.sketchfab.com/v3/tags/createdwithai"
+    },
+    {
+      "name": "meshy",
+      "slug": "meshy",
+      "uri": "https://api.sketchfab.com/v3/tags/meshy"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "2ea4e6d04d124d7396de5daec4cf5797",
+        "width": 64,
+        "height": 36,
+        "size": 836,
+        "url": "https://media.sketchfab.com/models/dcb73f0425b34755a85734677b90e141/thumbnails/1d793d457bde4434b7d6f4c505299c1e/55041d38cf7f492ea89753dd9ece7d3a.jpeg"
+      },
+      {
+        "uid": "3649732e7eba408abee26b7d81bb1a6f",
+        "width": 256,
+        "height": 144,
+        "size": 2462,
+        "url": "https://media.sketchfab.com/models/dcb73f0425b34755a85734677b90e141/thumbnails/1d793d457bde4434b7d6f4c505299c1e/fc17ac94c81b4e42abdd2de473e30790.jpeg"
+      },
+      {
+        "uid": "92904a634a1140d3a1ad67ee65816666",
+        "width": 720,
+        "height": 405,
+        "size": 12296,
+        "url": "https://media.sketchfab.com/models/dcb73f0425b34755a85734677b90e141/thumbnails/1d793d457bde4434b7d6f4c505299c1e/c5761e86fd384aeb887610a5b25c25ec.jpeg"
+      },
+      {
+        "uid": "3ff262eb9727403d89ab5e24b4ce09d7",
+        "width": 1024,
+        "height": 576,
+        "size": 21536,
+        "url": "https://media.sketchfab.com/models/dcb73f0425b34755a85734677b90e141/thumbnails/1d793d457bde4434b7d6f4c505299c1e/ac83c096bb3b41279189abcb0c77629f.jpeg"
+      },
+      {
+        "uid": "bece0e0a1bbb4988809a28c8e5e10fac",
+        "width": 1920,
+        "height": 1080,
+        "size": 67991,
+        "url": "https://media.sketchfab.com/models/dcb73f0425b34755a85734677b90e141/thumbnails/1d793d457bde4434b7d6f4c505299c1e/3ae5ee056bb04741a79568dc17df0645.jpeg"
+      }
+    ]
+  },
+  "uid": "dcb73f0425b34755a85734677b90e141",
+  "uri": "https://api.sketchfab.com/v3/models/dcb73f0425b34755a85734677b90e141",
+  "user": {
+    "uid": "38596bcbb9434c2fb64a2a749bf81c16",
+    "username": "CharlieBravo69",
+    "displayName": "CharlieBravo69",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/CharlieBravo69",
+    "avatar": {
+      "uid": "d77ff9cc2dfd450e9ccfde5d69a3914e",
+      "uri": "https://api.sketchfab.com/v3/avatars/d77ff9cc2dfd450e9ccfde5d69a3914e",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4764,
+          "url": "https://media.sketchfab.com/avatars/d77ff9cc2dfd450e9ccfde5d69a3914e/99a91849a57546529f746667a29788ed.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 4107,
+          "url": "https://media.sketchfab.com/avatars/d77ff9cc2dfd450e9ccfde5d69a3914e/4e9d1b5645ce48308ccb8361a89189e5.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1861,
+          "url": "https://media.sketchfab.com/avatars/d77ff9cc2dfd450e9ccfde5d69a3914e/4b7b0c94b5c349bcae31b77caa9fee15.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1254,
+          "url": "https://media.sketchfab.com/avatars/d77ff9cc2dfd450e9ccfde5d69a3914e/f0a4c1a856774c99a70ee6cec477c483.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/38596bcbb9434c2fb64a2a749bf81c16"
+  },
+  "vertexCount": 527336,
+  "viewCount": 13,
+  "viewerUrl": "https://sketchfab.com/3d-models/ruined-courtyard-wall-diorama-dcb73f0425b34755a85734677b90e141",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "This model was generated using Meshy(https://www.meshy.ai)'s AI toolkit. It provides tools that effortlessly turn human imagination into stunning 3D models.\r\n\r\nIf you're interested in this model, visit the model page on Meshy to explore more about it: [https://www.meshy.ai/3d-models/Ruined-Courtyard-Wall-Diorama-v2-019c728b-3716-725c-972f-8064392c64eb?utm_source=sketchfab](https://www.meshy.ai/3d-models/Ruined-Courtyard-Wall-Diorama-v2-019c728b-3716-725c-972f-8064392c64eb?utm_source=sketchfab)",
+  "price": null,
+  "downloadCount": 13,
+  "editorUrl": "https://sketchfab.com/models/dcb73f0425b34755a85734677b90e141/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "unknown",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2026-05-05T21:16:15.825134",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}

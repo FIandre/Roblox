@@ -1,0 +1,25 @@
+{
+  "i": 6,
+  "profile": "campus",
+  "name": "Mika placeholder",
+  "path": "Campus Animation/_Work/pagoda_after_1am/out/chars/archive_mika_placeholder/mika_engine.glb",
+  "status": "superseded",
+  "source_sha256": "1924bbbdf16ef3c082c3643f7aee8bc4b10d949b665e7415a0682e41ea442feb",
+  "preview_sha256": "d607354c858f857b40b2b6e8888af9329759ef445ed80ba6576f59a3043f0b42",
+  "meshes": 8,
+  "triangles": 2174,
+  "materials": 5,
+  "images": [
+    "mika_pants",
+    "mika_shirt",
+    "part0",
+    "rbx_glee"
+  ],
+  "hidden": [],
+  "view": [
+    18,
+    10
+  ],
+  "size": 800,
+  "renderer": "4.2.3 LTS"
+}

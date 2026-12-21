@@ -1,0 +1,4 @@
+interface:
+  display_name: "UV-Guided Texturing"
+  short_description: "Create aligned UV and edge guides for texture painting"
+  default_prompt: "Use $uv-guided-texturing to check this mesh and make UV and edge guides for a new texture."

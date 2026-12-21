@@ -1,0 +1,47 @@
+{
+ "TargetId": 15544047060,
+ "ProductType": "Collectible Item",
+ "AssetId": 15544047060,
+ "ProductId": 1903339864,
+ "Name": "Sukuna",
+ "Description": "Stand Proud.",
+ "AssetTypeId": 42,
+ "Creator": {
+  "Id": 4392910386,
+  "Name": "Anime Infinite",
+  "CreatorType": "Group",
+  "CreatorTargetId": 17137237,
+  "HasVerifiedBadge": true
+ },
+ "IconImageAssetId": 0,
+ "Created": "2023-12-04T12:13:21.05Z",
+ "Updated": "2023-12-04T23:17:59.94Z",
+ "PriceInRobux": 90,
+ "PriceInTickets": null,
+ "Sales": 0,
+ "IsNew": false,
+ "IsForSale": true,
+ "IsPublicDomain": false,
+ "IsLimited": false,
+ "IsLimitedUnique": false,
+ "Remaining": 0,
+ "MinimumMembershipLevel": 0,
+ "ContentRatingTypeId": 0,
+ "SaleAvailabilityLocations": null,
+ "SaleLocation": {
+  "SaleLocationType": 5,
+  "UniverseIds": []
+ },
+ "CollectibleItemId": "1da71712-84d3-41ef-9475-1f285b230c78",
+ "CollectibleProductId": "13e5b83c-ea10-4e69-ab27-865b89e38eb8",
+ "CollectiblesItemDetails": {
+  "CollectibleLowestResalePrice": null,
+  "CollectibleLowestAvailableResaleProductId": null,
+  "CollectibleLowestAvailableResaleItemInstanceId": null,
+  "CollectibleQuantityLimitPerUser": null,
+  "IsForSale": true,
+  "TotalQuantity": 0,
+  "IsLimited": false
+ },
+ "TimedOptions": null
+}

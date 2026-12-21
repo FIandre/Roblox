@@ -1,0 +1,4 @@
+interface:
+  display_name: "R6 Film Director"
+  short_description: "Direct R6 action, brief the crew and review cuts"
+  default_prompt: "Use $r6-film-director to direct an original R6 sequence, brief asset review and animation, and check what changes at each cut."

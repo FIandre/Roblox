@@ -1,0 +1,201 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "f825c721edb541dbbc8cd210123616c7",
+      "name": "Architecture",
+      "slug": "architecture",
+      "uri": "https://api.sketchfab.com/v3/categories/f825c721edb541dbbc8cd210123616c7",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/0d6c3fa023a12c3d7aa493c542afd1b8-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/f825c721edb541dbbc8cd210123616c7/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "b3631aefd82b4eeba37aa5fc0b73b05a",
+      "name": "Food & Drink",
+      "slug": "food-drink",
+      "uri": "https://api.sketchfab.com/v3/categories/b3631aefd82b4eeba37aa5fc0b73b05a",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/dac08ea5b8779b2cef7a4c81327df721-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 1,
+  "createdAt": "2022-04-13T01:36:43.154317",
+  "embedUrl": "https://sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/embed",
+  "faceCount": 229128,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 89,
+  "name": "Water Splash",
+  "publishedAt": "2022-04-13T09:01:04.564594",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "obj",
+      "slug": "obj",
+      "uri": "https://api.sketchfab.com/v3/tags/obj"
+    },
+    {
+      "name": "splash",
+      "slug": "splash",
+      "uri": "https://api.sketchfab.com/v3/tags/splash"
+    },
+    {
+      "name": "fbx",
+      "slug": "fbx",
+      "uri": "https://api.sketchfab.com/v3/tags/fbx"
+    },
+    {
+      "name": "water",
+      "slug": "water",
+      "uri": "https://api.sketchfab.com/v3/tags/water"
+    },
+    {
+      "name": "freedownload",
+      "slug": "freedownload",
+      "uri": "https://api.sketchfab.com/v3/tags/freedownload"
+    },
+    {
+      "name": "freemodel",
+      "slug": "freemodel",
+      "uri": "https://api.sketchfab.com/v3/tags/freemodel"
+    },
+    {
+      "name": "simulations",
+      "slug": "simulations",
+      "uri": "https://api.sketchfab.com/v3/tags/simulations"
+    },
+    {
+      "name": "watersports",
+      "slug": "watersports",
+      "uri": "https://api.sketchfab.com/v3/tags/watersports"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "a5265ea0e87e4933a1c3361fb8e6a9a7",
+        "width": 64,
+        "height": 36,
+        "size": 1104,
+        "url": "https://media.sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/thumbnails/e9a63c3d8810447ca79ac6ac239bf977/897cbca99905403d834fd049ed664598.jpeg"
+      },
+      {
+        "uid": "5d63c81b3fb144cfb2710b6dfb1bc64d",
+        "width": 256,
+        "height": 144,
+        "size": 4467,
+        "url": "https://media.sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/thumbnails/e9a63c3d8810447ca79ac6ac239bf977/9af3c1e93d484c00b506b111b1622aa3.jpeg"
+      },
+      {
+        "uid": "921cc93e3c334cc2953ebaa867f96bdc",
+        "width": 720,
+        "height": 405,
+        "size": 19197,
+        "url": "https://media.sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/thumbnails/e9a63c3d8810447ca79ac6ac239bf977/60b73b402a2f4fa890781b1c5d86e36b.jpeg"
+      },
+      {
+        "uid": "1139c62be93842489589647e80033cac",
+        "width": 1024,
+        "height": 576,
+        "size": 31861,
+        "url": "https://media.sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/thumbnails/e9a63c3d8810447ca79ac6ac239bf977/c2d1fd0f5d8347a5a202a3f393706473.jpeg"
+      },
+      {
+        "uid": "bfcc6ba2a31644d789330a2f79de4ec1",
+        "width": 1920,
+        "height": 1080,
+        "size": 122394,
+        "url": "https://media.sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/thumbnails/e9a63c3d8810447ca79ac6ac239bf977/f5f0ac6cc6324619878c8569f05c0d43.jpeg"
+      }
+    ]
+  },
+  "uid": "b203c05bf0c44817ab85187237fefd53",
+  "uri": "https://api.sketchfab.com/v3/models/b203c05bf0c44817ab85187237fefd53",
+  "user": {
+    "uid": "643a70b1989345dfb03f09517749f89e",
+    "username": "allkhanan1",
+    "displayName": "Asfandyar Hesami",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/allkhanan1",
+    "avatar": {
+      "uid": "22f1bf6a6bc24f0fb1954b18d02e7f52",
+      "uri": "https://api.sketchfab.com/v3/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 4349,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/d7966c6dd435412ca6ad2b394181e333.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 3758,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/d6cba17b3256477d910394b15efac863.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1783,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/251796887fe54fbb810cf105d8a81f7d.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 1210,
+          "url": "https://media.sketchfab.com/avatars/22f1bf6a6bc24f0fb1954b18d02e7f52/c71fd44f350d41ac883a34ee65d9be8a.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/643a70b1989345dfb03f09517749f89e"
+  },
+  "vertexCount": 115414,
+  "viewCount": 5438,
+  "viewerUrl": "https://sketchfab.com/3d-models/water-splash-b203c05bf0c44817ab85187237fefd53",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "If you want to learn with me! Yes you can. I will teach you One on One via Zoom\n\nhttps://www.fiverr.com/share/Z0EvxQ\n\n✅Adobe Photoshop : is a Raster/Victor graphics editor App.\n\n✅Adobe InDesign: is a desktop publishing and page layout design App.\n\n✅Adobe Illustrator: is a vector graphics editor and design App.\n\n✅Adobe Premier: is a timeline-based video editing App.\n\n✅Adobe After Effects: is a visual effects, motion graphics, and compositing App.\n\n✅Reallusion iClone: is a real-time 3D animation and rendering software App.\n\n✅Reallusion Character Creator: is a full character creation solution for designers to easily create, import and customize stylized or realistic looking characters.\n\n✅Act-3D - Lumion: is visualization software made for architects, designer and motion graphics artist.\n\n\nI can give you online one on one Zoom class in English, Hindi, Persian or Pashto language.",
+  "price": null,
+  "downloadCount": 2012,
+  "editorUrl": "https://sketchfab.com/models/b203c05bf0c44817ab85187237fefd53/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2023-04-09T09:31:48.240192",
+  "pbrType": "specular",
+  "textureCount": 2,
+  "materialCount": 2
+}

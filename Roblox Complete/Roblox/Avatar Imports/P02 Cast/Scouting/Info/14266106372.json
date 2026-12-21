@@ -1,0 +1,74 @@
+{
+  "asset": {
+    "id": 14266106372,
+    "name": "geomotry",
+    "typeId": 10,
+    "assetSubTypes": [],
+    "assetGenres": [
+      "All"
+    ],
+    "isEndorsed": false,
+    "description": "testy test",
+    "duration": 0,
+    "hasScripts": true,
+    "scriptCount": 53,
+    "createdUtc": "2023-07-31T19:26:29.253Z",
+    "updatedUtc": "2023-07-31T19:26:29.257Z",
+    "isAssetHashApproved": true,
+    "visibilityStatus": 1,
+    "socialLinks": [],
+    "modelTechnicalDetails": {
+      "objectMeshSummary": {
+        "triangles": 680766,
+        "vertices": 615098
+      },
+      "instanceCounts": {
+        "script": 53,
+        "meshPart": 274,
+        "animation": 31,
+        "decal": 631,
+        "audio": 28,
+        "tool": 12
+      }
+    },
+    "previewAssets": {
+      "imagePreviewAssets": [],
+      "videoPreviewAssets": []
+    },
+    "categoryPath": "gameplay__game-systems",
+    "capabilities": {
+      "shouldSandbox": true
+    },
+    "objectTypes": [
+      "3D Model",
+      "Object"
+    ]
+  },
+  "creator": {
+    "id": 281988153,
+    "name": "wizzzzzzerd",
+    "type": 1,
+    "isVerifiedCreator": true
+  },
+  "voting": {
+    "showVotes": true,
+    "upVotes": 0,
+    "downVotes": 0,
+    "canVote": false,
+    "hasVoted": false,
+    "voteCount": 0,
+    "upVotePercent": 0
+  },
+  "fiatProduct": {
+    "purchasePrice": {
+      "currencyCode": "USD",
+      "quantity": {
+        "significand": 0,
+        "exponent": 0
+      }
+    },
+    "published": true,
+    "purchasable": true,
+    "isFree": true
+  }
+}

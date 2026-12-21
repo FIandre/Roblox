@@ -1,0 +1,18 @@
+{
+  "bank": "Thwack Sounds",
+  "creator": "AntumDeluge",
+  "source": "https://opengameart.org/content/thwack-sounds",
+  "license": "CC0 1.0",
+  "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "credit": "Created by Jordan Irwin (AntumDeluge)",
+  "sources": [
+    {
+      "url": "https://opengameart.org/sites/default/files/thwack-1.0.zip",
+      "name": "thwack-1.0.zip",
+      "file": "01.zip",
+      "bytes": 378057,
+      "sha256": "8edb002735a01369ef4d6259573be4885f9fe32c9a9efa89dfbbb14067c8c8e5"
+    }
+  ],
+  "page_sha256": "342dbe968ede4f0857d39b0e5c7daaf73566138b8762b9de7073aca6b59153d7"
+}

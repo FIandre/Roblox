@@ -1,0 +1,886 @@
+{
+  "roster": [
+    {
+      "id": 1,
+      "name": "Nixon",
+      "scale": 1,
+      "skin": "cc8e69",
+      "face": 144075659,
+      "shirt": 95765642777477,
+      "pants": 12099260221,
+      "items": {
+        "Hair": 17696521790,
+        "Face": 9781461331,
+        "Neck": 109247459529778
+      },
+      "yaw": 0,
+      "hairFit": [
+        0.1,
+        0.04,
+        24
+      ]
+    },
+    {
+      "id": 2,
+      "name": "James",
+      "scale": 1.13,
+      "skin": "e6ac7f",
+      "face": 7074786,
+      "shirt": 1056917658,
+      "pants": 6153961231,
+      "items": {
+        "Hair": 12654719487
+      },
+      "yaw": 0
+    },
+    {
+      "id": 3,
+      "name": "Reinhart",
+      "scale": 0.98,
+      "skin": "f2c398",
+      "face": 7074764,
+      "shirt": 6112446706,
+      "pants": 7894764297,
+      "items": {
+        "Hair": 6535664566
+      },
+      "yaw": 0
+    },
+    {
+      "id": 4,
+      "name": "Eagle student",
+      "scale": 0.95,
+      "skin": "ab704d",
+      "face": 7074729,
+      "shirt": 144076436,
+      "pants": 382538503,
+      "items": {
+        "Hair": 83013207,
+        "Back": 13935777037
+      },
+      "yaw": 0
+    },
+    {
+      "id": 5,
+      "name": "Girl",
+      "scale": 0.6,
+      "skin": "f2c096",
+      "face": 144075659,
+      "shirt": 2640467817,
+      "pants": 382538503,
+      "items": {
+        "Hair": 11721354
+      },
+      "yaw": 0
+    },
+    {
+      "id": 6,
+      "name": "Mother",
+      "scale": 0.99,
+      "skin": "cd926d",
+      "face": 144075659,
+      "shirt": 382537702,
+      "pants": 382537569,
+      "items": {
+        "Hair": 3814481268,
+        "Neck": 13612842953
+      },
+      "yaw": 0
+    },
+    {
+      "id": 7,
+      "name": "Young Nixon",
+      "scale": 0.69,
+      "skin": "cc8e69",
+      "face": 7075434,
+      "shirt": 144076358,
+      "pants": 382537950,
+      "items": {
+        "Hair": 17696521790
+      },
+      "yaw": 0,
+      "hairFit": [
+        0.1,
+        0.04,
+        24
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Hooded hero",
+      "scale": 1.07,
+      "skin": "805e4b",
+      "face": 7076076,
+      "shirt": 6346037888,
+      "pants": 6153961231,
+      "items": {
+        "Hat": 133732003095640
+      },
+      "yaw": 0
+    },
+    {
+      "id": 9,
+      "name": "Historian",
+      "scale": 0.96,
+      "skin": "deb491",
+      "face": 7076076,
+      "shirt": 12648064627,
+      "pants": 144076760,
+      "items": {
+        "Hair": 93836142479226
+      },
+      "yaw": 0
+    },
+    {
+      "id": 10,
+      "name": "Instructor",
+      "scale": 1.05,
+      "skin": "955b3d",
+      "face": 7074786,
+      "shirt": 607785314,
+      "pants": 382537569,
+      "items": {
+        "Hair": 13655562
+      },
+      "yaw": 0
+    },
+    {
+      "id": 11,
+      "name": "Driver",
+      "scale": 1.02,
+      "skin": "d79770",
+      "face": 7076110,
+      "shirt": 398635081,
+      "pants": 382537569,
+      "items": {
+        "Hair": 13477818
+      },
+      "yaw": 0
+    },
+    {
+      "id": 12,
+      "name": "Vendor",
+      "scale": 0.95,
+      "skin": "a86948",
+      "face": 7074661,
+      "shirt": 8080388380,
+      "pants": 144076760,
+      "items": {
+        "Hat": 14877364038
+      },
+      "yaw": 0
+    },
+    {
+      "id": 13,
+      "name": "Harbor worker",
+      "scale": 1.03,
+      "skin": "d6a87f",
+      "face": 7074764,
+      "shirt": 398633584,
+      "pants": 6153961231,
+      "items": {
+        "Hair": 13655562,
+        "Hat": 7003943764
+      },
+      "yaw": 0
+    },
+    {
+      "id": 14,
+      "name": "Child",
+      "scale": 0.65,
+      "skin": "a56c47",
+      "face": 7699174,
+      "shirt": 5526663942,
+      "pants": 382537950,
+      "items": {
+        "Hair": 13477818
+      },
+      "yaw": 0
+    }
+  ],
+  "inspection": [
+    {
+      "id": 1,
+      "face": "144080495",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Accessory (HandleAccessory)",
+          "123144997832572",
+          "Success"
+        ],
+        [
+          "Elegant Nerd Glasses Black",
+          "9727880372",
+          "Success"
+        ],
+        [
+          "Accessory (MeshPartAccessory)",
+          "17696334437",
+          "Success"
+        ]
+      ],
+      "scale": 1,
+      "name": "Nixon",
+      "scripts": 0,
+      "pants": "12099260200",
+      "feet": 0,
+      "shirt": "112360805316100",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 2,
+      "face": "7074780",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Slicked Back hair bwAccessory",
+          "12653101876",
+          "Success"
+        ]
+      ],
+      "scale": 1.13,
+      "name": "James",
+      "scripts": 0,
+      "pants": "6153961205",
+      "feet": 0,
+      "shirt": "1056917655",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 3,
+      "face": "7074749",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Short Blonde Bob",
+          "6535530167",
+          "Success"
+        ]
+      ],
+      "scale": 0.98,
+      "name": "Reinhart",
+      "scripts": 0,
+      "pants": "7894764286",
+      "feet": 0,
+      "shirt": "6112446691",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 4,
+      "face": "7074712",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "huge angel wings",
+          "13935728681",
+          "Success"
+        ],
+        [
+          "BrownCharmerHair",
+          "74878559",
+          "Success"
+        ]
+      ],
+      "scale": 0.95,
+      "name": "Eagle student",
+      "scripts": 0,
+      "pants": "382538502",
+      "feet": 0,
+      "shirt": "144076435",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 5,
+      "face": "144080495",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Pigtails",
+          "11711210",
+          "Success"
+        ]
+      ],
+      "scale": 0.6,
+      "name": "Girl",
+      "scripts": 0,
+      "pants": "382538502",
+      "feet": 0,
+      "shirt": "2640467811",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 6,
+      "face": "144080495",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Y2K Silver Butterfly Necklace 1.0",
+          "13612650475",
+          "Success"
+        ],
+        [
+          "Blue_GirlHair",
+          "365591808",
+          "Success"
+        ]
+      ],
+      "scale": 0.99,
+      "name": "Mother",
+      "scripts": 0,
+      "pants": "382537568",
+      "feet": 0,
+      "shirt": "382537700",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 7,
+      "face": "7075412",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Accessory (MeshPartAccessory)",
+          "17696334437",
+          "Success"
+        ]
+      ],
+      "scale": 0.69,
+      "name": "Young Nixon",
+      "scripts": 0,
+      "pants": "382537949",
+      "feet": 0,
+      "shirt": "144076357",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 8,
+      "face": "7076053",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Accessory (Shadow Face Black Hood)",
+          "71486947489521",
+          "Success"
+        ]
+      ],
+      "scale": 1.07,
+      "name": "Hooded hero",
+      "scripts": 0,
+      "pants": "6153961205",
+      "feet": 0,
+      "shirt": "6346037859",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 9,
+      "face": "7076053",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Accessory (BaldingBossHair)",
+          "121315539997863",
+          "Success"
+        ]
+      ],
+      "scale": 0.96,
+      "name": "Historian",
+      "scripts": 0,
+      "pants": "144076759",
+      "feet": 0,
+      "shirt": "12648064614",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 10,
+      "face": "7074780",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "Brooding Black",
+          "13332444",
+          "Success"
+        ]
+      ],
+      "scale": 1.05,
+      "name": "Instructor",
+      "scripts": 0,
+      "pants": "382537568",
+      "feet": 0,
+      "shirt": "607785311",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 11,
+      "face": "7076096",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "BoyNormalHair1",
+          "13332444",
+          "Success"
+        ]
+      ],
+      "scale": 1.02,
+      "name": "Driver",
+      "scripts": 0,
+      "pants": "382537568",
+      "feet": 0,
+      "shirt": "398635080",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 12,
+      "face": "7046286",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "news",
+          "14876677680",
+          "Success"
+        ]
+      ],
+      "scale": 0.95,
+      "name": "Vendor",
+      "scripts": 0,
+      "pants": "144076759",
+      "feet": 0,
+      "shirt": "8080388339",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 13,
+      "face": "7074749",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "CaptainHat",
+          "6983315779",
+          "Success"
+        ],
+        [
+          "Brooding Black",
+          "13332444",
+          "Success"
+        ]
+      ],
+      "scale": 1.03,
+      "name": "Harbor worker",
+      "scripts": 0,
+      "pants": "6153961205",
+      "feet": 0,
+      "shirt": "398633582",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    },
+    {
+      "id": 14,
+      "face": "7699086",
+      "joints": 6,
+      "rig": "R6",
+      "items": [
+        [
+          "BoyNormalHair1",
+          "13332444",
+          "Success"
+        ]
+      ],
+      "scale": 0.65,
+      "name": "Child",
+      "scripts": 0,
+      "pants": "382537949",
+      "feet": 0,
+      "shirt": "5526663911",
+      "parts": [
+        "Head",
+        "Torso",
+        "Left Arm",
+        "Right Arm",
+        "Left Leg",
+        "Right Leg"
+      ]
+    }
+  ],
+  "expressions": [
+    [
+      144075659,
+      144080495,
+      "Smile",
+      "Everyday"
+    ],
+    [
+      7506135,
+      7506008,
+      "Blinky",
+      "Doubt"
+    ],
+    [
+      7317773,
+      7317691,
+      ":-o",
+      "Surprise"
+    ],
+    [
+      7076076,
+      7076053,
+      "Hmmm...",
+      "Focus"
+    ],
+    [
+      7074786,
+      7074780,
+      "Check It",
+      "Resolve"
+    ],
+    [
+      7075434,
+      7075412,
+      "Toothy Grin",
+      "Relief"
+    ]
+  ],
+  "assets": {
+    "7074661": [
+      "Classic Goof",
+      "Roblox",
+      "Face"
+    ],
+    "7074729": [
+      "Glee",
+      "Roblox",
+      "Face"
+    ],
+    "7074764": [
+      "Chill",
+      "Roblox",
+      "Face"
+    ],
+    "7074786": [
+      "Check It",
+      "Roblox",
+      "Face"
+    ],
+    "7075434": [
+      "Toothy Grin",
+      "Roblox",
+      "Face"
+    ],
+    "7076076": [
+      "Hmmm...",
+      "Roblox",
+      "Face"
+    ],
+    "7076110": [
+      "Chubs",
+      "Roblox",
+      "Face"
+    ],
+    "7317773": [
+      ":-o",
+      "Roblox",
+      "Face"
+    ],
+    "7506135": [
+      "Blinky",
+      "Roblox",
+      "Face"
+    ],
+    "7699174": [
+      "Silly Fun",
+      "Roblox",
+      "Face"
+    ],
+    "11721354": [
+      "Brunette Pigtails",
+      "Roblox",
+      "HairAccessory"
+    ],
+    "13477818": [
+      "Normal Boy Hair",
+      "Roblox",
+      "HairAccessory"
+    ],
+    "13655562": [
+      "Brooding Black Hair",
+      "Roblox",
+      "HairAccessory"
+    ],
+    "83013207": [
+      "Charming Brown-haired Fellow",
+      "Roblox",
+      "HairAccessory"
+    ],
+    "144075659": [
+      "Smile",
+      "Roblox",
+      "Face"
+    ],
+    "144076358": [
+      "Blue and Black Motorcycle Shirt",
+      "Roblox",
+      "Shirt"
+    ],
+    "144076436": [
+      "Grey Striped Shirt with Denim Jacket",
+      "Roblox",
+      "Shirt"
+    ],
+    "144076760": [
+      "Dark Green Jeans",
+      "Roblox",
+      "Pants"
+    ],
+    "382537569": [
+      "Black Jeans",
+      "Roblox",
+      "Pants"
+    ],
+    "382537702": [
+      "Teal Shirt",
+      "Roblox",
+      "Shirt"
+    ],
+    "382537950": [
+      "Jean Shorts with White Shoes",
+      "Roblox",
+      "Pants"
+    ],
+    "382538503": [
+      "Black Jeans with Sneakers",
+      "Roblox",
+      "Pants"
+    ],
+    "398633584": [
+      "Denim Jacket with White Hoodie",
+      "Roblox",
+      "Shirt"
+    ],
+    "398635081": [
+      "Blue Plaid Shirt ",
+      "Roblox",
+      "Shirt"
+    ],
+    "607785314": [
+      "ROBLOX Jacket",
+      "Roblox",
+      "Shirt"
+    ],
+    "1056917658": [
+      "Red Biker Vest",
+      "zackyattacky",
+      "Shirt"
+    ],
+    "2640467817": [
+      "Yellow Raincoat",
+      "Dualpoint Interactive",
+      "Shirt"
+    ],
+    "3814481268": [
+      "Straight Auburn Hair",
+      "Roblox",
+      "HairAccessory"
+    ],
+    "9781461331": [
+      "Elegant Nerd Glasses Black",
+      "cyaleys",
+      "FaceAccessory"
+    ],
+    "6153961231": [
+      "black denim combat boots",
+      "•Reina•",
+      "Pants"
+    ],
+    "7003943764": [
+      "White Sailor Captain Hat",
+      "FileSaved",
+      "Hat"
+    ],
+    "14877364038": [
+      "Newsboy Cap Brown",
+      "fém",
+      "Hat"
+    ],
+    "13935777037": [
+      "huge white angel wings",
+      "PeakPoly",
+      "BackAccessory"
+    ],
+    "7894764297": [
+      "Black Tracksuit pants with Yellow stripes",
+      "kuledud50",
+      "Pants"
+    ],
+    "6535664566": [
+      "Short Blonde Bob",
+      "penguim2",
+      "HairAccessory"
+    ],
+    "12654719487": [
+      "Slicked Back Hair Red",
+      "NeroKokii",
+      "HairAccessory"
+    ],
+    "5526663942": [
+      "Green Hoodie",
+      "Puffsie",
+      "Shirt"
+    ],
+    "93836142479226": [
+      "Old Timer Grey Hair",
+      "Infamous Outfitters",
+      "HairAccessory"
+    ],
+    "8080388380": [
+      "Orange Jacket",
+      "Ms_Liby",
+      "Shirt"
+    ],
+    "6112446706": [
+      "yellow tracksuit",
+      "GPS Consolidated",
+      "Shirt"
+    ],
+    "12648064627": [
+      "Brown Striped Vintage Dark Academia Suit ",
+      "idea.exe",
+      "Shirt"
+    ],
+    "6346037888": [
+      "Firenze Knight",
+      "Age of Rebirth",
+      "Shirt"
+    ],
+    "133732003095640": [
+      "Shadow Face Black Hood",
+      "Luka's Workshop",
+      "Hat"
+    ],
+    "13612842953": [
+      "Y2K Silver Butterfly Necklace [1.0]",
+      "Krissy's Jewelry Drawer",
+      "NeckAccessory"
+    ],
+    "95765642777477": [
+      "Teal Jacket",
+      "Zeta Cero Fallowers",
+      "Shirt"
+    ],
+    "12099260221": [
+      "y2k white af1 w khaki beige tan baggy cargos",
+      "im outside in an amg",
+      "Pants"
+    ],
+    "17696521790": [
+      "Black Spiky Hair ",
+      "Iuvsoza",
+      "HairAccessory"
+    ],
+    "109247459529778": [
+      "DepEd ID Lanyard",
+      "4ze",
+      "NeckAccessory"
+    ]
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "animationCount": 0,
+  "categories": [
+    {
+      "uid": "e56c5de1e9344241909de76c5886f551",
+      "name": "Art & Abstract",
+      "slug": "art-abstract",
+      "uri": "https://api.sketchfab.com/v3/categories/e56c5de1e9344241909de76c5886f551",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/876106eddb2a54aa1391eb2f4db0acb2-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/e56c5de1e9344241909de76c5886f551/800x450.png"
+        }
+      ]
+    },
+    {
+      "uid": "b3631aefd82b4eeba37aa5fc0b73b05a",
+      "name": "Food & Drink",
+      "slug": "food-drink",
+      "uri": "https://api.sketchfab.com/v3/categories/b3631aefd82b4eeba37aa5fc0b73b05a",
+      "icon": "https://static.sketchfab.com/static/builds/web/dist/static/assets/images/icons/categories/dac08ea5b8779b2cef7a4c81327df721-v2.svg",
+      "thumbnails": [
+        {
+          "width": "512",
+          "height": "288",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/512x288.png"
+        },
+        {
+          "width": "800",
+          "height": "450",
+          "url": "https://static.sketchfab.com/categories/b3631aefd82b4eeba37aa5fc0b73b05a/800x450.png"
+        }
+      ]
+    }
+  ],
+  "commentCount": 3,
+  "createdAt": "2022-06-30T09:23:32.591335",
+  "embedUrl": "https://sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/embed",
+  "faceCount": 180862,
+  "isAgeRestricted": false,
+  "license": {
+    "uri": "https://api.sketchfab.com/v3/licenses/322a749bcfa841b29dff1e8a1bb74b0b",
+    "label": "CC Attribution",
+    "fullName": "Creative Commons Attribution",
+    "requirements": "Author must be credited. Commercial use is allowed.",
+    "url": "http://creativecommons.org/licenses/by/4.0/",
+    "slug": "by"
+  },
+  "likeCount": 251,
+  "name": "Liquid Splash Set",
+  "publishedAt": "2022-06-30T09:35:05.905981",
+  "soundCount": 0,
+  "staffpickedAt": null,
+  "tags": [
+    {
+      "name": "crown",
+      "slug": "crown",
+      "uri": "https://api.sketchfab.com/v3/tags/crown"
+    },
+    {
+      "name": "splash",
+      "slug": "splash",
+      "uri": "https://api.sketchfab.com/v3/tags/splash"
+    },
+    {
+      "name": "liquid",
+      "slug": "liquid",
+      "uri": "https://api.sketchfab.com/v3/tags/liquid"
+    },
+    {
+      "name": "splashing",
+      "slug": "splashing",
+      "uri": "https://api.sketchfab.com/v3/tags/splashing"
+    }
+  ],
+  "thumbnails": {
+    "images": [
+      {
+        "uid": "6f2f7b836156437f9d8b8e3a2a104fc9",
+        "width": 64,
+        "height": 36,
+        "size": 893,
+        "url": "https://media.sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/thumbnails/d0a2d0bc4f3e4a94ab826a1dc699ca8d/97bababbe4e448eab5bacbb89e681c01.jpeg"
+      },
+      {
+        "uid": "fb28cd79542f4fb1bab1817de18754b0",
+        "width": 256,
+        "height": 144,
+        "size": 3183,
+        "url": "https://media.sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/thumbnails/d0a2d0bc4f3e4a94ab826a1dc699ca8d/fb69d7ace5ef4f85877436ede7cd52ef.jpeg"
+      },
+      {
+        "uid": "d15c0d1e3a8e4d9e8b262c48d75c2683",
+        "width": 720,
+        "height": 405,
+        "size": 15875,
+        "url": "https://media.sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/thumbnails/d0a2d0bc4f3e4a94ab826a1dc699ca8d/7795c3aa611744a69da7d2cbaac21c82.jpeg"
+      },
+      {
+        "uid": "0319b3ef9bf64e118c17b5ccdb5c1635",
+        "width": 1024,
+        "height": 576,
+        "size": 27453,
+        "url": "https://media.sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/thumbnails/d0a2d0bc4f3e4a94ab826a1dc699ca8d/99ae574a94e449e4a4959bb69c74fa56.jpeg"
+      },
+      {
+        "uid": "4d5a233069f64d6bad6030592138d85c",
+        "width": 1920,
+        "height": 1080,
+        "size": 79120,
+        "url": "https://media.sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/thumbnails/d0a2d0bc4f3e4a94ab826a1dc699ca8d/b9467dc88ef14e159e1d7e6da5ab349f.jpeg"
+      }
+    ]
+  },
+  "uid": "0edb17a7a21944f0b4c1373392c31eae",
+  "uri": "https://api.sketchfab.com/v3/models/0edb17a7a21944f0b4c1373392c31eae",
+  "user": {
+    "uid": "7347d6b07af94e85aea1f43819395bad",
+    "username": "tansusayiner",
+    "displayName": "tansusayiner",
+    "account": "basic",
+    "profileUrl": "https://sketchfab.com/tansusayiner",
+    "avatar": {
+      "uid": "fde9bc48a88d43b7b086e5d900686aa3",
+      "uri": "https://api.sketchfab.com/v3/avatars/fde9bc48a88d43b7b086e5d900686aa3",
+      "images": [
+        {
+          "width": 100,
+          "height": 100,
+          "size": 3062,
+          "url": "https://media.sketchfab.com/avatars/fde9bc48a88d43b7b086e5d900686aa3/18042290867b4b5797472ed50a342e56.jpeg"
+        },
+        {
+          "width": 90,
+          "height": 90,
+          "size": 2685,
+          "url": "https://media.sketchfab.com/avatars/fde9bc48a88d43b7b086e5d900686aa3/237dc11d1eed49c4a19159163682d014.jpeg"
+        },
+        {
+          "width": 48,
+          "height": 48,
+          "size": 1356,
+          "url": "https://media.sketchfab.com/avatars/fde9bc48a88d43b7b086e5d900686aa3/35ca810530be4cda8904601bdb607ac8.jpeg"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "size": 995,
+          "url": "https://media.sketchfab.com/avatars/fde9bc48a88d43b7b086e5d900686aa3/fc71729fb4c14453bc46858d18b84fda.jpeg"
+        }
+      ]
+    },
+    "uri": "https://api.sketchfab.com/v3/users/7347d6b07af94e85aea1f43819395bad"
+  },
+  "vertexCount": 90360,
+  "viewCount": 13450,
+  "viewerUrl": "https://sketchfab.com/3d-models/liquid-splash-set-0edb17a7a21944f0b4c1373392c31eae",
+  "isDownloadable": true,
+  "isProtected": false,
+  "description": "Simple remeshed splash variations. Enjoy.",
+  "price": null,
+  "downloadCount": 5022,
+  "editorUrl": "https://sketchfab.com/models/0edb17a7a21944f0b4c1373392c31eae/edit",
+  "status": {
+    "warning": {},
+    "processing": "SUCCEEDED"
+  },
+  "source": "website",
+  "hasCommentsDisabled": false,
+  "updatedAt": "2022-07-21T13:40:23.908423",
+  "pbrType": null,
+  "textureCount": 0,
+  "materialCount": 1
+}
